@@ -1,0 +1,114 @@
+/**
+ * Core domain types for NewsPulse.
+ * The LLM-facing shapes are defined as Zod schemas in ./schema.ts and
+ * inferred here so runtime validation and static types never drift.
+ */
+import type { z } from "zod";
+import type {
+  BiasLeaningSchema,
+  NewsSynthesisSchema,
+  SportsSynthesisSchema,
+} from "./schema";
+
+export type Section = "world" | "us" | "sports";
+export type NewsSection = Exclude<Section, "sports">;
+
+/** AllSides-style five-point media bias scale. */
+export type BiasLeaning = z.infer<typeof BiasLeaningSchema>;
+
+export type LeagueId =
+  | "NFL"
+  | "MLB"
+  | "NBA"
+  | "NHL"
+  | "CFB"
+  | "CBB"
+  | "EPL"
+  | "MLS"
+  | "WNBA";
+
+export interface Team {
+  id: string; // `${league}-${espnId}`
+  name: string;
+  short: string;
+  abbr: string;
+}
+
+/** A single raw article pulled from a feed, before clustering. */
+export interface RawArticle {
+  title: string;
+  url: string;
+  description: string;
+  publishedAt: string; // ISO
+  sourceId: string;
+  sourceName: string;
+  bias?: BiasLeaning;
+  league?: LeagueId;
+  teamIds?: string[];
+}
+
+export interface SourceRef {
+  name: string;
+  url: string;
+  title: string;
+  bias: BiasLeaning;
+  publishedAt: string;
+}
+
+export interface SportsSourceRef {
+  name: string;
+  url: string;
+  title: string;
+  publishedAt: string;
+}
+
+export interface BiasDistribution {
+  left: number; // percent 0-100 (left + lean-left)
+  center: number;
+  right: number; // percent 0-100 (right + lean-right)
+}
+
+export type NewsSynthesis = z.infer<typeof NewsSynthesisSchema>;
+export type SportsSynthesis = z.infer<typeof SportsSynthesisSchema>;
+
+export interface NewsStory extends NewsSynthesis {
+  id: string;
+  kind: "news";
+  section: NewsSection;
+  clusterKey: string;
+  publishedAt: string;
+  updatedAt: string;
+  sources: SourceRef[];
+  biasDistribution: BiasDistribution;
+}
+
+export interface SportsStory extends SportsSynthesis {
+  id: string;
+  kind: "sports";
+  section: "sports";
+  clusterKey: string;
+  league: LeagueId;
+  teamIds: string[];
+  publishedAt: string;
+  updatedAt: string;
+  sources: SportsSourceRef[];
+}
+
+export type Story = NewsStory | SportsStory;
+
+export interface Feed {
+  generatedAt: string;
+  mode: "seed" | "live" | "live-heuristic";
+  world: NewsStory[];
+  us: NewsStory[];
+  sports: SportsStory[];
+}
+
+export interface RefreshResult {
+  ok: boolean;
+  skipped?: boolean;
+  reason?: string;
+  generatedAt: string;
+  counts?: { world: number; us: number; sports: number };
+  durationMs?: number;
+}

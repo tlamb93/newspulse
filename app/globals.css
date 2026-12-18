@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --color-bias-left: #2563eb;
+  --color-bias-lean-left: #60a5fa;
+  --color-bias-center: #a1a1aa;
+  --color-bias-lean-right: #f87171;
+  --color-bias-right: #dc2626;
+}
+
+html { color-scheme: light; }
+html.dark { color-scheme: dark; }
+body { -webkit-font-smoothing: antialiased; }
+
+@keyframes np-fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.np-fade { animation: np-fade 160ms ease-out; }

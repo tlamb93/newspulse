@@ -1,0 +1,21 @@
+# Refreshes the live feed every 3 hours on any Vercel plan (Hobby crons are
+# limited to once per day). Set two repository secrets:
+#   NEWSPULSE_URL  e.g. https://newspulse.vercel.app
+#   CRON_SECRET    same value as the CRON_SECRET env var on Vercel
+name: Refresh feed
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch: {}
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Call /api/refresh
+        env:
+          NEWSPULSE_URL: ${{ secrets.NEWSPULSE_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          if [ -z "$NEWSPULSE_URL" ]; then echo "NEWSPULSE_URL secret not set; skipping"; exit 0; fi
+          curl -fsS --max-time 320 -H "Authorization: Bearer $CRON_SECRET" "$NEWSPULSE_URL/api/refresh"

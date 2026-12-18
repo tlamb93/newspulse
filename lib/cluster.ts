@@ -90,6 +90,25 @@ export function clusterArticles(
     }
   }
 
+  // Second pass: merge clusters that formed separately before a linking
+  // article arrived. Uses a stricter bar (3+ shared words) than joining.
+  const strict = Math.max(threshold, 0.6);
+  for (let i = 0; i < groups.length; i++) {
+    for (let j = i + 1; j < groups.length; j++) {
+      const a = groups[i], b = groups[j];
+      if (a.items[0].league && b.items[0].league && a.items[0].league !== b.items[0].league) continue;
+      const linked = a.members.some((x) =>
+        b.members.some((y) => Math.max(similarity(x.head, y.head, 3), similarity(x.full, y.full, 4)) >= strict),
+      );
+      if (linked) {
+        a.members.push(...b.members);
+        a.items.push(...b.items);
+        groups.splice(j, 1);
+        j = i; // re-scan: the merged cluster may now link others
+      }
+    }
+  }
+
   const now = Date.now();
   return groups
     .map((g) => {

@@ -8,7 +8,13 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 import { getFeed } from "@/lib/store";
 import type { Story } from "@/lib/types";
 
-export const dynamic = "force-dynamic";
+// Static export: one page per story in the current feed.
+export const dynamicParams = false;
+
+export async function generateStaticParams(): Promise<{ id: string }[]> {
+  const feed = await getFeed();
+  return [...feed.world, ...feed.us, ...feed.sports].map((s) => ({ id: s.id }));
+}
 
 async function findStory(id: string): Promise<Story | undefined> {
   const feed = await getFeed();

@@ -2,9 +2,8 @@
 
 import { Activity, ExternalLink, Flag, Globe, Info, RefreshCw, Trophy } from "lucide-react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useCallback, useEffect, useState, useTransition } from "react";
-import type { Feed, RefreshResult, Section, Story } from "@/lib/types";
+import { useCallback, useEffect, useState } from "react";
+import type { Feed, Section, Story } from "@/lib/types";
 import { relativeTime } from "@/lib/util";
 import { Modal } from "./Modal";
 import { NewsCard } from "./news/NewsCard";
@@ -19,14 +18,34 @@ const TABS: { id: Section; label: string; icon: typeof Globe }[] = [
   { id: "sports", label: "Sports", icon: Trophy },
 ];
 
-export function NewsPulseApp({ feed, initialTab }: { feed: Feed; initialTab: Section }) {
-  const router = useRouter();
-  const [tab, setTab] = useState<Section>(initialTab);
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+// Must match the cron in .github/workflows/deploy.yml (minute 23, every 3 hours, UTC).
+const SCHEDULE_MINUTE = 23;
+const SCHEDULE_EVERY_H = 3;
+
+function nextScheduledUpdate(now: Date): Date {
+  const next = new Date(now);
+  next.setUTCMinutes(SCHEDULE_MINUTE, 0, 0);
+  while (next <= now || next.getUTCHours() % SCHEDULE_EVERY_H !== 0) {
+    next.setUTCHours(next.getUTCHours() + 1);
+  }
+  return next;
+}
+
+const clock = (d: Date) => d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+
+export function NewsPulseApp({ feed }: { feed: Feed }) {
+  const [tab, setTab] = useState<Section>("world");
   const [active, setActive] = useState<Story | null>(null);
   const [status, setStatus] = useState<string | null>(null);
   const [refreshing, setRefreshing] = useState(false);
-  const [, startTransition] = useTransition();
   const [now, setNow] = useState<number | null>(null);
+
+  // The page is static, so read the tab from the URL after load.
+  useEffect(() => {
+    const t = new URLSearchParams(window.location.search).get("tab");
+    if (t === "us" || t === "sports") setTab(t);
+  }, []);
 
   // Relative timestamps are computed client-side to avoid hydration mismatches.
   useEffect(() => {
@@ -37,24 +56,30 @@ export function NewsPulseApp({ feed, initialTab }: { feed: Feed; initialTab: Sec
 
   const selectTab = (id: Section) => {
     setTab(id);
-    const url = id === "world" ? "/" : `/?tab=${id}`;
+    const url = id === "world" ? window.location.pathname : `${window.location.pathname}?tab=${id}`;
     window.history.replaceState(null, "", url);
   };
 
   const close = useCallback(() => setActive(null), []);
 
+  /**
+   * The site is rebuilt by GitHub Actions on a schedule. This checks the
+   * published feed.json and reloads the page if newer stories are live.
+   */
   async function refresh() {
     setRefreshing(true);
-    setStatus("Fetching sources and synthesizing coverage… this can take a minute or two.");
+    setStatus(null);
     try {
-      const res = await fetch("/api/refresh", { method: "POST" });
-      const data = (await res.json()) as RefreshResult;
-      if (!res.ok || !data.ok) setStatus(`Refresh failed: ${data.reason ?? res.statusText}`);
-      else if (data.skipped) setStatus(data.reason ?? "Feed is already up to date.");
-      else setStatus(`Updated: ${data.counts?.world ?? 0} world, ${data.counts?.us ?? 0} US, ${data.counts?.sports ?? 0} sports stories.`);
-      startTransition(() => router.refresh());
+      const res = await fetch(`${BASE_PATH}/feed.json?t=${Date.now()}`, { cache: "no-store" });
+      const latest = res.ok ? ((await res.json()) as Pick<Feed, "generatedAt">) : null;
+      if (latest && new Date(latest.generatedAt) > new Date(feed.generatedAt)) {
+        setStatus("Newer stories found. Loading…");
+        window.location.reload();
+        return;
+      }
+      setStatus(`You're up to date. Next scheduled update around ${clock(nextScheduledUpdate(new Date()))}.`);
     } catch {
-      setStatus("Refresh failed: network error.");
+      setStatus("Couldn't check for updates: network error.");
     } finally {
       setRefreshing(false);
     }
@@ -107,7 +132,7 @@ export function NewsPulseApp({ feed, initialTab }: { feed: Feed; initialTab: Sec
       {feed.mode === "seed" && (
         <div className="mt-4 flex gap-2 rounded-lg border border-amber-300/70 bg-amber-50 p-3 text-sm text-amber-900 dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-200">
           <Info className="mt-0.5 h-4 w-4 shrink-0" />
-          <span>Showing illustrative <strong>sample data</strong>. Press <strong>Refresh Feed</strong> to pull live coverage.</span>
+          <span>Showing illustrative <strong>sample data</strong>. Live stories appear after the first scheduled update runs.</span>
         </div>
       )}
       {feed.mode === "live-heuristic" && (

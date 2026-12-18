@@ -1,8 +1,4 @@
-import { createHash } from "node:crypto";
 import type { BiasDistribution, BiasLeaning } from "./types";
-
-export const hash = (s: string, len = 12): string =>
-  createHash("sha256").update(s).digest("hex").slice(0, len);
 
 export const clamp = (n: number, min: number, max: number): number =>
   Math.min(max, Math.max(min, Math.round(n)));

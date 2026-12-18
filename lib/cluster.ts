@@ -1,5 +1,5 @@
 import type { RawArticle } from "./types";
-import { hash } from "./util";
+import { hash } from "./hash";
 
 const STOP = new Set(
   ("a an and are as at be been but by for from has have he her his in into is it its of on or " +

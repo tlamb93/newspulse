@@ -1,0 +1,83 @@
+# Builds NewsPulse and publishes it to GitHub Pages.
+#
+#  - Every 3 hours (and on "Run workflow"): fetch + summarize the latest
+#    coverage, commit public/feed.json, rebuild, deploy.
+#  - On push to main: rebuild and deploy with the current feed (no API cost).
+#
+# Setup: Settings → Pages → Source: "GitHub Actions", and add the repository
+# secret ANTHROPIC_API_KEY (Settings → Secrets and variables → Actions).
+name: Update & deploy
+
+on:
+  schedule:
+    - cron: "23 */3 * * *" # keep in sync with SCHEDULE_* in components/NewsPulseApp.tsx
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+
+permissions:
+  contents: write # commit the refreshed feed
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Fetch and summarize latest news
+        if: github.event_name != 'push'
+        id: refresh
+        continue-on-error: true # a failed refresh still redeploys the last good feed
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          ANTHROPIC_EFFORT: ${{ vars.ANTHROPIC_EFFORT }}
+        run: npm run refresh
+
+      # Committing the feed keeps a history of past runs and counts as repo
+      # activity, so GitHub doesn't pause the schedule after 60 idle days.
+      - name: Commit updated feed
+        if: github.event_name != 'push' && steps.refresh.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/feed.json
+          if git diff --cached --quiet; then echo "Feed unchanged"; exit 0; fi
+          git commit -m "Update feed $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3; do git pull --rebase -q && git push && break || sleep 5; done
+
+      - id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Build static site
+        env:
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: npm run build
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

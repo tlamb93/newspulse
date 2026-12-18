@@ -135,12 +135,6 @@ export function NewsPulseApp({ feed }: { feed: Feed }) {
           <span>Showing illustrative <strong>sample data</strong>. Live stories appear after the first scheduled update runs.</span>
         </div>
       )}
-      {feed.mode === "live-heuristic" && (
-        <div className="mt-4 flex gap-2 rounded-lg border border-zinc-300 bg-zinc-50 p-3 text-sm text-zinc-700 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-300">
-          <Info className="mt-0.5 h-4 w-4 shrink-0" />
-          <span>Live headlines without AI synthesis{tab === "sports" ? "." : ": significance scores are estimates and perspective sections are unavailable."}</span>
-        </div>
-      )}
       {status && (
         <div role="status" className="mt-4 rounded-lg bg-zinc-100 px-3 py-2 text-sm text-zinc-700 dark:bg-zinc-900 dark:text-zinc-300">{status}</div>
       )}
@@ -158,7 +152,9 @@ export function NewsPulseApp({ feed }: { feed: Feed }) {
       </main>
 
       <footer className="mt-12 text-center text-[11px] leading-relaxed text-zinc-500">
-        Summaries are AI-generated from linked reporting and may contain errors; always check the original sources.
+        {feed.mode === "live-heuristic"
+          ? "Headlines and summaries come directly from each outlet's feed; open the originals for full reporting."
+          : "Summaries are AI-generated from linked reporting and may contain errors; always check the original sources."}
         {tab !== "sports" && <><br />Outlet bias ratings are AllSides-style classifications of each outlet.</>}
       </footer>
 

@@ -21,10 +21,31 @@ export function SportsFullSummary({ story }: { story: SportsStory }) {
       </div>
       <h1 className="mt-2 text-2xl font-bold leading-tight tracking-tight sm:text-[28px]">{story.headline}</h1>
 
-      <SectionBlock title="Summary" icon={<Newspaper className="h-3.5 w-3.5" />}>
-        <Paragraphs text={story.summary} />
-      </SectionBlock>
+      {story.ai ? (
+        <SectionBlock title="Summary" icon={<Newspaper className="h-3.5 w-3.5" />}>
+          <Paragraphs text={story.summary} />
+        </SectionBlock>
+      ) : (
+        <SectionBlock title="Coverage" icon={<Newspaper className="h-3.5 w-3.5" />}>
+          <ul className="space-y-3">
+            {story.sources.map((s) => (
+              <li key={s.url} className="rounded-lg border border-zinc-200 p-3 dark:border-zinc-800">
+                <div className="flex items-center gap-2 text-sm font-medium">
+                  {s.name}
+                  <span className="ml-auto text-xs font-normal text-zinc-500">{relativeTime(s.publishedAt)}</span>
+                </div>
+                <a href={s.url} target="_blank" rel="noopener noreferrer" className="group mt-1.5 flex items-start gap-1.5">
+                  <span className="text-[15px] font-semibold leading-snug group-hover:underline">{s.title}</span>
+                  <ExternalLink className="mt-1 h-3.5 w-3.5 shrink-0 text-zinc-400" />
+                </a>
+                {s.lead && <p className="mt-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">{s.lead}</p>}
+              </li>
+            ))}
+          </ul>
+        </SectionBlock>
+      )}
 
+      {story.ai && (
       <SectionBlock title="Key details" icon={<ListChecks className="h-3.5 w-3.5" />}>
         {story.keyDetails.length === 0 ? (
           <p className="text-sm text-zinc-500">No additional details.</p>
@@ -46,7 +67,9 @@ export function SportsFullSummary({ story }: { story: SportsStory }) {
           </ul>
         )}
       </SectionBlock>
+      )}
 
+      {story.ai && (
       <SectionBlock title={`Sources (${story.sources.length})`} icon={<Link2 className="h-3.5 w-3.5" />}>
         <ul className="divide-y divide-zinc-200 rounded-lg border border-zinc-200 dark:divide-zinc-800 dark:border-zinc-800">
           {story.sources.map((s) => (
@@ -62,6 +85,7 @@ export function SportsFullSummary({ story }: { story: SportsStory }) {
           ))}
         </ul>
       </SectionBlock>
+      )}
     </article>
   );
 }

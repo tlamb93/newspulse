@@ -30,11 +30,12 @@ export function tokens(text: string): Set<string> {
   );
 }
 
-function similarity(a: Set<string>, b: Set<string>): number {
+/** Overlap coefficient, but only if at least `minShared` tokens match. */
+export function similarity(a: Set<string>, b: Set<string>, minShared: number): number {
   if (!a.size || !b.size) return 0;
   let inter = 0;
   for (const t of a) if (b.has(t)) inter++;
-  // Overlap coefficient is kinder to short headlines than plain Jaccard.
+  if (inter < minShared) return 0;
   return inter / Math.min(a.size, b.size);
 }
 
@@ -55,30 +56,37 @@ export function clusterArticles(
   articles: RawArticle[],
   { threshold = 0.5, maxClusters = 10, minSources = 1 } = {},
 ): Cluster[] {
-  const groups: { toks: Set<string>; items: RawArticle[] }[] = [];
+  interface Member { head: Set<string>; full: Set<string> }
+  const groups: { members: Member[]; items: RawArticle[] }[] = [];
   const seen = new Set<string>();
 
   const sorted = [...articles].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
   for (const art of sorted) {
     if (seen.has(art.url)) continue;
     seen.add(art.url);
-    const headTok = tokens(art.title);
-    const fullTok = tokens(`${art.title} ${art.description.slice(0, 160)}`);
+    const me: Member = {
+      head: tokens(art.title),
+      full: tokens(`${art.title} ${art.description.slice(0, 160)}`),
+    };
     let best: (typeof groups)[number] | undefined;
     let bestScore = 0;
     for (const g of groups) {
       if (art.league && g.items[0].league && art.league !== g.items[0].league) continue;
-      const s = Math.max(similarity(headTok, g.toks) * 1.1, similarity(fullTok, g.toks));
-      if (s > bestScore) {
-        bestScore = s;
-        best = g;
+      // Compare with each member, not a growing union of words: a union
+      // turns big clusters into magnets for loosely related stories.
+      for (const m of g.members) {
+        const s = Math.max(similarity(me.head, m.head, 2) * 1.1, similarity(me.full, m.full, 3));
+        if (s > bestScore) {
+          bestScore = s;
+          best = g;
+        }
       }
     }
-    if (best && bestScore >= threshold && headTok.size >= 2) {
+    if (best && bestScore >= threshold) {
+      best.members.push(me);
       best.items.push(art);
-      for (const t of headTok) best.toks.add(t);
     } else {
-      groups.push({ toks: fullTok, items: [art] });
+      groups.push({ members: [me], items: [art] });
     }
   }
 
@@ -103,4 +111,11 @@ export function clusterArticles(
       return score(b) - score(a);
     })
     .slice(0, maxClusters);
+}
+
+/** True if any headline in `a` closely matches any headline in `b`. */
+export function sameStory(a: Cluster, b: Cluster, threshold = 0.6): boolean {
+  return a.articles.some((x) =>
+    b.articles.some((y) => similarity(tokens(x.title), tokens(y.title), 3) >= threshold),
+  );
 }

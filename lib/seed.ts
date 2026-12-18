@@ -32,6 +32,7 @@ type NewsSeed = Omit<NewsStory, "kind" | "clusterKey" | "updatedAt" | "biasDistr
 const news = (s: NewsSeed): NewsStory => ({
   ...s,
   kind: "news",
+  ai: true,
   clusterKey: s.id,
   updatedAt: T0,
   biasDistribution: biasDistribution(s.sources.map((x) => x.bias)),
@@ -134,7 +135,7 @@ const US: NewsStory[] = [
 ];
 
 type SportsSeed = Omit<SportsStory, "kind" | "section" | "clusterKey" | "updatedAt">;
-const sport = (s: SportsSeed): SportsStory => ({ ...s, kind: "sports", section: "sports", clusterKey: s.id, updatedAt: T0 });
+const sport = (s: SportsSeed): SportsStory => ({ ...s, kind: "sports", section: "sports", ai: true, clusterKey: s.id, updatedAt: T0 });
 const ESPN = (h: number, t: string) => ({ name: "ESPN", url: "https://www.espn.com/", title: t, publishedAt: hoursAgo(h) });
 const CBS = (h: number, t: string) => ({ name: "CBS Sports", url: "https://www.cbssports.com/", title: t, publishedAt: hoursAgo(h) });
 

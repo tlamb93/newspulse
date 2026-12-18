@@ -13,12 +13,17 @@ const ENTITIES: Record<string, string> = {
 export function cleanText(input: unknown): string {
   if (input == null) return "";
   const s = typeof input === "object" ? JSON.stringify(input) : String(input);
-  return s
-    .replace(/<!\[CDATA\[|\]\]>/g, "")
-    .replace(/<[^>]+>/g, " ")
-    .replace(/&#(\d+);/g, (_, n: string) => String.fromCodePoint(Number(n)))
-    .replace(/&#x([0-9a-f]+);/gi, (_, n: string) => String.fromCodePoint(parseInt(n, 16)))
-    .replace(/&([a-z]+);/gi, (m, n: string) => ENTITIES[n.toLowerCase()] ?? m)
+  // Decode entities before stripping tags: many feeds ship escaped HTML
+  // (&lt;a href=...&gt;), sometimes escaped twice (&amp;nbsp;).
+  const decode = (t: string) =>
+    t
+      .replace(/&#(\d+);/g, (_, n: string) => String.fromCodePoint(Number(n)))
+      .replace(/&#x([0-9a-f]+);/gi, (_, n: string) => String.fromCodePoint(parseInt(n, 16)))
+      .replace(/&([a-z]+);/gi, (m, n: string) => ENTITIES[n.toLowerCase()] ?? m);
+  const decoded = decode(decode(s.replace(/<!\[CDATA\[|\]\]>/g, "")));
+  return decoded
+    .replace(/<!--[\s\S]*?-->/g, " ")
+    .replace(/<\/?[a-z][^>]*>/gi, " ") // only real tags, so "5 < 6" survives
     .replace(/\s+/g, " ")
     .trim();
 }

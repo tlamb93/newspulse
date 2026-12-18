@@ -7,7 +7,9 @@ A minimalist, scannable news and sports aggregator. NewsPulse pulls coverage of 
 - **Full Summary**: an executive summary, score rationales, the sources with bias tags, undisputed facts, the strongest argument from each side, misleading claims, and how each side frames the story
 - **Sports**: a separate, purely analytical feed. Favorite leagues and teams are saved in your browser. Switch between **My Teams** and **Top League News**.
 
-It's hosted free on **GitHub Pages** and updated every 3 hours by **GitHub Actions**. Visitors don't need an account, and your Anthropic key stays an encrypted repository secret.
+It's hosted free on **GitHub Pages** and updated every 3 hours by **GitHub Actions**. Visitors don't need an account.
+
+**It runs free by default.** Without an API key, NewsPulse shows each story's coverage across outlets: the bias meter, every outlet's own headline and summary ordered left to right, and the full Sports feed. Adding an Anthropic API key, which is billed separately from Claude subscriptions, unlocks the AI analysis: neutral headlines, significance scores, facts, perspectives, misleading claims and framing. See [Enabling AI analysis](#enabling-ai-analysis-optional).
 
 ```
 Next.js 16 (static export) · Tailwind CSS v4 · Lucide · TypeScript (strict)
@@ -22,10 +24,7 @@ Your site will live at **`https://<your-username>.github.io/newspulse/`**, and t
 
 1. **Make the repo public.** On a free GitHub account, Pages only works with public repos; with GitHub Pro you can keep it private. Go to **Settings → General → Danger Zone → Change repository visibility → Public**. Nothing secret is in the code.
 2. **Turn on Pages.** Go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
-3. **Add your API key.** Go to **Settings → Secrets and variables → Actions → New repository secret**:
-   - Name: `ANTHROPIC_API_KEY`
-   - Value: your key from <https://console.anthropic.com> → API Keys
-4. **Run it once.** Go to the **Actions** tab → **Update & deploy** → **Run workflow**. The first run takes about 3–6 minutes. When it finishes, the run page links to your site.
+3. **Run it once.** Go to the **Actions** tab → **Update & deploy** → **Run workflow**. The first run takes about 3–6 minutes. When it finishes, the run page links to your site.
 
 After that, the workflow runs on its own **every 3 hours**. GitHub sometimes starts scheduled runs 10–30 minutes late when it's busy.
 
@@ -57,8 +56,8 @@ npm run dev                 # now shows live stories
 
 | Configuration | What you get |
 |---|---|
-| No key | Live headlines from every feed, grouped into stories. Scores are estimates, and the analysis sections say AI is off. |
-| `ANTHROPIC_API_KEY` set | Full AI synthesis: neutral headlines, TL;DRs, scores, facts, perspectives, misleading claims and framing. |
+| No key (free) | Stories grouped across outlets, with the bias meter, each outlet's headline and summary from left to right, and all of Sports. The score bars and analysis sections are hidden. |
+| `ANTHROPIC_API_KEY` set | Adds AI synthesis: neutral headlines, TL;DRs, significance scores, facts, perspectives, misleading claims and framing. |
 
 ---
 
@@ -79,6 +78,15 @@ npm run dev                 # now shows live stories
    ▼
  GitHub Pages  https://<user>.github.io/newspulse/
 ```
+
+### Enabling AI analysis (optional)
+
+The Anthropic API is pay-as-you-go and separate from Claude.ai and Claude Code subscriptions.
+
+1. Buy credits at <https://console.anthropic.com> (Billing) and set a monthly spend limit there.
+2. Create an API key, then in GitHub go to **Settings → Secrets and variables → Actions → New repository secret**, named `ANTHROPIC_API_KEY`.
+3. **Choose a cheap model first.** Under **Variables**, add `ANTHROPIC_MODEL` = `claude-haiku-5-5`. At this refresh rate, Opus costs roughly 30–40× more (on the order of $150+/month versus a few dollars).
+4. Optionally, refresh less often by editing the `cron` line in `.github/workflows/deploy.yml`.
 
 ### Cost control
 

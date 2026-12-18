@@ -15,13 +15,19 @@ export function NewsCard({ story, onOpen }: { story: NewsStory; onOpen: (s: News
       </div>
       <h2 className="text-[17px] font-semibold leading-snug tracking-tight">{story.headline}</h2>
 
-      <div className="mt-4 grid gap-4 sm:grid-cols-2">
-        <SignificanceMeter global={story.significance.global} us={story.significance.us} />
-        <BiasMeter dist={story.biasDistribution} count={story.sources.length} />
-      </div>
+      {story.ai ? (
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          <SignificanceMeter global={story.significance.global} us={story.significance.us} />
+          <BiasMeter dist={story.biasDistribution} count={story.sources.length} />
+        </div>
+      ) : (
+        <div className="mt-4">
+          <BiasMeter dist={story.biasDistribution} count={story.sources.length} />
+        </div>
+      )}
 
       {open && (
-        <div className="np-fade mt-4 rounded-lg bg-zinc-50 p-3 text-sm leading-relaxed text-zinc-700 dark:bg-zinc-800/50 dark:text-zinc-300">
+        <div className="np-fade mt-4 rounded-lg bg-zinc-50 p-3 text-sm break-words leading-relaxed text-zinc-700 dark:bg-zinc-800/50 dark:text-zinc-300">
           <p>{story.tldr}</p>
           <button type="button" onClick={() => onOpen(story)} className="mt-2 text-sm font-medium text-indigo-600 hover:underline dark:text-indigo-400">
             Read the full summary →

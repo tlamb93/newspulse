@@ -5,7 +5,7 @@
  * Clusters whose article set is unchanged since the last run reuse their
  * previous synthesis, so scheduled refreshes only pay for new stories.
  */
-import { clusterArticles, type Cluster } from "./cluster";
+import { clusterArticles, sameStory, type Cluster } from "./cluster";
 import { fetchEspnLeague } from "./espn";
 import { heuristicNews, heuristicSports } from "./heuristic";
 import { llmEnabled, synthesizeNews, synthesizeSports } from "./llm";
@@ -31,9 +31,12 @@ async function ingestNews(section: NewsSection): Promise<RawArticle[]> {
   const results = await Promise.allSettled(
     feeds.map(async (f) => {
       const items = await fetchFeed(f.url);
+      const viaGoogle = f.url.includes("news.google.com");
       return items.slice(0, 25).map<RawArticle>((it) => ({
         ...it,
-        title: f.url.includes("news.google.com") ? stripPublisherSuffix(it.title, f.name) : it.title,
+        title: viaGoogle ? stripPublisherSuffix(it.title, f.name) : it.title,
+        // Google News "descriptions" are just a link list, not a summary.
+        description: viaGoogle ? "" : it.description,
         sourceId: f.id,
         sourceName: f.name,
         bias: f.bias,
@@ -102,7 +105,9 @@ async function buildNewsStories(
   const now = new Date().toISOString();
   const stories = await mapLimit(clusters, LLM_CONCURRENCY, async (c) => {
     const prev = previous.get(c.key);
-    if (prev && !prev.perspectives.left[0]?.startsWith("AI synthesis unavailable")) {
+    // Reuse an earlier AI synthesis for an unchanged cluster (saves API cost).
+    // Keyless stories are free to rebuild, so they always pick up fresh text.
+    if (prev?.ai) {
       aiCount++;
       return prev;
     }
@@ -121,12 +126,13 @@ async function buildNewsStories(
       },
       id: `${section}-${c.key}`,
       kind: "news",
+      ai,
       section,
       clusterKey: c.key,
       publishedAt: c.latest,
       updatedAt: now,
       sources: c.articles.map((a) => ({
-        name: a.sourceName, url: a.url, title: a.title, bias: a.bias ?? "center", publishedAt: a.publishedAt,
+        name: a.sourceName, url: a.url, title: a.title, lead: a.description || undefined, bias: a.bias ?? "center", publishedAt: a.publishedAt,
       })),
       biasDistribution: biasDistribution(c.articles.map((a) => a.bias ?? "center")),
     };
@@ -143,7 +149,10 @@ async function buildSportsStories(
   const now = new Date().toISOString();
   const stories = await mapLimit(clusters, LLM_CONCURRENCY, async (c) => {
     const prev = previous.get(c.key);
-    if (prev) return prev;
+    if (prev?.ai) {
+      aiCount++;
+      return prev;
+    }
     const { value, ai } = await withFallback(
       () => synthesizeSports(c.articles),
       () => heuristicSports(c.articles),
@@ -155,13 +164,14 @@ async function buildSportsStories(
       ...value,
       id: `sports-${c.key}`,
       kind: "sports",
+      ai,
       section: "sports",
       clusterKey: c.key,
       league,
       teamIds: [...new Set(c.articles.flatMap((a) => a.teamIds ?? []))],
       publishedAt: c.latest,
       updatedAt: now,
-      sources: c.articles.map((a) => ({ name: a.sourceName, url: a.url, title: a.title, publishedAt: a.publishedAt })),
+      sources: c.articles.map((a) => ({ name: a.sourceName, url: a.url, title: a.title, lead: a.description || undefined, publishedAt: a.publishedAt })),
     };
     return story;
   });
@@ -187,10 +197,17 @@ export async function aggregate(previousFeed?: Feed): Promise<Feed> {
   ]);
   log(`ingested world=${worldRaw.length} us=${usRaw.length} sports=${leagueRaw.flat().length}`);
 
-  const worldClusters = clusterArticles(worldRaw, { maxClusters: NEWS_PER_SECTION });
-  // Avoid repeating a story in US that already leads World.
-  const worldUrls = new Set(worldClusters.flatMap((c) => c.articles.map((a) => a.url)));
-  const usClusters = clusterArticles(usRaw.filter((a) => !worldUrls.has(a.url)), { maxClusters: NEWS_PER_SECTION });
+  // Cluster generously, then keep each story only in the section where more
+  // outlets cover it, so World and US don't repeat each other.
+  const worldAll = clusterArticles(worldRaw, { maxClusters: NEWS_PER_SECTION * 2 });
+  const worldUrls = new Set(worldAll.flatMap((c) => c.articles.map((a) => a.url)));
+  const usAll = clusterArticles(usRaw.filter((a) => !worldUrls.has(a.url)), { maxClusters: NEWS_PER_SECTION * 2 });
+  const worldClusters = worldAll
+    .filter((w) => !usAll.some((u) => u.sourceCount > w.sourceCount && sameStory(w, u)))
+    .slice(0, NEWS_PER_SECTION);
+  const usClusters = usAll
+    .filter((u) => !worldClusters.some((w) => w.sourceCount >= u.sourceCount && sameStory(w, u)))
+    .slice(0, NEWS_PER_SECTION);
   const sportsClusters = leagueRaw.flatMap((arts) =>
     clusterArticles(arts, { maxClusters: SPORTS_PER_LEAGUE, threshold: 0.45 }),
   );

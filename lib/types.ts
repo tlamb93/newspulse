@@ -51,6 +51,7 @@ export interface SourceRef {
   name: string;
   url: string;
   title: string;
+  lead?: string; // the outlet's own summary line, shown when there is no AI synthesis
   bias: BiasLeaning;
   publishedAt: string;
 }
@@ -59,6 +60,7 @@ export interface SportsSourceRef {
   name: string;
   url: string;
   title: string;
+  lead?: string;
   publishedAt: string;
 }
 
@@ -76,6 +78,8 @@ export interface NewsStory extends NewsSynthesis {
   kind: "news";
   section: NewsSection;
   clusterKey: string;
+  /** false = built from the outlets' own text (no API key): analysis fields are empty */
+  ai?: boolean;
   publishedAt: string;
   updatedAt: string;
   sources: SourceRef[];
@@ -89,6 +93,7 @@ export interface SportsStory extends SportsSynthesis {
   clusterKey: string;
   league: LeagueId;
   teamIds: string[];
+  ai?: boolean;
   publishedAt: string;
   updatedAt: string;
   sources: SportsSourceRef[];

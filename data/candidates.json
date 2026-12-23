@@ -1,8 +1,114 @@
 {
- "generatedAt": "2026-12-23T10:09:33.554Z",
+ "generatedAt": "2026-12-23T13:26:55.242Z",
  "stories": [
   {
-   "id": "097b4f3cc58e",
+   "id": "f09c22954950",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+     "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+     "bias": "unrated",
+     "lead": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and injuring several civilians. Ukraine, meanwhile, says it has struck a Russian military target using its first domestically produced ballistic missile. But will t…"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792?cmp=rss",
+     "title": "Russian forces attack Ukraine ahead of Christmas ceasefire, killing at least 12 people",
+     "bias": "unrated",
+     "lead": "Russian forces attacked the Ukrainian capital Kyiv and other cities with ballistic missiles and drones overnight, killing at least 12 people, injuring dozens, and striking infrastructure and residential buildings, officials said, two ‌days before a holiday ceasefire takes effect."
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+     "bias": "unrated",
+     "lead": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops",
+     "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
+     "bias": "right",
+     "lead": "President Volodymyr Zelenskyy announced Ukraine's FP-7 ballistic missile hit a Russian military target in the Kherson region, with Fire Point confirming."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
+     "title": "Russian attacks kill 10 in Ukraine hours before Christmas truce",
+     "bias": "unrated",
+     "lead": "The attacks came the night before Russia and Ukraine were set to begin the first of three ceasefires to coincide with Christmas and New Year"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+     "bias": "center",
+     "lead": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+    }
+   ]
+  },
+  {
+   "id": "d5609efdb34a",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
+     "title": "US President: \"No immediate plan\" for more stikres on Iran",
+     "bias": "unrated",
+     "lead": "Israel's new Prime Minister Gadi Eisenkot met with Donald Trump on Tuesday for his first bilateral summit, seeking to reset relations amid a historic decline in US public support for Israel. The two leaders discussed the US war on Iran, with Trump saying no immediate further action was needed. Eisenkot, meanwhile, warned that Iran would pay a heavy price for any attack involving non-conventional w…"
+    },
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
+     "title": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+     "bias": "center",
+     "lead": "President Trump warned Iran against escalating military attacks in the Gulf while alongside Israel’s new prime minister on Tuesday — the pair sitting for a meeting during which the prospect of renewed military operations against Tehran was a priority topic of discussion. Trump suggested there were “no immediate plans” to resume strikes on Iran and..."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
+     "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
+     "bias": "unrated",
+     "lead": "The U.S. leader had endorsed Mr. Netanyahu in Israel's October election but has said he's on the “same wavelength” with Mr. Eisenkot when it comes to their approach to Iran"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685?cmp=rss",
+     "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+     "bias": "unrated",
+     "lead": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+     "bias": "center",
+     "lead": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
+     "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+     "bias": "lean-left",
+     "lead": "Analysts say new Israeli prime minister set for predecessor's policy continuity, with likely exception of Syria."
+    }
+   ]
+  },
+  {
+   "id": "dbd63a50158b",
    "sources": [
     {
      "name": "France 24",
@@ -29,200 +135,41 @@
      "lead": "Clint Eastwood — the lean, laconic Hollywood giant who evolved from playing such legendary outsiders as the rule-breaking lawman \"Dirty\" Harry Callahan to an Oscar-winning run as the director of Unforgiven, Million Dollar Baby and other anguished portraits of a violent and unfathomable world — has died."
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96",
-     "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
-     "bias": "unrated",
-     "lead": "Dec 22 - Clint Eastwood, who defined movie-screen machismo portraying steely characters such as Dirty Harry and \\\"the Man with No Name\\\" before becoming an Oscar-winning director, has died at the age of 96."
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Hollywood monument Clint Eastwood has died",
-     "bias": "unrated",
-     "lead": "A spaghetti western star whose \"Dirty Harry\" films made him an anti-hero of the political right, the Oscar-winning actor and filmmaker kept directing until 2024. He has died at the age of 96."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/22/us/clint-eastwood-carmel-mayor.html",
-     "title": "Clint Eastwood Ran for Carmel Mayor to Make Ice Cream Great Again",
-     "bias": "lean-left",
-     "lead": "Clint Eastwood, fed up with his seaside village’s red tape on businesses, ran for mayor of Carmel, Calif., and made it easier for shops to sell to tourists."
-    }
-   ]
-  },
-  {
-   "id": "cf57096d81af",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
-     "title": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
-     "bias": "center",
-     "lead": "President Trump warned Iran against escalating military attacks in the Gulf while alongside Israel’s new prime minister on Tuesday — the pair sitting for a meeting during which the prospect of renewed military operations against Tehran was a priority topic of discussion. Trump suggested there were “no immediate plans” to resume strikes on Iran and..."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
-     "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
-     "bias": "unrated",
-     "lead": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the state-run National News Agency (NNA) reported."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-steps-up-anti-government-protests-in-lebanon",
-     "title": "Hezbollah steps up anti-government protests in Lebanon",
-     "bias": "unrated",
-     "lead": "BEIRUT, Dec 23 - Hezbollah stepped up protests against the Lebanese government on Wednesday, blocking roads across Beirut and other parts of Lebanon in what security sources said was the widest mobilisation in over three weeks of demonstrations."
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
-     "bias": "unrated",
-     "lead": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/israel-raids-west-bank-refugee-camp-dismantles-settler-outpost/article71846476.ece",
-     "title": "Israel raids West Bank refugee camp, dismantles settler outpost",
-     "bias": "unrated",
-     "lead": "The twin operations come days into the government of Prime Minister Gadi Eisenkot, who has vowed no let-up against Palestinian militants but also pledged to crack down on extremist settlers"
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685?cmp=rss",
-     "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
-     "bias": "unrated",
-     "lead": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran."
-    }
-   ]
-  },
-  {
-   "id": "7acd354dbf0d",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
-     "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
-     "bias": "unrated",
-     "lead": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and injuring several civilians. Ukraine, meanwhile, says it has struck a Russian military target using its first domestically produced ballistic missile. But will t…"
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792?cmp=rss",
-     "title": "Russian forces attack Ukraine ahead of Christmas ceasefire, killing at least 12 people",
-     "bias": "unrated",
-     "lead": "Russian forces attacked the Ukrainian capital Kyiv and other cities with ballistic missiles and drones overnight, killing at least 12 people, injuring dozens, and striking infrastructure and residential buildings, officials said, two ‌days before a holiday ceasefire takes effect."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire",
-     "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
-     "bias": "unrated",
-     "lead": "KYIV, Dec 23 - Russia launched missiles and drones at Ukraine's capital Kyiv and other major cities on Wednesday, hours before a Christmas ceasefire, after a heavy night of attacks that killed at least 14 people and left dozens more injured."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/article71846843.ece",
-     "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
-     "bias": "unrated",
-     "lead": "The attacks took place two days ⁠before the first of a series of holiday ceasefires was due to go into effect in the nearly five-year-old war. Both ​sides have pledged ‌to observe the ceasefires"
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-     "bias": "unrated",
-     "lead": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops",
-     "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
-     "bias": "right",
-     "lead": "President Volodymyr Zelenskyy announced Ukraine's FP-7 ballistic missile hit a Russian military target in the Kherson region, with Fire Point confirming."
-    }
-   ]
-  },
-  {
-   "id": "8c0e2796241d",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
-     "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
-     "bias": "unrated",
-     "lead": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz-Canel has warned that any invasion would turn into \"hell on Earth\"."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231?cmp=rss",
-     "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
-     "bias": "unrated",
-     "lead": "The U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba as questions mount over a potential U.S. intervention in the island nation."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/us-marines-launch-guantanamo-bay-drills-crush-hemispheric-threats-cuba-tension",
-     "title": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
-     "bias": "right",
-     "lead": "Joint U.S. military training has begun at Naval Station Guantanamo Bay, covering maritime interdiction, personnel recovery and casualty evacuation."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/us-holds-military-drills-near-cuba-as-tensions-grow",
-     "title": "US holds military drills near Cuba as tensions grow",
-     "bias": "unrated",
-     "lead": "Washington has been ramping up pressure on Havana and pushing for its government to leave power."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3J5cTRUcml1QkV2NHN3UGprYkNRVXVNcG9Zd2t5cVd3Nmw0Y01EdlFJRk9RSEM1SEg0Znc5ZnlHcWlrTFp0VHlIVHcySUsxa3J3dkp0MGxodFd3Q2NMajhHUGFoMmEtOWhXbmhMaFZTdmZOUWpIVTZyZjVyYzBJeHJnd0JBOUoteVhVRW9GcmFFR0Q4cmlTSS1nMm5UcjU1RDA3NlEwTFZSQ21obi00cHZwem8?oc=5",
-     "title": "US military holds drills near Guantanamo Bay in Cuba as tension rises",
-     "bias": "center",
-     "lead": ""
-    },
-    {
      "name": "CBS News",
      "country": "US",
-     "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
-     "title": "U.S. ramps up military activity near Cuba amid tensions with Havana",
+     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+     "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at 96",
      "bias": "lean-left",
-     "lead": "Military sources told CBS News that U.S. forces are conducting a series of \"training events\" near Guantanamo Bay."
+     "lead": "Actor and filmmaker Clint Eastwood, one of Hollywood's most enduring stars, who won four Academy Awards, has died at the age of 96."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-23/clint-eastwood-had-few-lines-in-movies-but-was-widely-quoted/105699526",
+     "title": "Remembering some of Clint Eastwood's most famous movie quotes",
+     "bias": "unrated",
+     "lead": "From Dirty Harry to the Man with No Name, Clint Eastwood's characters had lines that will go down in pop culture history."
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Clint Eastwood, Hollywood star and director, dies at 96",
+     "bias": "unrated",
+     "lead": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024."
     }
    ]
   },
   {
-   "id": "3eec78f1f0ff",
+   "id": "a72bd0842de5",
    "sources": [
     {
      "name": "The Hill",
      "country": "US",
-     "url": "https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/",
-     "title": "Incoming DC delegate blasts Trump 'self-dealing' with Red Cross building",
+     "url": "https://thehill.com/homenews/house/6298864-house-democrat-jared-moskowitz-donald-trump-red-cross-headquarters-sale/",
+     "title": "House Democrat: Trump 'got caught' on Red Cross headquarters deal",
      "bias": "center",
-     "lead": "Incoming Washington, D.C., Del. Robert White (D) criticized President Trump for his administration’s decision to sell the American Red Cross headquarters to the president’s library foundation. “The deal between the Trump administration and the president’s library foundation is textbook corruption,” White said in a statement posted on social platform X. “The administration argues that an..."
+     "lead": "Rep. Jared Moskowitz (D-Fla.) accused President Trump and his presidential library foundation of getting caught by a new report that revealed his foundation’s deal to buy the American Red Cross headquarters in Washington, D.C., for $25 million. CNN's Kaitlan Collins pressed Moskowitz on Trump's claim he would use the Red Cross campus for White House..."
     },
     {
      "name": "CBC News",
@@ -235,10 +182,18 @@
     {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-     "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+     "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss",
+     "title": "What we know about the planned sale of Red Cross HQ to Trump foundation",
      "bias": "center",
-     "lead": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+     "lead": "The Trump administration's plan to sell off a building used by a humanitarian organisation has sparked controversy in Washington."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
+     "title": "Why sale of US Red Cross building to Trump foundation prompted backlash",
+     "bias": "lean-left",
+     "lead": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation."
     },
     {
      "name": "CBS News",
@@ -249,73 +204,65 @@
      "lead": "President Trump arranged a purchase of the Red Cross headquarters, a prime piece of real estate just a few blocks from the White House, though Red Cross officials said they were not consulted. Jonah Kaplan has the details."
     },
     {
-     "name": "New York Times",
+     "name": "NPR",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
-     "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+     "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
      "bias": "lean-left",
-     "lead": "President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
-     "title": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
-     "bias": "right",
-     "lead": "The Trump administration's agreement to sell Red Cross Square to the Donald J. Trump Presidential Library Foundation faces swift pushback from Democrats."
+     "lead": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state."
     }
    ]
   },
   {
-   "id": "1cddba6fab38",
+   "id": "d81ecf21446a",
    "sources": [
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/",
-     "title": "Trump warns chip export bill could drive stocks down 'substantially'",
-     "bias": "center",
-     "lead": "President Trump warned that a bill unanimously passed by Congress restricting exports of advanced microchips and manufacturing equipment could severely lower stocks. The Wall Street Journal reported Tuesday after an interview with Trump that he was skeptical of the bill, as these limitations would affect technology going to the U.S.'s perceived adversaries, including China. \"That’s..."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
-     "title": "Trump is caught between China and Congress on chip control bill",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+     "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
      "bias": "unrated",
-     "lead": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't."
+     "lead": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the state-run National News Agency (NNA) reported."
     },
     {
-     "name": "Reuters",
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+     "bias": "unrated",
+     "lead": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+     "title": "What to Know About the Anti-Government Protests in Israel",
+     "bias": "lean-left",
+     "lead": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent."
+    },
+    {
+     "name": "BBC News",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
-     "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+     "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+     "title": "India bans foreigners from joining anti-government protests",
      "bias": "center",
-     "lead": ""
+     "lead": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest."
     },
     {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
-     "title": "Trump to sign first farm bill since 2018",
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+     "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
      "bias": "lean-left",
-     "lead": "Congress on Friday passed a farm bill for the first time in eight years after a long battle over nutrition assistance and conservation policy."
+     "lead": "Coordinated roadblocks lead to near-total paralysis of traffic in the capital, shutting bridges and highways."
     },
     {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/22/us-news/china-warns-us-of-countermeasures-after-congress-passes-new-ai-export-restrictions/",
-     "title": "China warns US of ‘countermeasures’ after Congress passes new AI export restrictions",
-     "bias": "lean-right",
-     "lead": "The House approved the Export Controls Modernization Act 331-0 on Monday, sending it to President Trump for his signature."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-     "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-     "bias": "lean-left",
-     "lead": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls."
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-steps-up-anti-government-protests-in-lebanon",
+     "title": "Hezbollah steps up anti-government protests in Lebanon",
+     "bias": "unrated",
+     "lead": "Iran-backed Hezbollah has been organising daily protests since Dec 1."
     }
    ]
   },
@@ -373,52 +320,171 @@
    ]
   },
   {
-   "id": "29f6b349ef3f",
+   "id": "7cea15e557f3",
    "sources": [
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/us-military-says-it-struck-vessel-in-caribbean-killing-two1",
-     "title": "US military says it struck vessel in Caribbean, killing two",
-     "bias": "unrated",
-     "lead": "Dec 22 - The US military said on Tuesday two people were killed in its strike on a vessel in the Caribbean, the latest in a series of attacks that Washington says target \\\"narco-terrorists\\\" but human rights experts condemn as extrajudicial killings."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
-     "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-     "bias": "lean-left",
-     "lead": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/national/two-merchant-vessels-carrying-indian-crew-struck-by-projectiles-in-west-asia-no-injuries-reported/article71845429.ece",
-     "title": "Two merchant vessels carrying Indian crew struck by projectiles in West Asia, no injuries reported",
-     "bias": "unrated",
-     "lead": "Govt. is continuously monitoring the situations to ensure safety of Indian seafarers, Shipping Minister says"
-    },
-    {
-     "name": "CBS News",
+     "name": "The Hill",
      "country": "US",
-     "url": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
-     "title": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
+     "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/",
+     "title": "Trump warns chip export bill could drive stocks down 'substantially'",
+     "bias": "center",
+     "lead": "President Trump warned that a bill unanimously passed by Congress restricting exports of advanced microchips and manufacturing equipment could severely lower stocks. The Wall Street Journal reported Tuesday after an interview with Trump that he was skeptical of the bill, as these limitations would affect technology going to the U.S.'s perceived adversaries, including China. \"That’s..."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307?cmp=rss",
+     "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
+     "bias": "unrated",
+     "lead": "The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/23/us-news/trump-balks-at-signing-ai-chip-export-restrictions-bill-warns-of-large-scale-trade-war/",
+     "title": "Trump balks at signing AI chip export restrictions bill, warns of ‘large-scale trade war’",
+     "bias": "lean-right",
+     "lead": "President Trump warned that legislation overwhelmingly passed by Congress that cracks down on the transfer of artificial intelligence chips and chipmaking equipment overseas will “likely cause a large-scale trade war, and worse.” Trump made his first public comment on the Export Controls Modernization Act, which both the House and Senate approved without recorded opposition, in..."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+     "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
      "bias": "lean-left",
-     "lead": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean."
+     "lead": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls."
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?mod=rss_worldnews",
+     "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
+     "bias": "center",
+     "lead": "Here’s what you need to know about the Export Controls Modernization Act of 2026."
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV3hzc3RTZjhicFpfMFF1cUtoWmV5bGhWQ1VWRXVBYzgwa3hYY004aDNkQ1FqOGktZEZkeFcwdGFCNjRhXy1QTmZ4R3hLTW51VEY2TlE5NURIS181bXVtTFZ0cVFWRUtSa1hGLUtoY3JPbjFsYnNxX1c4U011a2Q5amhBbjRBeE5pd0ZodEd6SV9ocGptR3d6aHhXQ0kxZw?oc=5",
-     "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
+     "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
      "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "8cbb9b8c6205",
+   "id": "f4d7805140d5",
+   "sources": [
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+     "title": "Cross-country storm threatens holiday travel ahead of Christmas",
+     "bias": "lean-left",
+     "lead": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/severe-storms-threaten-to-snarl-holiday-travel-in-us-as-seattle-faces-lingering-power-outages/article71847531.ece",
+     "title": "Severe storms threaten to snarl holiday travel in U.S. as Seattle faces lingering power outages",
+     "bias": "unrated",
+     "lead": "Transportation officials are racing to get the nation’s airports and highways ready for severe weather as storms threaten to disrupt holiday travel"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+     "title": "Severe weather threatens busy US holiday travel",
+     "bias": "center",
+     "lead": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUhnZnk0V1BiN1hpSGk5blZkdEswcjRpRXlzdVNPMTVPUHNXR28zOExNREpUcU9iRzdHR1lCekMtQlpDMnV2R1VoTW1jWmVESlhfSjZxRjdVeEZ3NmFOLV94SmQtYUF3Mm1KZi1udDY4QnBiMHZJZjEzcVhOTWRhX08zbTJfeERWTW5wcHZhXzVaZ0lzdzBDSFVXLU8tcTJCTXkyWg?oc=5",
+     "title": "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "995f59a87e9c",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/us-forces-stage-exercises-near-cuba",
+     "title": "US forces stage exercises near Cuba",
+     "bias": "unrated",
+     "lead": "Turning to Cuba, where the Pentagon is reportedly increasing its troop presence at the US naval base in Guantanamo Bay and stepping up surveillance flights along the Cuban coastline as part of a broader pressure campaign. One potential military target is reportedly believed to be Cuba's drone fleet. Washington has intensified efforts to force an end to the island nation's communist regime. Bryan Q…"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231?cmp=rss",
+     "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
+     "bias": "unrated",
+     "lead": "The U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba as questions mount over a potential U.S. intervention in the island nation."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+     "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+     "bias": "lean-left",
+     "lead": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFpKSHBOV3RBdV9TMG10dk5tR28weFphZllZTjNPWHlCS3VyU0lTSUdZbWswVXdLU1pYdHJJV19zeGZ5cnFLV3l6ZWl6RmtUdEpEdkVQdlozT3VtWkpqU2lNa2xHS1AyTmdyX0RIQ0owbjRTUV96bXgxNDFDOFJ4dlM0d0hIbmx2ZjBRNmstam1hdlRTOFNmdmc5Rm5qbXZKMnJqcQ?oc=5",
+     "title": "US military is carrying out exercises in the Caribbean Sea near Cuba",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "319c4547e738",
+   "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/administration/6298447-trump-chip-export-bill-china/",
+     "title": "Trump caught between Congress and China in high-stakes chip fight",
+     "bias": "center",
+     "lead": "President Trump’s decision on whether to sign the package of bills cracking down on the export of advanced computer chips to China could alter the course of U.S.-China relations, potentially escalating the fight for AI dominance. The White House hasn’t indicated where the president stands on the bill, but Trump has expressed skepticism about it...."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
+     "title": "Trump is caught between China and Congress on chip control bill",
+     "bias": "unrated",
+     "lead": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
+     "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+     "title": "Trump to sign first farm bill since 2018",
+     "bias": "lean-left",
+     "lead": "Congress on Friday passed a farm bill for the first time in eight years after a long battle over nutrition assistance and conservation policy."
+    }
+   ]
+  },
+  {
+   "id": "bee3af485a12",
    "sources": [
     {
      "name": "The Hill",
@@ -435,14 +501,6 @@
      "title": "US says all Somali refugees must leave by February 15 or face deportation",
      "bias": "lean-left",
      "lead": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/us-homeland-security-gives-somali-refugees-two-months-to-leave",
-     "title": "US Homeland Security gives Somali refugees two months to leave",
-     "bias": "unrated",
-     "lead": "A new lawsuit sought to block the move as unconstitutional."
     },
     {
      "name": "Reuters",
@@ -463,150 +521,31 @@
    ]
   },
   {
-   "id": "ef922e184200",
+   "id": "f9a1f5b600cb",
    "sources": [
     {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/spacex-successfully-executes-historic-double-catch/",
-     "title": "SpaceX successfully executes historic double-catch",
-     "bias": "lean-left",
-     "lead": "In a historic first, SpaceX caught a Starship on its return flight from space, matching the catch of the Super Heavy booster rocket on Monday. Jason Allen has more details."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157?cmp=rss",
-     "title": "SpaceX achieves its first double catch of massive Starship",
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379165/cyberattacks-rise-canada-government-tells-bank-consumers-hold-cash",
+     "title": "As cyberattacks rise in Canada, government tells bank consumers to hold cash",
      "bias": "unrated",
-     "lead": "SpaceX's Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk's rocket repertoire: full reusability."
+     "lead": "Canadian banks are spending millions on ⁠cybersecurity to protect deposits and client information as Prime Minister Mark Carney warns that cyberattacks could disrupt everyday life and the government advises Canadians to hold cash in case digital financial networks go down. Like elsewhere in the world, cyber incidents have increased in Canada over the past year. The federal government took several …"
     },
     {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-     "title": "SpaceX makes historic double catch of Starship rocket",
+     "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+     "title": "Why Canada is asking citizens to keep cash on hand",
      "bias": "center",
-     "lead": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
-     "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
-     "bias": "unrated",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "04c5739675c2",
-   "sources": [
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-     "title": "Cross-country storm threatens holiday travel ahead of Christmas",
-     "bias": "lean-left",
-     "lead": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
-     "title": "Winter storm threatens holiday travel in US",
-     "bias": "center",
-     "lead": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/severe-storms-threaten-to-snarl-holiday-travel-in-us-as-seattle-faces-lingering-power-outages/article71847531.ece",
-     "title": "Severe storms threaten to snarl holiday travel in U.S. as Seattle faces lingering power outages",
-     "bias": "unrated",
-     "lead": "Transportation officials are racing to get the nation’s airports and highways ready for severe weather as storms threaten to disrupt holiday travel"
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUhnZnk0V1BiN1hpSGk5blZkdEswcjRpRXlzdVNPMTVPUHNXR28zOExNREpUcU9iRzdHR1lCekMtQlpDMnV2R1VoTW1jWmVESlhfSjZxRjdVeEZ3NmFOLV94SmQtYUF3Mm1KZi1udDY4QnBiMHZJZjEzcVhOTWRhX08zbTJfeERWTW5wcHZhXzVaZ0lzdzBDSFVXLU8tcTJCTXkyWg?oc=5",
-     "title": "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "faa127c5aea5",
-   "sources": [
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
-     "title": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
-     "bias": "right",
-     "lead": "President Donald Trump named Jarrod Agen as White House communications director, replacing Steven Cheung, who is stepping down after nearly two years in the role."
+     "lead": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks."
     },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trump-names-jarrod-agen-as-new-communications-director",
-     "title": "Trump names Jarrod Agen as new communications director",
+     "url": "https://www.straitstimes.com/world/canadas-banks-bolster-cyberattack-defences-as-government-tells-consumers-to-keep-cash-on-hand",
+     "title": "Canada’s banks bolster cyberattack defences as government tells consumers to keep cash on hand",
      "bias": "unrated",
-     "lead": "Agen replaces Steven Cheung, the famously pugnacious loyalist who quit earlier in December."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlVOU3hwYWE0UG9HeXR6YkVMNFpWdEg1MjY0Qmd5bUpxdWZ4SmpFdHI5WTdySTdKOUU2Y2NDeDU1Y2tBNUZDZVQyY1VDb0EwdVhZMTk2bkhOa2VtUmE5UENNVU5nSkIxVG9PTXU5SndBckp4Um1TbndPQ2ZBeWV5YjhxbmdtcmNfYkRGdzZFTnZHSFMxNnRWOVRKcDR3NTQ0T0xmQ2V1dkJVYUk?oc=5",
-     "title": "Trump names energy official Jarrod Agen as White House communications director",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
-     "title": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
-     "bias": "lean-left",
-     "lead": "Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries."
-    }
-   ]
-  },
-  {
-   "id": "c7fee098377c",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/argentina-maradona-doctors-sentencing-9.7471520?cmp=rss",
-     "title": "Diego Maradona's neurosurgeon, medical staff sentenced to prison for negligent homicide",
-     "bias": "unrated",
-     "lead": "An Argentine court on Tuesday handed down guilty verdicts to six members of Diego Maradona's medical team, who were charged with negligent homicide in the soccer legend's 2020 death. Leopoldo Luque, Maradona's neurosurgeon, received a sentence of 10 years in prison."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece",
-     "title": "Maradona doctors convicted of criminal responsibility for his death",
-     "bias": "unrated",
-     "lead": "The flamboyant 1986 World Cup star died aged 60 on November 25, 2020, from a heart attack and pulmonary edema while convalescing at home following minor brain surgery"
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8?mod=rss_worldnews",
-     "title": "Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death",
-     "bias": "center",
-     "lead": "Five other members of the sports icon’s medical team were also convicted in a case that gripped Argentina."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0Fia1hMaEI4RjJ4MDFUaWZGVGZOeXFPNGhkSV9GYXV0bkh0WmhBeUJBcmdFMGFfMUUxRFhja0lzZDg5TENvODNlOFhWT0hRakhNRWRKVy05T0MydmtjTjJ0RmhIWXc5N3lCUVVwam8tel9kX3JtTVpMSkUzRmJEdlllUWh6ZlJHZ1ZyMVlGQmRDdkZYQjJPYXM3eHdtd091SHo2Nmg0a1h4b0d3YlNDZk1lRmZVQQ?oc=5",
-     "title": "Diego Maradona’s doctors and caregivers receive 3-10 years in prison for soccer icon's death",
-     "bias": "lean-left",
-     "lead": ""
+     "lead": "Canada's government took down several public-facing websites in November after unauthorised activity."
     }
    ]
   },
@@ -640,126 +579,147 @@
    ]
   },
   {
-   "id": "ea8e2976ad5f",
+   "id": "9c88250f3fd5",
    "sources": [
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/video/spacex-successfully-executes-historic-double-catch/",
+     "title": "SpaceX successfully executes historic double-catch",
+     "bias": "lean-left",
+     "lead": "In a historic first, SpaceX caught a Starship on its return flight from space, matching the catch of the Super Heavy booster rocket on Monday. Jason Allen has more details."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157?cmp=rss",
+     "title": "SpaceX achieves its first double catch of massive Starship",
+     "bias": "unrated",
+     "lead": "SpaceX's Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk's rocket repertoire: full reusability."
+    },
     {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-     "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+     "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+     "title": "SpaceX makes historic double catch of Starship rocket",
      "bias": "center",
-     "lead": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
+     "lead": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
+    }
+   ]
+  },
+  {
+   "id": "149aa5a9de83",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/argentina-maradona-doctors-sentencing-9.7471520?cmp=rss",
+     "title": "Diego Maradona's neurosurgeon, medical staff sentenced to prison for negligent homicide",
+     "bias": "unrated",
+     "lead": "An Argentine court on Tuesday handed down guilty verdicts to six members of Diego Maradona's medical team, who were charged with negligent homicide in the soccer legend's 2020 death. Leopoldo Luque, Maradona's neurosurgeon, received a sentence of 10 years in prison."
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article71846521.ece",
-     "title": "Death toll from Serbia's explosives factory blasts climbs to 20",
+     "url": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece",
+     "title": "Maradona doctors convicted of criminal responsibility for his death",
      "bias": "unrated",
-     "lead": "The previous death toll was 16, with four new victims announced by Interior Minister Ivica Dacic"
+     "lead": "The flamboyant 1986 World Cup star died aged 60 on November 25, 2020, from a heart attack and pulmonary edema while convalescing at home following minor brain surgery"
     },
     {
-     "name": "AP News",
+     "name": "Wall Street Journal",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ3hLdlJuOWtJdWMyX01wTEQtZXVVUlptZm90eWxNTm9ENE1KSmJsdjV5dWQ4X1V4T3pZZ2hTLUQtd2xtYngtbjlOZktHbGdhc0xrWWRHWXpsaU81cUJBM2ppRkxJbWlESVh0Z0c3TldFd242c0RCM0JvX2pXVUlsUjIzblZIYld6UG1fNkxVR2xfSUhqQm5VcGFKQU43VkEtRDM3Mg?oc=5",
-     "title": "Death toll from Serbia’s explosives factory blasts climbs to 20",
-     "bias": "lean-left",
-     "lead": ""
+     "url": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8?mod=rss_worldnews",
+     "title": "Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death",
+     "bias": "center",
+     "lead": "Five other members of the sports icon’s medical team were also convicted in a case that gripped Argentina."
     }
    ]
   },
   {
-   "id": "8ca4ffdd8d14",
+   "id": "775562cec19f",
    "sources": [
     {
-     "name": "The Hill",
+     "name": "Fox News",
      "country": "US",
-     "url": "https://thehill.com/newsletters/healthcare/6298288-cdc-has-a-plan-to-eliminate-measles-again/",
-     "title": "CDC has a plan to eliminate measles again",
-     "bias": "center",
-     "lead": "{beacon} Healthcare Healthcare The Big Story CDC rolls out plan to regain measles elimination status The U.S. lost its measles elimination status last month. The Centers for Disease Control and Prevention (CDC) on Tuesday released a framework plan to get it back. © Photo credit The plan is short on details but lays out..."
+     "url": "https://www.foxnews.com/us/dhs-fires-ice-officer-who-shot-killed-colombian-national-during-maine-traffic-stop",
+     "title": "DHS fires ICE officer who shot and killed Colombian national during Maine traffic stop",
+     "bias": "right",
+     "lead": "ICE officer David Brouillette faced an incomplete background check and a database probe before the fatal Biddeford traffic stop shooting, sources told Fox News."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRWgxLV90dzFHSnJJN25MdF9MZmtRaGZhYVdqOFM2aW5XRklmTURlTTU2eWpEenc4c2c1NHM1OXdENW1Fazd5TEpQSF9QYUYzVDlOcFlPV2xLakJQR2JWR0h2cE9sTFhnNkhBTTlQdjI4eTJISmtJRGtuXzBtVnd2dDZRVzBuS2x4YnNlX2w4cFhVTGdxQzhMSEhfdEdjWExQMHNmOWFmTTVJVkpobFlyNUlzTDR0QndXeHVuTnYzNmg1eW1a?oc=5",
-     "title": "US CDC sets out plan to regain measles elimination status",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjZydHJBYWVNOWxUeU9ncUkyWlllODBiYWVESVBELTc1WHNQbGhJaFItblN2b1JYdUNqYnhwN3NfV2V6RE8wS1RVeFRacVUzdzg0MHlFbW12LXJMbHhrcG03ZTFPLUZXc3hGRGJ4RW5obUVmZmpSVUVFQkJUM3JGQ3Nad3BQWTlWVFJ6b0ZkLTBXWGJ1eUhmT04yNENkcTlJMlFGbGxHRklnRVM2bGVJZkZwUQ?oc=5",
+     "title": "ICE fires agent who fatally shot motorist in Maine traffic stop",
      "bias": "center",
      "lead": ""
     },
     {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html",
+     "title": "ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine",
+     "bias": "lean-left",
+     "lead": "David Brouillette had come under intense scrutiny amid revelations of his troubling work history and past complaints of domestic violence and abuse."
+    }
+   ]
+  },
+  {
+   "id": "c39e88764eca",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+     "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+     "bias": "lean-left",
+     "lead": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing."
+    },
+    {
      "name": "CBS News",
      "country": "US",
-     "url": "https://www.cbsnews.com/news/cdc-measles-elimination-status-plan/",
-     "title": "CDC announces plan to regain U.S. measles elimination status",
+     "url": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
+     "title": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
      "bias": "lean-left",
-     "lead": "The United States lost its measles elimination status in November amid thousands of cases in dozens of states."
+     "lead": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean."
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0ZKUGtWTTJ2YWxXOUhhLWpBRTJDOEx2RzNWeVZaZWwzTWs1dUlRcDNEdUF4UzJlMmx3MDFQQlFxaUdyVHJ0MVlJUUpqTXBEYnI0dzJIRzg3dXY0OThXQ0QtTnhNUGxOQWFWS3hld3IxYmhDRVBKMU9WWVE4aG4yb1BMOUJicldoS3dhMGpHMkJsUQ?oc=5",
-     "title": "CDC releases a measles-response plan, but it’s short on specifics",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV3hzc3RTZjhicFpfMFF1cUtoWmV5bGhWQ1VWRXVBYzgwa3hYY004aDNkQ1FqOGktZEZkeFcwdGFCNjRhXy1QTmZ4R3hLTW51VEY2TlE5NURIS181bXVtTFZ0cVFWRUtSa1hGLUtoY3JPbjFsYnNxX1c4U011a2Q5amhBbjRBeE5pd0ZodEd6SV9ocGptR3d6aHhXQ0kxZw?oc=5",
+     "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
      "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "888ebbd184d7",
+   "id": "8af2cd92646d",
    "sources": [
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/22/us/former-kansas-mayor-pardon.html",
-     "title": "Kansas Governor Pardons Mexican-Born Mayor Who Voted as a Noncitizen",
-     "bias": "lean-left",
-     "lead": "Joe Ceballos had pleaded guilty to disorderly election conduct and was given no jail time, but then was detained by ICE. His immigration case is pending."
-    },
     {
      "name": "Fox News",
      "country": "US",
-     "url": "https://www.foxnews.com/politics/outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who-illegally-voted-kansas-elections",
-     "title": "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
+     "url": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
+     "title": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
      "bias": "right",
-     "lead": "Laura Kelly pardoned Jose \"Joe\" Ceballos, a Coldwater, Kansas mayor who pleaded guilty to illegal voting, as his federal immigration case continues."
+     "lead": "President Donald Trump named Jarrod Agen as White House communications director, replacing Steven Cheung, who is stepping down after nearly two years in the role."
     },
     {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/23/us-news/kansas-gov-laura-kelly-pardons-noncitizen-ex-mayor-jose-ceballos-who-illegally-voted-in-us-elections/",
-     "title": "Outgoing Dem Kansas Gov. Laura Kelly pardons noncitizen ex-mayor who illegally voted in Kansas elections",
-     "bias": "lean-right",
-     "lead": "The move comes as the Trump administration has pushed to strengthen election safeguards and crack down on noncitizen voting across the country."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWpQYzAwVlhuMWcwZzhfazBEWjlZUE5ROEZMRVFILTJlcVNqYUJDMjZLYlhwMmItQ0xHUVVFVlE4TTFnMGxpdmszLVp4ekwza01rUmprMGhPQU9wQnVQb2ozZFhDMEw5WlpDR0JjM2FLaUpST2h1SjM3WV9qR2o1OEpSNkxJNGRKY2ZQaFVYUHBCQV9sSWlvVUlkRXZYaVpoY29tOFhYbk53UlFKejFnbA?oc=5",
-     "title": "Former Kansas mayor who illegally voted as a noncitizen is pardoned by the governor",
-     "bias": "lean-left",
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlVOU3hwYWE0UG9HeXR6YkVMNFpWdEg1MjY0Qmd5bUpxdWZ4SmpFdHI5WTdySTdKOUU2Y2NDeDU1Y2tBNUZDZVQyY1VDb0EwdVhZMTk2bkhOa2VtUmE5UENNVU5nSkIxVG9PTXU5SndBckp4Um1TbndPQ2ZBeWV5YjhxbmdtcmNfYkRGdzZFTnZHSFMxNnRWOVRKcDR3NTQ0T0xmQ2V1dkJVYUk?oc=5",
+     "title": "Trump names energy official Jarrod Agen as White House communications director",
+     "bias": "center",
      "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "f9b83180b669",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261223-spain-s-el-gordo-lottery-awards-%E2%82%AC2-9-billion",
-     "title": "Spain's El Gordo lottery awards €2.9 billion",
-     "bias": "unrated",
-     "lead": "Spain’s highly anticipated El Gordo Christmas lottery took place on Tuesday, with the state-run lottery offering a record €2.9 billion in prize money. Spaniards spent an average of around €75 per person on tickets, hoping to win up to €400,000 before tax. And one town of just 34,000 residents proved exceptionally lucky, with an unprecedented share of the winnings. Eliza Herbert takes a closer look…"
     },
     {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Christmas comes early for Spain's El Gordo lottery winners",
-     "bias": "unrated",
-     "lead": "Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions."
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
+     "title": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
+     "bias": "lean-left",
+     "lead": "Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries."
     }
    ]
   }

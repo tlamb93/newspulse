@@ -11,7 +11,12 @@ name: Update & deploy
 on:
   schedule:
     - cron: "23 */3 * * *" # keep in sync with SCHEDULE_* in components/NewsPulseApp.tsx
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      skip_refresh:
+        description: "Only rebuild the site, without fetching news"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -39,7 +44,7 @@ jobs:
       - run: npm ci
 
       - name: Fetch and summarize latest news
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && inputs.skip_refresh != true
         id: refresh
         continue-on-error: true # a failed refresh still redeploys the last good feed
         env:
@@ -55,7 +60,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/feed.json
+          git add public/feed.json data/candidates.json data/candidates.md
           if git diff --cached --quiet; then echo "Feed unchanged"; exit 0; fi
           git commit -m "Update feed $(date -u +'%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3; do git pull --rebase -q && git push && break || sleep 5; done

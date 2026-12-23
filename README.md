@@ -1,6 +1,8 @@
 # NewsPulse
 
-A minimalist, scannable news and sports aggregator. NewsPulse pulls coverage of the same story from outlets across the political spectrum and uses Claude to turn it into one objective brief with:
+NewsPulse opens on a **daily briefing**: 10 to 12 short, neutral articles drawn from outlets around the world, each with what's disputed, how coverage differs, and links to every original. World, US and Sports tabs hold the latest headlines, refreshed every 3 hours.
+
+The briefing is written by one scheduled Claude run a day, on an ordinary Claude plan with no API key. See [The daily briefing](#the-daily-briefing). The World and US tabs can optionally use a paid API key for deeper analysis:
 
 - **Significance meters**: Global Impact and US Impact, each scored 1–10
 - **Source bias meter**: the Left / Center / Right mix of the outlets covering the story
@@ -61,13 +63,27 @@ npm run dev                 # now shows live stories
 
 ---
 
+## The daily briefing
+
+1. Every 3 hours, `npm run refresh` also writes `data/candidates.md`, a short digest of the most widely covered stories. Coverage from several countries ranks higher than repeats within one.
+2. Once a day, a Claude session follows [`briefing/INSTRUCTIONS.md`](briefing/INSTRUCTIONS.md): it reads the digest, writes `data/draft.json`, and runs `node scripts/briefing.mjs build`.
+3. That script adds the links from the feeds and rejects drafts with figures that aren't in the sources, sentences copied from them, loaded words, or fewer than two sources.
+4. Claude pushes a `claude/briefing-*` branch. The **Publish briefing** workflow takes only `public/briefing.json` from it, checks it again, commits it to `main` and rebuilds the site.
+
+If a day is missed, the last briefing stays up with a note and the other tabs keep updating. The checks catch some mistakes, not all: articles are based on headlines and summaries, so follow the links for anything important.
+
+Test the checks with `node --test scripts/briefing.test.mjs`. To change regions, topics or word limits, edit `scripts/briefing.mjs` and the matching lines in the instructions.
+
+---
+
 ## How it works
 
 ```
  GitHub Actions (every 3 h)
    │
    │  npm run refresh  →  scripts/refresh.ts
-   │     RSS (AP*, Reuters*, BBC, NPR, NYT, Guardian, Al Jazeera, WSJ, CBS, The Hill, Fox, NY Post, Wash. Times)
+   │     RSS (AP*, Reuters*, BBC, NPR, NYT, Guardian, Al Jazeera, WSJ, CBS, The Hill, Fox, NY Post, Wash. Times,
+   │          DW, France 24, Sky, CBC, SCMP, The Hindu, Straits Times, ABC Australia, Buenos Aires Times)
    │     ESPN news API + CBS Sports / Yahoo / BBC Sport RSS       (* via Google News RSS)
    │       → lib/cluster.ts     group the same event across outlets
    │       → lib/llm.ts         Claude + Zod structured outputs → typed JSON
@@ -98,7 +114,7 @@ The Anthropic API is pay-as-you-go and separate from Claude.ai and Claude Code s
 
 ### Customizing sources and bias ratings
 
-Edit `lib/sources.ts`. Each news feed has an outlet-level `bias` (`left`, `lean-left`, `center`, `lean-right`, `right`) taken from AllSides Media Bias Ratings, with Ad Fontes as a cross-check. These ratings describe each outlet's usual slant, not any one article. To refresh the team list (`lib/teams.ts`), re-query ESPN's `/apis/site/v2/sports/{sport}/{league}/teams` endpoints.
+Edit `lib/sources.ts`. Each news feed has an outlet-level `bias` (`left`, `lean-left`, `center`, `lean-right`, `right`) taken from AllSides Media Bias Ratings, with Ad Fontes as a cross-check. Outlets the US left/right scale doesn't cover are `unrated`. These ratings describe each outlet's usual slant, not any one article. To refresh the team list (`lib/teams.ts`), re-query ESPN's `/apis/site/v2/sports/{sport}/{league}/teams` endpoints.
 
 ---
 
@@ -106,10 +122,11 @@ Edit `lib/sources.ts`. Each news feed has an outlet-level `bias` (`left`, `lean-
 
 ```
 app/
-  page.tsx                  home (tabs: World / US / Sports)
+  page.tsx                  home (tabs: Briefing / World / US / Sports)
   story/[id]/page.tsx       one static page per story
 components/
   NewsPulseApp.tsx          shell: header, tabs, refresh check, modal
+  briefing/                 BriefingView
   news/                     NewsCard, Meters (significance, bias, tags), NewsFullSummary
   sports/                   SportsFeed, SportsFilterBar, SportsCard, SportsFullSummary, usePrefs
 lib/
@@ -119,6 +136,8 @@ lib/
   store.ts                  read/write public/feed.json (sample data before the first run)
   cluster.ts  rss.ts  espn.ts  heuristic.ts  sources.ts  teams.ts  seed.ts  util.ts  hash.ts
 scripts/refresh.ts          the refresh job
+scripts/briefing.mjs        assembles and checks the daily briefing
+briefing/INSTRUCTIONS.md    what the daily Claude run does
 .github/workflows/deploy.yml  schedule → refresh → build → deploy to Pages
 ```
 

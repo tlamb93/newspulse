@@ -109,6 +109,34 @@ export interface Feed {
   sports: SportsStory[];
 }
 
+export interface BriefingSource {
+  name: string;
+  country: string;
+  url: string;
+  title: string;
+  bias: BiasLeaning;
+}
+
+/** One neutral article, written by the daily Claude run. */
+export interface BriefingStory {
+  id: string;
+  headline: string;
+  dek: string;
+  article: string; // paragraphs separated by blank lines
+  disputed: string[];
+  coverage: string;
+  region: string;
+  topic: string;
+  sources: BriefingSource[];
+}
+
+/** public/briefing.json, assembled by scripts/briefing.mjs. */
+export interface Briefing {
+  date: string; // YYYY-MM-DD
+  generatedAt: string;
+  stories: BriefingStory[];
+}
+
 export interface RefreshResult {
   ok: boolean;
   skipped?: boolean;

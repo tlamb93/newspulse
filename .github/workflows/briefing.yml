@@ -1,0 +1,63 @@
+# Publishes the daily briefing written by the scheduled Claude run.
+#
+# That run pushes a claude/briefing-* branch. Only public/briefing.json is
+# taken from it, after a check using main's own script, so the daily run
+# can never change the site's code.
+name: Publish briefing
+
+on:
+  push:
+    branches: ["claude/briefing-*"]
+
+permissions:
+  contents: write # commit the briefing, delete the branch
+  actions: write # start the deploy workflow
+
+concurrency:
+  group: briefing
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      BRANCH: ${{ github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Take and check the briefing
+        run: |
+          git fetch -q origin "$BRANCH"
+          git show FETCH_HEAD:public/briefing.json > "$RUNNER_TEMP/briefing.json"
+          node scripts/briefing.mjs check "$RUNNER_TEMP/briefing.json"
+          cp "$RUNNER_TEMP/briefing.json" public/briefing.json
+
+      - name: Commit to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/briefing.json
+          if git diff --cached --quiet; then echo "Briefing unchanged"; exit 0; fi
+          git commit -m "Publish briefing $(date -u +'%Y-%m-%d')"
+          for i in 1 2 3 4; do
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((i * 5))
+            git pull --rebase -q origin main
+          done
+          echo "::error::Could not push the briefing"
+          exit 1
+
+      # Pushes made with the workflow token don't trigger other workflows.
+      - name: Rebuild the site
+        run: gh workflow run deploy.yml --ref main -f skip_refresh=true
+
+      - name: Delete the branch
+        run: git push origin --delete "$BRANCH"

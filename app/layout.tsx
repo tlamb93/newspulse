@@ -2,8 +2,8 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "NewsPulse: scannable news & sports",
-  description: "World, US and sports news synthesized across outlets, with significance scores and source bias at a glance.",
+  title: "NewsPulse: a calm daily news briefing",
+  description: "A short, neutral daily briefing drawn from outlets around the world, plus the latest World, US and sports coverage side by side.",
 };
 
 export const viewport: Viewport = {

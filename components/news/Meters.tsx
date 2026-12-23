@@ -30,6 +30,7 @@ export function SignificanceMeter({ global, us }: { global: number; us: number }
 /** Left / Center / Right share of the sources covering a story. */
 export function BiasMeter({ dist, count, size = "sm" }: { dist: BiasDistribution; count: number; size?: "sm" | "lg" }) {
   const h = size === "lg" ? "h-3" : "h-1.5";
+  const rated = dist.left + dist.center + dist.right > 0;
   return (
     <div>
       <div className="mb-1 flex items-center justify-between text-[11px] font-medium uppercase tracking-wide text-zinc-500">
@@ -37,15 +38,19 @@ export function BiasMeter({ dist, count, size = "sm" }: { dist: BiasDistribution
         <span className="normal-case tracking-normal">{count} source{count === 1 ? "" : "s"}</span>
       </div>
       <div className={`flex ${h} w-full overflow-hidden rounded-full bg-zinc-200 dark:bg-zinc-800`} role="img"
-        aria-label={`Sources: ${dist.left}% left, ${dist.center}% center, ${dist.right}% right`}>
+        aria-label={!rated ? "No outlets with a left/right rating" : `Sources: ${dist.left}% left, ${dist.center}% center, ${dist.right}% right`}>
         {dist.left > 0 && <span className="bg-bias-left" style={{ width: `${dist.left}%` }} />}
         {dist.center > 0 && <span className="bg-bias-center" style={{ width: `${dist.center}%` }} />}
         {dist.right > 0 && <span className="bg-bias-right" style={{ width: `${dist.right}%` }} />}
       </div>
       <div className="mt-1 flex justify-between text-[11px] tabular-nums text-zinc-500">
-        <span className="text-bias-left">L {dist.left}%</span>
-        <span>C {dist.center}%</span>
-        <span className="text-bias-right">R {dist.right}%</span>
+        {rated ? (
+          <>
+            <span className="text-bias-left">L {dist.left}%</span>
+            <span>C {dist.center}%</span>
+            <span className="text-bias-right">R {dist.right}%</span>
+          </>
+        ) : <span>Outlets here have no left/right rating</span>}
       </div>
     </div>
   );
@@ -57,6 +62,7 @@ const TAG_STYLE: Record<BiasLeaning, string> = {
   center: "bg-zinc-200 text-zinc-800 dark:bg-zinc-700/60 dark:text-zinc-200",
   "lean-right": "bg-red-100 text-red-800 dark:bg-red-500/20 dark:text-red-300",
   right: "bg-red-600 text-white",
+  unrated: "border border-zinc-300 text-zinc-600 dark:border-zinc-700 dark:text-zinc-400",
 };
 
 export function BiasTag({ bias }: { bias: BiasLeaning }) {

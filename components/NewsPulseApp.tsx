@@ -1,10 +1,11 @@
 "use client";
 
-import { Activity, ExternalLink, Flag, Globe, Info, RefreshCw, Trophy } from "lucide-react";
+import { Activity, Coffee, ExternalLink, Flag, Globe, Info, RefreshCw, Trophy } from "lucide-react";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
-import type { Feed, Section, Story } from "@/lib/types";
+import type { Briefing, Feed, Section, Story } from "@/lib/types";
 import { relativeTime } from "@/lib/util";
+import { BriefingView } from "./briefing/BriefingView";
 import { Modal } from "./Modal";
 import { NewsCard } from "./news/NewsCard";
 import { NewsFullSummary } from "./news/NewsFullSummary";
@@ -12,7 +13,10 @@ import { SportsFeed } from "./sports/SportsFeed";
 import { SportsFullSummary } from "./sports/SportsFullSummary";
 import { ThemeToggle } from "./ThemeToggle";
 
-const TABS: { id: Section; label: string; icon: typeof Globe }[] = [
+type Tab = "briefing" | Section;
+
+const TABS: { id: Tab; label: string; icon: typeof Globe }[] = [
+  { id: "briefing", label: "Briefing", icon: Coffee },
   { id: "world", label: "World", icon: Globe },
   { id: "us", label: "US", icon: Flag },
   { id: "sports", label: "Sports", icon: Trophy },
@@ -34,8 +38,8 @@ function nextScheduledUpdate(now: Date): Date {
 
 const clock = (d: Date) => d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
 
-export function NewsPulseApp({ feed }: { feed: Feed }) {
-  const [tab, setTab] = useState<Section>("world");
+export function NewsPulseApp({ feed, briefing }: { feed: Feed; briefing: Briefing | null }) {
+  const [tab, setTab] = useState<Tab>("briefing");
   const [active, setActive] = useState<Story | null>(null);
   const [status, setStatus] = useState<string | null>(null);
   const [refreshing, setRefreshing] = useState(false);
@@ -44,7 +48,7 @@ export function NewsPulseApp({ feed }: { feed: Feed }) {
   // The page is static, so read the tab from the URL after load.
   useEffect(() => {
     const t = new URLSearchParams(window.location.search).get("tab");
-    if (t === "us" || t === "sports") setTab(t);
+    if (t === "world" || t === "us" || t === "sports") setTab(t);
   }, []);
 
   // Relative timestamps are computed client-side to avoid hydration mismatches.
@@ -54,9 +58,10 @@ export function NewsPulseApp({ feed }: { feed: Feed }) {
     return () => clearInterval(t);
   }, []);
 
-  const selectTab = (id: Section) => {
+  const selectTab = (id: Tab) => {
     setTab(id);
-    const url = id === "world" ? window.location.pathname : `${window.location.pathname}?tab=${id}`;
+    window.scrollTo(0, 0);
+    const url = id === "briefing" ? window.location.pathname : `${window.location.pathname}?tab=${id}`;
     window.history.replaceState(null, "", url);
   };
 
@@ -70,6 +75,12 @@ export function NewsPulseApp({ feed }: { feed: Feed }) {
     setRefreshing(true);
     setStatus(null);
     try {
+      const written = await fetch(`${BASE_PATH}/briefing.json?t=${Date.now()}`, { cache: "no-store" });
+      if (written.ok && ((await written.json()) as Briefing).generatedAt > (briefing?.generatedAt ?? "")) {
+        setStatus("New briefing found. Loading…");
+        window.location.reload();
+        return;
+      }
       const res = await fetch(`${BASE_PATH}/feed.json?t=${Date.now()}`, { cache: "no-store" });
       const latest = res.ok ? ((await res.json()) as Pick<Feed, "generatedAt">) : null;
       if (latest && new Date(latest.generatedAt) > new Date(feed.generatedAt)) {
@@ -91,7 +102,7 @@ export function NewsPulseApp({ feed }: { feed: Feed }) {
     <div className="mx-auto max-w-5xl px-4 pb-16">
       <header className="sticky top-0 z-30 -mx-4 border-b border-zinc-200 bg-white/85 px-4 backdrop-blur dark:border-zinc-800 dark:bg-zinc-950/85">
         <div className="flex h-14 items-center justify-between gap-3">
-          <Link href="/" className="flex items-center gap-2 font-bold tracking-tight" onClick={() => selectTab("world")}>
+          <Link href="/" className="flex items-center gap-2 font-bold tracking-tight" onClick={() => selectTab("briefing")}>
             <span className="grid h-7 w-7 place-items-center rounded-md bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900">
               <Activity className="h-4 w-4" />
             </span>
@@ -121,9 +132,9 @@ export function NewsPulseApp({ feed }: { feed: Feed }) {
               role="tab"
               aria-selected={tab === id}
               onClick={() => selectTab(id)}
-              className={`inline-flex items-center gap-1.5 border-b-2 px-3 pb-2.5 pt-1 text-sm font-medium ${tab === id ? "border-zinc-900 text-zinc-900 dark:border-zinc-100 dark:text-zinc-100" : "border-transparent text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100"}`}
+              className={`inline-flex items-center gap-1.5 border-b-2 px-2 sm:px-3 pb-2.5 pt-1 text-sm font-medium ${tab === id ? "border-zinc-900 text-zinc-900 dark:border-zinc-100 dark:text-zinc-100" : "border-transparent text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100"}`}
             >
-              <Icon className="h-4 w-4" /> {label}
+              <Icon className="hidden h-4 w-4 sm:block" /> {label}
             </button>
           ))}
         </nav>
@@ -140,7 +151,9 @@ export function NewsPulseApp({ feed }: { feed: Feed }) {
       )}
 
       <main className="mt-5">
-        {tab === "sports" ? (
+        {tab === "briefing" ? (
+          <BriefingView briefing={briefing} feed={feed} now={now} onLatest={() => selectTab("world")} />
+        ) : tab === "sports" ? (
           <SportsFeed stories={feed.sports} onOpen={setActive} />
         ) : news.length === 0 ? (
           <p className="py-16 text-center text-sm text-zinc-500">No stories yet. Try refreshing.</p>
@@ -152,10 +165,12 @@ export function NewsPulseApp({ feed }: { feed: Feed }) {
       </main>
 
       <footer className="mt-12 text-center text-[11px] leading-relaxed text-zinc-500">
-        {feed.mode === "live-heuristic"
+        {tab === "briefing"
+          ? "Articles are written by AI from outlets' headlines and summaries, and can contain mistakes. Check the linked originals."
+          : feed.mode === "live-heuristic"
           ? "Headlines and summaries come directly from each outlet's feed; open the originals for full reporting."
           : "Summaries are AI-generated from linked reporting and may contain errors; always check the original sources."}
-        {tab !== "sports" && <><br />Outlet bias ratings are AllSides-style classifications of each outlet.</>}
+        {(tab === "world" || tab === "us") && <><br />Outlet bias ratings are AllSides-style classifications of each outlet.</>}
       </footer>
 
       {active && (

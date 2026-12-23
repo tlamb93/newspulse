@@ -16,6 +16,16 @@ export interface NewsFeed {
   sections: NewsSection[];
 }
 
+/** Country each news outlet is based in, shown as "where coverage comes from". */
+export const OUTLET_COUNTRY: Record<string, string> = {
+  "AP News": "US", Reuters: "UK", "BBC News": "UK", NPR: "US", "New York Times": "US",
+  "The Guardian": "UK", "Al Jazeera": "Qatar", "Fox News": "US", "New York Post": "US",
+  "Wall Street Journal": "US", "CBS News": "US", "The Hill": "US", "Washington Times": "US",
+  "Deutsche Welle": "Germany", "France 24": "France", "Sky News": "UK", "CBC News": "Canada",
+  "South China Morning Post": "Hong Kong", "The Hindu": "India", "Straits Times": "Singapore",
+  "ABC News (Australia)": "Australia", "Buenos Aires Times": "Argentina",
+};
+
 const gnews = (domain: string, topic?: string) =>
   `https://news.google.com/rss/search?q=${encodeURIComponent(
     `when:1d site:${domain}${topic ? ` ${topic}` : ""}`,
@@ -33,6 +43,16 @@ export const NEWS_FEEDS: NewsFeed[] = [
   { id: "fox-world", name: "Fox News", url: "https://moxie.foxnews.com/google-publisher/world.xml", bias: "right", sections: ["world"] },
   { id: "nypost-world", name: "New York Post", url: "https://nypost.com/world-news/feed/", bias: "lean-right", sections: ["world"] },
   { id: "wsj-world", name: "Wall Street Journal", url: "https://feeds.content.dowjones.io/public/rss/RSSWorldNews", bias: "center", sections: ["world"] },
+  // Outside the US. The left/right ratings above describe US politics, so these are "unrated".
+  { id: "dw", name: "Deutsche Welle", url: "https://rss.dw.com/xml/rss-en-world", bias: "unrated", sections: ["world"] },
+  { id: "france24", name: "France 24", url: "https://www.france24.com/en/rss", bias: "unrated", sections: ["world"] },
+  { id: "sky", name: "Sky News", url: "https://feeds.skynews.com/feeds/rss/world.xml", bias: "unrated", sections: ["world"] },
+  { id: "cbc", name: "CBC News", url: "https://www.cbc.ca/webfeed/rss/rss-world", bias: "unrated", sections: ["world"] },
+  { id: "scmp", name: "South China Morning Post", url: "https://www.scmp.com/rss/91/feed", bias: "unrated", sections: ["world"] },
+  { id: "thehindu", name: "The Hindu", url: "https://www.thehindu.com/news/international/feeder/default.rss", bias: "unrated", sections: ["world"] },
+  { id: "straitstimes", name: "Straits Times", url: "https://www.straitstimes.com/news/world/rss.xml", bias: "unrated", sections: ["world"] },
+  { id: "abc-au", name: "ABC News (Australia)", url: "https://www.abc.net.au/news/feed/51120/rss.xml", bias: "unrated", sections: ["world"] },
+  { id: "batimes", name: "Buenos Aires Times", url: "https://www.batimes.com.ar/feed", bias: "unrated", sections: ["world"] },
 
   // ---- US ----
   { id: "ap-us", name: "AP News", url: gnews("apnews.com", "us"), bias: "lean-left", sections: ["us"] },
@@ -96,4 +116,5 @@ export const BIAS_LABEL: Record<BiasLeaning, string> = {
   center: "Center",
   "lean-right": "Lean Right",
   right: "Right",
+  unrated: "Unrated",
 };

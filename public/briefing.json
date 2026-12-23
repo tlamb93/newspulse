@@ -1,0 +1,478 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-23T01:10:48.362Z",
+ "stories": [
+  {
+   "id": "870b26b60c04",
+   "headline": "Trump says no immediate plan for new strikes on Iran after meeting Israel's new leader",
+   "dek": "The US president and Prime Minister Gadi Eisenkot held their first face-to-face talks in Florida.",
+   "article": "Donald Trump said on Tuesday that the United States and Israel have \"no immediate plan\" for new military action against Iran. He spoke after meeting Gadi Eisenkot, who recently replaced Benjamin Netanyahu as Israel's prime minister. The talks at Trump's Mar-a-Lago estate also covered Gaza, Syria and Lebanon, according to France 24.\n\nThe two men met while the war with Iran is ongoing and Trump's Gaza peace plan is stalled, The Hill reported. Netanyahu has called for strikes to resume.\n\nEisenkot also faces pressure at home. The New York Times reported that his first two weeks in office have been marked by antigovernment demonstrations, which it said Netanyahu has encouraged.",
+   "disputed": [
+    "How far the two leaders agree on Iran, the West Bank and Gaza. CBC suggested that Eisenkot's plans could fit closely with Trump's, but the summaries give no detail on any agreement."
+   ],
+   "coverage": "France 24 and Sky News lead with the statement on Iran. CBC focuses on how Eisenkot might differ from Netanyahu, while the New York Times puts more weight on unrest inside Israel.",
+   "region": "Middle East",
+   "topic": "Politics",
+   "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/policy/international/6297883-watch-live-donald-trump-mar-a-lago-gadi-eisenkot-working-lunch/",
+     "title": "Watch live: Trump meets with new Israeli Prime Minister Gadi Eisenkot",
+     "bias": "center"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+     "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+     "bias": "unrated"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-9.7471139?cmp=rss",
+     "title": "Trump meets new Israeli PM — and may find more agreement with him than Netanyahu",
+     "bias": "unrated"
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/no-immediate-plan-to-take-new-military-action-against-iran-trump-says-alongside-eisenkot-13626693",
+     "title": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting",
+     "bias": "unrated"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+     "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+     "bias": "lean-left"
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html",
+     "title": "Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel",
+     "bias": "lean-left"
+    }
+   ]
+  },
+  {
+   "id": "c84ad27cfafa",
+   "headline": "Russia and Ukraine trade attacks days before a planned Christmas ceasefire",
+   "dek": "Strikes hit Kyiv, Zaporizhzhia and bridges ahead of three short pauses in the fighting.",
+   "article": "Russia and Ukraine have increased attacks on bridges ahead of their first Christmas ceasefire, the BBC reported. Officials said a ballistic missile killed one person in Kyiv, and strikes on Zaporizhzhia killed or injured others, according to Al Jazeera.\n\nThe truce would bring three brief pauses: over Christmas, New Year and Orthodox Christmas. Deutsche Welle asked experts why both sides need a break now, and whether it could lead to something longer.",
+   "disputed": [
+    "Whether the pauses could become a lasting ceasefire. The summaries report the question but no commitment from either side.",
+    "Al Jazeera's summary is unclear on whether the six other people affected in Zaporizhzhia were killed or wounded."
+   ],
+   "coverage": "Al Jazeera's headline describes Russian attacks on Ukrainian cities. The BBC's presents both sides as stepping up strikes, and Deutsche Welle looks ahead to the truce.",
+   "region": "Europe",
+   "topic": "Conflict",
+   "sources": [
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+     "bias": "unrated"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+     "bias": "center"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+     "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+     "bias": "lean-left"
+    }
+   ]
+  },
+  {
+   "id": "2b85d1194f70",
+   "headline": "Iran blames US for drone strike that killed four people in Iraq",
+   "dek": "Three Iranians and an Iraqi died when a car was hit in southern Iraq. Washington had not commented.",
+   "article": "A drone strike on a car in southern Iraq on Monday killed three Iranians and an Iraqi. Iran has accused the United States of carrying it out and called it a terrorist attack.\n\nThe US had not commented on the accusation, according to the BBC. The car was on the highway between Baghdad and Basra, Fox News reported.\n\nIraq's prime minister said the strike violated Iraqi sovereignty, the New York Times reported, but he named no suspect. Fox News, citing Reuters, said Iraq is investigating.",
+   "disputed": [
+    "Who carried out the strike. Iran blames the US, Iraq has not named anyone, and the US had not responded."
+   ],
+   "coverage": "The BBC and New York Post attribute the claim of US responsibility to Iran, and Fox News calls it a \"suspected US\" strike. The New York Times headline names no suspect.",
+   "region": "Middle East",
+   "topic": "Conflict",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+     "title": "Drone Strike in Iraq Kills Several Iranians",
+     "bias": "lean-left"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+     "title": "Iran blames US for deadly drone strike in Iraq",
+     "bias": "center"
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
+     "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+     "bias": "right"
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/22/world-news/iran-blames-us-for-rare-iraq-drone-strike-that-killed-3-iranians-and-an-iraqi/",
+     "title": "US blamed by Iran for rare drone strike in Iraq that killed 3 Iranians and Iraqi citizen",
+     "bias": "lean-right"
+    }
+   ]
+  },
+  {
+   "id": "ab63c0011e82",
+   "headline": "US Congress passes bill to tighten export controls on AI chips",
+   "dek": "Trump must weigh a possible trade fight with China against a clash with his own Congress.",
+   "article": "The US Congress has passed a bill tightening export controls on chips that are critical to artificial intelligence. Sky News said the legislation aims to stop foreign adversaries from getting the most advanced chips made by American companies.\n\nThe bill now puts Donald Trump in a difficult position, according to CBC. Signing it could deepen a trade dispute with China over high-tech materials. Refusing could bring another bipartisan rebuke from Congress. France 24 also noted the risk of retaliation from Beijing.\n\nSeparately, current and former officials told NPR that the Commerce Department office in charge of export controls is slowed by micromanagement and indecision at the top.",
+   "disputed": [
+    "Whether Trump will sign the bill. None of the summaries report a decision."
+   ],
+   "coverage": "France 24 and Sky News link the vote to recent trouble at Nvidia. CBC centers on Trump's choice, and NPR on problems at the agency that enforces the rules.",
+   "region": "Global",
+   "topic": "Science & Tech",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
+     "title": "Trump is caught between China and Congress on chip control bill",
+     "bias": "unrated"
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+     "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+     "bias": "lean-left"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
+     "title": "Nvidia scandal: US Congress passes bill tightening chip export controls",
+     "bias": "unrated"
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+     "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+     "bias": "unrated"
+    }
+   ]
+  },
+  {
+   "id": "94ca171c0e94",
+   "headline": "Former Lebanese officials indicted over 2020 Beirut port explosion",
+   "dek": "A judge has issued charges and arrest warrants over the blast, which killed more than 200 people.",
+   "article": "A Lebanese judge has indicted former senior government officials over the 2020 explosion at Beirut's port and issued new arrest warrants. The blast killed more than 200 people and caused widespread destruction in the capital.\n\nThe indictment accuses more than 50 former officials of murder, including a former prime minister, according to ABC News in Australia. The BBC reported that thirty people had already been summoned to appear before a judge.\n\nCBC reported that families of the victims celebrated the news.",
+   "disputed": [],
+   "coverage": "CBC's headline puts the victims' families first. ABC emphasizes the murder accusation and the former prime minister, while the BBC focuses on the arrest warrants.",
+   "region": "Middle East",
+   "topic": "Politics",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986?cmp=rss",
+     "title": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
+     "bias": "unrated"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-23/beruit-blast-indictment-50-officials-of-murder/107530478",
+     "title": "Beirut blast indictment accuses ex-prime minister, 50 officials of murder",
+     "bias": "unrated"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+     "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+     "bias": "center"
+    }
+   ]
+  },
+  {
+   "id": "871e2222746e",
+   "headline": "Nigeria closes some border crossings after thousands flee Niger",
+   "dek": "Nearly 13,000 Arab migrants have crossed, and Nigeria is discussing moving them to Chad.",
+   "article": "Nigeria has shut key border crossings with Niger after nearly 13,000 Arab nomads crossed into the country. The BBC reported that they had been expelled from Niger.\n\nNigerian authorities say they are talking with Chad about possibly relocating the group there. The summaries don't say how long the crossings will stay closed or where people are sheltering now.",
+   "disputed": [
+    "How to describe the movement: the BBC says the group was expelled, while France 24 calls it a refugee influx and says they fled."
+   ],
+   "coverage": "The outlets use different terms for the same people: France 24 says \"refugee\" and \"nomads\", and the BBC says \"migrants\".",
+   "region": "Africa",
+   "topic": "Society",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+     "title": "Nigeria partially shuts Niger border over refugee influx",
+     "bias": "unrated"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+     "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+     "bias": "center"
+    }
+   ]
+  },
+  {
+   "id": "c8e741bda66f",
+   "headline": "Zelensky says Ukraine has hit a Russian target with its own ballistic missile",
+   "dek": "The president described it as the first successful strike with the Ukrainian-made FP-7.",
+   "article": "Ukraine has used a ballistic missile it built itself to hit a Russian military target, President Volodymyr Zelensky said on Tuesday. He described it as the first fully effective strike with the FP-7.\n\nThe target was in the Kherson region, Fox News reported, adding that the company Fire Point had confirmed the strike. The South China Morning Post and ABC News in Australia both called it a significant step in Ukraine's effort to expand its own military production during the war.",
+   "disputed": [
+    "The result of the strike. The account comes from Zelensky and Fire Point, and the summaries mention no independent confirmation or Russian response."
+   ],
+   "coverage": "Most outlets attribute the success to Zelensky as a claim. Fox News states it more directly and compares the FP-7 with the American ATACMS missile.",
+   "region": "Europe",
+   "topic": "Conflict",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
+     "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
+     "bias": "unrated"
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops",
+     "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
+     "bias": "right"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+     "title": "What we know about Ukraine's new ballistic missile",
+     "bias": "center"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634",
+     "title": "Zelenskyy claims first Ukrainian-made missile used to strike Russia",
+     "bias": "unrated"
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/22/world-news/zelensky-claims-first-successful-strike-on-russian-target-using-ukrainian-made-ballistic-missile/",
+     "title": "Zelensky claims Ukrainian-made ballistic missile has first ‘100%’ successful strike on Russian target",
+     "bias": "lean-right"
+    }
+   ]
+  },
+  {
+   "id": "5ec2db812524",
+   "headline": "Trump administration to sell Red Cross headquarters to his library foundation",
+   "dek": "Democrats plan to fight the $25 million sale of the historic Washington building.",
+   "article": "Donald Trump said on Tuesday that his administration has agreed to sell the American Red Cross headquarters in Washington to the foundation building his presidential library. The price is $25 million, which CBC and the South China Morning Post said is a fraction of the building's assessed value.\n\nTrump wants the site to join the White House complex. He also said the Red Cross could stay, as the law requires, the New York Times reported. The Red Cross said it had not been consulted and was seeking an urgent meeting with the administration.\n\nDemocratic leaders say the deal is corrupt and are looking for ways to stop it. The administration says it followed the law.",
+   "disputed": [
+    "Whether the sale is legal and fairly priced. Democrats and other critics say no, and the administration says it complied with the law.",
+    "The effect on the Red Cross. Trump says it could remain, but the organization says nobody consulted it."
+   ],
+   "coverage": "CBC's headline leads with Democratic anger. The South China Morning Post and ABC News lead with the White House expansion, and the BBC and New York Times with the deal itself.",
+   "region": "US",
+   "topic": "Politics",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
+     "title": "Trump says Red Cross building to become part of White House complex",
+     "bias": "unrated"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/white-house-red-cross-building-sale-9.7471311?cmp=rss",
+     "title": "Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library",
+     "bias": "unrated"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636",
+     "title": "Trump library foundation to buy Red Cross HQ for White House expansion",
+     "bias": "unrated"
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
+     "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+     "bias": "lean-left"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+     "bias": "center"
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
+     "title": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
+     "bias": "lean-left"
+    }
+   ]
+  },
+  {
+   "id": "aba9776cad22",
+   "headline": "SpaceX recovers both stages of its Starship rocket for the first time",
+   "dek": "The upper stage returned to the launch pad 22 hours after the booster did the same.",
+   "article": "SpaceX has caught both parts of its Starship rocket after a single flight, a first for any orbital rocket, according to the BBC. The upper stage came back from orbit on Tuesday and was caught by mechanical arms at the launch pad.\n\nThe first-stage booster had been caught the same way 22 hours earlier, after Monday's launch from Texas. Recovering both stages is central to Elon Musk's aim of making the rocket fully reusable.",
+   "disputed": [],
+   "coverage": "Coverage is very similar. The South China Morning Post, BBC and France 24 all use the word \"historic\" in their headlines, while AP and CBC describe it as SpaceX's first double catch.",
+   "region": "US",
+   "topic": "Science & Tech",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability",
+     "title": "SpaceX scores historic Starship double catch in drive for full rocket reusability",
+     "bias": "unrated"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157?cmp=rss",
+     "title": "SpaceX achieves its first double catch of massive Starship",
+     "bias": "unrated"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+     "title": "SpaceX makes historic double catch of Starship rocket",
+     "bias": "center"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+     "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
+     "bias": "unrated"
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5",
+     "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
+     "bias": "lean-left"
+    }
+   ]
+  },
+  {
+   "id": "2cc7d4933110",
+   "headline": "Maradona's doctors sentenced to prison over the football star's death",
+   "dek": "An Argentine court gave three members of his medical team terms of eight to 10 years.",
+   "article": "A court in Argentina on Tuesday sentenced Diego Maradona's doctor, psychiatrist and medical coordinator to between eight and 10 years in prison, finding them criminally responsible for his death. His neurosurgeon, Leopoldo Luque, received 10 years, CBC reported.\n\nSix members of the medical team were found guilty in total. Maradona, who won the World Cup in 1986, died in November 2020 at the age of 60. He had a heart attack while recovering at home from brain surgery.",
+   "disputed": [
+    "The summaries don't make clear what sentences, if any, the other three convicted staff received."
+   ],
+   "coverage": "Some headlines count the three people sent to prison and others the six convicted, which can make the reports look inconsistent. The Buenos Aires Times headline highlights the nursing team.",
+   "region": "Americas",
+   "topic": "Society",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
+     "title": "Maradona doctors given prison terms of up to 10 years over football legend’s death",
+     "bias": "unrated"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/argentina-maradona-doctors-sentencing-9.7471520?cmp=rss",
+     "title": "Diego Maradona's neurosurgeon, medical staff sentenced to prison for negligent homicide",
+     "bias": "unrated"
+    },
+    {
+     "name": "Buenos Aires Times",
+     "country": "Argentina",
+     "url": "https://www.batimes.com.ar/news/argentina/maradona-death-trial-main-suspects-given-10-9-and-8-year-prison-terms.phtml",
+     "title": "Court condemns Maradona's nursing team in death-trial verdict",
+     "bias": "unrated"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+     "title": "Maradona’s medical team sentenced over football legend’s death",
+     "bias": "lean-left"
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8?mod=rss_worldnews",
+     "title": "Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death",
+     "bias": "center"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+     "title": "Six members of Maradona's medical team guilty of contributing to his death",
+     "bias": "center"
+    }
+   ]
+  },
+  {
+   "id": "2796d10ad823",
+   "headline": "US Congress votes to ban betting on war and death",
+   "dek": "The bill would bar federally regulated prediction markets from offering such wagers.",
+   "article": "US lawmakers have passed a bill that would stop federally regulated prediction markets from taking bets on war, military operations and deaths. The House of Representatives approved the Death Bets Act on Monday with support from both parties, the South China Morning Post reported.\n\nPrediction markets let people wager on events ranging from sports and elections to world crises, and have become a multibillion-dollar business in the US. The BBC said they are under growing scrutiny because some users appeared to profit from controversial bets.",
+   "disputed": [],
+   "coverage": "There is little difference between the two. The South China Morning Post stresses the size of the industry, and the BBC the concerns about how some bets were made.",
+   "region": "US",
+   "topic": "Economy",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death",
+     "title": "US Congress passes bill to ban prediction market bets on war and death",
+     "bias": "unrated"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+     "title": "US passes bill to ban prediction market bets on death and war",
+     "bias": "center"
+    }
+   ]
+  }
+ ]
+}

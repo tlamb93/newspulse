@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23T04:13:25.175Z",
+ "generatedAt": "2026-12-23T07:34:48.091Z",
  "stories": [
   {
-   "id": "dfa82b02c327",
+   "id": "5e551a680bb9",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -24,17 +24,9 @@
      "name": "France 24",
      "country": "France",
      "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-     "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+     "title": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
      "bias": "unrated",
      "lead": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime Minister Gadi Eisenkot in Florida for their first face-to-face talks, covering Iran, Gaza, Syria and Lebanon."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-23/new-israeli-pm-gadi-eisenkot-meets-donald-trump-in-florida/107526522",
-     "title": "Trump says 'no immediate plan' for Iran after meeting Israel's new PM",
-     "bias": "unrated",
-     "lead": "The US president also doubts a claim, made by ousted leader Benjamin Netanyahu, that Israel had planned unilateral strikes on Iran before Mr Eisenkot took office and cancelled them."
     },
     {
      "name": "CBC News",
@@ -51,64 +43,19 @@
      "title": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting",
      "bias": "unrated",
      "lead": "Donald Trump has said he and Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump",
+     "title": "Israel open to Syria dialogue, Israeli PM Gadi Eisenkot says after meeting Trump",
+     "bias": "unrated",
+     "lead": "Eisenkot said Israel had no territorial claims in Syria, but ruled out troop withdrawals before satisfactory arrangements are made."
     }
    ]
   },
   {
-   "id": "6c4dcf494c38",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/argentina-maradona-doctors-sentencing-9.7471520?cmp=rss",
-     "title": "Diego Maradona's neurosurgeon, medical staff sentenced to prison for negligent homicide",
-     "bias": "unrated",
-     "lead": "An Argentine court on Tuesday handed down guilty verdicts to six members of Diego Maradona's medical team, who were charged with negligent homicide in the soccer legend's 2020 death. Leopoldo Luque, Maradona's neurosurgeon, received a sentence of 10 years in prison."
-    },
-    {
-     "name": "Buenos Aires Times",
-     "country": "Argentina",
-     "url": "https://www.batimes.com.ar/news/argentina/maradona-death-trial-main-suspects-given-10-9-and-8-year-prison-terms.phtml",
-     "title": "Court condemns Maradona's nursing team in death-trial verdict",
-     "bias": "unrated",
-     "lead": "Court sentences Maradona's doctor, psychiatrist and medical coordinator to jail terms of between eight and 10 years after convicting them of criminal responsibility for his death. Leer más"
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece",
-     "title": "Maradona doctors convicted of criminal responsibility for his death",
-     "bias": "unrated",
-     "lead": "The flamboyant 1986 World Cup star died aged 60 on November 25, 2020, from a heart attack and pulmonary edema while convalescing at home following minor brain surgery"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
-     "title": "Maradona’s medical team sentenced over football legend’s death",
-     "bias": "lean-left",
-     "lead": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020."
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8?mod=rss_worldnews",
-     "title": "Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death",
-     "bias": "center",
-     "lead": "Five other members of the sports icon’s medical team were also convicted in a case that gripped Argentina."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-     "title": "Six members of Maradona's medical team guilty of contributing to his death",
-     "bias": "center",
-     "lead": "Maradona died while recovering at home from brain surgery to remove a blood clot."
-    }
-   ]
-  },
-  {
-   "id": "a88492b6435e",
+   "id": "ae2e55903e72",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -127,6 +74,14 @@
      "lead": "Clint Eastwood — the lean, laconic Hollywood giant who evolved from playing such legendary outsiders as the rule-breaking lawman \"Dirty\" Harry Callahan to an Oscar-winning run as the director of Unforgiven, Million Dollar Baby and other anguished portraits of a violent and unfathomable world — has died."
     },
     {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
+     "title": "Clint Eastwood, a compassionate conservative who ditched Trump",
+     "bias": "unrated",
+     "lead": "Clint Eastwood made his name by playing taciturn tough guys but the legendary actor and director, who died Tuesday at 96, was also famous for delivering one of the most rambling political endorsements in showbiz history."
+    },
+    {
      "name": "Straits Times",
      "country": "Singapore",
      "url": "https://www.straitstimes.com/world/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96",
@@ -135,134 +90,73 @@
      "lead": "Dec 22 - Clint Eastwood, who defined movie-screen machismo portraying steely characters such as Dirty Harry and \\\"the Man with No Name\\\" before becoming an Oscar-winning director, has died at the age of 96."
     },
     {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980",
-     "title": "Breaking: Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96",
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
      "bias": "unrated",
-     "lead": "Emerging as a star of the western film genre in Man With No Name, then building his name as an embattled cop in the Dirty Harry films, Eastwood's later career would lean into directing."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
-     "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at 96",
-     "bias": "lean-left",
-     "lead": "Actor and filmmaker Clint Eastwood, one of Hollywood's most enduring stars, who won four Academy Awards, has died at the age of 96."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
-     "title": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
-     "bias": "unrated",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "4e226ff943be",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability",
-     "title": "SpaceX catches Starship after booster in milestone for rocket reusability",
-     "bias": "unrated",
-     "lead": "SpaceX’s Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the first-stage booster accomplished the same feat, flying back to the Texas pad following Monday’s lift-off. The unprecedented double catch represents the first time that every major part of a…"
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/spacex-successfully-executes-historic-double-catch/",
-     "title": "SpaceX successfully executes historic double-catch",
-     "bias": "lean-left",
-     "lead": "In a historic first, SpaceX caught a Starship on its return flight from space, matching the catch of the Super Heavy booster rocket on Monday. Jason Allen has more details."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157?cmp=rss",
-     "title": "SpaceX achieves its first double catch of massive Starship",
-     "bias": "unrated",
-     "lead": "SpaceX's Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk's rocket repertoire: full reusability."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-     "title": "SpaceX makes historic double catch of Starship rocket",
-     "bias": "center",
-     "lead": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
-     "title": "SpaceX completes historic double-catch of orbital rocket",
-     "bias": "lean-left",
-     "lead": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
-     "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
-     "bias": "unrated",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "7c8bd143b3c2",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/",
-     "title": "Incoming DC delegate blasts Trump 'self-dealing' with Red Cross building",
-     "bias": "center",
-     "lead": "Incoming Washington, D.C., Del. Robert White (D) criticized President Trump for his administration’s decision to sell the American Red Cross headquarters to the president’s library foundation. “The deal between the Trump administration and the president’s library foundation is textbook corruption,” White said in a statement posted on social platform X. “The administration argues that an..."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/white-house-red-cross-building-sale-9.7471311?cmp=rss",
-     "title": "Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library",
-     "bias": "unrated",
-     "lead": "‌U.S. President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for $25 million US to the non-profit foundation he has set up to build a post-presidential library, a fraction of its ​assessed value."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-     "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-     "bias": "center",
-     "lead": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
-    },
-    {
-     "name": "Washington Times",
-     "country": "US",
-     "url": "https://www.washingtontimes.com/news/2026/dec/22/trump-team-agrees-sell-red-cross-headquarters-presidents-library/",
-     "title": "Trump team agrees to sell Red Cross headquarters to president's library foundation for $25M",
-     "bias": "right",
-     "lead": "President Trump said Tuesday the federal government is selling the Washington headquarters of the American Red Cross to his library foundation for a White House expansion project, while the Red Cross said it was blindsided and Democratic leaders called the move corrupt."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/details-trumps-controversial-plan-sell-red-cross-hq-library-foundation/",
-     "title": "Details on Trump's controversial plan to sell Red Cross HQ to his library foundation",
-     "bias": "lean-left",
-     "lead": "President Trump arranged a purchase of the Red Cross headquarters, a prime piece of real estate just a few blocks from the White House, though Red Cross officials said they were not consulted. Jonah Kaplan has the details."
+     "lead": "From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. He died peacefully of natural causes."
     },
     {
      "name": "New York Times",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
-     "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+     "url": "https://www.nytimes.com/2026/12/22/us/clint-eastwood-carmel-mayor.html",
+     "title": "Clint Eastwood Ran for Carmel Mayor to Make Ice Cream Great Again",
      "bias": "lean-left",
-     "lead": "President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal."
+     "lead": "Clint Eastwood, fed up with his seaside village’s red tape on businesses, ran for mayor of Carmel, Calif., and made it easier for shops to sell to tourists."
+    }
+   ]
+  },
+  {
+   "id": "cff7cec2d904",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-steps-up-anti-government-protests-in-lebanon",
+     "title": "Hezbollah steps up anti-government protests in Lebanon",
+     "bias": "unrated",
+     "lead": "BEIRUT, Dec 23 - Hezbollah stepped up protests against the Lebanese government on Wednesday, blocking roads across Beirut and other parts of Lebanon in what security sources said was the widest mobilisation in over three weeks of demonstrations."
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+     "bias": "unrated",
+     "lead": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/israel-raids-west-bank-refugee-camp-dismantles-settler-outpost/article71846476.ece",
+     "title": "Israel raids West Bank refugee camp, dismantles settler outpost",
+     "bias": "unrated",
+     "lead": "The twin operations come days into the government of Prime Minister Gadi Eisenkot, who has vowed no let-up against Palestinian militants but also pledged to crack down on extremist settlers"
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+     "title": "What to Know About the Anti-Government Protests in Israel",
+     "bias": "lean-left",
+     "lead": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+     "title": "India bans foreigners from joining anti-government protests",
+     "bias": "center",
+     "lead": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+     "title": "Anti-Eisenkot government protests in Israel",
+     "bias": "lean-left",
+     "lead": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government."
     }
    ]
   },
@@ -320,55 +214,161 @@
    ]
   },
   {
-   "id": "0c9f7f3ce8d8",
+   "id": "3eec78f1f0ff",
    "sources": [
     {
      "name": "The Hill",
      "country": "US",
-     "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/",
-     "title": "Trump warns chip export bill could drive stocks down 'substantially'",
+     "url": "https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/",
+     "title": "Incoming DC delegate blasts Trump 'self-dealing' with Red Cross building",
      "bias": "center",
-     "lead": "President Trump warned that a bill unanimously passed by Congress restricting exports of advanced microchips and manufacturing equipment could severely lower stocks. The Wall Street Journal reported Tuesday after an interview with Trump that he was skeptical of the bill, as these limitations would affect technology going to the U.S.'s perceived adversaries, including China. \"That’s..."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
-     "title": "U.S. lawmakers pass chip export restrictions aimed at China",
-     "bias": "unrated",
-     "lead": "The export controls come in the wake of a scandal at artificial intelligence giant Nvidia after its CEO, Jensen Huang, had an affair with a woman accused of being a Chinese spy who circumvented existing export bans"
+     "lead": "Incoming Washington, D.C., Del. Robert White (D) criticized President Trump for his administration’s decision to sell the American Red Cross headquarters to the president’s library foundation. “The deal between the Trump administration and the president’s library foundation is textbook corruption,” White said in a statement posted on social platform X. “The administration argues that an..."
     },
     {
      "name": "CBC News",
      "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307?cmp=rss",
-     "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
+     "url": "https://www.cbc.ca/news/world/white-house-red-cross-building-sale-9.7471311?cmp=rss",
+     "title": "Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library",
      "bias": "unrated",
-     "lead": "The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements."
+     "lead": "‌U.S. President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for $25 million US to the non-profit foundation he has set up to build a post-presidential library, a fraction of its ​assessed value."
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trump-leaves-veto-open-for-chip-export-curb-bill",
-     "title": "Trump leaves veto open for chip export curb Bill",
-     "bias": "unrated",
-     "lead": "Congress passed legislation for tighter restrictions on Dec 21."
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+     "bias": "center",
+     "lead": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
     },
     {
-     "name": "Washington Times",
+     "name": "CBS News",
      "country": "US",
-     "url": "https://www.washingtontimes.com/news/2026/dec/22/japan-eu-condemn-extraterritorial-effort-us-control-chip-exports/",
-     "title": "Japan, EU condemn 'extraterritorial' effort in U.S. to control chip exports",
+     "url": "https://www.cbsnews.com/video/details-trumps-controversial-plan-sell-red-cross-hq-library-foundation/",
+     "title": "Details on Trump's controversial plan to sell Red Cross HQ to his library foundation",
+     "bias": "lean-left",
+     "lead": "President Trump arranged a purchase of the Red Cross headquarters, a prime piece of real estate just a few blocks from the White House, though Red Cross officials said they were not consulted. Jonah Kaplan has the details."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
+     "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+     "bias": "lean-left",
+     "lead": "President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
+     "title": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
      "bias": "right",
-     "lead": "U.S. allies joined China in expressing anger over a series of chip export-control bills that Congress recently sent to President Trump's desk."
+     "lead": "The Trump administration's agreement to sell Red Cross Square to the Donald J. Trump Presidential Library Foundation faces swift pushback from Democrats."
+    }
+   ]
+  },
+  {
+   "id": "73eacb5e79e9",
+   "sources": [
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/video/spacex-successfully-executes-historic-double-catch/",
+     "title": "SpaceX successfully executes historic double-catch",
+     "bias": "lean-left",
+     "lead": "In a historic first, SpaceX caught a Starship on its return flight from space, matching the catch of the Super Heavy booster rocket on Monday. Jason Allen has more details."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157?cmp=rss",
+     "title": "SpaceX achieves its first double catch of massive Starship",
+     "bias": "unrated",
+     "lead": "SpaceX's Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk's rocket repertoire: full reusability."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+     "title": "SpaceX makes historic double catch of Starship rocket",
+     "bias": "center",
+     "lead": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+     "title": "SpaceX completes historic double-catch of orbital rocket",
+     "bias": "lean-left",
+     "lead": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+     "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
+     "bias": "unrated",
+     "lead": ""
     },
     {
      "name": "New York Post",
      "country": "US",
-     "url": "https://nypost.com/2026/12/22/us-news/china-warns-us-of-countermeasures-after-congress-passes-new-ai-export-restrictions/",
-     "title": "China warns US of ‘countermeasures’ after Congress passes new AI export restrictions",
+     "url": "https://nypost.com/2026/12/22/world-news/spacex-launches-massive-starship-in-bid-for-first-full-spacecraft-recovery/",
+     "title": "SpaceX launches massive Starship in bid for first full spacecraft recovery",
      "bias": "lean-right",
-     "lead": "The House approved the Export Controls Modernization Act 331-0 on Monday, sending it to President Trump for his signature."
+     "lead": "The colossal rocket ship roared into the clear blue late-afternoon sky from SpaceX's Starbase facility in South Texas, along the Gulf of Mexico."
+    }
+   ]
+  },
+  {
+   "id": "a144322f250a",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/argentina-maradona-doctors-sentencing-9.7471520?cmp=rss",
+     "title": "Diego Maradona's neurosurgeon, medical staff sentenced to prison for negligent homicide",
+     "bias": "unrated",
+     "lead": "An Argentine court on Tuesday handed down guilty verdicts to six members of Diego Maradona's medical team, who were charged with negligent homicide in the soccer legend's 2020 death. Leopoldo Luque, Maradona's neurosurgeon, received a sentence of 10 years in prison."
+    },
+    {
+     "name": "Buenos Aires Times",
+     "country": "Argentina",
+     "url": "https://www.batimes.com.ar/news/argentina/maradona-death-trial-main-suspects-given-10-9-and-8-year-prison-terms.phtml",
+     "title": "Court condemns Maradona's nursing team in death-trial verdict",
+     "bias": "unrated",
+     "lead": "Court sentences Maradona's doctor, psychiatrist and medical coordinator to jail terms of between eight and 10 years after convicting them of criminal responsibility for his death. Leer más"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece",
+     "title": "Maradona doctors convicted of criminal responsibility for his death",
+     "bias": "unrated",
+     "lead": "The flamboyant 1986 World Cup star died aged 60 on November 25, 2020, from a heart attack and pulmonary edema while convalescing at home following minor brain surgery"
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8?mod=rss_worldnews",
+     "title": "Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death",
+     "bias": "center",
+     "lead": "Five other members of the sports icon’s medical team were also convicted in a case that gripped Argentina."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
+     "title": "🔴 Members of Maradona's medical team given prison terms of up to 10 years over football icon's death",
+     "bias": "unrated",
+     "lead": ""
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0Fia1hMaEI4RjJ4MDFUaWZGVGZOeXFPNGhkSV9GYXV0bkh0WmhBeUJBcmdFMGFfMUUxRFhja0lzZDg5TENvODNlOFhWT0hRakhNRWRKVy05T0MydmtjTjJ0RmhIWXc5N3lCUVVwam8tel9kX3JtTVpMSkUzRmJEdlllUWh6ZlJHZ1ZyMVlGQmRDdkZYQjJPYXM3eHdtd091SHo2Nmg0a1h4b0d3YlNDZk1lRmZVQQ?oc=5",
+     "title": "Diego Maradona’s doctors and caregivers receive 3-10 years in prison for soccer icon's death",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
@@ -426,84 +426,137 @@
    ]
   },
   {
-   "id": "157ade2a51fc",
+   "id": "b7f0fb1ffb29",
    "sources": [
     {
-     "name": "New York Times",
+     "name": "The Hill",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
-     "title": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
-     "bias": "lean-left",
-     "lead": "Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
-     "title": "Trump picks energy official Jarrod Agen as new White House comms director",
-     "bias": "lean-left",
-     "lead": "White House communications director focuses on long-term strategy, with Agen set to replace Steven Cheung."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trump-names-jarrod-agen-as-new-communications-director",
-     "title": "Trump names Jarrod Agen as new communications director",
-     "bias": "unrated",
-     "lead": "Agen replaces Steven Cheung, the famously pugnacious loyalist who quit earlier in December."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlVOU3hwYWE0UG9HeXR6YkVMNFpWdEg1MjY0Qmd5bUpxdWZ4SmpFdHI5WTdySTdKOUU2Y2NDeDU1Y2tBNUZDZVQyY1VDb0EwdVhZMTk2bkhOa2VtUmE5UENNVU5nSkIxVG9PTXU5SndBckp4Um1TbndPQ2ZBeWV5YjhxbmdtcmNfYkRGdzZFTnZHSFMxNnRWOVRKcDR3NTQ0T0xmQ2V1dkJVYUk?oc=5",
-     "title": "Trump appoints Jarrod Agen as White House communications director",
+     "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/",
+     "title": "Trump warns chip export bill could drive stocks down 'substantially'",
      "bias": "center",
-     "lead": ""
+     "lead": "President Trump warned that a bill unanimously passed by Congress restricting exports of advanced microchips and manufacturing equipment could severely lower stocks. The Wall Street Journal reported Tuesday after an interview with Trump that he was skeptical of the bill, as these limitations would affect technology going to the U.S.'s perceived adversaries, including China. \"That’s..."
     },
     {
-     "name": "Washington Times",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+     "title": "U.S. lawmakers pass chip export restrictions aimed at China",
+     "bias": "unrated",
+     "lead": "The export controls come in the wake of a scandal at artificial intelligence giant Nvidia after its CEO, Jensen Huang, had an affair with a woman accused of being a Chinese spy who circumvented existing export bans"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307?cmp=rss",
+     "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
+     "bias": "unrated",
+     "lead": "The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements."
+    },
+    {
+     "name": "New York Post",
      "country": "US",
-     "url": "https://www.washingtontimes.com/news/2026/dec/22/white-house-aide-jarrod-agen-appointed-trumps-new-communications/",
-     "title": "White House aide Jarrod Agen appointed as Trump's new communications director",
-     "bias": "right",
-     "lead": "President Trump has appointed Jarrod Agen, a key energy adviser, to serve as his White House communications director."
+     "url": "https://nypost.com/2026/12/22/us-news/china-warns-us-of-countermeasures-after-congress-passes-new-ai-export-restrictions/",
+     "title": "China warns US of ‘countermeasures’ after Congress passes new AI export restrictions",
+     "bias": "lean-right",
+     "lead": "The House approved the Export Controls Modernization Act 331-0 on Monday, sending it to President Trump for his signature."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+     "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+     "bias": "lean-left",
+     "lead": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls."
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?mod=rss_worldnews",
+     "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
+     "bias": "center",
+     "lead": "Here’s what you need to know about the Export Controls Modernization Act of 2026."
     }
    ]
   },
   {
-   "id": "acdeb765c611",
+   "id": "8cbb9b8c6205",
    "sources": [
     {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
-     "title": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
-     "bias": "unrated",
-     "lead": "Russian attacks killed nine people in southeastern Ukraine on Tuesday, while ballistic missiles struck Kyiv, damaging homes, a school and critical infrastructure. The strikes came two days before a series of holiday ceasefires is due to begin, with both Moscow and Kyiv pledging to observe the pauses. Follow our liveblog for the latest updates."
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-     "bias": "unrated",
-     "lead": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
+     "title": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
      "bias": "center",
-     "lead": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+     "lead": "Homeland Security Secretary Markwayne Mullin on Tuesday set the deadline for Somali refugees to self-deport from the U.S. to mid-February 2027. \"The Department of Homeland Security is taking decisive action to begin removal operations of ALL Somali nationals with refugee status,\" Mullin wrote on the social platform X. \"Somali nationals with refugee status have until..."
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-     "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+     "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+     "title": "US says all Somali refugees must leave by February 15 or face deportation",
      "bias": "lean-left",
-     "lead": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia."
+     "lead": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/us-homeland-security-gives-somali-refugees-two-months-to-leave",
+     "title": "US Homeland Security gives Somali refugees two months to leave",
+     "bias": "unrated",
+     "lead": "A new lawsuit sought to block the move as unconstitutional."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTlBjMnR5WWJmWmtvUlFJemVhLUgxbEFUemVPdThHOEFZLVBJSmN0eGh6Z18tbTRMTjZfUzk2dmJfUlJTbllmTGlPa2w5Z3c2VWZqa3RyVTZPbTlOWGdidHY5MXdHX1duWlhuRjNUbFRCaXJGbW9SMEtlUWNUanc0Vi1pdHY5VURkWkg3Uy1pT3hIU0V3ZXpVaHZvSDBtcmVpOVVzMFNVeG1tY0RoaXFoNzd3?oc=5",
+     "title": "US Homeland Security gives Somali refugees two months to leave",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
+     "title": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
+     "bias": "right",
+     "lead": "Department of Homeland Security Secretary Markwayne Mullin gave Somali nationals with refugee status until Feb. 15 to leave the U.S. voluntarily using the CBP Home app or face immediate deportation and removal."
+    }
+   ]
+  },
+  {
+   "id": "c39ae922e060",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/us-military-says-it-struck-vessel-in-caribbean-killing-two1",
+     "title": "US military says it struck vessel in Caribbean, killing two",
+     "bias": "unrated",
+     "lead": "Dec 22 - The US military said on Tuesday two people were killed in its strike on a vessel in the Caribbean, the latest in a series of attacks that Washington says target \\\"narco-terrorists\\\" but human rights experts condemn as extrajudicial killings."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+     "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+     "bias": "lean-left",
+     "lead": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\""
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+     "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+     "bias": "lean-left",
+     "lead": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/national/two-merchant-vessels-carrying-indian-crew-struck-by-projectiles-in-west-asia-no-injuries-reported/article71845429.ece",
+     "title": "Two merchant vessels carrying Indian crew struck by projectiles in West Asia, no injuries reported",
+     "bias": "unrated",
+     "lead": "Govt. is continuously monitoring the situations to ensure safety of Indian seafarers, Shipping Minister says"
     }
    ]
   },
@@ -620,119 +673,66 @@
      "name": "AP News",
      "country": "US",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUhnZnk0V1BiN1hpSGk5blZkdEswcjRpRXlzdVNPMTVPUHNXR28zOExNREpUcU9iRzdHR1lCekMtQlpDMnV2R1VoTW1jWmVESlhfSjZxRjdVeEZ3NmFOLV94SmQtYUF3Mm1KZi1udDY4QnBiMHZJZjEzcVhOTWRhX08zbTJfeERWTW5wcHZhXzVaZ0lzdzBDSFVXLU8tcTJCTXkyWg?oc=5",
-     "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
+     "title": "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel",
      "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "b1f3beba5029",
+   "id": "267a252637c9",
    "sources": [
     {
-     "name": "Fox News",
+     "name": "New York Times",
      "country": "US",
-     "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
-     "title": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
-     "bias": "right",
-     "lead": "Department of Homeland Security Secretary Markwayne Mullin gave Somali nationals with refugee status until Feb. 15 to leave the U.S. voluntarily using the CBP Home app or face immediate deportation and removal."
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
+     "title": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
+     "bias": "lean-left",
+     "lead": "Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries."
     },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/us-homeland-security-gives-somali-refugees-two-months-to-leave",
-     "title": "US Homeland Security gives Somali refugees two months to leave",
+     "url": "https://www.straitstimes.com/world/united-states/trump-names-jarrod-agen-as-new-communications-director",
+     "title": "Trump names Jarrod Agen as new communications director",
      "bias": "unrated",
-     "lead": "A new lawsuit sought to block the move as unconstitutional."
+     "lead": "Agen replaces Steven Cheung, the famously pugnacious loyalist who quit earlier in December."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTlBjMnR5WWJmWmtvUlFJemVhLUgxbEFUemVPdThHOEFZLVBJSmN0eGh6Z18tbTRMTjZfUzk2dmJfUlJTbllmTGlPa2w5Z3c2VWZqa3RyVTZPbTlOWGdidHY5MXdHX1duWlhuRjNUbFRCaXJGbW9SMEtlUWNUanc0Vi1pdHY5VURkWkg3Uy1pT3hIU0V3ZXpVaHZvSDBtcmVpOVVzMFNVeG1tY0RoaXFoNzd3?oc=5",
-     "title": "US Homeland Security gives Somali refugees two months to leave",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlVOU3hwYWE0UG9HeXR6YkVMNFpWdEg1MjY0Qmd5bUpxdWZ4SmpFdHI5WTdySTdKOUU2Y2NDeDU1Y2tBNUZDZVQyY1VDb0EwdVhZMTk2bkhOa2VtUmE5UENNVU5nSkIxVG9PTXU5SndBckp4Um1TbndPQ2ZBeWV5YjhxbmdtcmNfYkRGdzZFTnZHSFMxNnRWOVRKcDR3NTQ0T0xmQ2V1dkJVYUk?oc=5",
+     "title": "Trump names energy official Jarrod Agen as White House communications director",
      "bias": "center",
      "lead": ""
-    },
-    {
-     "name": "Washington Times",
-     "country": "US",
-     "url": "https://www.washingtontimes.com/news/2026/dec/22/dhs-sets-feb-15-deadline-somali-refugees-self-deport-face-formal/",
-     "title": "DHS sets Feb. 15 deadline for Somali refugees to self-deport or face formal removal",
-     "bias": "right",
-     "lead": "Homeland Security Secretary Markwayne Mullin told Somali refugees who have not yet taken firm steps to assimilate into the U.S. that they have until Feb. 15 to self-deport."
     }
    ]
   },
   {
-   "id": "699d31a36db8",
+   "id": "c0d306f845e6",
    "sources": [
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/newsletters/defense-national-security/6298433-senate-to-grill-hegseth-over-iran-war/",
-     "title": "Senate to grill Hegseth over Iran war",
-     "bias": "center",
-     "lead": "{beacon} Defense &National Security Defense &National Security The Big Story Senate to grill Hegseth over Iran war Sen. Jack Reed (D-R.I.), the incoming chair of the Senate Armed Services Committee, has asked Defense Secretary Pete Hegseth this week to appear before the panel next month to testify on the U.S. war against Iran. ©..."
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+     "title": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
+     "bias": "unrated",
+     "lead": "Russian attacks killed nine people in southeastern Ukraine on Tuesday, while ballistic missiles struck Kyiv, damaging homes, a school and critical infrastructure. The strikes came two days before a series of holiday ceasefires is due to begin, with both Moscow and Kyiv pledging to observe the pauses. Follow our liveblog for the latest updates."
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
-     "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+     "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
      "bias": "lean-left",
-     "lead": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm."
+     "lead": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia."
     },
     {
-     "name": "Washington Times",
-     "country": "US",
-     "url": "https://www.washingtontimes.com/news/2026/dec/22/sen-jack-reed-wants-pete-hegseth-testify-january-dems-take-congress/",
-     "title": "Sen. Reed wants Hegseth to testify in January when Dems take over Congress",
-     "bias": "right",
-     "lead": "The incoming chairman of the Senate Armed Services Committee wants Defense Secretary Pete Hegseth to testify to Congress about the Iran war days after the Democrats assume control of Congress on Jan. 3."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html",
-     "title": "Hegseth Summoned to Testify Before Senate Panel in January",
-     "bias": "lean-left",
-     "lead": "Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
-     "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
-     "bias": "lean-left",
-     "lead": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July."
-    }
-   ]
-  },
-  {
-   "id": "8c32faafbbec",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/sports/basketball/nba/las-vegas-nba-expansion-9.7472562?cmp=rss",
-     "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
-     "bias": "unrated",
-     "lead": "Las Vegas' decades-long pursuit of an NBA franchise is finally over, after the league's board of governors unanimously voted Tuesday to accept a $13 billion US bid from a group led by Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, to bring a team to the U.S. casino capital."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-23/nba-set-for-expansion-with-new-las-vegas-team/107531076",
-     "title": "NBA set for expansion with new Las Vegas team",
-     "bias": "unrated",
-     "lead": "The NBA has agreed to a 31st franchise to be set up in Las Vegas, with a 32nd team possible in Seattle."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
-     "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
-     "bias": "lean-left",
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNVFXOEp5RWUzT3N1Y2hnb0xYclI4SThIaTVyVzBjdHJ5SEhyLTZ4NjhFNmJ4UGxrdm9hZG94ejl0Umg1SUM4dzdTRzZfNWE3S29ScGRQaWR3bkhHNWpHY0FWX2JpM2VTcVUtZFFDYVlkT3VTdXBldnpBSTFWS0h3U1l2UDh3MW10eU9tNVdHZk5LUGJMemJVQnlwdy1ZN0RtY05tazhoWlBIY2hla2YtYkFRZEZjc3M?oc=5",
+     "title": "Six killed in Ukraine's Zaporizhzhia after nearly three-hour Russian barrage",
+     "bias": "center",
      "lead": ""
     }
    ]
@@ -767,39 +767,31 @@
    ]
   },
   {
-   "id": "d90b6d063ec9",
+   "id": "005f8398f8a2",
    "sources": [
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
-     "title": "What to Know About the Mysterious New MERS Cases in China",
-     "bias": "lean-left",
-     "lead": "Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-23/what-do-we-know-about-the-mers-virus-cases-in-china/107530252",
-     "title": "What you need to know about MERS virus detected in China",
-     "bias": "unrated",
-     "lead": "Cases of the virus have popped up in China for the first time in 11 years, prompting health authorities to investigate."
-    },
     {
      "name": "New York Post",
      "country": "US",
-     "url": "https://nypost.com/2026/12/22/world-news/expert-reveals-worst-case-scenario-for-chinese-coronavirus-outbreak-and-it-looks-nothing-like-covid-19/",
-     "title": "Worst case for China’s mysterious ‘camel coronavirus’ outbreak revealed",
+     "url": "https://nypost.com/2026/12/23/us-news/florida-chimp-becomes-first-of-his-species-to-get-a-lifesaving-pacemaker-and-he-hasnt-skipped-a-beat/",
+     "title": "Florida chimp becomes first of his species to get a lifesaving pacemaker — and he hasn’t ‘skipped a beat’",
      "bias": "lean-right",
-     "lead": "The MERS coronavirus is less contagious than COVID-19, but it could wreak smaller-scale havoc if left unchecked."
+     "lead": "“Literally from the moment that he recovered from anesthesia to today, he really hasn’t skipped a beat.”"
     },
     {
-     "name": "Wall Street Journal",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/florida-chimpanzee-becomes-the-first-to-receive-a-lifesaving-pacemaker",
+     "title": "Florida chimpanzee becomes the first to receive a lifesaving pacemaker",
+     "bias": "unrated",
+     "lead": "Roger the chimp has since fully recovered and returned to his role as the alpha in his group."
+    },
+    {
+     "name": "AP News",
      "country": "US",
-     "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?mod=rss_worldnews",
-     "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
-     "bias": "center",
-     "lead": "Here’s what you need to know about the Export Controls Modernization Act of 2026."
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaTlYMC1LYklfOElMdkZzdXczWDZjaG5yNHpBSzY0VGZCblhLcFNvTDV6QUhXR2FFQnNvT2E4N2ZWYW1ybzNtVS04ZjNVTnJTOWhoM2VnTXhlUTRqYVFSdGI1WFlsOHJWMmpvcmZsVUIyQ3FDd09OUDA5U2NoTnhDdFpwMVEwTTBhNFJUeF9STXhjcUpOWU5VMHNTSVRaTFU?oc=5",
+     "title": "Florida chimpanzee becomes the first to receive a lifesaving pacemaker",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   }

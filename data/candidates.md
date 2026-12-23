@@ -1,6 +1,6 @@
-# Briefing candidates, collected 2026-12-23T01:30:32.006Z
+# Briefing candidates, collected 2026-12-23T04:13:25.175Z
 
-## 838f1e933e35
+## dfa82b02c327
 0. South China Morning Post (Hong Kong): ‘No immediate plan’ for new Iran action, Trump says after talks with Eisenkot
    US President Donald Trump on Tuesday played down the chances of a new American-Israeli offensive against Iran after holding his first meeting with new Israeli prime minister Gadi Eisenkot. The two leaders stressed their warm relations after the talks, which saw Eisenkot seeking to earn Trump’s respect and reverse dwindling US support for Israel amid the Iran and Gaza wars. But Trump said there was…
 1. The Hill (US): Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran
@@ -9,56 +9,41 @@
    President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime Minister Gadi Eisenkot in Florida for their first face-to-face talks, covering Iran, Gaza, Syria and Lebanon.
 3. ABC News (Australia) (Australia): Trump says 'no immediate plan' for Iran after meeting Israel's new PM
    The US president also doubts a claim, made by ousted leader Benjamin Netanyahu, that Israel had planned unilateral strikes on Iran before Mr Eisenkot took office and cancelled them.
-4. The Hindu (India): Trump meets Israel’s PM Eisenkot, says they have no immediate plan' for new military action against Iran
-   The U.S. leader had endorsed Mr. Netanyahu in Israel's October election but has said he's on the “same wavelength” with Mr. Eisenkot when it comes to their approach to Iran
-5. CBC News (Canada): 'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot
+4. CBC News (Canada): 'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot
    U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have "no immediate plan" to take new military action against Iran.
+5. Sky News (UK): 'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting
+   Donald Trump has said he and Israeli Prime Minister Gadi Eisenkot have "no immediate plan" to take new military action against Iran.
 
-## f656e3f7bb3b
-0. South China Morning Post (Hong Kong): Maradona doctors given prison terms of up to 10 years over football legend’s death
-   An Argentine court on Tuesday sentenced Diego Maradona’s doctor, psychiatrist and medical coordinator to prison terms of between eight and 10 years after convicting them of criminal responsibility for his death. The flamboyant 1986 World Cup star died aged 60 on November 25, 2020, from a heart attack and pulmonary oedema while convalescing at home following minor brain surgery. Maradona’s personal…
-1. CBC News (Canada): Diego Maradona's neurosurgeon, medical staff sentenced to prison for negligent homicide
+## 6c4dcf494c38
+0. CBC News (Canada): Diego Maradona's neurosurgeon, medical staff sentenced to prison for negligent homicide
    An Argentine court on Tuesday handed down guilty verdicts to six members of Diego Maradona's medical team, who were charged with negligent homicide in the soccer legend's 2020 death. Leopoldo Luque, Maradona's neurosurgeon, received a sentence of 10 years in prison.
-2. Buenos Aires Times (Argentina): Court condemns Maradona's nursing team in death-trial verdict
+1. Buenos Aires Times (Argentina): Court condemns Maradona's nursing team in death-trial verdict
    Court sentences Maradona's doctor, psychiatrist and medical coordinator to jail terms of between eight and 10 years after convicting them of criminal responsibility for his death. Leer más
-3. The Hindu (India): Maradona doctors convicted of criminal responsibility for his death
+2. The Hindu (India): Maradona doctors convicted of criminal responsibility for his death
    The flamboyant 1986 World Cup star died aged 60 on November 25, 2020, from a heart attack and pulmonary edema while convalescing at home following minor brain surgery
-4. Al Jazeera (Qatar): Maradona’s medical team sentenced over football legend’s death
+3. Al Jazeera (Qatar): Maradona’s medical team sentenced over football legend’s death
    A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.
-5. Wall Street Journal (US): Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death
+4. Wall Street Journal (US): Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death
    Five other members of the sports icon’s medical team were also convicted in a case that gripped Argentina.
+5. BBC News (UK): Six members of Maradona's medical team guilty of contributing to his death
+   Maradona died while recovering at home from brain surgery to remove a blood clot.
 
-## 0e1ad1210a0f
-0. The Hindu (India): U.S. lawmakers pass chip export restrictions aimed at China
-   The export controls come in the wake of a scandal at artificial intelligence giant Nvidia after its CEO, Jensen Huang, had an affair with a woman accused of being a Chinese spy who circumvented existing export bans
-1. CBC News (Canada): Trump is caught between China and Congress on chip control bill
-   U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't.
-2. France 24 (France): Nvidia scandal: US Congress passes bill tightening chip export controls
-   In the wake of the Nvidia scandal, the US Congress has passed a bill to tighten export controls on chips critical to AI, risking retaliatory measures from Beijing.
-3. Sky News (UK): US Congress approves bill to tighten AI export controls amid Nvidia turmoil
-   The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.
-4. Washington Times (US): Japan, EU condemn 'extraterritorial' effort in U.S. to control chip exports
-   U.S. allies joined China in expressing anger over a series of chip export-control bills that Congress recently sent to President Trump's desk.
-5. Straits Times (Singapore): US chip export Bills could reorder trade and risk retaliation
-   US President Donald Trump has not yet signalled whether he will sign the Bill.
+## a88492b6435e
+0. South China Morning Post (Hong Kong): Hollywood titan Clint Eastwood dead at 96, leaving a towering film legacy
+   Clint Eastwood, who defined movie-screen machismo by portraying steely characters such as Dirty Harry and “the Man with No Name” before becoming an Oscar-winning director, has died at the age of 96. Susie Arons, a spokesperson for the Eastwood family, ⁠said the actor died peacefully of natural causes on Tuesday at his ranch in Carmel, California. Age had done little to slow Eastwood, who carried o…
+1. CBC News (Canada): Oscar-winning director and actor Clint Eastwood dead at 96
+   Clint Eastwood — the lean, laconic Hollywood giant who evolved from playing such legendary outsiders as the rule-breaking lawman "Dirty" Harry Callahan to an Oscar-winning run as the director of Unforgiven, Million Dollar Baby and other anguished portraits of a violent and unfathomable world — has died.
+2. Straits Times (Singapore): Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96
+   Dec 22 - Clint Eastwood, who defined movie-screen machismo portraying steely characters such as Dirty Harry and \"the Man with No Name\" before becoming an Oscar-winning director, has died at the age of 96.
+3. ABC News (Australia) (Australia): Breaking: Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96
+   Emerging as a star of the western film genre in Man With No Name, then building his name as an embattled cop in the Dirty Harry films, Eastwood's later career would lean into directing.
+4. CBS News (US): Clint Eastwood, Oscar-winning icon of cinema, dies at 96
+   Actor and filmmaker Clint Eastwood, one of Hollywood's most enduring stars, who won four Academy Awards, has died at the age of 96.
+5. France 24 (France): Hollywood star and Oscar-winning director Clint Eastwood dies at 96
 
-## af99eac7132e
-0. South China Morning Post (Hong Kong): Trump says Red Cross building to become part of White House complex
-   US President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for US$25 million to the non-profit foundation ‌he has set up to build a post-presidential library, a fraction of its assessed value. The American Red Cross said it was not consulted and was urgently seeking a meeting with the Trump administration…
-1. The Hill (US): Incoming DC delegate blasts Trump 'self-dealing' with Red Cross building
-   Incoming Washington, D.C., Del. Robert White (D) criticized President Trump for his administration’s decision to sell the American Red Cross headquarters to the president’s library foundation. “The deal between the Trump administration and the president’s library foundation is textbook corruption,” White said in a statement posted on social platform X. “The administration argues that an...
-2. CBC News (Canada): Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library
-   ‌U.S. President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for $25 million US to the non-profit foundation he has set up to build a post-presidential library, a fraction of its ​assessed value.
-3. ABC News (Australia) (Australia): Trump library foundation to buy Red Cross HQ for White House expansion
-   US President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.
-4. BBC News (UK): Trump confirms deal to sell historic property near White House to his library foundation
-   Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
-5. Washington Times (US): Trump team agrees to sell Red Cross headquarters to president's library foundation for $25M
-   President Trump said Tuesday the federal government is selling the Washington headquarters of the American Red Cross to his library foundation for a White House expansion project, while the Red Cross said it was blindsided and Democratic leaders called the move corrupt.
-
-## d4146d6c17da
-0. South China Morning Post (Hong Kong): SpaceX scores historic Starship double catch in drive for full rocket reusability
-   SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the first-stage booster accomplished the same feat, flying back to the Texas pad at nearly the speed of sound following Monday’s lift-off. The unprecedented double catch represents the first time…
+## 4e226ff943be
+0. South China Morning Post (Hong Kong): SpaceX catches Starship after booster in milestone for rocket reusability
+   SpaceX’s Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the first-stage booster accomplished the same feat, flying back to the Texas pad following Monday’s lift-off. The unprecedented double catch represents the first time that every major part of a…
 1. CBS News (US): SpaceX successfully executes historic double-catch
    In a historic first, SpaceX caught a Starship on its return flight from space, matching the catch of the Super Heavy booster rocket on Monday. Jason Allen has more details.
 2. CBC News (Canada): SpaceX achieves its first double catch of massive Starship
@@ -69,51 +54,120 @@
    SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.
 5. France 24 (France): 🔴 SpaceX completes historic Starship double-catch in major breakthrough
 
-## 91a47352811c
+## 7c8bd143b3c2
+0. The Hill (US): Incoming DC delegate blasts Trump 'self-dealing' with Red Cross building
+   Incoming Washington, D.C., Del. Robert White (D) criticized President Trump for his administration’s decision to sell the American Red Cross headquarters to the president’s library foundation. “The deal between the Trump administration and the president’s library foundation is textbook corruption,” White said in a statement posted on social platform X. “The administration argues that an...
+1. CBC News (Canada): Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library
+   ‌U.S. President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for $25 million US to the non-profit foundation he has set up to build a post-presidential library, a fraction of its ​assessed value.
+2. BBC News (UK): Trump confirms deal to sell historic property near White House to his library foundation
+   Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
+3. Washington Times (US): Trump team agrees to sell Red Cross headquarters to president's library foundation for $25M
+   President Trump said Tuesday the federal government is selling the Washington headquarters of the American Red Cross to his library foundation for a White House expansion project, while the Red Cross said it was blindsided and Democratic leaders called the move corrupt.
+4. CBS News (US): Details on Trump's controversial plan to sell Red Cross HQ to his library foundation
+   President Trump arranged a purchase of the Red Cross headquarters, a prime piece of real estate just a few blocks from the White House, though Red Cross officials said they were not consulted. Jonah Kaplan has the details.
+5. New York Times (US): Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million
+   President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.
+
+## 8c0e2796241d
+0. France 24 (France): US forces conduct military exercises near Cuba as pressure mounts on Havana
+   The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz-Canel has warned that any invasion would turn into "hell on Earth".
+1. CBC News (Canada): U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba
+   The U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba as questions mount over a potential U.S. intervention in the island nation.
+2. Fox News (US): US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension
+   Joint U.S. military training has begun at Naval Station Guantanamo Bay, covering maritime interdiction, personnel recovery and casualty evacuation.
+3. Straits Times (Singapore): US holds military drills near Cuba as tensions grow
+   Washington has been ramping up pressure on Havana and pushing for its government to leave power.
+4. Reuters (UK): US military holds drills near Guantanamo Bay in Cuba as tension rises
+5. CBS News (US): U.S. ramps up military activity near Cuba amid tensions with Havana
+   Military sources told CBS News that U.S. forces are conducting a series of "training events" near Guantanamo Bay.
+
+## 0c9f7f3ce8d8
+0. The Hill (US): Trump warns chip export bill could drive stocks down 'substantially'
+   President Trump warned that a bill unanimously passed by Congress restricting exports of advanced microchips and manufacturing equipment could severely lower stocks. The Wall Street Journal reported Tuesday after an interview with Trump that he was skeptical of the bill, as these limitations would affect technology going to the U.S.'s perceived adversaries, including China. "That’s...
+1. The Hindu (India): U.S. lawmakers pass chip export restrictions aimed at China
+   The export controls come in the wake of a scandal at artificial intelligence giant Nvidia after its CEO, Jensen Huang, had an affair with a woman accused of being a Chinese spy who circumvented existing export bans
+2. CBC News (Canada): China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress
+   The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements.
+3. Straits Times (Singapore): Trump leaves veto open for chip export curb Bill
+   Congress passed legislation for tighter restrictions on Dec 21.
+4. Washington Times (US): Japan, EU condemn 'extraterritorial' effort in U.S. to control chip exports
+   U.S. allies joined China in expressing anger over a series of chip export-control bills that Congress recently sent to President Trump's desk.
+5. New York Post (US): China warns US of ‘countermeasures’ after Congress passes new AI export restrictions
+   The House approved the Export Controls Modernization Act 331-0 on Monday, sending it to President Trump for his signature.
+
+## 992f2e7a835e
 0. The Hindu (India): Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi
    The U.S. has not claimed responsibility for the strike, which hit a car on Monday in southern Iraq's Dhi Qar province on the highway linking the southern city of Basra with Baghdad
 1. New York Times (US): Drone Strike in Iraq Kills Several Iranians
    Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.
 2. BBC News (UK): Iran blames US for deadly drone strike in Iraq
    The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.
-3. Al Jazeera (Qatar): Iran war live: IRGC says four Iranians killed in Iraq attack, vows response
-   Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.
-4. Fox News (US): Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq
+3. Fox News (US): Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq
    A drone strike killed three Iranians on the Baghdad-Basra highway, with Reuters reporting an Iraqi probe and the U.S. said to be behind the attack.
-5. Wall Street Journal (US): Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit
+4. Wall Street Journal (US): Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit
    Iraq said a drone strike killed a commander of an Iranian-backed militia, while Iran launched missiles at Kuwait.
+5. New York Post (US): US blamed by Iran for rare drone strike in Iraq that killed 3 Iranians and Iraqi citizen
+   Iran has blamed the US for the strike, branding it a 'terrorist attack by American criminals.'
 
-## b02e0decbf45
-0. South China Morning Post (Hong Kong): Zelensky claims first successful strike on Russia using Ukrainian-made missile
-   Ukraine scored its first successful strike with its home-made FP-7 ballistic missile, hitting a Russian military target, Ukrainian President Volodymyr Zelensky said on Tuesday, in a significant milestone in Ukraine’s military build-up during the nearly five-year war with Russia. “The first 100 per cent effective strike with our own ballistic missile,” Zelensky wrote in a post on social media that …
-1. The Hindu (India): Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes
-   The attacks took place two days ⁠before the first of a series of holiday ceasefires was due to go into effect in the nearly five-year-old war. Both ​sides have pledged ‌to observe the ceasefires
-2. Fox News (US): Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia
-   President Volodymyr Zelenskyy announced Ukraine's FP-7 ballistic missile hit a Russian military target in the Kherson region, with Fire Point confirming.
-3. BBC News (UK): What we know about Ukraine's new ballistic missile
-   President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
-4. ABC News (Australia) (Australia): Zelenskyy claims first Ukrainian-made missile used to strike Russia
-   It marks a significant milestone in Ukraine's wartime efforts to build up its military capabilities.
-5. New York Post (US): Moment Ukraine unleashes new homegrown ballistic missile on Russian forces
-   "Thank you to the developers. Thank you to the manufacturers. Thank you to the warriors for their accuracy. Glory to Ukraine!" President Zelensky said.
-
-## a6bc867b2f7a
+## 157ade2a51fc
 0. New York Times (US): Trump Chooses Jarrod Agen, an Energy Official, as Communications Director
    Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries.
 1. Al Jazeera (Qatar): Trump picks energy official Jarrod Agen as new White House comms director
    White House communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.
-2. Reuters (UK): Trump appoints Jarrod Agen as White House communications director
-3. Washington Times (US): White House aide Jarrod Agen appointed as Trump's new communications director
+2. Straits Times (Singapore): Trump names Jarrod Agen as new communications director
+   Agen replaces Steven Cheung, the famously pugnacious loyalist who quit earlier in December.
+3. Reuters (UK): Trump appoints Jarrod Agen as White House communications director
+4. Washington Times (US): White House aide Jarrod Agen appointed as Trump's new communications director
    President Trump has appointed Jarrod Agen, a key energy adviser, to serve as his White House communications director.
 
-## f866bb224335
-0. South China Morning Post (Hong Kong): China accuses US of intimidation tactics in Latin American, Caribbean visa row
-   China has accused the US of weaponising visas and using intimidation to damage its ties with Latin American and Caribbean countries following Washington’s decision to revoke the visas of nine people over their alleged links to Beijing. Chinese foreign ministry spokesman Guo Jiakun said on Tuesday that Beijing firmly opposed US attempts to use national security concerns to “unjustifiably accuse Chi…
-1. Fox News (US): State Dept yanks visas of 9 Latin Americans accused of helping China 'undermine' US national security
-   Secretary of State Marco Rubio says the State Department revoked visas of nine Latin American officials and business executives accused of aiding China.
-2. Straits Times (Singapore): China denies having Caribbean, Latin American agents after US restricts visas
-   The visa revocations targeted politicians and businesspeople.
-3. AP News (US): US revokes visas of 9 Latin Americans accused of helping China undermine American interests
+## acdeb765c611
+0. France 24 (France): Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires
+   Russian attacks killed nine people in southeastern Ukraine on Tuesday, while ballistic missiles struck Kyiv, damaging homes, a school and critical infrastructure. The strikes came two days before a series of holiday ceasefires is due to begin, with both Moscow and Kyiv pledging to observe the pauses. Follow our liveblog for the latest updates.
+1. Deutsche Welle (Germany): Could Russia-Ukraine Christmas truce lead to a longer ceasefire?
+   A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
+2. BBC News (UK): Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+   The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
+3. Al Jazeera (Qatar): Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire
+   Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.
+
+## 1ac40785ac4e
+0. CBC News (Canada): Trump is caught between China and Congress on chip control bill
+   U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't.
+1. France 24 (France): Nvidia scandal: US Congress passes bill tightening chip export controls
+   In the wake of the Nvidia scandal, the US Congress has passed a bill to tighten export controls on chips critical to AI, risking retaliatory measures from Beijing.
+2. Sky News (UK): US Congress approves bill to tighten AI export controls amid Nvidia turmoil
+   The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.
+3. Straits Times (Singapore): US chip export Bills could reorder trade and risk retaliation
+   US President Donald Trump has not yet signalled whether he will sign the Bill.
+
+## 0bce8b69265f
+0. The Hindu (India): Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes
+   The attacks took place two days ⁠before the first of a series of holiday ceasefires was due to go into effect in the nearly five-year-old war. Both ​sides have pledged ‌to observe the ceasefires
+1. Fox News (US): Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia
+   President Volodymyr Zelenskyy announced Ukraine's FP-7 ballistic missile hit a Russian military target in the Kherson region, with Fire Point confirming.
+2. BBC News (UK): What we know about Ukraine's new ballistic missile
+   President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
+3. New York Post (US): Moment Ukraine unleashes new homegrown ballistic missile on Russian forces
+   "Thank you to the developers. Thank you to the manufacturers. Thank you to the warriors for their accuracy. Glory to Ukraine!" President Zelensky said.
+4. Reuters (UK): PODCAST: Iran vows revenge, Ukraine ballistic missile, Maradona verdict (updated)
+
+## f4d7805140d5
+0. CBS News (US): Cross-country storm threatens holiday travel ahead of Christmas
+   Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.
+1. The Hindu (India): Severe storms threaten to snarl holiday travel in U.S. as Seattle faces lingering power outages
+   Transportation officials are racing to get the nation’s airports and highways ready for severe weather as storms threaten to disrupt holiday travel
+2. BBC News (UK): Severe weather threatens busy US holiday travel
+   Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
+3. AP News (US): Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages
+
+## b1f3beba5029
+0. Fox News (US): DHS Secretary Mullin sets self-deportation deadline for Somali refugees
+   Department of Homeland Security Secretary Markwayne Mullin gave Somali nationals with refugee status until Feb. 15 to leave the U.S. voluntarily using the CBP Home app or face immediate deportation and removal.
+1. Straits Times (Singapore): US Homeland Security gives Somali refugees two months to leave
+   A new lawsuit sought to block the move as unconstitutional.
+2. Reuters (UK): US Homeland Security gives Somali refugees two months to leave
+3. Washington Times (US): DHS sets Feb. 15 deadline for Somali refugees to self-deport or face formal removal
+   Homeland Security Secretary Markwayne Mullin told Somali refugees who have not yet taken firm steps to assimilate into the U.S. that they have until Feb. 15 to self-deport.
 
 ## 699d31a36db8
 0. The Hill (US): Senate to grill Hegseth over Iran war
@@ -127,27 +181,12 @@
 4. CBS News (US): Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12
    Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.
 
-## c84ad27cfafa
-0. Deutsche Welle (Germany): Could Russia-Ukraine Christmas truce lead to a longer ceasefire?
-   A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
-1. BBC News (UK): Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
-   The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
-2. Al Jazeera (Qatar): Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire
-   Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.
-
 ## 8c32faafbbec
 0. CBC News (Canada): NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season
    Las Vegas' decades-long pursuit of an NBA franchise is finally over, after the league's board of governors unanimously voted Tuesday to accept a $13 billion US bid from a group led by Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, to bring a team to the U.S. casino capital.
 1. ABC News (Australia) (Australia): NBA set for expansion with new Las Vegas team
    The NBA has agreed to a 31st franchise to be set up in Las Vegas, with a 32nd team possible in Seattle.
 2. AP News (US): NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season
-
-## 4ff435ddf11f
-0. CBS News (US): U.S. ramps up military activity near Cuba amid tensions with Havana
-   Military sources told CBS News that U.S. forces are conducting a series of "training events" near Guantanamo Bay.
-1. Straits Times (Singapore): US holds military drills near Cuba as tensions grow
-   Washington has been ramping up pressure on Havana and pushing for its government to leave power.
-2. Reuters (UK): US military holds drills near Guantanamo Bay in Cuba as tension rises
 
 ## ea8e2976ad5f
 0. BBC News (UK): Serbia blast death toll rises to 20 as Russia continues to deny involvement
@@ -156,35 +195,12 @@
    The previous death toll was 16, with four new victims announced by Interior Minister Ivica Dacic
 2. AP News (US): Death toll from Serbia’s explosives factory blasts climbs to 20
 
-## 4212205ed916
-0. New York Post (US): Nvidia chips found in Iranian drones that attacked US forces despite decades-old export ban: report
-   US intelligence found Nvidia chips inside Iranian drones used to attack American forces in the latest shocking blow to the scandal-scarred company, according to a new report. The advanced American technology was smuggled into Iran this year with the help of middlemen who snuck them through China and Southeast Asia — and around a US...
-1. Straits Times (Singapore): US chips powered Iranian drones that attacked American forces
-   Iran turned the US chips on American forces through drone attacks on US military sites in the Middle East.
-2. Fox News (US): Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report
-   U.S. intelligence reportedly found Nvidia chips in Iranian drones targeting American forces, tracing the smuggled tech through China and Southeast Asia.
-3. New York Times (US): U.S. Chips Powered Iranian Drones That Attacked American Forces
-   Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.
-
-## 7269417c1b85
-0. The Hill (US): CDC has a plan to eliminate measles again
-   {beacon} Healthcare Healthcare The Big Story CDC rolls out plan to regain measles elimination status The U.S. lost its measles elimination status last month. The Centers for Disease Control and Prevention (CDC) on Tuesday released a framework plan to get it back. © Photo credit The plan is short on details but lays out...
-1. Straits Times (Singapore): US CDC sets out plan to regain measles elimination status
-   The US is facing its highest annual measles case count in 35 years.
-2. CBS News (US): CDC announces plan to regain U.S. measles elimination status
-   The United States lost its measles elimination status in November amid thousands of cases in dozens of states.
-3. AP News (US): CDC releases a measles-response plan, but it’s short on specifics
-
-## df39fbd1b3d6
-0. South China Morning Post (Hong Kong): North Korea’s Kim dims nuclear freeze hopes after Trump floats 2027 talks
-   North Korean leader Kim Jong-un has all but ruled out putting his nuclear weapons programme on hold, analysts say – even if he does meet US President Donald Trump again next year. In a year-end speech, Kim pledged “unconditional and forward-looking strengthening of our nuclear forces”, adding that North Korea had taken further, unspecified “decisive measures” to bolster its military. His stance fu…
-1. NPR (US): North Korean leader Kim calls for further expansion of nuclear forces in 2027
-   The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.
-2. AP News (US): North Korean leader Kim calls for further expansion of nuclear forces in 2027
-
-## 78953a403b14
-0. NPR (US): 2 SpaceX shares arrive in millions of Trump Accounts for children
-   President Donald Trump made the announcement Monday in Mar-a-Lago. The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he'd match it with another.
-1. BBC News (UK): Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids
-   With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.
-2. Reuters (UK): Musk, SpaceX begin distributing shares to millions of children in US
+## d90b6d063ec9
+0. New York Times (US): What to Know About the Mysterious New MERS Cases in China
+   Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.
+1. ABC News (Australia) (Australia): What you need to know about MERS virus detected in China
+   Cases of the virus have popped up in China for the first time in 11 years, prompting health authorities to investigate.
+2. New York Post (US): Worst case for China’s mysterious ‘camel coronavirus’ outbreak revealed
+   The MERS coronavirus is less contagious than COVID-19, but it could wreak smaller-scale havoc if left unchecked.
+3. Wall Street Journal (US): Congress Cracks Down on U.S. AI Chips to China: What You Need to Know
+   Here’s what you need to know about the Export Controls Modernization Act of 2026.

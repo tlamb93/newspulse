@@ -1,9 +1,17 @@
 {
- "generatedAt": "2026-12-23T16:07:41.020Z",
+ "generatedAt": "2026-12-23T19:17:01.763Z",
  "stories": [
   {
-   "id": "5aa0e452bd9c",
+   "id": "332823c9b363",
    "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
+     "title": "Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire",
+     "bias": "unrated",
+     "lead": "Russia launched missiles and drones at Ukraine’s capital Kyiv and other major cities on Wednesday just hours before a Christmas ceasefire was due to begin, after a heavy night of attacks that killed at least ‌19 people and left dozens injured. In the southeastern city of Zaporizhzhia, under increasingly ferocious attack in recent weeks, nine people were killed in overnight and morning attacks, loc…"
+    },
     {
      "name": "France 24",
      "country": "France",
@@ -13,12 +21,12 @@
      "lead": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and injuring several civilians. Ukraine, meanwhile, says it has struck a Russian military target using its first domestically produced ballistic missile. But will t…"
     },
     {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792?cmp=rss",
-     "title": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/russia-strikes-kyiv-offices-of-international-committee-of-the-red-cross-ukrainian-minister-says",
+     "title": "Russia strikes Kyiv offices of International Committee of the Red Cross, Ukrainian minister says",
      "bias": "unrated",
-     "lead": "Russia launched missiles and drones at Ukraine's capital Kyiv and other major cities on Wednesday just hours before a Christmas ceasefire was due to begin, after a heavy night of attacks that killed at least 19 people and left dozens injured."
+     "lead": "Dec 23 - A Russian drone struck the Kyiv offices of the International Committee of the Red Cross on Wednesday, Ukraine's foreign minister said, slightly injuring one person and prompting the ICRC to demand that international humanitarian law be upheld."
     },
     {
      "name": "Deutsche Welle",
@@ -40,75 +48,14 @@
      "name": "The Hindu",
      "country": "India",
      "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
-     "title": "Russian attacks kill 10 in Ukraine hours before Christmas truce",
+     "title": "Russian attacks kill 17 in Ukraine hours before Christmas truce",
      "bias": "unrated",
      "lead": "The attacks came the night before Russia and Ukraine were set to begin the first of three ceasefires to coincide with Christmas and New Year"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-     "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-     "bias": "center",
-     "lead": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
     }
    ]
   },
   {
-   "id": "44a9482b5694",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics",
-     "title": "Clint Eastwood: From Hollywood to politics",
-     "bias": "unrated",
-     "lead": "Clint Eastwood briefly ventured into politics, serving as mayor of the Californian town of Carmel for two years in the 1980s. He later made headlines at the 2012 Republican National Convention, where he endorsed presidential nominee Mitt Romney with a rambling speech addressed to an empty chair representing then-President Barack Obama, a performance that was widely mocked. US President Donald Trum…"
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece",
-     "title": "Clint Eastwood dies at 96: Remembering the Hollywood legend’s life and legacy",
-     "bias": "unrated",
-     "lead": "Legendary Hollywood actor and filmmaker Clint Eastwood died on December 22, 2026, at the age of 96. According to a family spokesperson, he died peacefully of natural causes at his ranch in Carmel, California. Over a career spanning more than seven decades, Eastwood became one of cinema’s most recognisable figures. From the mysterious Man With No Name to one of Hollywood’s most respected filmmakers…"
-    },
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/blogs/in-the-know/6299167-trump-remembers-clint-eastwood/",
-     "title": "Trump remembers Clint Eastwood: 'The coolest of them all'",
-     "bias": "center",
-     "lead": "President Trump praised the late actor Clint Eastwood as “fantastic,” honoring his career and political views after the 96-year-old passed away Tuesday. “Clint Eastwood was fantastic! The Good, the Bad, and the Ugly was one of my All Time favorite movies. He had a style that was unique — The coolest of them all!” Trump..."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-dead-9.7472730?cmp=rss",
-     "title": "Oscar-winning director and actor Clint Eastwood dead at 96",
-     "bias": "unrated",
-     "lead": "Clint Eastwood — the lean, laconic Hollywood giant who evolved from playing such legendary outsiders as the rule-breaking lawman \"Dirty\" Harry Callahan to an Oscar-winning run as the director of Unforgiven, Million Dollar Baby and other anguished portraits of a violent and unfathomable world — has died."
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Clint Eastwood, Hollywood star and director, dies at 96",
-     "bias": "unrated",
-     "lead": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-     "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-     "bias": "center",
-     "lead": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
-    }
-   ]
-  },
-  {
-   "id": "981ecbe4386f",
+   "id": "285712ae7980",
    "sources": [
     {
      "name": "France 24",
@@ -153,24 +100,220 @@
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-     "title": "Iran’s strategy for a wider war and building economic resilience",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
+     "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
      "bias": "lean-left",
-     "lead": "Tehran is expanding the scope of military deterrence while restructuring the economy to withstand the US sanctions."
+     "lead": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza"
     }
    ]
   },
   {
-   "id": "a3afe610d1b4",
+   "id": "4ee380927164",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics",
+     "title": "Clint Eastwood: From Hollywood to politics",
+     "bias": "unrated",
+     "lead": "Clint Eastwood briefly ventured into politics, serving as mayor of the Californian town of Carmel for two years in the 1980s. He later made headlines at the 2012 Republican National Convention, where he endorsed presidential nominee Mitt Romney with a rambling speech addressed to an empty chair representing then-President Barack Obama, a performance that was widely mocked. US President Donald Trum…"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece",
+     "title": "Clint Eastwood dies at 96: Remembering the Hollywood legend’s life and legacy",
+     "bias": "unrated",
+     "lead": "Legendary Hollywood actor and filmmaker Clint Eastwood died on December 22, 2026, at the age of 96. According to a family spokesperson, he died peacefully of natural causes at his ranch in Carmel, California. Over a career spanning more than seven decades, Eastwood became one of cinema’s most recognisable figures. From the mysterious Man With No Name to one of Hollywood’s most respected filmmakers…"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-tributes-9.7473101?cmp=rss",
+     "title": "Clint Eastwood tributes: Hollywood stars celebrate icon's legacy",
+     "bias": "unrated",
+     "lead": "Legendary American actor and director Clint Eastwood died Tuesday at the age of 96. Stars such as Arnold Schwarzenegger, Steven Spielberg, Hilary Swank and Morgan Freeman posted tributes to the Hollywood icon."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+     "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at 96",
+     "bias": "lean-left",
+     "lead": "Actor and filmmaker Clint Eastwood, one of Hollywood's most enduring stars, who won four Academy Awards, has died at the age of 96."
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Clint Eastwood, Hollywood star and director, dies at 96",
+     "bias": "unrated",
+     "lead": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+     "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+     "bias": "center",
+     "lead": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+    }
+   ]
+  },
+  {
+   "id": "f4a581155a04",
    "sources": [
     {
      "name": "The Hill",
      "country": "US",
-     "url": "https://thehill.com/homenews/administration/6299079-donald-trump-american-red-cross-dc-hq-sale-explainer/",
-     "title": "Trump eyes Red Cross building for White House complex: What to know",
+     "url": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/",
+     "title": "Live updates: Trump set to sign farm bill; judge pauses Somali refugee deportation plan",
      "bias": "center",
-     "lead": "President Trump is eyeing a new city block for the White House complex that includes the American Red Cross headquarters, but the proposal has already faced backlash and congressional roadblocks. The potential sale, first reported by The Washington Post, was discovered Monday after the U.S. General Services Administration (GSA) entered into a deal with the..."
+     "lead": "President Trump is set to sign the $1.4 trillion farm bill on Wednesday afternoon at Mar-a-Lago. The farm bill, a five-year reauthorization of farm programs, passed the Senate last week and will delay the implementation of cuts to the Supplemental Nutrition Assistance Program (SNAP) until 2030. The planned cuts had been a component of Trump's..."
     },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees",
+     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+     "bias": "unrated",
+     "lead": "BOSTON, Dec 23 - A federal judge temporarily blocked US President Donald Trump's administration on Wednesday from making more than 4,400 Somali immigrants who were admitted to the US as refugees subject to deportation."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
+     "title": "Trump is caught between China and Congress on chip control bill",
+     "bias": "unrated",
+     "lead": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
+     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+     "title": "Trump to sign first farm bill since 2018",
+     "bias": "lean-left",
+     "lead": "Congress on Friday passed a farm bill for the first time in eight years after a long battle over nutrition assistance and conservation policy."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+     "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+     "bias": "lean-left",
+     "lead": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls."
+    }
+   ]
+  },
+  {
+   "id": "e2f1cd593a39",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
+     "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
+     "bias": "unrated",
+     "lead": "Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections following the discharge of its last patient. The outbreak started in October after ‌an infected traveller arrived in Kenya from the ⁠Democratic Republic of Congo via Uganda, exposing lapses in border screening systems."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
+     "title": "Kenya officially Ebola-free: health ministry",
+     "bias": "unrated",
+     "lead": "The East African country recorded its first-ever case of Ebola on October 6 -- a Kenyan man who had travelled from the Democratic Republic of Congo"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/health/kenya-ebola-outbreak-over-9.7472785?cmp=rss",
+     "title": "Kenya declares end of Ebola outbreak after 42-day countdown",
+     "bias": "unrated",
+     "lead": "Kenya's outbreak was part of a continuing epidemic centered on Congo that is the second-largest on record globally."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+     "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+     "bias": "lean-left",
+     "lead": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+     "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+     "bias": "center",
+     "lead": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
+    }
+   ]
+  },
+  {
+   "id": "e676fcda8347",
+   "sources": [
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/23/us-news/state-of-emergency-declared-across-nj-ahead-of-christmas-eve-storm-as-gov-sherrill-asks-residents-to-adjust-travel-plans/",
+     "title": "State of emergency declared across NJ ahead of Christmas Eve storm — as Gov. Sherrill asks residents to adjust travel plans",
+     "bias": "lean-right",
+     "lead": "New Jersey Gov. Mikie Sherrill issued a state of emergency across the Garden State as a powerful Christmas Eve storm brews – and asked residents to change their holiday travel plans."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/live-news/20261223-bad-weather-threatens-havoc-on-us-holiday-travel",
+     "title": "Bad weather threatens havoc on US holiday travel",
+     "bias": "unrated",
+     "lead": "Holiday travelers in the United States braced Wednesday for bruising winter storms that were expected to result in airport delays and dangerous road conditions."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/severe-storms-threaten-to-snarl-holiday-travel-in-us-as-seattle-faces-lingering-power-outages/article71847531.ece",
+     "title": "Severe storms threaten to snarl holiday travel in U.S. as Seattle faces lingering power outages",
+     "bias": "unrated",
+     "lead": "Transportation officials are racing to get the nation’s airports and highways ready for severe weather as storms threaten to disrupt holiday travel"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+     "title": "Severe weather threatens busy US holiday travel",
+     "bias": "center",
+     "lead": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+     "title": "Cross-country storm threatens holiday travel ahead of Christmas",
+     "bias": "lean-left",
+     "lead": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUhnZnk0V1BiN1hpSGk5blZkdEswcjRpRXlzdVNPMTVPUHNXR28zOExNREpUcU9iRzdHR1lCekMtQlpDMnV2R1VoTW1jWmVESlhfSjZxRjdVeEZ3NmFOLV94SmQtYUF3Mm1KZi1udDY4QnBiMHZJZjEzcVhOTWRhX08zbTJfeERWTW5wcHZhXzVaZ0lzdzBDSFVXLU8tcTJCTXkyWg?oc=5",
+     "title": "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "ac16ffc0fb93",
+   "sources": [
     {
      "name": "CBC News",
      "country": "Canada",
@@ -178,22 +321,6 @@
      "title": "Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library",
      "bias": "unrated",
      "lead": "‌U.S. President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for $25 million US to the non-profit foundation he has set up to build a post-presidential library, a fraction of its ​assessed value."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss",
-     "title": "What we know about the planned sale of Red Cross HQ to Trump foundation",
-     "bias": "center",
-     "lead": "The Trump administration's plan to sell off a building used by a humanitarian organisation has sparked controversy in Washington."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
-     "title": "Why sale of US Red Cross building to Trump foundation prompted backlash",
-     "bias": "lean-left",
-     "lead": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation."
     },
     {
      "name": "CBS News",
@@ -204,123 +331,78 @@
      "lead": "President Trump defended his administration's apparent deal with the American Red Cross to acquire its historic headquarters site, which the nonprofit says it was not consulted on. Jonah Kaplan reports."
     },
     {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss",
+     "title": "What we know about the deal to sell a historic property near the White House to Trump's foundation",
+     "bias": "center",
+     "lead": "The Trump administration's sale of Red Cross headquarters to his library foundation has raised concerns."
+    },
+    {
      "name": "NPR",
      "country": "US",
      "url": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation",
      "title": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
      "bias": "lean-left",
      "lead": "The General Services Administration has agreed to sell the Washington, D.C., Red Cross headquarters complex to the Trump Library Foundation, raising a number of potentially thorny legal questions."
-    }
-   ]
-  },
-  {
-   "id": "38b35cc093a3",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/economy/china-economy/article/3379143/new-cold-war-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-chinese-response",
-     "title": "‘New Cold War’ in AI? How US chip bill could threaten trade truce, prompt Chinese response",
-     "bias": "unrated",
-     "lead": "The US Congress’s passage of a sweeping export-control bill could deliver a severe short-term shock to China’s artificial intelligence sector while intensifying friction alongside a fragile bilateral trade truce, experts say. The Export Controls Modernisation Act of 2026 could push Beijing towards using a multipronged retaliatory toolkit targeting US technology firms and critical supply chains, th…"
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307?cmp=rss",
-     "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
-     "bias": "unrated",
-     "lead": "The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/22/us-news/china-warns-us-of-countermeasures-after-congress-passes-new-ai-export-restrictions/",
-     "title": "China warns US of ‘countermeasures’ after Congress passes new AI export restrictions",
-     "bias": "lean-right",
-     "lead": "The House approved the Export Controls Modernization Act 331-0 on Monday, sending it to President Trump for his signature."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-     "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-     "bias": "lean-left",
-     "lead": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls."
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?mod=rss_worldnews",
-     "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
-     "bias": "center",
-     "lead": "Here’s what you need to know about the Export Controls Modernization Act of 2026."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
-     "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "a4631f3f810e",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/article71846462.ece",
-     "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
-     "bias": "unrated",
-     "lead": "The U.S. has not claimed responsibility for the strike, which hit a car on Monday in southern Iraq's Dhi Qar province on the highway linking the southern city of Basra with Baghdad"
     },
     {
      "name": "Fox News",
      "country": "US",
-     "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
-     "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+     "url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
+     "title": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
      "bias": "right",
-     "lead": "A drone strike killed three Iranians on the Baghdad-Basra highway, with Reuters reporting an Iraqi probe and the U.S. said to be behind the attack."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-     "title": "Iran blames US for deadly drone strike in Iraq",
-     "bias": "center",
-     "lead": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi."
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d?mod=rss_worldnews",
-     "title": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit",
-     "bias": "center",
-     "lead": "Iraq said a drone strike killed a commander of an Iranian-backed militia, while Iran launched missiles at Kuwait."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/22/world-news/iran-blames-us-for-rare-iraq-drone-strike-that-killed-3-iranians-and-an-iraqi/",
-     "title": "US blamed by Iran for rare drone strike in Iraq that killed 3 Iranians and Iraqi citizen",
-     "bias": "lean-right",
-     "lead": "Iran has blamed the US for the strike, branding it a 'terrorist attack by American criminals.'"
+     "lead": "The Trump administration's agreement to sell Red Cross Square to the Donald J. Trump Presidential Library Foundation faces swift pushback from Democrats."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
-     "title": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5",
+     "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation",
      "bias": "center",
      "lead": ""
     }
    ]
   },
   {
-   "id": "8208b85b53b7",
+   "id": "15448654bc5d",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident",
+     "title": "Finland’s air force shoots down suspected drone in latest security incident",
+     "bias": "unrated",
+     "lead": "A Finnish fighter jet on Wednesday shot down a suspected drone over central Finland, the air force said as officials launched an investigation into the origin of the unmanned aircraft. Finland has a 1,340km (830 miles) border with Russia and joined Nato in 2023 following its neighbour’s invasion of Ukraine. There have been several incidents this year when drones have strayed into its territory. “T…"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/finland-fighter-jet-shoots-down-drone-in-latest-security-scare",
+     "title": "Finland fighter jet shoots down drone in latest security scare",
+     "bias": "unrated",
+     "lead": "Military drones of Ukrainian and Russian origin, have strayed into the airspace of Baltic nations this year."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/23/us-news/finland-shoots-down-flying-object-just-two-days-before-christmas-in-latest-security-scare/",
+     "title": "Finland shoots down flying object just two days before Christmas in latest security scare",
+     "bias": "lean-right",
+     "lead": "The air force said radar imagery showed an unmanned aircraft crossing into Finnish airspace from the east."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanhoRTlqOEZKUUx4ZWpYZ2VaOEFCR21ENV9jYlpVY21IMWRwa3ZyYkhka2hSYkJXcnNHbGtoa2ZPbjFqMkdkQ3NCd0ZBQW14NTFvdXgwMGdpbWRPLVBNMDF2NS1ZQ2lYLW45U3A0WWdzQkIzYzZsVVpkVjY0SW9Va0kyaFNjU0FacHZ3?oc=5",
+     "title": "Finnish fighter jets shoot down suspected drone or missile in country’s airspace",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "14e5be98b86c",
    "sources": [
     {
      "name": "New York Times",
@@ -345,19 +427,40 @@
      "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
      "bias": "lean-left",
      "lead": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/a-beirut-christmas-tree-was-torched-as-hezbollah-supporters-block-roads",
-     "title": "Christmas tree in Beirut square torched as Hezbollah supporters block roads",
-     "bias": "unrated",
-     "lead": "Airport roadblocks forced holiday arrivals to walk with suitcases as protests over disarmament grew."
     }
    ]
   },
   {
-   "id": "6b51911fec39",
+   "id": "cb3b9ac7b65f",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/2027-the-year-of-unfinished-wars",
+     "title": "2027: The year of unfinished wars?",
+     "bias": "unrated",
+     "lead": "DUBAI, Dec 23 - The world enters 2027 with wars unfinished, ceasefires fragile and adversaries still standing, exposing the inability of the US, its ally Israel or Russia to turn military dominance into lasting political gains."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/22/world-news/global-oil-surplus-expected-for-2027-as-us-gas-prices-is-7-month-low/",
+     "title": "Global oil surplus expected for 2027 as US gas prices hit record lows since start of Iran war",
+     "bias": "lean-right",
+     "lead": "The average price of regular gas in the US fell to $3.32 per gallon this week — the lowest recorded price since the early days of the war."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YSGs1c1ZfS1h0RDFablRuVXlOUEtXNmpWYW9kWVRERFVFcndBV2VhRFBxVXdMT0MzUkdWZFhfSGMzdmN2eGlSME44RGRjQzNkYlN0UmdIRmJNRHAyTFdFNkxfcF9yY3hIUE5NRHZHZjIyanVxSGlqVUNYd09aak0?oc=5",
+     "title": "2027: The year of unfinished wars?",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "9934acca2679",
    "sources": [
     {
      "name": "CBC News",
@@ -366,14 +469,6 @@
      "title": "Diego Maradona's neurosurgeon, medical staff sentenced to prison for negligent homicide",
      "bias": "unrated",
      "lead": "An Argentine court on Tuesday handed down guilty verdicts to six members of Diego Maradona's medical team, who were charged with negligent homicide in the soccer legend's 2020 death. Leopoldo Luque, Maradona's neurosurgeon, received a sentence of 10 years in prison."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece",
-     "title": "Maradona doctors convicted of criminal responsibility for his death",
-     "bias": "unrated",
-     "lead": "The flamboyant 1986 World Cup star died aged 60 on November 25, 2020, from a heart attack and pulmonary edema while convalescing at home following minor brain surgery"
     },
     {
      "name": "Al Jazeera",
@@ -390,233 +485,6 @@
      "title": "Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death",
      "bias": "center",
      "lead": "Five other members of the sports icon’s medical team were also convicted in a case that gripped Argentina."
-    }
-   ]
-  },
-  {
-   "id": "f4d7805140d5",
-   "sources": [
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-     "title": "Cross-country storm threatens holiday travel ahead of Christmas",
-     "bias": "lean-left",
-     "lead": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/severe-storms-threaten-to-snarl-holiday-travel-in-us-as-seattle-faces-lingering-power-outages/article71847531.ece",
-     "title": "Severe storms threaten to snarl holiday travel in U.S. as Seattle faces lingering power outages",
-     "bias": "unrated",
-     "lead": "Transportation officials are racing to get the nation’s airports and highways ready for severe weather as storms threaten to disrupt holiday travel"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-     "title": "Severe weather threatens busy US holiday travel",
-     "bias": "center",
-     "lead": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUhnZnk0V1BiN1hpSGk5blZkdEswcjRpRXlzdVNPMTVPUHNXR28zOExNREpUcU9iRzdHR1lCekMtQlpDMnV2R1VoTW1jWmVESlhfSjZxRjdVeEZ3NmFOLV94SmQtYUF3Mm1KZi1udDY4QnBiMHZJZjEzcVhOTWRhX08zbTJfeERWTW5wcHZhXzVaZ0lzdzBDSFVXLU8tcTJCTXkyWg?oc=5",
-     "title": "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "42f05d0d2103",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/",
-     "title": "Live updates: Trump slated to sign farm bill, signals opposition to chip export controls",
-     "bias": "center",
-     "lead": "President Trump is set to sign the $1.4 trillion farm bill on Wednesday afternoon at Mar-a-Lago. The farm bill, a five-year reauthorization of farm programs, passed the Senate last week and will delay the implementation of cuts to the Supplemental Nutrition Assistance Program (SNAP) until 2030. The planned cuts had been a component of Trump's..."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
-     "title": "Trump is caught between China and Congress on chip control bill",
-     "bias": "unrated",
-     "lead": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObk8wY05jS2w4V1Jxak8xUnN5RnIxRy1OVGVTdllvYk1sWkcyaG9SWWFiTWllV01JTWRvQzNxWWNRbkR5eVRJX29jZGp2NjcxUGhLS0YxVGgxT0lCenhRYXhaRVItUTNiZllhM2JWOVY1ZmdGU0psUE5wV181bEtVbDAxSEFjNDJ3OWxZckZ2emV6dlZub1JpTnZodVRJSXJmaUZB?oc=5",
-     "title": "Trump to sign farm bill on Wednesday, White House official says",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
-     "title": "Trump to sign first farm bill since 2018",
-     "bias": "lean-left",
-     "lead": "Congress on Friday passed a farm bill for the first time in eight years after a long battle over nutrition assistance and conservation policy."
-    }
-   ]
-  },
-  {
-   "id": "995f59a87e9c",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/us-forces-stage-exercises-near-cuba",
-     "title": "US forces stage exercises near Cuba",
-     "bias": "unrated",
-     "lead": "Turning to Cuba, where the Pentagon is reportedly increasing its troop presence at the US naval base in Guantanamo Bay and stepping up surveillance flights along the Cuban coastline as part of a broader pressure campaign. One potential military target is reportedly believed to be Cuba's drone fleet. Washington has intensified efforts to force an end to the island nation's communist regime. Bryan Q…"
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231?cmp=rss",
-     "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
-     "bias": "unrated",
-     "lead": "The U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba as questions mount over a potential U.S. intervention in the island nation."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
-     "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-     "bias": "lean-left",
-     "lead": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFpKSHBOV3RBdV9TMG10dk5tR28weFphZllZTjNPWHlCS3VyU0lTSUdZbWswVXdLU1pYdHJJV19zeGZ5cnFLV3l6ZWl6RmtUdEpEdkVQdlozT3VtWkpqU2lNa2xHS1AyTmdyX0RIQ0owbjRTUV96bXgxNDFDOFJ4dlM0d0hIbmx2ZjBRNmstam1hdlRTOFNmdmc5Rm5qbXZKMnJqcQ?oc=5",
-     "title": "US military is carrying out exercises in the Caribbean Sea near Cuba",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "240be461fa52",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/us-confirms-death-of-missing-afghan-born-american-by-dna-testing-family-says",
-     "title": "US confirms death of missing Afghan-born American by DNA testing, family says",
-     "bias": "unrated",
-     "lead": "WASHINGTON, Dec 23 - DNA tests have confirmed that Mahmood Habibi, a naturalized US citizen who disappeared in Kabul in 2022, is dead, and his family will not rest until the Taliban turn over his remains for an Islamic burial, a family spokesman said on Wednesday."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHVLVjFoeEJON21ZR1JVeFY3LVFtVktDNW5seWlwZFNnLTVtRld5WWdncXc5TTc0MWtOSVZFOEg1dDFDM0V4QjRwcXFPTDZwSU1mOWpnUHpMeHdRLXRac0JfTjJVZGN6c2FST1pIa3YwVzBab0dmcEF4SW40XzZ5SmdsZ0xSZUsyMmw0?oc=5",
-     "title": "US confirms the death of a missing Afghan American businessman after Taliban provides DNA samples",
-     "bias": "lean-left",
-     "lead": ""
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5",
-     "title": "US confirms death of missing Afghan-born American by DNA testing, family says",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "7b0c58f4c5da",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident",
-     "title": "Finland’s air force shoots down suspected drone in latest security incident",
-     "bias": "unrated",
-     "lead": "A Finnish fighter jet on Wednesday shot down a suspected drone over central Finland, the air force said as officials launched an investigation into the origin of the unmanned aircraft. Finland has a 1,340km (830 miles) border with Russia and joined Nato in 2023 following its neighbour’s invasion of Ukraine. There have been several incidents this year when drones have strayed into its territory. “T…"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/finland-fighter-jet-shoots-down-drone-in-latest-security-scare",
-     "title": "Finland fighter jet shoots down drone in latest security scare",
-     "bias": "unrated",
-     "lead": "Military drones of Ukrainian and Russian origin, have strayed into the airspace of Baltic nations this year."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanhoRTlqOEZKUUx4ZWpYZ2VaOEFCR21ENV9jYlpVY21IMWRwa3ZyYkhka2hSYkJXcnNHbGtoa2ZPbjFqMkdkQ3NCd0ZBQW14NTFvdXgwMGdpbWRPLVBNMDF2NS1ZQ2lYLW45U3A0WWdzQkIzYzZsVVpkVjY0SW9Va0kyaFNjU0FacHZ3?oc=5",
-     "title": "Finnish fighter jets shoot down suspected drone in country’s airspace",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "0600169701fc",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
-     "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
-     "bias": "unrated",
-     "lead": "Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections following the discharge of its last patient. The outbreak started in October after ‌an infected traveller arrived in Kenya from the ⁠Democratic Republic of Congo via Uganda, exposing lapses in border screening systems."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/health/kenya-ebola-outbreak-over-9.7472785?cmp=rss",
-     "title": "Kenya declares end of Ebola outbreak after 42-day countdown",
-     "bias": "unrated",
-     "lead": "Kenya's outbreak was part of a continuing epidemic centered on Congo that is the second-largest on record globally."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-     "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-     "bias": "center",
-     "lead": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
-    }
-   ]
-  },
-  {
-   "id": "f9a1f5b600cb",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379165/cyberattacks-rise-canada-government-tells-bank-consumers-hold-cash",
-     "title": "As cyberattacks rise in Canada, government tells bank consumers to hold cash",
-     "bias": "unrated",
-     "lead": "Canadian banks are spending millions on ⁠cybersecurity to protect deposits and client information as Prime Minister Mark Carney warns that cyberattacks could disrupt everyday life and the government advises Canadians to hold cash in case digital financial networks go down. Like elsewhere in the world, cyber incidents have increased in Canada over the past year. The federal government took several …"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-     "title": "Why Canada is asking citizens to keep cash on hand",
-     "bias": "center",
-     "lead": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/canadas-banks-bolster-cyberattack-defences-as-government-tells-consumers-to-keep-cash-on-hand",
-     "title": "Canada’s banks bolster cyberattack defences as government tells consumers to keep cash on hand",
-     "bias": "unrated",
-     "lead": "Canada's government took down several public-facing websites in November after unauthorised activity."
     }
    ]
   },
@@ -679,39 +547,131 @@
    ]
   },
   {
-   "id": "3a62a72a0eb9",
+   "id": "5ee9aa46b59f",
    "sources": [
     {
-     "name": "The Hill",
+     "name": "Fox News",
      "country": "US",
-     "url": "https://thehill.com/homenews/administration/6298928-donald-trump-jarrod-agen-white-house-communications-director-pick/",
-     "title": "Trump confirms communications director pick",
-     "bias": "center",
-     "lead": "President Trump confirmed late Tuesday that he selected Jarrod Agen to succeed Steven Cheung as White House communications director, touting Agen's experience in the energy sector. “Jarrod has done incredible work as the Executive Director of the National Energy Dominance Council by implementing my Agenda to unleash American Energy, and lower costs,” Trump wrote on..."
+     "url": "https://www.foxnews.com/world/taliban-provides-proof-american-death-years-denying-knowledge-fate",
+     "title": "Taliban provides proof of American's death after years of denying knowledge of his fate",
+     "bias": "right",
+     "lead": "U.S. DNA testing confirms the death of Afghan American Mahmood Shah Habibi, missing since 2022, as his family calls for the return of his remains and accountability from the Taliban."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlVOU3hwYWE0UG9HeXR6YkVMNFpWdEg1MjY0Qmd5bUpxdWZ4SmpFdHI5WTdySTdKOUU2Y2NDeDU1Y2tBNUZDZVQyY1VDb0EwdVhZMTk2bkhOa2VtUmE5UENNVU5nSkIxVG9PTXU5SndBckp4Um1TbndPQ2ZBeWV5YjhxbmdtcmNfYkRGdzZFTnZHSFMxNnRWOVRKcDR3NTQ0T0xmQ2V1dkJVYUk?oc=5",
-     "title": "Trump names energy official Jarrod Agen as White House communications director",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5",
+     "title": "US confirms death of missing Afghan-born American by DNA testing, family says",
      "bias": "center",
      "lead": ""
     },
     {
-     "name": "Fox News",
+     "name": "AP News",
      "country": "US",
-     "url": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
-     "title": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
-     "bias": "right",
-     "lead": "President Donald Trump named Jarrod Agen as White House communications director, replacing Steven Cheung, who is stepping down after nearly two years in the role."
-    },
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHVLVjFoeEJON21ZR1JVeFY3LVFtVktDNW5seWlwZFNnLTVtRld5WWdncXc5TTc0MWtOSVZFOEg1dDFDM0V4QjRwcXFPTDZwSU1mOWpnUHpMeHdRLXRac0JfTjJVZGN6c2FST1pIa3YwVzBab0dmcEF4SW40XzZ5SmdsZ0xSZUsyMmw0?oc=5",
+     "title": "US confirms the death of a missing Afghan American businessman after Taliban provides DNA samples",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "165ad61bd7ae",
+   "sources": [
     {
      "name": "New York Times",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
-     "title": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
+     "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
+     "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
      "bias": "lean-left",
-     "lead": "Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries."
+     "lead": "News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
+     "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
+     "bias": "unrated",
+     "lead": "Pro-democracy activist Jimmy Lai, who is serving a 20-year prison sentence in Hong Kong, has been taken to hospital, according to the Financial Times."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+     "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+     "bias": "center",
+     "lead": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
+    }
+   ]
+  },
+  {
+   "id": "8e0a2fc6038f",
+   "sources": [
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
+     "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+     "bias": "right",
+     "lead": "A drone strike killed three Iranians on the Baghdad-Basra highway, with Reuters reporting an Iraqi probe and the U.S. said to be behind the attack."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
+     "title": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d?mod=rss_worldnews",
+     "title": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit",
+     "bias": "center",
+     "lead": "Iraq said a drone strike killed a commander of an Iranian-backed militia, while Iran launched missiles at Kuwait."
+    }
+   ]
+  },
+  {
+   "id": "55f24093712a",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
+     "title": "Spain's conservatives take control of new parliament with support from far right",
+     "bias": "unrated",
+     "lead": "Spain's conservative Popular Party took control of both chambers in Spain's newly elected parliament on Wednesday thanks to support from far-right Vox lawmakers, cementing its control over budgets and bills. Cayetana Alvarez de Toledo, a Spanish-French-Argentine marchioness known for her nationalist views and combative rhetoric, was elected speaker of the Congress of Deputies."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/spains-right-takes-charge-of-both-houses-of-new-parliament",
+     "title": "Spain's right takes charge of both houses of new parliament",
+     "bias": "unrated",
+     "lead": "MADRID, Dec 23 - Spain's newly elected lawmakers voted in right-wing-majority presiding boards for both parliamentary chambers in their constitutive sessions on Wednesday, cementing control over budgets and bills by the conservative People's Party and far-right Vox."
+    }
+   ]
+  },
+  {
+   "id": "8365114408b5",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/us-excludes-canadian-military-from-two-exercises-general-tells-cbc-news",
+     "title": "US excludes Canadian military from two exercises, general tells CBC News",
+     "bias": "unrated",
+     "lead": "TORONTO, Dec 23 - The United States has excluded the Canadian military from two low-level exercises, a senior Canadian commander told the public broadcaster CBC News."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdjhxTW9WSE5VY0hCMnY0Z09LcTVwSjdWdVE2WXJyTjNoWE5MRXhUSk1JdHBHb1ktUTM5MXZtTFNpc3c1Y0Z1enpiWmdyTVc3bFJNdnVSTkRjMHhldVplbi1hTXJjWDd0MnpkZER3bXdZMGdJN3NmMjRfN0c3NzJfV0RZQV9vT0p1b3AtVk9kemg0S3lHNWtQeGdUZENKbkEtX2h6RXEydGVucHBlX2l5NDlGRmJ0TXhj?oc=5",
+     "title": "US excludes Canadian military from two exercises, general tells CBC News",
+     "bias": "center",
+     "lead": ""
     }
    ]
   }

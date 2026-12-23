@@ -1,8 +1,61 @@
 {
- "generatedAt": "2026-12-23T01:09:59.668Z",
+ "generatedAt": "2026-12-23T01:30:32.006Z",
  "stories": [
   {
-   "id": "2cc7d4933110",
+   "id": "838f1e933e35",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot",
+     "title": "‘No immediate plan’ for new Iran action, Trump says after talks with Eisenkot",
+     "bias": "unrated",
+     "lead": "US President Donald Trump on Tuesday played down the chances of a new American-Israeli offensive against Iran after holding his first meeting with new Israeli prime minister Gadi Eisenkot. The two leaders stressed their warm relations after the talks, which saw Eisenkot seeking to earn Trump’s respect and reverse dwindling US support for Israel amid the Iran and Gaza wars. But Trump said there was…"
+    },
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
+     "title": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+     "bias": "center",
+     "lead": "President Trump warned Iran against escalating military attacks in the Gulf while alongside Israel’s new prime minister on Tuesday — the pair sitting for a meeting during which the prospect of renewed military operations against Tehran was a priority topic of discussion. Trump suggested there were “no immediate plans” to resume strikes on Iran and..."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+     "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+     "bias": "unrated",
+     "lead": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime Minister Gadi Eisenkot in Florida for their first face-to-face talks, covering Iran, Gaza, Syria and Lebanon."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-23/new-israeli-pm-gadi-eisenkot-meets-donald-trump-in-florida/107526522",
+     "title": "Trump says 'no immediate plan' for Iran after meeting Israel's new PM",
+     "bias": "unrated",
+     "lead": "The US president also doubts a claim, made by ousted leader Benjamin Netanyahu, that Israel had planned unilateral strikes on Iran before Mr Eisenkot took office and cancelled them."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
+     "title": "Trump meets Israel’s PM Eisenkot, says they have no immediate plan' for new military action against Iran",
+     "bias": "unrated",
+     "lead": "The U.S. leader had endorsed Mr. Netanyahu in Israel's October election but has said he's on the “same wavelength” with Mr. Eisenkot when it comes to their approach to Iran"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685?cmp=rss",
+     "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+     "bias": "unrated",
+     "lead": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran."
+    }
+   ]
+  },
+  {
+   "id": "f656e3f7bb3b",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -29,6 +82,14 @@
      "lead": "Court sentences Maradona's doctor, psychiatrist and medical coordinator to jail terms of between eight and 10 years after convicting them of criminal responsibility for his death. Leer más"
     },
     {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece",
+     "title": "Maradona doctors convicted of criminal responsibility for his death",
+     "bias": "unrated",
+     "lead": "The flamboyant 1986 World Cup star died aged 60 on November 25, 2020, from a heart attack and pulmonary edema while convalescing at home following minor brain surgery"
+    },
+    {
      "name": "Al Jazeera",
      "country": "Qatar",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
@@ -43,19 +104,64 @@
      "title": "Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death",
      "bias": "center",
      "lead": "Five other members of the sports icon’s medical team were also convicted in a case that gripped Argentina."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-     "title": "Six members of Maradona's medical team guilty of contributing to his death",
-     "bias": "center",
-     "lead": "Maradona died while recovering at home from brain surgery to remove a blood clot."
     }
    ]
   },
   {
-   "id": "5ec2db812524",
+   "id": "0e1ad1210a0f",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+     "title": "U.S. lawmakers pass chip export restrictions aimed at China",
+     "bias": "unrated",
+     "lead": "The export controls come in the wake of a scandal at artificial intelligence giant Nvidia after its CEO, Jensen Huang, had an affair with a woman accused of being a Chinese spy who circumvented existing export bans"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
+     "title": "Trump is caught between China and Congress on chip control bill",
+     "bias": "unrated",
+     "lead": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
+     "title": "Nvidia scandal: US Congress passes bill tightening chip export controls",
+     "bias": "unrated",
+     "lead": "In the wake of the Nvidia scandal, the US Congress has passed a bill to tighten export controls on chips critical to AI, risking retaliatory measures from Beijing."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+     "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+     "bias": "unrated",
+     "lead": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips."
+    },
+    {
+     "name": "Washington Times",
+     "country": "US",
+     "url": "https://www.washingtontimes.com/news/2026/dec/22/japan-eu-condemn-extraterritorial-effort-us-control-chip-exports/",
+     "title": "Japan, EU condemn 'extraterritorial' effort in U.S. to control chip exports",
+     "bias": "right",
+     "lead": "U.S. allies joined China in expressing anger over a series of chip export-control bills that Congress recently sent to President Trump's desk."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/us-chip-export-bills-could-reorder-trade-and-risk-retaliation",
+     "title": "US chip export Bills could reorder trade and risk retaliation",
+     "bias": "unrated",
+     "lead": "US President Donald Trump has not yet signalled whether he will sign the Bill."
+    }
+   ]
+  },
+  {
+   "id": "af99eac7132e",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -64,6 +170,14 @@
      "title": "Trump says Red Cross building to become part of White House complex",
      "bias": "unrated",
      "lead": "US President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for US$25 million to the non-profit foundation ‌he has set up to build a post-presidential library, a fraction of its assessed value. The American Red Cross said it was not consulted and was urgently seeking a meeting with the Trump administration…"
+    },
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/",
+     "title": "Incoming DC delegate blasts Trump 'self-dealing' with Red Cross building",
+     "bias": "center",
+     "lead": "Incoming Washington, D.C., Del. Robert White (D) criticized President Trump for his administration’s decision to sell the American Red Cross headquarters to the president’s library foundation. “The deal between the Trump administration and the president’s library foundation is textbook corruption,” White said in a statement posted on social platform X. “The administration argues that an..."
     },
     {
      "name": "CBC News",
@@ -82,14 +196,6 @@
      "lead": "US President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt."
     },
     {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
-     "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
-     "bias": "lean-left",
-     "lead": "President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal."
-    },
-    {
      "name": "BBC News",
      "country": "UK",
      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
@@ -98,70 +204,17 @@
      "lead": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
     },
     {
-     "name": "NPR",
+     "name": "Washington Times",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
-     "title": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
-     "bias": "lean-left",
-     "lead": "NPR's Juana Summers talks with Rep. Jamie Raskin, D-Md., about the Trump administration's agreement to sell the Red Cross headquarters to the president's library foundation."
+     "url": "https://www.washingtontimes.com/news/2026/dec/22/trump-team-agrees-sell-red-cross-headquarters-presidents-library/",
+     "title": "Trump team agrees to sell Red Cross headquarters to president's library foundation for $25M",
+     "bias": "right",
+     "lead": "President Trump said Tuesday the federal government is selling the Washington headquarters of the American Red Cross to his library foundation for a White House expansion project, while the Red Cross said it was blindsided and Democratic leaders called the move corrupt."
     }
    ]
   },
   {
-   "id": "870b26b60c04",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/policy/international/6297883-watch-live-donald-trump-mar-a-lago-gadi-eisenkot-working-lunch/",
-     "title": "Watch live: Trump meets with new Israeli Prime Minister Gadi Eisenkot",
-     "bias": "center",
-     "lead": "President Trump will host Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago resort in Florida for a working lunch on Tuesday, as the leaders face major questions about the future of the relationship between the two world powers. The meeting comes amid the ongoing war with Iran, stalled efforts to advance Trump's Gaza peace plan..."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-     "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-     "bias": "unrated",
-     "lead": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime Minister Gadi Eisenkot in Florida for their first face-to-face talks, covering Iran, Gaza, Syria and Lebanon."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-9.7471139?cmp=rss",
-     "title": "Trump meets new Israeli PM — and may find more agreement with him than Netanyahu",
-     "bias": "unrated",
-     "lead": "On Iran, the West Bank and Gaza, the new Israeli Prime Minister Gadi Eisenkot's plans could closely align with the U.S. president's when they meet for the first time this week in Florida, just days after Eisenkot took over from Benjamin Netanyahu."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/no-immediate-plan-to-take-new-military-action-against-iran-trump-says-alongside-eisenkot-13626693",
-     "title": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting",
-     "bias": "unrated",
-     "lead": "Donald Trump has said he and Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-     "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-     "bias": "lean-left",
-     "lead": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html",
-     "title": "Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel",
-     "bias": "lean-left",
-     "lead": "Prime Minister Gadi Eisenkot’s first two weeks in office have been roiled by antigovernment demonstrations egged on by his predecessor, Benjamin Netanyahu."
-    }
-   ]
-  },
-  {
-   "id": "aba9776cad22",
+   "id": "d4146d6c17da",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -170,6 +223,14 @@
      "title": "SpaceX scores historic Starship double catch in drive for full rocket reusability",
      "bias": "unrated",
      "lead": "SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the first-stage booster accomplished the same feat, flying back to the Texas pad at nearly the speed of sound following Monday’s lift-off. The unprecedented double catch represents the first time…"
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/video/spacex-successfully-executes-historic-double-catch/",
+     "title": "SpaceX successfully executes historic double-catch",
+     "bias": "lean-left",
+     "lead": "In a historic first, SpaceX caught a Starship on its return flight from space, matching the catch of the Super Heavy booster rocket on Monday. Jason Allen has more details."
     },
     {
      "name": "CBC News",
@@ -188,25 +249,78 @@
      "lead": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
     },
     {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+     "title": "SpaceX completes historic double-catch of orbital rocket",
+     "bias": "lean-left",
+     "lead": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft."
+    },
+    {
      "name": "France 24",
      "country": "France",
      "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
      "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
      "bias": "unrated",
      "lead": ""
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5",
-     "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
-     "bias": "lean-left",
-     "lead": ""
     }
    ]
   },
   {
-   "id": "c8e741bda66f",
+   "id": "91a47352811c",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/article71846462.ece",
+     "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+     "bias": "unrated",
+     "lead": "The U.S. has not claimed responsibility for the strike, which hit a car on Monday in southern Iraq's Dhi Qar province on the highway linking the southern city of Basra with Baghdad"
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+     "title": "Drone Strike in Iraq Kills Several Iranians",
+     "bias": "lean-left",
+     "lead": "Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+     "title": "Iran blames US for deadly drone strike in Iraq",
+     "bias": "center",
+     "lead": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+     "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+     "bias": "lean-left",
+     "lead": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
+     "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+     "bias": "right",
+     "lead": "A drone strike killed three Iranians on the Baghdad-Basra highway, with Reuters reporting an Iraqi probe and the U.S. said to be behind the attack."
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d?mod=rss_worldnews",
+     "title": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit",
+     "bias": "center",
+     "lead": "Iraq said a drone strike killed a commander of an Iranian-backed militia, while Iran launched missiles at Kuwait."
+    }
+   ]
+  },
+  {
+   "id": "b02e0decbf45",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -215,6 +329,14 @@
      "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
      "bias": "unrated",
      "lead": "Ukraine scored its first successful strike with its home-made FP-7 ballistic missile, hitting a Russian military target, Ukrainian President Volodymyr Zelensky said on Tuesday, in a significant milestone in Ukraine’s military build-up during the nearly five-year war with Russia. “The first 100 per cent effective strike with our own ballistic missile,” Zelensky wrote in a post on social media that …"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/article71846843.ece",
+     "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+     "bias": "unrated",
+     "lead": "The attacks took place two days ⁠before the first of a series of holiday ceasefires was due to go into effect in the nearly five-year-old war. Both ​sides have pledged ‌to observe the ceasefires"
     },
     {
      "name": "Fox News",
@@ -243,100 +365,129 @@
     {
      "name": "New York Post",
      "country": "US",
-     "url": "https://nypost.com/2026/12/22/world-news/zelensky-claims-first-successful-strike-on-russian-target-using-ukrainian-made-ballistic-missile/",
-     "title": "Zelensky claims Ukrainian-made ballistic missile has first ‘100%’ successful strike on Russian target",
+     "url": "https://nypost.com/2026/12/22/world-news/ukraine-launches-new-fp-7-missile-as-5000-russian-troops-wiped-out/",
+     "title": "Moment Ukraine unleashes new homegrown ballistic missile on Russian forces",
      "bias": "lean-right",
-     "lead": "President Zelensky announced Ukraine's first successful strike on a Russian military target using its homemade FP-7 ballistic missile."
+     "lead": "\"Thank you to the developers. Thank you to the manufacturers. Thank you to the warriors for their accuracy. Glory to Ukraine!\" President Zelensky said."
+    }
+   ]
+  },
+  {
+   "id": "a6bc867b2f7a",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
+     "title": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
+     "bias": "lean-left",
+     "lead": "Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
+     "title": "Trump picks energy official Jarrod Agen as new White House comms director",
+     "bias": "lean-left",
+     "lead": "White House communications director focuses on long-term strategy, with Agen set to replace Steven Cheung."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzB4U0JzdDB4Qkh2cEYxTVg1aE4yUVpyck9BNGtkakswRXgyeEctYW9aam5SbnpscHZDVjdNY3ZOU0VHbE5sN0wyZVpRb2MzdGNZbGJRcGY1ZElsRkF1aVlOYkxjcko2WGlzNGh2Rk5rWkFrVzk4TURQbFE2MHZRVVZ4N3NNY3QwZmw2Y0tweWRiU3ZBaHN4UWphTWRLV0tOMW1EZw?oc=5",
-     "title": "PODCAST: Iran vows revenge, Ukraine ballistic missile, Maradona verdict (updated)",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlVOU3hwYWE0UG9HeXR6YkVMNFpWdEg1MjY0Qmd5bUpxdWZ4SmpFdHI5WTdySTdKOUU2Y2NDeDU1Y2tBNUZDZVQyY1VDb0EwdVhZMTk2bkhOa2VtUmE5UENNVU5nSkIxVG9PTXU5SndBckp4Um1TbndPQ2ZBeWV5YjhxbmdtcmNfYkRGdzZFTnZHSFMxNnRWOVRKcDR3NTQ0T0xmQ2V1dkJVYUk?oc=5",
+     "title": "Trump appoints Jarrod Agen as White House communications director",
      "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "Washington Times",
+     "country": "US",
+     "url": "https://www.washingtontimes.com/news/2026/dec/22/white-house-aide-jarrod-agen-appointed-trumps-new-communications/",
+     "title": "White House aide Jarrod Agen appointed as Trump's new communications director",
+     "bias": "right",
+     "lead": "President Trump has appointed Jarrod Agen, a key energy adviser, to serve as his White House communications director."
+    }
+   ]
+  },
+  {
+   "id": "f866bb224335",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379011/china-accuses-us-intimidation-tactics-latin-american-caribbean-visa-row",
+     "title": "China accuses US of intimidation tactics in Latin American, Caribbean visa row",
+     "bias": "unrated",
+     "lead": "China has accused the US of weaponising visas and using intimidation to damage its ties with Latin American and Caribbean countries following Washington’s decision to revoke the visas of nine people over their alleged links to Beijing. Chinese foreign ministry spokesman Guo Jiakun said on Tuesday that Beijing firmly opposed US attempts to use national security concerns to “unjustifiably accuse Chi…"
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china",
+     "title": "State Dept yanks visas of 9 Latin Americans accused of helping China 'undermine' US national security",
+     "bias": "right",
+     "lead": "Secretary of State Marco Rubio says the State Department revoked visas of nine Latin American officials and business executives accused of aiding China."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/china-denies-having-caribbean-latin-american-agents-after-us-restricts-visas",
+     "title": "China denies having Caribbean, Latin American agents after US restricts visas",
+     "bias": "unrated",
+     "lead": "The visa revocations targeted politicians and businesspeople."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVljWHlha0tkU0dlcjcxX1lqWmxzMkt4b1dSd3B3aEgwNEJFc1hqcG5KZmlKak0tT0Zqd3lvWTR3QUFudkdUaVQ2aDJnZ1lPdXNnMXJCcFFKVThMQTU1bGNfS0NWZlhZOWR4b3YtV19scDBhSFQwRnRkLWJINkdxOFA1NjZ5WVQzLVQ0VHowLW44VTNLZExxRmg5TnEtdXZkRFdqUE5JNjY?oc=5",
+     "title": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests",
+     "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "ab63c0011e82",
+   "id": "699d31a36db8",
    "sources": [
     {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
-     "title": "Trump is caught between China and Congress on chip control bill",
-     "bias": "unrated",
-     "lead": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't."
-    },
-    {
-     "name": "NPR",
+     "name": "The Hill",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
-     "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-     "bias": "lean-left",
-     "lead": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
-     "title": "Nvidia scandal: US Congress passes bill tightening chip export controls",
-     "bias": "unrated",
-     "lead": "In the wake of the Nvidia scandal, the US Congress has passed a bill to tighten export controls on chips critical to AI, risking retaliatory measures from Beijing."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
-     "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
-     "bias": "unrated",
-     "lead": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips."
-    }
-   ]
-  },
-  {
-   "id": "5cc589716dc4",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/buffalo-supermarket-shooting-conviction-9.7470720?cmp=rss",
-     "title": "Man who killed 10 people in Buffalo supermarket because they were Black convicted of hate crimes",
-     "bias": "unrated",
-     "lead": "A man who killed 10 people at a Buffalo, N.Y., grocery store in 2022 because they were Black was convicted of racial hate crimes Monday, a verdict that could lead to the federal death penalty."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/22/nx-s1-6088126/jury-convicts-shooter-in-buffalo-market-killing-of-hate-crimes-murder",
-     "title": "Jury convicts shooter in Buffalo market killing of hate crimes, murder",
-     "bias": "lean-left",
-     "lead": "A jury found Payton Gendron guilty of murder and hate crimes charges in connection with a 2022 mass shooting at a Buffalo, New York, supermarket in a predominantly Black part of the city."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/ckjrrdenepp5o?at_medium=RSS&at_campaign=rss",
-     "title": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes",
+     "url": "https://thehill.com/newsletters/defense-national-security/6298433-senate-to-grill-hegseth-over-iran-war/",
+     "title": "Senate to grill Hegseth over Iran war",
      "bias": "center",
-     "lead": "A federal jury will decide early next year whether Payton Gendron, 23, should be sentenced to death for the shooting in the state of New York in 2022."
+     "lead": "{beacon} Defense &National Security Defense &National Security The Big Story Senate to grill Hegseth over Iran war Sen. Jack Reed (D-R.I.), the incoming chair of the Senate Armed Services Committee, has asked Defense Secretary Pete Hegseth this week to appear before the panel next month to testify on the U.S. war against Iran. ©..."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+     "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+     "bias": "lean-left",
+     "lead": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm."
+    },
+    {
+     "name": "Washington Times",
+     "country": "US",
+     "url": "https://www.washingtontimes.com/news/2026/dec/22/sen-jack-reed-wants-pete-hegseth-testify-january-dems-take-congress/",
+     "title": "Sen. Reed wants Hegseth to testify in January when Dems take over Congress",
+     "bias": "right",
+     "lead": "The incoming chairman of the Senate Armed Services Committee wants Defense Secretary Pete Hegseth to testify to Congress about the Iran war days after the Democrats assume control of Congress on Jan. 3."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html",
+     "title": "Hegseth Summoned to Testify Before Senate Panel in January",
+     "bias": "lean-left",
+     "lead": "Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran."
     },
     {
      "name": "CBS News",
      "country": "US",
-     "url": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/",
-     "title": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
+     "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
+     "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
      "bias": "lean-left",
-     "lead": "Payton Gendron, who killed 10 people and wounded three others in a Buffalo, New York, mass shooting, has been found guilty of federal hate crimes and firearms violations."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/us/buffalo-supermarket-mass-killer-found-guilty-all-27-federal-counts-now-faces-death-penalty",
-     "title": "Buffalo supermarket mass killer found guilty on all 27 federal counts, now faces death penalty",
-     "bias": "right",
-     "lead": "Payton Gendron, already serving life for the Buffalo, New York, supermarket shooting, was convicted on all 27 federal counts, penalty phase starts Jan. 11."
+     "lead": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July."
     }
    ]
   },
@@ -370,73 +521,197 @@
    ]
   },
   {
-   "id": "94ca171c0e94",
+   "id": "8c32faafbbec",
    "sources": [
     {
      "name": "CBC News",
      "country": "Canada",
-     "url": "https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986?cmp=rss",
-     "title": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
+     "url": "https://www.cbc.ca/sports/basketball/nba/las-vegas-nba-expansion-9.7472562?cmp=rss",
+     "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
      "bias": "unrated",
-     "lead": "A Lebanese judge issued a wave of indictments and arrest warrants on Monday against former senior government officials over the 2020 port blast that killed more than 200 people and devastated the country's capital city."
+     "lead": "Las Vegas' decades-long pursuit of an NBA franchise is finally over, after the league's board of governors unanimously voted Tuesday to accept a $13 billion US bid from a group led by Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, to bring a team to the U.S. casino capital."
     },
     {
      "name": "ABC News (Australia)",
      "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-23/beruit-blast-indictment-50-officials-of-murder/107530478",
-     "title": "Beirut blast indictment accuses ex-prime minister, 50 officials of murder",
+     "url": "https://www.abc.net.au/news/2026-12-23/nba-set-for-expansion-with-new-las-vegas-team/107531076",
+     "title": "NBA set for expansion with new Las Vegas team",
      "bias": "unrated",
-     "lead": "An indictment over the 2020 Port of Beirut blast ‌has accused more than 50 former officials of murder, including the ‌country's former prime ‌minister."
+     "lead": "The NBA has agreed to a 31st franchise to be set up in Las Vegas, with a 32nd team possible in Seattle."
     },
     {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-     "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-     "bias": "center",
-     "lead": "Thirty people, including a former prime minister, have already been summoned to appear before a judge."
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
+     "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
   {
-   "id": "2b85d1194f70",
+   "id": "4ff435ddf11f",
    "sources": [
     {
-     "name": "New York Times",
+     "name": "CBS News",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
-     "title": "Drone Strike in Iraq Kills Several Iranians",
+     "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
+     "title": "U.S. ramps up military activity near Cuba amid tensions with Havana",
      "bias": "lean-left",
-     "lead": "Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible."
+     "lead": "Military sources told CBS News that U.S. forces are conducting a series of \"training events\" near Guantanamo Bay."
     },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/us-holds-military-drills-near-cuba-as-tensions-grow",
+     "title": "US holds military drills near Cuba as tensions grow",
+     "bias": "unrated",
+     "lead": "Washington has been ramping up pressure on Havana and pushing for its government to leave power."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3J5cTRUcml1QkV2NHN3UGprYkNRVXVNcG9Zd2t5cVd3Nmw0Y01EdlFJRk9RSEM1SEg0Znc5ZnlHcWlrTFp0VHlIVHcySUsxa3J3dkp0MGxodFd3Q2NMajhHUGFoMmEtOWhXbmhMaFZTdmZOUWpIVTZyZjVyYzBJeHJnd0JBOUoteVhVRW9GcmFFR0Q4cmlTSS1nMm5UcjU1RDA3NlEwTFZSQ21obi00cHZwem8?oc=5",
+     "title": "US military holds drills near Guantanamo Bay in Cuba as tension rises",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "ea8e2976ad5f",
+   "sources": [
     {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-     "title": "Iran blames US for deadly drone strike in Iraq",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+     "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
      "bias": "center",
-     "lead": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi."
+     "lead": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article71846521.ece",
+     "title": "Death toll from Serbia's explosives factory blasts climbs to 20",
+     "bias": "unrated",
+     "lead": "The previous death toll was 16, with four new victims announced by Interior Minister Ivica Dacic"
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ3hLdlJuOWtJdWMyX01wTEQtZXVVUlptZm90eWxNTm9ENE1KSmJsdjV5dWQ4X1V4T3pZZ2hTLUQtd2xtYngtbjlOZktHbGdhc0xrWWRHWXpsaU81cUJBM2ppRkxJbWlESVh0Z0c3TldFd242c0RCM0JvX2pXVUlsUjIzblZIYld6UG1fNkxVR2xfSUhqQm5VcGFKQU43VkEtRDM3Mg?oc=5",
+     "title": "Death toll from Serbia’s explosives factory blasts climbs to 20",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "4212205ed916",
+   "sources": [
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/22/us-news/nvidia-chips-found-in-iranian-drones-that-attacked-us-forces-despite-decades-old-export-ban/",
+     "title": "Nvidia chips found in Iranian drones that attacked US forces despite decades-old export ban: report",
+     "bias": "lean-right",
+     "lead": "US intelligence found Nvidia chips inside Iranian drones used to attack American forces in the latest shocking blow to the scandal-scarred company, according to a new report. The advanced American technology was smuggled into Iran this year with the help of middlemen who snuck them through China and Southeast Asia — and around a US..."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/us-chips-powered-iranian-drones-that-attacked-american-forces",
+     "title": "US chips powered Iranian drones that attacked American forces",
+     "bias": "unrated",
+     "lead": "Iran turned the US chips on American forces through drone attacks on US military sites in the Middle East."
     },
     {
      "name": "Fox News",
      "country": "US",
-     "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
-     "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+     "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+     "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
      "bias": "right",
-     "lead": "A drone strike killed three Iranians on the Baghdad-Basra highway, with Reuters reporting an Iraqi probe and the U.S. said to be behind the attack."
+     "lead": "U.S. intelligence reportedly found Nvidia chips in Iranian drones targeting American forces, tracing the smuggled tech through China and Southeast Asia."
     },
     {
-     "name": "New York Post",
+     "name": "New York Times",
      "country": "US",
-     "url": "https://nypost.com/2026/12/22/world-news/iran-blames-us-for-rare-iraq-drone-strike-that-killed-3-iranians-and-an-iraqi/",
-     "title": "US blamed by Iran for rare drone strike in Iraq that killed 3 Iranians and Iraqi citizen",
-     "bias": "lean-right",
-     "lead": "Iran has blamed the US for the strike, branding it a 'terrorist attack by American criminals.'"
+     "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+     "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+     "bias": "lean-left",
+     "lead": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise."
     }
    ]
   },
   {
-   "id": "1eb15d7e497a",
+   "id": "7269417c1b85",
+   "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/newsletters/healthcare/6298288-cdc-has-a-plan-to-eliminate-measles-again/",
+     "title": "CDC has a plan to eliminate measles again",
+     "bias": "center",
+     "lead": "{beacon} Healthcare Healthcare The Big Story CDC rolls out plan to regain measles elimination status The U.S. lost its measles elimination status last month. The Centers for Disease Control and Prevention (CDC) on Tuesday released a framework plan to get it back. © Photo credit The plan is short on details but lays out..."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/us-cdc-sets-out-plan-to-regain-measles-elimination-status",
+     "title": "US CDC sets out plan to regain measles elimination status",
+     "bias": "unrated",
+     "lead": "The US is facing its highest annual measles case count in 35 years."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/cdc-measles-elimination-status-plan/",
+     "title": "CDC announces plan to regain U.S. measles elimination status",
+     "bias": "lean-left",
+     "lead": "The United States lost its measles elimination status in November amid thousands of cases in dozens of states."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0ZKUGtWTTJ2YWxXOUhhLWpBRTJDOEx2RzNWeVZaZWwzTWs1dUlRcDNEdUF4UzJlMmx3MDFQQlFxaUdyVHJ0MVlJUUpqTXBEYnI0dzJIRzg3dXY0OThXQ0QtTnhNUGxOQWFWS3hld3IxYmhDRVBKMU9WWVE4aG4yb1BMOUJicldoS3dhMGpHMkJsUQ?oc=5",
+     "title": "CDC releases a measles-response plan, but it’s short on specifics",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "df39fbd1b3d6",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/week-asia/politics/article/3379005/north-koreas-kim-dims-nuclear-freeze-hopes-after-trump-floats-2027-talks",
+     "title": "North Korea’s Kim dims nuclear freeze hopes after Trump floats 2027 talks",
+     "bias": "unrated",
+     "lead": "North Korean leader Kim Jong-un has all but ruled out putting his nuclear weapons programme on hold, analysts say – even if he does meet US President Donald Trump again next year. In a year-end speech, Kim pledged “unconditional and forward-looking strengthening of our nuclear forces”, adding that North Korea had taken further, unspecified “decisive measures” to bolster its military. His stance fu…"
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+     "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+     "bias": "lean-left",
+     "lead": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZElVVEtVdk9GRUZMRDZDbEt3RWhabmRsV0lvTEhoclFEb0djQXRieDFETmFfWjhmazE4SDk4cmR4c2FoRkRVbjRIcXE2LTRMWHBCTWpCVmpTX3hZNV95WXVTZnR6ZHZTVDFvQVdRWXZ5Z1gtSGxkYlRxRlFKY3BsUVBuczdaTWJ2MnprSHlIdjYxbUpjUlptaGpaMVdzQWZQ?oc=5",
+     "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "78953a403b14",
    "sources": [
     {
      "name": "NPR",
@@ -455,167 +730,12 @@
      "lead": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18."
     },
     {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
-     "title": "SpaceX shares donated by company, Musk land in Trump Accounts",
-     "bias": "lean-left",
-     "lead": "Shares donated by SpaceX and Elon Musk have been deposited into kids' Trump Accounts that are currently active, the Treasury Department announced."
-    },
-    {
      "name": "Reuters",
      "country": "UK",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
      "title": "Musk, SpaceX begin distributing shares to millions of children in US",
      "bias": "center",
      "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "c701de4a3361",
-   "sources": [
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-     "title": "Cross-country storm threatens holiday travel ahead of Christmas",
-     "bias": "lean-left",
-     "lead": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-     "title": "Severe weather threatens busy US holiday travel",
-     "bias": "center",
-     "lead": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
-    }
-   ]
-  },
-  {
-   "id": "4432102ee0e4",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/sports/basketball/nba/las-vegas-nba-expansion-9.7472562?cmp=rss",
-     "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
-     "bias": "unrated",
-     "lead": "Las Vegas' decades-long pursuit of an NBA franchise is finally over, after the league's board of governors unanimously voted Tuesday to accept a $13 billion US bid from a group led by Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, to bring a team to the U.S. casino capital."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-23/nba-set-for-expansion-with-new-las-vegas-team/107531076",
-     "title": "NBA set for expansion with new Las Vegas team",
-     "bias": "unrated",
-     "lead": "The NBA has agreed to a 31st franchise to be set up in Las Vegas, with a 32nd team possible in Seattle."
-    }
-   ]
-  },
-  {
-   "id": "2796d10ad823",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death",
-     "title": "US Congress passes bill to ban prediction market bets on war and death",
-     "bias": "unrated",
-     "lead": "US lawmakers drew an explicit red line against bets about war, military operations and mortality this week as prediction markets grow into a multibillion-dollar US industry that lets users wager on everything from sports and elections to geopolitical crises. The US House of Representatives on Monday passed the bipartisan Death Bets Act, which would prohibit federally regulated prediction markets f…"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-     "title": "US passes bill to ban prediction market bets on death and war",
-     "bias": "center",
-     "lead": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
-    }
-   ]
-  },
-  {
-   "id": "871e2222746e",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
-     "title": "Nigeria partially shuts Niger border over refugee influx",
-     "bias": "unrated",
-     "lead": "In tonight's edition, Nigeria shuts key border crossings with Niger after nearly 13,000 Arab nomads flee across the border. Also, the hidden radioactive threat beneath the surface of Congo’s cobalt boom. And archaeologists have uncovered a burial site linked to the family of one of history's most famous pharaohs, Ramses II."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-     "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-     "bias": "center",
-     "lead": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say."
-    }
-   ]
-  },
-  {
-   "id": "8c902e14a75b",
-   "sources": [
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-23/luis-rubiales-conviction-upheld-world-cup-kiss-on-jenni-hermoso/107530660",
-     "title": "Spanish court upholds Rubiales conviction for non-consensual World Cup kiss",
-     "bias": "unrated",
-     "lead": "Spain's Supreme Court upholds a sexual assault conviction against former Spanish soccer boss Luis Rubiales for his non-consensual kiss of player Jenni Hermoso at the 2023 Women's World Cup in Australia."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-     "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-     "bias": "center",
-     "lead": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final."
-    }
-   ]
-  },
-  {
-   "id": "863cb6ff30a2",
-   "sources": [
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
-     "bias": "unrated",
-     "lead": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-     "title": "Are Hezbollah protests an existential fight?",
-     "bias": "lean-left",
-     "lead": "“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again."
-    }
-   ]
-  },
-  {
-   "id": "f6d8b5b7ca2c",
-   "sources": [
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-     "title": "What to Know About the Anti-Government Protests in Israel",
-     "bias": "lean-left",
-     "lead": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-     "title": "India bans foreigners from joining anti-government protests",
-     "bias": "center",
-     "lead": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest."
     }
    ]
   }

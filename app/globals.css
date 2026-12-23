@@ -4,6 +4,7 @@
 
 @theme {
   --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Iowan Old Style", Charter, "Source Serif 4", "Noto Serif", Georgia, ui-serif, serif;
   --color-bias-left: #2563eb;
   --color-bias-lean-left: #60a5fa;
   --color-bias-center: #a1a1aa;

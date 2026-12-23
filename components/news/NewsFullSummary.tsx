@@ -7,7 +7,7 @@ import { Bullets, Paragraphs, SectionBlock } from "../Section";
 import { BiasMeter, BiasTag, ScoreBar } from "./Meters";
 
 const SIDE_LABEL = { left: "From the left", right: "From the right", other: "Unattributed" } as const;
-const BIAS_ORDER = { left: 0, "lean-left": 1, center: 2, "lean-right": 3, right: 4 } as const;
+const BIAS_ORDER = { left: 0, "lean-left": 1, center: 2, "lean-right": 3, right: 4, unrated: 5 } as const;
 
 /** Keyless view: each outlet's own headline and lead, ordered left → right. */
 function CoverageByOutlet({ story }: { story: NewsStory }) {

@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 export default async function StoryPage({ params }: { params: Promise<{ id: string }> }) {
   const story = await findStory((await params).id);
   if (!story) notFound();
-  const back = story.section === "world" ? "/" : `/?tab=${story.section}`;
+  const back = `/?tab=${story.section}`;
   return (
     <main className="mx-auto max-w-3xl px-4 py-6 sm:py-10">
       <div className="mb-6 flex items-center justify-between">

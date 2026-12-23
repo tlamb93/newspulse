@@ -4,13 +4,15 @@
  *   npm run refresh
  */
 import { aggregate } from "../lib/aggregator";
-import { getFeed, saveFeed, FEED_FILE } from "../lib/store";
+import { getFeed, saveCandidates, saveFeed, FEED_FILE } from "../lib/store";
 
 async function main() {
   const started = Date.now();
   const previous = await getFeed();
-  const feed = await aggregate(previous);
+  const { feed, candidates } = await aggregate(previous);
   await saveFeed(feed);
+  await saveCandidates(candidates);
+  console.log(`Briefing candidates: ${candidates.stories.length}`);
   console.log(
     `Wrote ${FEED_FILE}: ${feed.world.length} world, ${feed.us.length} US, ` +
       `${feed.sports.length} sports (${feed.mode}) in ${((Date.now() - started) / 1000).toFixed(1)}s`,

@@ -5,6 +5,7 @@
  * Clusters whose article set is unchanged since the last run reuse their
  * previous synthesis, so scheduled refreshes only pay for new stories.
  */
+import { buildCandidates, type Candidates } from "./candidates";
 import { clusterArticles, sameStory, type Cluster } from "./cluster";
 import { fetchEspnLeague } from "./espn";
 import { heuristicNews, heuristicSports } from "./heuristic";
@@ -180,7 +181,7 @@ async function buildSportsStories(
 
 // ---------- Orchestration ----------
 
-export async function aggregate(previousFeed?: Feed): Promise<Feed> {
+export async function aggregate(previousFeed?: Feed): Promise<{ feed: Feed; candidates: Candidates }> {
   const started = Date.now();
   const prevNews = new Map<string, NewsStory>();
   const prevSports = new Map<string, SportsStory>();
@@ -229,12 +230,13 @@ export async function aggregate(previousFeed?: Feed): Promise<Feed> {
   const bySig = (a: NewsStory, b: NewsStory) =>
     b.significance.global + b.significance.us - (a.significance.global + a.significance.us);
 
-  return {
+  const feed: Feed = {
     generatedAt: new Date().toISOString(),
     mode: ai > 0 ? "live" : "live-heuristic",
     world: world.stories.sort(bySig),
     us: us.stories.sort((a, b) => b.significance.us - a.significance.us || bySig(a, b)),
     sports: sports.stories.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)),
   };
+  return { feed, candidates: buildCandidates([...worldRaw, ...usRaw]) };
 }
 

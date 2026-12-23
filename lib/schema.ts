@@ -6,6 +6,7 @@ export const BiasLeaningSchema = z.enum([
   "center",
   "lean-right",
   "right",
+  "unrated", // outlets the US left/right scale doesn't cover
 ]);
 
 // Range is stated in the description and clamped after parsing: numeric

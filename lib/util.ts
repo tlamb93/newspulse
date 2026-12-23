@@ -33,8 +33,9 @@ export function toIso(d: unknown): string {
   return Number.isFinite(t) ? new Date(t).toISOString() : new Date().toISOString();
 }
 
-export function biasDistribution(biases: BiasLeaning[]): BiasDistribution {
-  if (biases.length === 0) return { left: 0, center: 100, right: 0 };
+export function biasDistribution(all: BiasLeaning[]): BiasDistribution {
+  const biases = all.filter((b) => b !== "unrated");
+  if (biases.length === 0) return { left: 0, center: 0, right: 0 };
   let left = 0, center = 0, right = 0;
   for (const b of biases) {
     if (b === "left" || b === "lean-left") left++;

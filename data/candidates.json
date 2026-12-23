@@ -1,0 +1,623 @@
+{
+ "generatedAt": "2026-12-23T01:09:59.668Z",
+ "stories": [
+  {
+   "id": "2cc7d4933110",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
+     "title": "Maradona doctors given prison terms of up to 10 years over football legend’s death",
+     "bias": "unrated",
+     "lead": "An Argentine court on Tuesday sentenced Diego Maradona’s doctor, psychiatrist and medical coordinator to prison terms of between eight and 10 years after convicting them of criminal responsibility for his death. The flamboyant 1986 World Cup star died aged 60 on November 25, 2020, from a heart attack and pulmonary oedema while convalescing at home following minor brain surgery. Maradona’s personal…"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/argentina-maradona-doctors-sentencing-9.7471520?cmp=rss",
+     "title": "Diego Maradona's neurosurgeon, medical staff sentenced to prison for negligent homicide",
+     "bias": "unrated",
+     "lead": "An Argentine court on Tuesday handed down guilty verdicts to six members of Diego Maradona's medical team, who were charged with negligent homicide in the soccer legend's 2020 death. Leopoldo Luque, Maradona's neurosurgeon, received a sentence of 10 years in prison."
+    },
+    {
+     "name": "Buenos Aires Times",
+     "country": "Argentina",
+     "url": "https://www.batimes.com.ar/news/argentina/maradona-death-trial-main-suspects-given-10-9-and-8-year-prison-terms.phtml",
+     "title": "Court condemns Maradona's nursing team in death-trial verdict",
+     "bias": "unrated",
+     "lead": "Court sentences Maradona's doctor, psychiatrist and medical coordinator to jail terms of between eight and 10 years after convicting them of criminal responsibility for his death. Leer más"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+     "title": "Maradona’s medical team sentenced over football legend’s death",
+     "bias": "lean-left",
+     "lead": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020."
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8?mod=rss_worldnews",
+     "title": "Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death",
+     "bias": "center",
+     "lead": "Five other members of the sports icon’s medical team were also convicted in a case that gripped Argentina."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+     "title": "Six members of Maradona's medical team guilty of contributing to his death",
+     "bias": "center",
+     "lead": "Maradona died while recovering at home from brain surgery to remove a blood clot."
+    }
+   ]
+  },
+  {
+   "id": "5ec2db812524",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
+     "title": "Trump says Red Cross building to become part of White House complex",
+     "bias": "unrated",
+     "lead": "US President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for US$25 million to the non-profit foundation ‌he has set up to build a post-presidential library, a fraction of its assessed value. The American Red Cross said it was not consulted and was urgently seeking a meeting with the Trump administration…"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/white-house-red-cross-building-sale-9.7471311?cmp=rss",
+     "title": "Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library",
+     "bias": "unrated",
+     "lead": "‌U.S. President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for $25 million US to the non-profit foundation he has set up to build a post-presidential library, a fraction of its ​assessed value."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636",
+     "title": "Trump library foundation to buy Red Cross HQ for White House expansion",
+     "bias": "unrated",
+     "lead": "US President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
+     "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+     "bias": "lean-left",
+     "lead": "President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+     "bias": "center",
+     "lead": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
+     "title": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
+     "bias": "lean-left",
+     "lead": "NPR's Juana Summers talks with Rep. Jamie Raskin, D-Md., about the Trump administration's agreement to sell the Red Cross headquarters to the president's library foundation."
+    }
+   ]
+  },
+  {
+   "id": "870b26b60c04",
+   "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/policy/international/6297883-watch-live-donald-trump-mar-a-lago-gadi-eisenkot-working-lunch/",
+     "title": "Watch live: Trump meets with new Israeli Prime Minister Gadi Eisenkot",
+     "bias": "center",
+     "lead": "President Trump will host Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago resort in Florida for a working lunch on Tuesday, as the leaders face major questions about the future of the relationship between the two world powers. The meeting comes amid the ongoing war with Iran, stalled efforts to advance Trump's Gaza peace plan..."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+     "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+     "bias": "unrated",
+     "lead": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime Minister Gadi Eisenkot in Florida for their first face-to-face talks, covering Iran, Gaza, Syria and Lebanon."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-9.7471139?cmp=rss",
+     "title": "Trump meets new Israeli PM — and may find more agreement with him than Netanyahu",
+     "bias": "unrated",
+     "lead": "On Iran, the West Bank and Gaza, the new Israeli Prime Minister Gadi Eisenkot's plans could closely align with the U.S. president's when they meet for the first time this week in Florida, just days after Eisenkot took over from Benjamin Netanyahu."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/no-immediate-plan-to-take-new-military-action-against-iran-trump-says-alongside-eisenkot-13626693",
+     "title": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting",
+     "bias": "unrated",
+     "lead": "Donald Trump has said he and Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+     "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+     "bias": "lean-left",
+     "lead": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html",
+     "title": "Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel",
+     "bias": "lean-left",
+     "lead": "Prime Minister Gadi Eisenkot’s first two weeks in office have been roiled by antigovernment demonstrations egged on by his predecessor, Benjamin Netanyahu."
+    }
+   ]
+  },
+  {
+   "id": "aba9776cad22",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability",
+     "title": "SpaceX scores historic Starship double catch in drive for full rocket reusability",
+     "bias": "unrated",
+     "lead": "SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the first-stage booster accomplished the same feat, flying back to the Texas pad at nearly the speed of sound following Monday’s lift-off. The unprecedented double catch represents the first time…"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157?cmp=rss",
+     "title": "SpaceX achieves its first double catch of massive Starship",
+     "bias": "unrated",
+     "lead": "SpaceX's Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk's rocket repertoire: full reusability."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+     "title": "SpaceX makes historic double catch of Starship rocket",
+     "bias": "center",
+     "lead": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+     "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
+     "bias": "unrated",
+     "lead": ""
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5",
+     "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "c8e741bda66f",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
+     "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
+     "bias": "unrated",
+     "lead": "Ukraine scored its first successful strike with its home-made FP-7 ballistic missile, hitting a Russian military target, Ukrainian President Volodymyr Zelensky said on Tuesday, in a significant milestone in Ukraine’s military build-up during the nearly five-year war with Russia. “The first 100 per cent effective strike with our own ballistic missile,” Zelensky wrote in a post on social media that …"
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops",
+     "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
+     "bias": "right",
+     "lead": "President Volodymyr Zelenskyy announced Ukraine's FP-7 ballistic missile hit a Russian military target in the Kherson region, with Fire Point confirming."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+     "title": "What we know about Ukraine's new ballistic missile",
+     "bias": "center",
+     "lead": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634",
+     "title": "Zelenskyy claims first Ukrainian-made missile used to strike Russia",
+     "bias": "unrated",
+     "lead": "It marks a significant milestone in Ukraine's wartime efforts to build up its military capabilities."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/22/world-news/zelensky-claims-first-successful-strike-on-russian-target-using-ukrainian-made-ballistic-missile/",
+     "title": "Zelensky claims Ukrainian-made ballistic missile has first ‘100%’ successful strike on Russian target",
+     "bias": "lean-right",
+     "lead": "President Zelensky announced Ukraine's first successful strike on a Russian military target using its homemade FP-7 ballistic missile."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzB4U0JzdDB4Qkh2cEYxTVg1aE4yUVpyck9BNGtkakswRXgyeEctYW9aam5SbnpscHZDVjdNY3ZOU0VHbE5sN0wyZVpRb2MzdGNZbGJRcGY1ZElsRkF1aVlOYkxjcko2WGlzNGh2Rk5rWkFrVzk4TURQbFE2MHZRVVZ4N3NNY3QwZmw2Y0tweWRiU3ZBaHN4UWphTWRLV0tOMW1EZw?oc=5",
+     "title": "PODCAST: Iran vows revenge, Ukraine ballistic missile, Maradona verdict (updated)",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "ab63c0011e82",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
+     "title": "Trump is caught between China and Congress on chip control bill",
+     "bias": "unrated",
+     "lead": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+     "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+     "bias": "lean-left",
+     "lead": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
+     "title": "Nvidia scandal: US Congress passes bill tightening chip export controls",
+     "bias": "unrated",
+     "lead": "In the wake of the Nvidia scandal, the US Congress has passed a bill to tighten export controls on chips critical to AI, risking retaliatory measures from Beijing."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+     "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+     "bias": "unrated",
+     "lead": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips."
+    }
+   ]
+  },
+  {
+   "id": "5cc589716dc4",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/buffalo-supermarket-shooting-conviction-9.7470720?cmp=rss",
+     "title": "Man who killed 10 people in Buffalo supermarket because they were Black convicted of hate crimes",
+     "bias": "unrated",
+     "lead": "A man who killed 10 people at a Buffalo, N.Y., grocery store in 2022 because they were Black was convicted of racial hate crimes Monday, a verdict that could lead to the federal death penalty."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/22/nx-s1-6088126/jury-convicts-shooter-in-buffalo-market-killing-of-hate-crimes-murder",
+     "title": "Jury convicts shooter in Buffalo market killing of hate crimes, murder",
+     "bias": "lean-left",
+     "lead": "A jury found Payton Gendron guilty of murder and hate crimes charges in connection with a 2022 mass shooting at a Buffalo, New York, supermarket in a predominantly Black part of the city."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ckjrrdenepp5o?at_medium=RSS&at_campaign=rss",
+     "title": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes",
+     "bias": "center",
+     "lead": "A federal jury will decide early next year whether Payton Gendron, 23, should be sentenced to death for the shooting in the state of New York in 2022."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/",
+     "title": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
+     "bias": "lean-left",
+     "lead": "Payton Gendron, who killed 10 people and wounded three others in a Buffalo, New York, mass shooting, has been found guilty of federal hate crimes and firearms violations."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/us/buffalo-supermarket-mass-killer-found-guilty-all-27-federal-counts-now-faces-death-penalty",
+     "title": "Buffalo supermarket mass killer found guilty on all 27 federal counts, now faces death penalty",
+     "bias": "right",
+     "lead": "Payton Gendron, already serving life for the Buffalo, New York, supermarket shooting, was convicted on all 27 federal counts, penalty phase starts Jan. 11."
+    }
+   ]
+  },
+  {
+   "id": "c84ad27cfafa",
+   "sources": [
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+     "bias": "unrated",
+     "lead": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+     "bias": "center",
+     "lead": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+     "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+     "bias": "lean-left",
+     "lead": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia."
+    }
+   ]
+  },
+  {
+   "id": "94ca171c0e94",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986?cmp=rss",
+     "title": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
+     "bias": "unrated",
+     "lead": "A Lebanese judge issued a wave of indictments and arrest warrants on Monday against former senior government officials over the 2020 port blast that killed more than 200 people and devastated the country's capital city."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-23/beruit-blast-indictment-50-officials-of-murder/107530478",
+     "title": "Beirut blast indictment accuses ex-prime minister, 50 officials of murder",
+     "bias": "unrated",
+     "lead": "An indictment over the 2020 Port of Beirut blast ‌has accused more than 50 former officials of murder, including the ‌country's former prime ‌minister."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+     "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+     "bias": "center",
+     "lead": "Thirty people, including a former prime minister, have already been summoned to appear before a judge."
+    }
+   ]
+  },
+  {
+   "id": "2b85d1194f70",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+     "title": "Drone Strike in Iraq Kills Several Iranians",
+     "bias": "lean-left",
+     "lead": "Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+     "title": "Iran blames US for deadly drone strike in Iraq",
+     "bias": "center",
+     "lead": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
+     "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+     "bias": "right",
+     "lead": "A drone strike killed three Iranians on the Baghdad-Basra highway, with Reuters reporting an Iraqi probe and the U.S. said to be behind the attack."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/22/world-news/iran-blames-us-for-rare-iraq-drone-strike-that-killed-3-iranians-and-an-iraqi/",
+     "title": "US blamed by Iran for rare drone strike in Iraq that killed 3 Iranians and Iraqi citizen",
+     "bias": "lean-right",
+     "lead": "Iran has blamed the US for the strike, branding it a 'terrorist attack by American criminals.'"
+    }
+   ]
+  },
+  {
+   "id": "1eb15d7e497a",
+   "sources": [
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+     "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+     "bias": "lean-left",
+     "lead": "President Donald Trump made the announcement Monday in Mar-a-Lago. The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he'd match it with another."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+     "bias": "center",
+     "lead": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+     "title": "SpaceX shares donated by company, Musk land in Trump Accounts",
+     "bias": "lean-left",
+     "lead": "Shares donated by SpaceX and Elon Musk have been deposited into kids' Trump Accounts that are currently active, the Treasury Department announced."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
+     "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "c701de4a3361",
+   "sources": [
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+     "title": "Cross-country storm threatens holiday travel ahead of Christmas",
+     "bias": "lean-left",
+     "lead": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+     "title": "Severe weather threatens busy US holiday travel",
+     "bias": "center",
+     "lead": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
+    }
+   ]
+  },
+  {
+   "id": "4432102ee0e4",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/sports/basketball/nba/las-vegas-nba-expansion-9.7472562?cmp=rss",
+     "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+     "bias": "unrated",
+     "lead": "Las Vegas' decades-long pursuit of an NBA franchise is finally over, after the league's board of governors unanimously voted Tuesday to accept a $13 billion US bid from a group led by Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, to bring a team to the U.S. casino capital."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-23/nba-set-for-expansion-with-new-las-vegas-team/107531076",
+     "title": "NBA set for expansion with new Las Vegas team",
+     "bias": "unrated",
+     "lead": "The NBA has agreed to a 31st franchise to be set up in Las Vegas, with a 32nd team possible in Seattle."
+    }
+   ]
+  },
+  {
+   "id": "2796d10ad823",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death",
+     "title": "US Congress passes bill to ban prediction market bets on war and death",
+     "bias": "unrated",
+     "lead": "US lawmakers drew an explicit red line against bets about war, military operations and mortality this week as prediction markets grow into a multibillion-dollar US industry that lets users wager on everything from sports and elections to geopolitical crises. The US House of Representatives on Monday passed the bipartisan Death Bets Act, which would prohibit federally regulated prediction markets f…"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+     "title": "US passes bill to ban prediction market bets on death and war",
+     "bias": "center",
+     "lead": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
+    }
+   ]
+  },
+  {
+   "id": "871e2222746e",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+     "title": "Nigeria partially shuts Niger border over refugee influx",
+     "bias": "unrated",
+     "lead": "In tonight's edition, Nigeria shuts key border crossings with Niger after nearly 13,000 Arab nomads flee across the border. Also, the hidden radioactive threat beneath the surface of Congo’s cobalt boom. And archaeologists have uncovered a burial site linked to the family of one of history's most famous pharaohs, Ramses II."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+     "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+     "bias": "center",
+     "lead": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say."
+    }
+   ]
+  },
+  {
+   "id": "8c902e14a75b",
+   "sources": [
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-23/luis-rubiales-conviction-upheld-world-cup-kiss-on-jenni-hermoso/107530660",
+     "title": "Spanish court upholds Rubiales conviction for non-consensual World Cup kiss",
+     "bias": "unrated",
+     "lead": "Spain's Supreme Court upholds a sexual assault conviction against former Spanish soccer boss Luis Rubiales for his non-consensual kiss of player Jenni Hermoso at the 2023 Women's World Cup in Australia."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+     "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+     "bias": "center",
+     "lead": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final."
+    }
+   ]
+  },
+  {
+   "id": "863cb6ff30a2",
+   "sources": [
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+     "bias": "unrated",
+     "lead": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+     "title": "Are Hezbollah protests an existential fight?",
+     "bias": "lean-left",
+     "lead": "“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again."
+    }
+   ]
+  },
+  {
+   "id": "f6d8b5b7ca2c",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+     "title": "What to Know About the Anti-Government Protests in Israel",
+     "bias": "lean-left",
+     "lead": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+     "title": "India bans foreigners from joining anti-government protests",
+     "bias": "center",
+     "lead": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest."
+    }
+   ]
+  }
+ ]
+}

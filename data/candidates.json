@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24T07:34:31.153Z",
+ "generatedAt": "2026-12-24T10:09:34.843Z",
  "stories": [
   {
-   "id": "05b45e23d1b6",
+   "id": "4d3114db50d2",
    "sources": [
     {
      "name": "The Hill",
@@ -55,15 +55,15 @@
    ]
   },
   {
-   "id": "b2b54d86b2e6",
+   "id": "7e9b90225542",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
-     "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+     "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
+     "title": "Christmas truce takes effect in war-weary Ukraine",
      "bias": "unrated",
-     "lead": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both sides have threatened immediate retaliation if the truce is breached."
+     "lead": "The first of ​three US-brokered holiday ceasefires in Ukraine's war with Russia appeared to be holding on Thursday, ​a day after Russian air strikes killed at least 20 people. Our correspondent Emmanuelle Chaze tells us more."
     },
     {
      "name": "Deutsche Welle",
@@ -108,7 +108,7 @@
    ]
   },
   {
-   "id": "c443e3ad56ae",
+   "id": "e30e9adbed85",
    "sources": [
     {
      "name": "CBS News",
@@ -117,14 +117,6 @@
      "title": "Hollywood legends remember Clint Eastwood",
      "bias": "lean-left",
      "lead": "Clint Eastwood died on Tuesday at the age of 96. Described by Sylvester Stallone as a \"cinematic giant,\" Eastwood's influence on Hollywood as an actor and director was unparalleled. Jonathan Vigliotti looks back at his life and work."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261223-clint-eastwood-oscar-winning-director-and-actor-dies-at-96",
-     "title": "Clint Eastwood: Oscar-winning director and actor dies at 96",
-     "bias": "unrated",
-     "lead": "American actor and director Clint Eastwood, a Hollywood icon known for his roles as tough-talking cowboys and cops and a series of award-winning efforts behind the camera, died Tuesday at age 96, a family representative said."
     },
     {
      "name": "CBC News",
@@ -137,10 +129,10 @@
     {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss",
-     "title": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
+     "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+     "title": "The complicated politics of Clint Eastwood",
      "bias": "center",
-     "lead": "Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city."
+     "lead": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics."
     },
     {
      "name": "Deutsche Welle",
@@ -157,20 +149,65 @@
      "title": "Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood",
      "bias": "lean-left",
      "lead": "Mr. Eastwood, who died on Tuesday at 96, took refuge in Carmel, Calif., where he became mayor and was known to the locals simply as Clint."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/us/hollywood-legend-clint-eastwood-more-top-headlines",
+     "title": "Hollywood legend Clint Eastwood dead at 96 and more top headlines",
+     "bias": "right",
+     "lead": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox."
     }
    ]
   },
   {
-   "id": "043a2fe3d998",
+   "id": "c9e78e0571fb",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
-     "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
-     "bias": "unrated",
-     "lead": "Guyanese diplomat Catherine Pollard was sworn in as the United Nations’ interim leader Wednesday after the Security Council was unable to select a new secretary general for the regular five-year term. The world body’s General Assembly ratified Pollard, a senior UN insider, to fill in as secretary general from January 1 to February 28. “I am mindful of the distinctive nature of my appointment. Whil…"
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
+     "title": "SpaceX responsible for Ukraine Starlink restrictions",
+     "bias": "center",
+     "lead": "{beacon} Defense &National Security Defense &National Security The Big Story SpaceX admits it limited Ukraine's Starlink Elon Musk's company SpaceX has made a stunning admission that it was behind restrictions on Ukraine’s access to the satellite-based Starlink network in mid-October, hindering the country’s military operations against Russia. © Matt Rourke, Associated Press file In a statement..."
     },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
+     "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+     "bias": "unrated",
+     "lead": "The Texas-based firm said it imposed the limits after learning that Ukraine was using the systems with drones, which it said was not permitted in SpaceX’s contracts"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "bias": "center",
+     "lead": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+     "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+     "bias": "lean-left",
+     "lead": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorised-drone-use",
+     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+     "bias": "unrated",
+     "lead": "SpaceX's move disrupted Ukraine's military operations against invader Russia, officials say."
+    }
+   ]
+  },
+  {
+   "id": "f7b53938184d",
+   "sources": [
     {
      "name": "France 24",
      "country": "France",
@@ -214,69 +251,8 @@
    ]
   },
   {
-   "id": "614c3af02440",
+   "id": "be7f048925f3",
    "sources": [
-    {
-     "name": "Washington Times",
-     "country": "US",
-     "url": "https://www.washingtontimes.com/news/2026/dec/23/judge-hits-pause-dhs-policy-revoking-somali-refugee-status/",
-     "title": "Judge hits pause on DHS policy revoking Somali refugee status",
-     "bias": "right",
-     "lead": "A federal judge told Homeland Security on Wednesday that it must halt its plans to deport Somali refugees who haven't yet won a permanent status in the U.S., saying he needs more time to hear arguments."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-     "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-     "bias": "lean-left",
-     "lead": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees",
-     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-     "bias": "unrated",
-     "lead": "President Donald Trump has singled out Somali refugees for criticism repeatedly during his second term."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
-     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
-     "title": "Federal judge blocks Somali refugee deportation policy through Jan. 8",
-     "bias": "right",
-     "lead": "A federal judge in Massachusetts temporarily blocked the Trump administration from enforcing its directive targeting thousands of Somali refugees for deportation."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
-     "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
-     "bias": "lean-left",
-     "lead": "The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge."
-    }
-   ]
-  },
-  {
-   "id": "8f796242c4a5",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
-     "title": "US President: \"No immediate plan\" for more stikres on Iran",
-     "bias": "unrated",
-     "lead": "Israel's new Prime Minister Gadi Eisenkot met with Donald Trump on Tuesday for his first bilateral summit, seeking to reset relations amid a historic decline in US public support for Israel. The two leaders discussed the US war on Iran, with Trump saying no immediate further action was needed. Eisenkot, meanwhile, warned that Iran would pay a heavy price for any attack involving non-conventional w…"
-    },
     {
      "name": "NPR",
      "country": "US",
@@ -302,6 +278,14 @@
      "lead": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
     },
     {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+     "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+     "bias": "lean-left",
+     "lead": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump."
+    },
+    {
      "name": "Fox News",
      "country": "US",
      "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
@@ -320,45 +304,69 @@
    ]
   },
   {
-   "id": "f9327d85cd4d",
+   "id": "e39297df90df",
    "sources": [
     {
-     "name": "The Hill",
+     "name": "Fox News",
      "country": "US",
-     "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
-     "title": "SpaceX responsible for Ukraine Starlink restrictions",
-     "bias": "center",
-     "lead": "{beacon} Defense &National Security Defense &National Security The Big Story SpaceX admits it limited Ukraine's Starlink Elon Musk's company SpaceX has made a stunning admission that it was behind restrictions on Ukraine’s access to the satellite-based Starlink network in mid-October, hindering the country’s military operations against Russia. © Matt Rourke, Associated Press file In a statement..."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-     "bias": "center",
-     "lead": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+     "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
+     "title": "Federal judge blocks Somali refugee deportation policy through Jan. 8",
+     "bias": "right",
+     "lead": "A federal judge in Massachusetts temporarily blocked the Trump administration from enforcing its directive targeting thousands of Somali refugees for deportation."
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-     "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+     "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+     "title": "US judge halts Trump administration’s bid to expel Somali refugees",
      "bias": "lean-left",
-     "lead": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service."
+     "lead": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'."
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorised-drone-use",
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-     "bias": "unrated",
-     "lead": "SpaceX's move disrupted Ukraine's military operations against invader Russia, officials say."
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
+     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
+     "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
+     "bias": "lean-left",
+     "lead": "The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
+     "title": "Judge pauses Trump administration's plan to deport Somali refugees",
+     "bias": "lean-left",
+     "lead": "A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURBa1NaQ1E?oc=5",
+     "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
   {
-   "id": "afad1fb7ac18",
+   "id": "ed589f2ed7da",
    "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
+     "title": "Heavy rain and snow disrupt holiday air travel across the eastern US",
+     "bias": "unrated",
+     "lead": "Travelers in central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. Heavy rain starting overnight Thursday could cause flooding from New York to Maine during one of the busiest travel seasons of the year, while severe winds and thunderstorms are expected to stretch from the lower Great Lakes region down into the Carolinas and Florida."
+    },
     {
      "name": "NPR",
      "country": "US",
@@ -366,14 +374,6 @@
      "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
      "bias": "lean-left",
      "lead": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what's expected to be the busiest travel day of the season."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/americas/20261223-bad-weather-threatens-havoc-on-us-holiday-travel",
-     "title": "Bad weather threatens havoc on US holiday travel",
-     "bias": "unrated",
-     "lead": "Holiday travelers in the United States braced Wednesday for bruising winter storms that were expected to result in airport delays and dangerous road conditions."
     },
     {
      "name": "BBC News",
@@ -394,45 +394,8 @@
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUN0OEpseFg1YTBBTUJ0N1pDMHppVUNqblUzRWZRNmNtY29yN2gxWmVNcnR2S2JKTlpMcUU3dXNoRl93d1JwQ3ZRbEx2cnV2TmxKRTlCWlg0UFBpNVg3QUNsR0k2X3hTemFCNlQxQ29ZbEc3R2p3c0FPdnNDbi0xbUpabWlVSkpWLXROSzZGU1hZMnZOZk1YcG5EYWxvLXluN0Y3MGtGck8wOHhL?oc=5",
-     "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "399fdb51d7a1",
-   "sources": [
-    {
-     "name": "Washington Times",
-     "country": "US",
-     "url": "https://www.washingtontimes.com/news/2026/dec/23/venezuelan-man-who-shot-ice-officer-texas-later-pleaded-guilty/",
-     "title": "Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released",
-     "bias": "right",
-     "lead": "A Venezuelan man who was shot by a U.S. Immigration and Customs Enforcement officer and later pleaded guilty to a misdemeanor assault charge was released from federal custody Wednesday as prosecutors in Texas investigate the shooting, his attorney said."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/venezuelan-man-shot-by-us-immigration-agent-in-texas-is-released-from-federal-custody",
-     "title": "Venezuelan man shot by US immigration agent in Texas is released from federal custody",
-     "bias": "unrated",
-     "lead": "Dec 23 - A Venezuelan man shot by a federal immigration agent in Austin, Texas, in September was released from federal custody on Wednesday after three months in detention, his lawyer said."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQzIzQk1UNWc1MzRpNGZST2k3YVczR1dWRWhEVE1QVTFPZzR3WXhWVnV3ZmRuTTFJODBVZEhnNTMyM0FTNHl2aWdDTHRDek1ySDFyeUlrWHRpMUlpbkRvUmRCa1ZvLVJPWEw2eFFuNUtwYWJBWEVEYks1SUxJZlM4dDZva2ZQeTg3cHZfaU4xdzhXNG9TOUNQX09OVnVUc1ZHSWVMNjBvd0U2aGtScFNuSWk2amlMM3M2TmlDUTlMVE05SkJzU2FGX3lR?oc=5",
-     "title": "Venezuelan man shot by US immigration agent in Texas is released from federal custody",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZjY0ZjJ2V3pXVWRzbkdLVE1TUTkzOFhNVVlzbUNOcC16dGR2OG9wWmY3eHJZRk1Kbnk2OFRoaEdKM0FFYW1ZbXVqRGptVTRmRmsxOFRTQVpBME0yc09WOHdabWpOeHAxRGVxRy1IMzhObEJfRlNOZld2MnNpX1ZnTEJoODhXOWtUYTRoSG00OW93cDR1MndUb3NuNXFHWlE?oc=5",
-     "title": "Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5",
+     "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
      "bias": "lean-left",
      "lead": ""
     }
@@ -476,80 +439,6 @@
    ]
   },
   {
-   "id": "3b31a3a6d62a",
-   "sources": [
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/trump-defends-apparent-deal-for-red-cross-site-says-it-would-be-good-for-white-house-expansion/",
-     "title": "Trump defends apparent deal for Red Cross site, says it would be good for White House expansion",
-     "bias": "lean-left",
-     "lead": "President Trump defended his administration's apparent deal with the American Red Cross to acquire its historic headquarters site, which the nonprofit says it was not consulted on. Jonah Kaplan reports."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
-     "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
-     "bias": "lean-left",
-     "lead": "The Trump administration agreed to sell the American Red Cross’s historic headquarters to a private foundation."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss",
-     "title": "What we know about the deal to sell a historic property near the White House to Trump's foundation",
-     "bias": "center",
-     "lead": "The Trump administration's sale of Red Cross headquarters to his library foundation has raised concerns."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation",
-     "title": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
-     "bias": "lean-left",
-     "lead": "The General Services Administration has agreed to sell the Washington, D.C., Red Cross headquarters complex to the Trump Library Foundation, raising a number of potentially thorny legal questions."
-    }
-   ]
-  },
-  {
-   "id": "b7d5f75e84a2",
-   "sources": [
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
-     "bias": "unrated",
-     "lead": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-     "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-     "bias": "lean-left",
-     "lead": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-     "bias": "center",
-     "lead": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5",
-     "title": "Hezbollah steps up anti-government protests in Lebanon",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
    "id": "c5638b5b3711",
    "sources": [
     {
@@ -587,6 +476,64 @@
    ]
   },
   {
+   "id": "5c82cff69cac",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-suspends-lebanon-protests-for-christmas-holiday",
+     "title": "Hezbollah suspends Lebanon protests for Christmas holiday",
+     "bias": "unrated",
+     "lead": "BEIRUT, Dec 24 - The Lebanese armed group Hezbollah said on Thursday that it would suspend anti-government protests on December 24 and 25, after growing fears that its demonstrations would disrupt Christmas celebrations."
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+     "bias": "unrated",
+     "lead": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5",
+     "title": "Hezbollah steps up anti-government protests in Lebanon",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "a4f1ab02cd72",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-as-group-claims-attacks-on-kingdom",
+     "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
+     "bias": "unrated",
+     "lead": "Dec 24 - The Saudi-led coalition fighting Yemen's Houthis intercepted and destroyed a ballistic missile fired towards oil-rich eastern Saudi Arabia, it said on Thursday, as the Iran-aligned group claimed several attacks on the kingdom, with cross-border hostilities showing no signs of easing."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+     "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+     "bias": "lean-left",
+     "lead": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
+     "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
    "id": "7c17f779e9bc",
    "sources": [
     {
@@ -616,44 +563,15 @@
    ]
   },
   {
-   "id": "9c51c43cee28",
+   "id": "32d82a2d188c",
    "sources": [
     {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
-     "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
+     "title": "Kenya officially Ebola-free: health ministry",
      "bias": "unrated",
-     "lead": "France's two-round presidential election has been brought forward to April 11 and 25, the Élysée Palace announced Wednesday, ending weeks of speculation after right-wing parties had protested initial plans to hold the runoff vote the day after May Day rallies. Andrew Smith, Reader in Modern History at Queen Mary University of London, shares further insights."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
-     "title": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
-     "bias": "lean-left",
-     "lead": "On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE?oc=5",
-     "title": "France advances 2027 presidential election by a week",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "0600169701fc",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
-     "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
-     "bias": "unrated",
-     "lead": "Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections following the discharge of its last patient. The outbreak started in October after ‌an infected traveller arrived in Kenya from the ⁠Democratic Republic of Congo via Uganda, exposing lapses in border screening systems."
+     "lead": "The East African country recorded its first-ever case of Ebola on October 6 -- a Kenyan man who had travelled from the Democratic Republic of Congo"
     },
     {
      "name": "CBC News",
@@ -670,6 +588,72 @@
      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
      "bias": "center",
      "lead": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
+    }
+   ]
+  },
+  {
+   "id": "180545bf75be",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/venezuelan-man-shot-by-us-immigration-agent-in-texas-is-released-from-federal-custody",
+     "title": "Venezuelan man shot by US immigration agent in Texas is released from federal custody",
+     "bias": "unrated",
+     "lead": "Dec 23 - A Venezuelan man shot by a federal immigration agent in Austin, Texas, in September was released from federal custody on Wednesday after three months in detention, his lawyer said."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQzIzQk1UNWc1MzRpNGZST2k3YVczR1dWRWhEVE1QVTFPZzR3WXhWVnV3ZmRuTTFJODBVZEhnNTMyM0FTNHl2aWdDTHRDek1ySDFyeUlrWHRpMUlpbkRvUmRCa1ZvLVJPWEw2eFFuNUtwYWJBWEVEYks1SUxJZlM4dDZva2ZQeTg3cHZfaU4xdzhXNG9TOUNQX09OVnVUc1ZHSWVMNjBvd0U2aGtScFNuSWk2amlMM3M2TmlDUTlMVE05SkJzU2FGX3lR?oc=5",
+     "title": "Venezuelan man shot by US immigration agent in Texas is released from federal custody",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZjY0ZjJ2V3pXVWRzbkdLVE1TUTkzOFhNVVlzbUNOcC16dGR2OG9wWmY3eHJZRk1Kbnk2OFRoaEdKM0FFYW1ZbXVqRGptVTRmRmsxOFRTQVpBME0yc09WOHdabWpOeHAxRGVxRy1IMzhObEJfRlNOZld2MnNpX1ZnTEJoODhXOWtUYTRoSG00OW93cDR1MndUb3NuNXFHWlE?oc=5",
+     "title": "Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "04dd76060048",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
+     "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+     "bias": "lean-left",
+     "lead": "News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
+     "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
+     "bias": "unrated",
+     "lead": "Pro-democracy activist Jimmy Lai, who is serving a 20-year prison sentence in Hong Kong, has been taken to hospital, according to the Financial Times."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+     "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+     "bias": "center",
+     "lead": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTFJqcERuQkZQNy1XcDAzZ0ZhbzBRcjlYbEp0c05fZmQ5YUo5enB4ZFRvTUh0X2FON1IxU1FndF9qcV9YNjNsbmRkQ0lFVFBQMjdfY25iSkVHT1o0aHlPQVRxbzVrSnJzQzVtcklKamJGelRRQ003N0ZOZm80S2VldWVLSV9HaUpvUUJHQXQ0aktDSnJCQU83aTFvcFlSRXNBdXJvNVktaDN2TGFWc1VvOTZzTQ?oc=5",
+     "title": "US urges humanitarian release of jailed Hong Kong activist Jimmy Lai",
+     "bias": "center",
+     "lead": ""
     }
    ]
   },
@@ -711,39 +695,31 @@
    ]
   },
   {
-   "id": "04dd76060048",
+   "id": "5d71b83c5340",
    "sources": [
     {
-     "name": "New York Times",
+     "name": "Fox News",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
-     "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+     "url": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops",
+     "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
+     "bias": "right",
+     "lead": "President Volodymyr Zelenskyy announced Ukraine's FP-7 ballistic missile hit a Russian military target in the Kherson region, with Fire Point confirming."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+     "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
      "bias": "lean-left",
-     "lead": "News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law."
+     "lead": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities."
     },
     {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
-     "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
-     "bias": "unrated",
-     "lead": "Pro-democracy activist Jimmy Lai, who is serving a 20-year prison sentence in Hong Kong, has been taken to hospital, according to the Financial Times."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-     "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-     "bias": "center",
-     "lead": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTFJqcERuQkZQNy1XcDAzZ0ZhbzBRcjlYbEp0c05fZmQ5YUo5enB4ZFRvTUh0X2FON1IxU1FndF9qcV9YNjNsbmRkQ0lFVFBQMjdfY25iSkVHT1o0aHlPQVRxbzVrSnJzQzVtcklKamJGelRRQ003N0ZOZm80S2VldWVLSV9HaUpvUUJHQXQ0aktDSnJCQU83aTFvcFlSRXNBdXJvNVktaDN2TGFWc1VvOTZzTQ?oc=5",
-     "title": "US urges humanitarian release of jailed Hong Kong activist Jimmy Lai",
-     "bias": "center",
-     "lead": ""
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/22/world-news/ukraine-launches-new-fp-7-missile-as-5000-russian-troops-wiped-out/",
+     "title": "Moment Ukraine unleashes new homegrown ballistic missile on Russian forces",
+     "bias": "lean-right",
+     "lead": "\"Thank you to the developers. Thank you to the manufacturers. Thank you to the warriors for their accuracy. Glory to Ukraine!\" President Zelensky said."
     }
    ]
   }

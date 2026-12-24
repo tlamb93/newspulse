@@ -1,24 +1,24 @@
 {
- "generatedAt": "2026-12-24T16:07:06.245Z",
+ "generatedAt": "2026-12-24T19:11:42.883Z",
  "stories": [
   {
-   "id": "6293e847ce37",
+   "id": "ee83633176ea",
    "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece",
-     "title": "Russia-Ukraine Christmas truce begins after deadly missile and drone attacks",
-     "bias": "unrated",
-     "lead": "A fragile 48-hour Christmas ceasefire between Russia and Ukraine is set to begin following deadly Russian missile and drone attacks across Ukraine. The strikes reportedly killed several people, damaged residential buildings and critical infrastructure, and disrupted electricity supplies. The temporary truce is the first of three planned ceasefires over the festive period. With previous ceasefires …"
-    },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "url": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
+     "title": "Christmas: What do Ukrainians and Russians think about the truce?",
      "bias": "unrated",
-     "lead": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire. Our correspondent Emmanuelle Chaze tells us more."
+     "lead": "The Christmas ceasefire between Russia and Ukraine appears to be largely holding, despite reports of violations from both sides. Ukraine's air force says it detected Russian drones over the south-eastern region of Zaporizhzhia after the truce began late on Wednesday. And in the eastern city of Kramatorsk, local officials say a Russian strike left residents without gas. Neither report could be inde…"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
+     "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+     "bias": "unrated",
+     "lead": "The U.S.-brokered ceasefire took effect at 11:01 p.m. Wednesday (2101 GMT) (December 23, 2026), after a Russian missile and drone barrage killed 17 people, wounded dozens and forced authorities to close a key bridge in Kyiv, officials said"
     },
     {
      "name": "CBC News",
@@ -26,15 +26,15 @@
      "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
      "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
      "bias": "unrated",
-     "lead": "The first of three U.S.-brokered holiday ceasefires in Ukraine's war with Russia appeared to be mostly holding on Thursday, a day after Russian air strikes killed at least 20 people and dampened hopes for broader peace."
+     "lead": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire."
     },
     {
-     "name": "NPR",
+     "name": "New York Times",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-     "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+     "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+     "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
      "bias": "lean-left",
-     "lead": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks."
+     "lead": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine."
     },
     {
      "name": "Deutsche Welle",
@@ -55,7 +55,60 @@
    ]
   },
   {
-   "id": "6f443d5e7579",
+   "id": "3767885b2950",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled",
+     "title": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
+     "bias": "unrated",
+     "lead": "Before the US and China extended their fragile trade agreement on Wednesday, it came close to unravelling. Just a week earlier in Miami, senior officials from both sides had a “very difficult conversation” regarding the extension of the Busan deal, amid the US tightening chip export controls, growing frustrations over a lack of progress on key outcomes from both sides and an erosion of trust among…"
+    },
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/",
+     "title": "Trump says he will sign export control bill despite reservations",
+     "bias": "center",
+     "lead": "President Trump said Thursday he would sign the chip export package into law, despite previously expressing reservations about the legislation. “I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News in a phone interview. “I’m not going to do a veto.” He said he..."
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Can the US and China preserve their brittle truce in 2027?",
+     "bias": "unrated",
+     "lead": "US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
+     "title": "Trump is caught between China and Congress on chip control bill",
+     "bias": "unrated",
+     "lead": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+     "title": "U.S., China agree to extend their trade truce for 6 months until July",
+     "bias": "unrated",
+     "lead": "The truce, which will last until July 10, 2027, came after Trump waged a trade war in early 2025 with China, pushing up the tariffs on Chinese imports"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "title": "US and China agree to extend trade truce by six months",
+     "bias": "center",
+     "lead": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+    }
+   ]
+  },
+  {
+   "id": "0947089d40e6",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -79,7 +132,7 @@
      "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143?cmp=rss",
      "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
      "bias": "unrated",
-     "lead": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said."
+     "lead": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said. President Asif Ali Zardari called the targeting of mourners at funeral prayers \"an act of extreme cowardice and inhumanity.\""
     },
     {
      "name": "NPR",
@@ -108,60 +161,7 @@
    ]
   },
   {
-   "id": "e1ff5f832cd3",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled",
-     "title": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
-     "bias": "unrated",
-     "lead": "Before the US and China extended their fragile trade agreement on Wednesday, it came close to unravelling. Just a week earlier in Miami, senior officials from both sides had a “very difficult conversation” regarding the extension of the Busan deal, amid the US tightening chip export controls, growing frustrations over a lack of progress on key outcomes from both sides and an erosion of trust among…"
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-     "title": "U.S. and China agree to extend their trade truce for 6 months",
-     "bias": "lean-left",
-     "lead": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
-     "title": "U.S., China agree to extend their trade truce for 6 months until July",
-     "bias": "unrated",
-     "lead": "The truce, which will last until July 10, 2027, came after Trump waged a trade war in early 2025 with China, pushing up the tariffs on Chinese imports"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "title": "US and China agree to extend trade truce by six months",
-     "bias": "center",
-     "lead": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact",
-     "title": "US, China agree to extend trade truce for six months until July 10",
-     "bias": "unrated",
-     "lead": "The trade pact will be extended till July 10, 2027, said US Treasury Secretary Scott Bessent."
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews",
-     "title": "U.S. Extends Trade Truce With China to July",
-     "bias": "center",
-     "lead": "The six-month extension comes as President Trump considers whether to sign or veto legislation aimed at restricting microchips to China."
-    }
-   ]
-  },
-  {
-   "id": "c5eca4e04fde",
+   "id": "0542bf9406f3",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -202,6 +202,14 @@
      "title": "Dutch court orders immediate Meta Glasses ban over privacy concerns",
      "bias": "lean-right",
      "lead": "The court explained “that any normal-looking pair of glasses might be Meta glasses.”"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+     "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+     "bias": "lean-left",
+     "lead": "Meta says it will appeal after court finds smart glasses enable covert filming."
     }
    ]
   },
@@ -259,6 +267,51 @@
    ]
   },
   {
+   "id": "7dc66676d1da",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
+     "title": "Bangladesh: Hasina plans return despite death sentence",
+     "bias": "unrated",
+     "lead": "Ousted Bangladeshi prime minister Sheikh Hasina reportedly plans to return to the country on Saturday, after more than two years in exile in India. Sentenced to death for crimes against humanity, her planned return has heightened political tensions, with at least 26 people killed in political clashes since November."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
+     "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
+     "bias": "unrated",
+     "lead": "Abu Obaidha Arin said that Ms. Hasina outlined plans for her homecoming “by the 26th night” of December and asked supporters to gather at the border between Bangladesh's Jashore district and West Bengal State"
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+     "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+     "bias": "lean-left",
+     "lead": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "bias": "center",
+     "lead": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGFfbVlCX2U5bXBBazRPRWFEbkl6TEo0UmRXNzBJM1NMUTZvZURWSHdUWlVXZUV0ejRYb1hHTno0VjdwLXoxbTcwU2hOdURvTmNTbklubVFKdFR4bWhUUkRMMl9xclF6QUtsYmc4S0t0ZFF4WkJSNmQ3bUZrQWtlXzdNcU94R0EwNkJ6eEE1TjFmanFQZDBDRjlpWXFXdw?oc=5",
+     "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
    "id": "2ba6f8882a9f",
    "sources": [
     {
@@ -304,52 +357,44 @@
    ]
   },
   {
-   "id": "b399ef5ccfdc",
+   "id": "5fbf63c9a230",
    "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
+     "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+     "bias": "unrated",
+     "lead": "Two astronauts aboard the International Space Station (ISS) were making a Christmas Eve spacewalk on Thursday to replace a failed cooling pump on the orbiting laboratory. Canadian Joshua Kutryk and Nasa’s Anil Menon began the spacewalk at 7.22am, the first of three forays outside the ISS that Nasa says may be needed to replace the external cooling loop which shut down unexpectedly on Monday. Video…"
+    },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
-     "title": "Bangladesh: Hasina plans return despite death sentence",
+     "url": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
+     "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
      "bias": "unrated",
-     "lead": "Ousted Bangladeshi prime minister Sheikh Hasina reportedly plans to return to the country on Saturday, after more than two years in exile in India. Sentenced to death for crimes against humanity, her planned return has heightened political tensions, with at least 26 people killed in political clashes since November."
+     "lead": "Canadian astronaut Joshua Kutryk and NASA’s Anil Menon started a Christmas Eve spacewalk outside the International Space Station on Thursday to replace a failed external cooling pump. A follow-up spacewalk is scheduled for Saturday."
     },
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
-     "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
-     "bias": "unrated",
-     "lead": "Abu Obaidha Arin said that Ms. Hasina outlined plans for her homecoming “by the 26th night” of December and asked supporters to gather at the border between Bangladesh's Jashore district and West Bengal State"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-     "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-     "bias": "center",
-     "lead": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
-    },
-    {
-     "name": "AP News",
+     "name": "CBS News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGFfbVlCX2U5bXBBazRPRWFEbkl6TEo0UmRXNzBJM1NMUTZvZURWSHdUWlVXZUV0ejRYb1hHTno0VjdwLXoxbTcwU2hOdURvTmNTbklubVFKdFR4bWhUUkRMMl9xclF6QUtsYmc4S0t0ZFF4WkJSNmQ3bUZrQWtlXzdNcU94R0EwNkJ6eEE1TjFmanFQZDBDRjlpWXFXdw?oc=5",
-     "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+     "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+     "title": "Urgent Christmas Eve spacewalk begins space station repair",
      "bias": "lean-left",
-     "lead": ""
+     "lead": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete."
     },
     {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3k3ampaRmFQX1gxN1N2M0Q2cjNNRldGNVpFaXlpTDUtQVNfWFZLQ1NoY1NqbFZ6WlJpQkJWQUZ2NU9nVjAxbjhjSU1HNVJBVmRidUVPTmlUbklJQjhnVmNHUXJMeDRnY1I0ejczYVJad0owU255V1k2eGZHR2lxbF9lZnVrNnhwWG1EbjZFbFd6T2JoLS04N2Y2R25wbVN1RExqQmJiSHBsT3FvdTZuekVaeXpISWRMOXlnVlJMU1dWdw?oc=5",
-     "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
-     "bias": "center",
-     "lead": ""
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump",
+     "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+     "bias": "unrated",
+     "lead": "The Dec 24 spacewalk is the first of what may be three needed to fix a failed cooling pump."
     }
    ]
   },
   {
-   "id": "97d1d634c59f",
+   "id": "876517f67684",
    "sources": [
     {
      "name": "CBC News",
@@ -360,12 +405,12 @@
      "lead": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status. Somali communities say the push is the latest example of scapegoating and discrimination amid years of relentless attacks from Trump."
     },
     {
-     "name": "Washington Times",
+     "name": "New York Times",
      "country": "US",
-     "url": "https://www.washingtontimes.com/news/2026/dec/23/judge-hits-pause-dhs-policy-revoking-somali-refugee-status/",
-     "title": "Judge hits pause on DHS policy revoking Somali refugee status",
-     "bias": "right",
-     "lead": "A federal judge told Homeland Security on Wednesday that it must halt its plans to deport Somali refugees who haven't yet won a permanent status in the U.S., saying he needs more time to hear arguments."
+     "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+     "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+     "bias": "lean-left",
+     "lead": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul."
     },
     {
      "name": "Reuters",
@@ -374,14 +419,6 @@
      "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
      "bias": "center",
      "lead": ""
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
-     "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
-     "bias": "lean-left",
-     "lead": "The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge."
     },
     {
      "name": "CBS News",
@@ -396,51 +433,6 @@
      "country": "US",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURBa1NaQ1E?oc=5",
      "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "3a1aae8f24df",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
-     "title": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
-     "bias": "unrated",
-     "lead": "Snowstorms, heavy rain and fierce winds sweeping across the United States were disrupting holiday travel for millions on Wednesday, the busiest day of the year at US airports, with dangerous conditions expected through Christmas Day."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-     "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
-     "bias": "lean-left",
-     "lead": "Holiday travelers in the central and eastern U.S. are bracing for a stormy Christmas Eve. Heavy rain on Thursday could cause flooding from New York to Maine during one of the busiest travel seasons"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-     "title": "Severe weather threatens busy US holiday travel",
-     "bias": "center",
-     "lead": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-     "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
-     "bias": "lean-left",
-     "lead": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUN0OEpseFg1YTBBTUJ0N1pDMHppVUNqblUzRWZRNmNtY29yN2gxWmVNcnR2S2JKTlpMcUU3dXNoRl93d1JwQ3ZRbEx2cnV2TmxKRTlCWlg0UFBpNVg3QUNsR0k2X3hTemFCNlQxQ29ZbEc3R2p3c0FPdnNDbi0xbUpabWlVSkpWLXROSzZGU1hZMnZOZk1YcG5EYWxvLXluN0Y3MGtGck8wOHhL?oc=5",
-     "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
      "bias": "lean-left",
      "lead": ""
     }
@@ -492,53 +484,103 @@
    ]
   },
   {
-   "id": "1f29efeabf8d",
+   "id": "20250503e1b1",
    "sources": [
     {
-     "name": "Washington Times",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
+     "title": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
+     "bias": "unrated",
+     "lead": "Snowstorms, heavy rain and fierce winds sweeping across the United States were disrupting holiday travel for millions on Wednesday, the busiest day of the year at US airports, with dangerous conditions expected through Christmas Day."
+    },
+    {
+     "name": "CBS News",
      "country": "US",
-     "url": "https://www.washingtontimes.com/news/2026/dec/23/lawmakers-express-opposition-us-military-action-cuba/",
-     "title": "Lawmakers express opposition to U.S. military action in Cuba",
-     "bias": "right",
-     "lead": "Several members of Congress have made clear in recent days that they don't want military action in Cuba without their approval, in a sign of increased wariness on Capitol Hill of the administration's military agenda."
+     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+     "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
+     "bias": "lean-left",
+     "lead": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country."
     },
     {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-     "title": "Why talk of US military action against Cuba is growing",
+     "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+     "title": "Severe weather threatens busy US holiday travel",
      "bias": "center",
-     "lead": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying."
+     "lead": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
     },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUN0OEpseFg1YTBBTUJ0N1pDMHppVUNqblUzRWZRNmNtY29yN2gxWmVNcnR2S2JKTlpMcUU3dXNoRl93d1JwQ3ZRbEx2cnV2TmxKRTlCWlg0UFBpNVg3QUNsR0k2X3hTemFCNlQxQ29ZbEc3R2p3c0FPdnNDbi0xbUpabWlVSkpWLXROSzZGU1hZMnZOZk1YcG5EYWxvLXluN0Y3MGtGck8wOHhL?oc=5",
+     "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "5c4c731171bd",
+   "sources": [
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/cuba-on-edge-as-rumors-of-potential-u-s-military-action-rattle-island",
-     "title": "Cuba on edge as rumours of potential US military action rattle island",
+     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-suspends-lebanon-protests-for-christmas-holiday",
+     "title": "Hezbollah suspends Lebanon protests for Christmas holiday",
      "bias": "unrated",
-     "lead": "Reports, while unconfirmed, have sparked anxiety and confusion on the streets of Havana."
+     "lead": "BEIRUT, Dec 24 - The Lebanese armed group Hezbollah said on Thursday that it would suspend anti-government protests on December 24 and 25, after growing fears that its demonstrations would disrupt Christmas celebrations."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+     "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+     "bias": "lean-left",
+     "lead": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVBqb3ZnMm5LRGFENzh5cXU1dDBxN2hWblVTNS1RM1Rwcm9CWXc3SktMV0Iydk9nNkRFemFkRHRRNjF6a09WSmJNMEpaUk5CbnY5SWU4eElQVnZIZEcwaTBWendIY19Mbnp1d2UyTlpTRlRQeUJLNnQ2cVpMdlNXQUM2a0loMEJVejJEbnpDRnRXdzlqRjFvbnJwS0h2YjlQdmd0RnpScDQtQW9FaHhXTC1odXVSdm8?oc=5",
+     "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "a0f5c41312a0",
+   "sources": [
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-24/australians-christmas-eve-last-minute-shopping/107532042",
+     "title": "Shoppers flock for seafood, last-minute presents on Christmas Eve",
+     "bias": "unrated",
+     "lead": "Amidst the retail chaos triggered by the hack of Woolworths, collapse of David Jones and rising interest rates, Australians raced to pick up their last-minute prawns and presents."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/whats-open-closed-christmas-eve-2026/",
+     "title": "What's open and closed on Christmas Eve?",
+     "bias": "lean-left",
+     "lead": "Most grocery stores and retailers are open on Christmas Eve, although some businesses may have reduced hours. Here's what to know."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
-     "title": "Cuba on edge as rumors of potential US military action rattle island",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+     "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
      "bias": "center",
      "lead": ""
     }
    ]
   },
   {
-   "id": "399fdb51d7a1",
+   "id": "180545bf75be",
    "sources": [
-    {
-     "name": "Washington Times",
-     "country": "US",
-     "url": "https://www.washingtontimes.com/news/2026/dec/23/venezuelan-man-who-shot-ice-officer-texas-later-pleaded-guilty/",
-     "title": "Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released",
-     "bias": "right",
-     "lead": "A Venezuelan man who was shot by a U.S. Immigration and Customs Enforcement officer and later pleaded guilty to a misdemeanor assault charge was released from federal custody Wednesday as prosecutors in Texas investigate the shooting, his attorney said."
-    },
     {
      "name": "Straits Times",
      "country": "Singapore",
@@ -566,155 +608,15 @@
    ]
   },
   {
-   "id": "148d908c1b58",
+   "id": "b6c8e299688d",
    "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/policy/energy-environment/6301319-epa-to-expedite-herbicide-assessments/",
-     "title": "Trump orders EPA to finish 4 pesticide reviews by early 2029 amid MAHA ire over farm bill deadline extension",
-     "bias": "center",
-     "lead": "President Trump has ordered the Environmental Protection Agency (EPA) to take on four particularly controversial substances at a more rapid pace after signing a farm bill that gave the EPA five extra years to review pesticides. The Wednesday evening memo throws a bone to activists aligned with the \"Make America Healthy Again\" (MAHA) movement who..."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trump-signs-first-us-farm-bill-since-2018-as-growers-struggle-with-high-costs",
-     "title": "Trump signs first US farm Bill since 2018 as growers struggle with high costs",
-     "bias": "unrated",
-     "lead": "The signing gives farmers and food programmes certainty about government policies."
-    },
     {
      "name": "New York Times",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
-     "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+     "url": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html",
+     "title": "Judge Dismisses Lawsuit Against Trump Presidential Library",
      "bias": "lean-left",
-     "lead": "To pass the spending measure, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
-     "title": "Trump signs sweeping 5-year farm bill",
-     "bias": "lean-left",
-     "lead": "The 1,370-page legislation is projected to cost roughly $1.4 trillion over the next decade. It's the first farm bill Congress has passed since 2018."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWJBd2l2QW4xUnFFbGg5R0l4UHdHRW04QUdRRVU5UzV4Rzh3TkwzRGNSZ0tkemNTbkVXVFhMZ2Ftbm12WmdDVXVhZTd3SkFoUXhGMkw1LWdGUzZSb3AwY1hLRC1WQU9sSGIxSTRQS1h2VjE0eEJ6WTE5a05YLV9tbWRvS09jYU5qZTJEcW9yOG9IRXNWTUF2eTNRdHVOdGVsV2c?oc=5",
-     "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "69668547e39c",
-   "sources": [
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-24/australians-christmas-eve-last-minute-shopping/107532042",
-     "title": "Shoppers flock for seafood, last-minute presents on Christmas Eve",
-     "bias": "unrated",
-     "lead": "Amidst the retail chaos triggered by the hack of Woolworths, collapse of David Jones and rising interest rates, Australians raced to pick up their last-minute prawns and presents."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
-     "title": "Urgent Christmas Eve spacewalk begins space station repair",
-     "bias": "lean-left",
-     "lead": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump",
-     "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
-     "bias": "unrated",
-     "lead": "The Dec 24 spacewalk is the first of what may be three needed to fix a failed cooling pump."
-    }
-   ]
-  },
-  {
-   "id": "32d82a2d188c",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
-     "title": "Kenya officially Ebola-free: health ministry",
-     "bias": "unrated",
-     "lead": "The East African country recorded its first-ever case of Ebola on October 6 -- a Kenyan man who had travelled from the Democratic Republic of Congo"
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/health/kenya-ebola-outbreak-over-9.7472785?cmp=rss",
-     "title": "Kenya declares end of Ebola outbreak after 42-day countdown",
-     "bias": "unrated",
-     "lead": "Kenya's outbreak was part of a continuing epidemic centered on Congo that is the second-largest on record globally."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-     "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-     "bias": "center",
-     "lead": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
-    }
-   ]
-  },
-  {
-   "id": "52025d993dbc",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/policy/international/6301314-uae-exits-world-liberty-financial/",
-     "title": "UAE official ditches stake in Trump family crypto company: Report",
-     "bias": "center",
-     "lead": "A top government official in the United Arab Emirates (UAE) donated its sizable stake in World Liberty Financial, the Trump family’s cryptocurrency venture, pulling back from the company as Democrats vow to investigate the deal when they retake the majority in Congress. A firm tied to UAE national security adviser Sheikh Tahnoon bin Zayed al..."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY2d3Z0hZZ3pYaE1mRGh2b3lXeE5VdjcyZmJLUGNIcUh5MjFZbUtIak04SGtteEZNT29hN3BKQ2lpMU81b0NTMTRLVjBBcnB4UmJram1sbl9wR1dBeXdfZmNneXYzUzlsTnlHckFuTTd2eVdCUjF3YjNCWGJkVGNWVTlBenpJX0pEMUxOREFQRWdROGdwWHUxOE43VmtpaU5KQWJaOVhHNUVOTGlnb3FhblBwQlFsMUxMQnlkM09xUmY1Q2VERmVEOVVPSVFtdw?oc=5",
-     "title": "Entity backed by UAE's Zayed Al Nahyan divests stake in Trump-backed crypto venture, WSJ reports",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/uae-investors-exit-world-liberty-financial-stake/",
-     "title": "UAE investors pull stake in Trump family crypto company",
-     "bias": "lean-left",
-     "lead": "UAE-affiliated investors donated their ownership interest in World Liberty Financial to an independent trust."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBEakxYa0lBbE14S2dHeU5iY0ZOVnp6aFEwYWhMa0Y5S3AtY2MyLWFXdXl3aWVyeFpkdzJYdDJyUGttSkdzYXZpYTFOY0ZZZU1nTzR3Nnp1Q050MXRrQWc2NVF4ZV9fb2pia2lhR2hZa2dvRmxibjJoUEM1Y3pnWHR3?oc=5",
-     "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "0455dedc2fbc",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/",
-     "title": "Judge dismisses challenge to planned Trump library in Miami",
-     "bias": "center",
-     "lead": "A federal judge on Wednesday dismissed a lawsuit brought by Miami residents and a local nonprofit over a Florida state land donation for President Trump’s future presidential library and museum, ruling that the group likely had no right to sue. “In plain English, just because you dislike something doesn’t mean you can sue to stop..."
+     "lead": "A federal judge in Florida said the plaintiffs lacked standing to block construction of a 47-story skyscraper in downtown Miami, saying their arguments were “based in speculation.”"
     },
     {
      "name": "Reuters",
@@ -725,25 +627,91 @@
      "lead": ""
     },
     {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html",
-     "title": "Judge Dismisses Lawsuit Against Trump Presidential Library",
-     "bias": "lean-left",
-     "lead": "A federal judge in Florida said the plaintiffs lacked standing to block construction of a 47-story skyscraper in downtown Miami, saying their arguments were “based in speculation.”"
-    },
-    {
      "name": "Fox News",
      "country": "US",
      "url": "https://www.foxnews.com/politics/trump-miami-presidential-library-lawsuit-dismissed",
      "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
      "bias": "right",
      "lead": "U.S. District Judge Rodolfo Ruiz tossed a challenge to Trump's proposed downtown Miami presidential library, noting plans remain in preliminary stages."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGE0azJHVWZEeXZJTUtxa1pMbkdiZDFvSloyVVItcVVabktORDlHQzVDRjZPaWM0M0JDNVRiYTRmLXdEQmN4MVcwbXYwRjFzRjhDM18zX1AxRGI2ZzhOZ3NhY3Q3WjFvenlzMk1BVUVJdW81VzNELWNhaTJmX0NiQzZNM3c5VzdWSnJ2WVhNcUk?oc=5",
+     "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
   {
-   "id": "04dd76060048",
+   "id": "a7468c3b94f3",
+   "sources": [
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/taliban-provides-proof-american-death-years-denying-knowledge-fate",
+     "title": "Taliban provides proof of American's death after years of denying knowledge of his fate",
+     "bias": "right",
+     "lead": "U.S. DNA testing confirms the death of Afghan American Mahmood Shah Habibi, missing since 2022, as his family calls for the return of his remains and accountability from the Taliban."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5",
+     "title": "US confirms death of missing Afghan-born American identified by DNA testing, family says",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/24/world-news/afghan-american-mahmood-habibi-confirmed-dead-by-dna-given-by-taliban/",
+     "title": "Taliban provides proof of American’s death after years of denying knowledge of his fate",
+     "bias": "lean-right",
+     "lead": "Although the Taliban denied involvement in his disappearance, several indicators over the years cut against the narrative."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHVLVjFoeEJON21ZR1JVeFY3LVFtVktDNW5seWlwZFNnLTVtRld5WWdncXc5TTc0MWtOSVZFOEg1dDFDM0V4QjRwcXFPTDZwSU1mOWpnUHpMeHdRLXRac0JfTjJVZGN6c2FST1pIa3YwVzBab0dmcEF4SW40XzZ5SmdsZ0xSZUsyMmw0?oc=5",
+     "title": "US confirms the death of a missing Afghan American businessman after Taliban provides DNA samples",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "3701b2cd1c01",
+   "sources": [
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+     "title": "Why talk of US military action against Cuba is growing",
+     "bias": "center",
+     "lead": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/cuba-on-edge-as-rumors-of-potential-u-s-military-action-rattle-island",
+     "title": "Cuba on edge as rumours of potential US military action rattle island",
+     "bias": "unrated",
+     "lead": "Reports, while unconfirmed, have sparked anxiety and confusion on the streets of Havana."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+     "title": "Cuba on edge as rumors of potential US military action rattle island",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "22db03e800c8",
    "sources": [
     {
      "name": "New York Times",
@@ -760,14 +728,6 @@
      "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
      "bias": "unrated",
      "lead": "Pro-democracy activist Jimmy Lai, who is serving a 20-year prison sentence in Hong Kong, has been taken to hospital, according to the Financial Times."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-     "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-     "bias": "center",
-     "lead": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
     },
     {
      "name": "Reuters",

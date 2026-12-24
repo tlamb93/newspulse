@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23T21:57:58.980Z",
+ "generatedAt": "2026-12-24T01:30:10.742Z",
  "stories": [
   {
-   "id": "a3b3b218358d",
+   "id": "5c47afb9f4d8",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -13,20 +13,20 @@
      "lead": "Russia launched missiles and drones at Ukraine’s capital Kyiv and other major cities on Wednesday just hours before a Christmas ceasefire was due to begin, after a heavy night of attacks that killed at least ‌19 people and left dozens injured. In the southeastern city of Zaporizhzhia, under increasingly ferocious attack in recent weeks, nine people were killed in overnight and morning attacks, loc…"
     },
     {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
-     "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
-     "bias": "unrated",
-     "lead": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and injuring several civilians. Ukraine, meanwhile, says it has struck a Russian military target using its first domestically produced ballistic missile. But will t…"
-    },
-    {
      "name": "CBC News",
      "country": "Canada",
      "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792?cmp=rss",
      "title": "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
      "bias": "unrated",
      "lead": "Foreign Affairs Minister Anita Anand has confirmed a Russian drone strike in Kyiv on Tuesday damaged a building housing Canadian government accommodations, but all staff are \"safe and accounted for.\" On Wednesday, Russia launched missiles and drones at Kyiv and other major cities, just hours before a Christmas ceasefire was due to begin."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+     "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+     "bias": "unrated",
+     "lead": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both sides have threatened immediate retaliation if the truce is breached."
     },
     {
      "name": "Deutsche Welle",
@@ -37,12 +37,12 @@
      "lead": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now."
     },
     {
-     "name": "Fox News",
+     "name": "New York Post",
      "country": "US",
-     "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
-     "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
-     "bias": "right",
-     "lead": "Russian missile attacks killed civilians in Ukraine hours before a planned Christmas ceasefire, as Volodymyr Zelenskyy slammed Vladimir Putin."
+     "url": "https://nypost.com/2026/12/23/world-news/10-killed-after-russian-missile-barrages-slam-ukraine-on-eve-of-christmas-cease-fire/",
+     "title": "10 killed after Russian missile barrages slam Ukraine on eve of Christmas cease-fire",
+     "bias": "lean-right",
+     "lead": "“Ahead of the agreed Christmas cease-fire, Russia is displaying its utterly asinine evil and its desire to destroy lives,” Ukrainian President Volodymyr Zelensky said in a post on X."
     },
     {
      "name": "The Hindu",
@@ -55,7 +55,60 @@
    ]
   },
   {
-   "id": "d498e1a01094",
+   "id": "97ec09fc41d5",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+     "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+     "bias": "unrated",
+     "lead": "The US and China have agreed to extend their trade truce by half a year, US President Donald Trump said on Wednesday, days after he met with Chinese leader Xi Jinping in Miami. “The United States has just agreed on a six-month extension of our Busan Agreement on trade,” Trump said, adding that “people were worried about that”. “Both sides will avoid further escalation. That means tariffs,” Trump s…"
+    },
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/",
+     "title": "Trump signs farm bill into law",
+     "bias": "center",
+     "lead": "{beacon} Energy & Environment Energy & Environment The Big Story Trump signs farm bill President Trump signed the $1.4 trillion farm bill into law at Mar-a-Lago on Wednesday, reauthorizing farm programs for the next five years. © Jacquelyn Martin, Associated Press The law also delays the implementation of cuts to the Supplemental Nutrition Assistance..."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+     "title": "US and China extend trade truce by six months, freezing tariffs until July",
+     "bias": "unrated",
+     "lead": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until 10 July and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+     "title": "US and China extend trade truce by 6 months, Trump administration says",
+     "bias": "lean-left",
+     "lead": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
+     "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+     "bias": "unrated",
+     "lead": "The Trump administration says the U.S. and China will extend their trade truce by six months until July 10, 2027"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "title": "US-China trade truce extended by six months",
+     "bias": "center",
+     "lead": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+    }
+   ]
+  },
+  {
+   "id": "dbdb24dbc669",
    "sources": [
     {
      "name": "The Hindu",
@@ -64,6 +117,14 @@
      "title": "Clint Eastwood dies at 96: Remembering the Hollywood legend’s life and legacy",
      "bias": "unrated",
      "lead": "Legendary Hollywood actor and filmmaker Clint Eastwood died on December 22, 2026, at the age of 96. According to a family spokesperson, he died peacefully of natural causes at his ranch in Carmel, California. Over a career spanning more than seven decades, Eastwood became one of cinema’s most recognisable figures. From the mysterious Man With No Name to one of Hollywood’s most respected filmmakers…"
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/video/hollywood-legends-remember-clint-eastwood/",
+     "title": "Hollywood legends remember Clint Eastwood",
+     "bias": "lean-left",
+     "lead": "Clint Eastwood died on Tuesday at the age of 96. Described by Sylvester Stallone as a \"cinematic giant,\" Eastwood's influence on Hollywood as an actor and director was unparalleled. Jonathan Vigliotti looks back at his life and work."
     },
     {
      "name": "France 24",
@@ -82,33 +143,78 @@
      "lead": "Legendary American actor and director Clint Eastwood died Tuesday at the age of 96. Stars such as Arnold Schwarzenegger, Steven Spielberg, Hilary Swank and Morgan Freeman posted tributes to the Hollywood icon."
     },
     {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/22/us/clint-eastwood-carmel-mayor.html",
-     "title": "Clint Eastwood Ran for Carmel Mayor to Make Ice Cream Great Again",
-     "bias": "lean-left",
-     "lead": "Clint Eastwood, fed up with his seaside village’s red tape on businesses, ran for mayor of Carmel, Calif., and made it easier for shops to sell to tourists."
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Clint Eastwood, Hollywood star and director, dies at 96",
-     "bias": "unrated",
-     "lead": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024."
-    },
-    {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-     "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+     "url": "https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss",
+     "title": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
      "bias": "center",
-     "lead": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+     "lead": "Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210",
+     "title": "Clint Eastwood's biggest hits and where to watch them",
+     "bias": "unrated",
+     "lead": "From a gun-slinging drifter to a no-nonsense police inspector, take a look back at some of Clint Eastwood's memorable movie roles."
     }
    ]
   },
   {
-   "id": "bba91c2def44",
+   "id": "10caf0ecb7de",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+     "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
+     "bias": "unrated",
+     "lead": "Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader Wednesday after the world body's General Assembly ratified her to fill in as secretary-general from January 1 to February 28. Her appointment as caretaker follows a two-month deadlock that saw UN members fail to agree on a new chief for the first time since 1961."
+    },
+    {
+     "name": "Buenos Aires Times",
+     "country": "Argentina",
+     "url": "https://www.batimes.com.ar/news/world/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader-after-deadlock.phtml",
+     "title": "Guyanese diplomat Catherine Pollard sworn in as UN interim leader after deadlock",
+     "bias": "unrated",
+     "lead": "United Nations Security Council votes to name Guyanese diplomat Catherine Pollard, a top UN official, as the world body's interim leader after being unable to select a new permanent chief. Leer más"
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo",
+     "title": "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo",
+     "bias": "right",
+     "lead": "Catherine Pollard becomes the United Nations' first woman caretaker secretary-general, from Jan. 1 through Feb. 28, 2027, amid a deadlock over a successor."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
+     "title": "Catherine Pollard sworn in as UN interim chief",
+     "bias": "unrated",
+     "lead": "The Council has been engaged since July in a complex selection process to replace Portugal's Antonio Guterres, whose term ends on December 31"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+     "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+     "bias": "lean-left",
+     "lead": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/un-appoints-senior-insider-for-temporary-caretaker-after-deadlock",
+     "title": "UN appoints caretaker amid deadlock over who will succeed UN chief Guterres",
+     "bias": "unrated",
+     "lead": "Deadlock over the next UN leader underscores the depth of the crisis at the UN."
+    }
+   ]
+  },
+  {
+   "id": "0bc2895dbf59",
    "sources": [
     {
      "name": "France 24",
@@ -121,18 +227,10 @@
     {
      "name": "NPR",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-     "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
+     "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
      "bias": "lean-left",
-     "lead": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
-     "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
-     "bias": "unrated",
-     "lead": "The U.S. leader had endorsed Mr. Netanyahu in Israel's October election but has said he's on the “same wavelength” with Mr. Eisenkot when it comes to their approach to Iran"
+     "lead": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago."
     },
     {
      "name": "CBC News",
@@ -151,6 +249,14 @@
      "lead": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
     },
     {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/key-takeaways-from-donald-trump-gadi-eisenkot-meeting/article71847566.ece",
+     "title": "Key takeaways from Donald Trump-Gadi Eisenkot meeting",
+     "bias": "unrated",
+     "lead": "This is the first meeting between the two leaders after Mr. Eisenkot had taken charge as new Israeli PM"
+    },
+    {
      "name": "Fox News",
      "country": "US",
      "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
@@ -161,113 +267,15 @@
    ]
   },
   {
-   "id": "6afdd4a2de70",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/",
-     "title": "Live updates: Trump courts farmers as he signs farm bill; judge pauses Somali refugee deportation plan",
-     "bias": "center",
-     "lead": "President Trump held a ceremony Wednesday afternoon at Mar-a-Lago to sign the $1.4 trillion farm bill, touting the benefits to farmers and ranchers. The farm bill, a five-year reauthorization of farm programs, passed the Senate last week and will delay the implementation of cuts to the Supplemental Nutrition Assistance Program until 2030. The planned cuts..."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees",
-     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-     "bias": "unrated",
-     "lead": "BOSTON, Dec 23 - A federal judge temporarily blocked US President Donald Trump's administration on Wednesday from making more than 4,400 Somali immigrants who were admitted to the US as refugees subject to deportation."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
-     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
-     "title": "Federal judge blocks Somali refugee deportation policy through Jan. 8",
-     "bias": "right",
-     "lead": "A federal judge in Massachusetts temporarily blocked the Trump administration from enforcing its directive targeting thousands of Somali refugees for deportation."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
-     "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
-     "bias": "lean-left",
-     "lead": "The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
-     "title": "Judge pauses Trump administration's plan to deport Somali refugees",
-     "bias": "lean-left",
-     "lead": "A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees."
-    }
-   ]
-  },
-  {
-   "id": "a6213ad5ae03",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
-     "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
-     "bias": "unrated",
-     "lead": "Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections following the discharge of its last patient. The outbreak started in October after ‌an infected traveller arrived in Kenya from the ⁠Democratic Republic of Congo via Uganda, exposing lapses in border screening systems."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
-     "title": "Kenya officially Ebola-free: health ministry",
-     "bias": "unrated",
-     "lead": "The East African country recorded its first-ever case of Ebola on October 6 -- a Kenyan man who had travelled from the Democratic Republic of Congo"
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/health/kenya-ebola-outbreak-over-9.7472785?cmp=rss",
-     "title": "Kenya declares end of Ebola outbreak after 42-day countdown",
-     "bias": "unrated",
-     "lead": "Kenya's outbreak was part of a continuing epidemic centered on Congo that is the second-largest on record globally."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-     "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-     "bias": "center",
-     "lead": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGQzckF4N1NyaDM3bmpXUlRNUWFEcTUtcHIzSmRxU011ZG9XeGhaZE16dWJsVjQ2Z3VveEthaTc0aUx3d194WDc0ZlZhVllTVHEwQkZWZnJycWhtbDAwNWE4bkJuenZycDdIdlhvSEl2U2lEd2ZzdHRjY2EtS1hCN1JKZTRKNzlnMk1CVg?oc=5",
-     "title": "Kenya declared Ebola-free after 42 days with no new infections",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
    "id": "901cd7faaebf",
    "sources": [
     {
-     "name": "CBS News",
+     "name": "NPR",
      "country": "US",
-     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-     "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+     "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
      "bias": "lean-left",
-     "lead": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country."
+     "lead": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what's expected to be the busiest travel day of the season."
     },
     {
      "name": "France 24",
@@ -294,12 +302,12 @@
      "lead": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
     },
     {
-     "name": "NPR",
+     "name": "CBS News",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-     "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+     "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
      "bias": "lean-left",
-     "lead": "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast."
+     "lead": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country."
     },
     {
      "name": "AP News",
@@ -312,7 +320,7 @@
    ]
   },
   {
-   "id": "a0b2f5bf31b3",
+   "id": "8526b917b344",
    "sources": [
     {
      "name": "CBC News",
@@ -347,6 +355,14 @@
      "lead": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon."
     },
     {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZ3UDRNc1JKeDYtbU50WnFzS3hzRkpwdHRPa19NZzdzbUQzRXV3WTkxX1lQUzRKQnpjUVBRZUM3Q0hvTjl6TDM0RllGM3BPMndBVE1hcjNOaE0zNGhQNmtsRTA2OWdIZDVGTEJDV0lCRFFTMUg5dXl4U2pkdFA5SVdWRjBpVG1WQXlJRlozZ3E3ay1CR2hLdG11SWc?oc=5",
+     "title": "Latest landslide in southern Peru kills at least 23 people",
+     "bias": "center",
+     "lead": ""
+    },
+    {
      "name": "AP News",
      "country": "US",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ1NwRm01eXY1c0xIME9SUHRoQU5kQ2dha25VT25ianJ5YkJDNUNhLWhXaDFUcmd5elI0LTdyM2lYWlVCcXN5VTRPdUI2NUdCclZnQjJHb18xeHEwWUhfS3ZGV2VRaG9NQ2NKOS1ueHdXdTFjVjR2c003RHRJOXBxaHp4REFXbWFpMXZkV1UtWk40M2xEU3c?oc=5",
@@ -357,7 +373,187 @@
    ]
   },
   {
-   "id": "bab1673a364d",
+   "id": "b36eac754dd5",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use",
+     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+     "bias": "unrated",
+     "lead": "SpaceX said on Wednesday it imposed speed limits on its Starlink satellite internet service in Ukraine in October over suspected unauthorised drone use, a move Ukrainian officials have said disrupted military operations against Russia. Elon Musk’s space company said ‌it took action after learning that satellite connections supplied under a US Air Force contract for Ukraine were being used for dron…"
+    },
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
+     "title": "SpaceX responsible for Ukraine Starlink restrictions",
+     "bias": "center",
+     "lead": "{beacon} Defense &National Security Defense &National Security The Big Story SpaceX admits it limited Ukraine's Starlink Elon Musk's company SpaceX has made a stunning admission that it was behind restrictions on Ukraine’s access to the satellite-based Starlink network in mid-October, hindering the country’s military operations against Russia. © Matt Rourke, Associated Press file In a statement..."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "bias": "center",
+     "lead": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorised-drone-use",
+     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+     "bias": "unrated",
+     "lead": "SpaceX's move disrupted Ukraine's military operations against invader Russia, officials say."
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be?mod=rss_worldnews",
+     "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
+     "bias": "center",
+     "lead": "Elon Musk’s company says its Pentagon-contracted service for Ukrainian forces was never intended to cover drones."
+    }
+   ]
+  },
+  {
+   "id": "aaec53c4de17",
+   "sources": [
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
+     "title": "Federal judge blocks Somali refugee deportation policy through Jan. 8",
+     "bias": "right",
+     "lead": "A federal judge in Massachusetts temporarily blocked the Trump administration from enforcing its directive targeting thousands of Somali refugees for deportation."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees",
+     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+     "bias": "unrated",
+     "lead": "President Donald Trump has singled out Somali refugees for criticism repeatedly during his second term."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
+     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
+     "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
+     "bias": "lean-left",
+     "lead": "The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
+     "title": "Judge pauses Trump administration's plan to deport Somali refugees",
+     "bias": "lean-left",
+     "lead": "A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURBa1NaQ1E?oc=5",
+     "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "55dba1200074",
+   "sources": [
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/taliban-provides-proof-american-death-years-denying-knowledge-fate",
+     "title": "Taliban provides proof of American's death after years of denying knowledge of his fate",
+     "bias": "right",
+     "lead": "U.S. DNA testing confirms the death of Afghan American Mahmood Shah Habibi, missing since 2022, as his family calls for the return of his remains and accountability from the Taliban."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
+     "title": "US confirms death of Mahmood Habibi after more than four years missing",
+     "bias": "lean-left",
+     "lead": "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5",
+     "title": "US confirms death of missing Afghan-born American identified by DNA testing, family says",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+     "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+     "bias": "lean-left",
+     "lead": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHVLVjFoeEJON21ZR1JVeFY3LVFtVktDNW5seWlwZFNnLTVtRld5WWdncXc5TTc0MWtOSVZFOEg1dDFDM0V4QjRwcXFPTDZwSU1mOWpnUHpMeHdRLXRac0JfTjJVZGN6c2FST1pIa3YwVzBab0dmcEF4SW40XzZ5SmdsZ0xSZUsyMmw0?oc=5",
+     "title": "US confirms the death of a missing Afghan American businessman after Taliban provides DNA samples",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "75d7acea9df9",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
+     "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
+     "bias": "unrated",
+     "lead": "Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, her political aide said. Despite facing a death sentence, Hasina has “expressed her determination and outlined plans” for a “homecoming” via the Benapole-Petrapole land crossing, the aide, Abu Obaidha Arin, said Wednesday. “This time, we are prepared, and…"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece",
+     "title": "Amid talks of her return, a look back at Sheikh Hasina’s first homecoming in 1981",
+     "bias": "unrated",
+     "lead": "When Sheikh Hasina returned to Dhaka on May 17, 1981, after six years in exile, she took charge of a faction-ridden Awami League; within days, a mutiny had killed President Rahman, paving the way for Ershad, whose rule ended in 1990 under a movement she led jointly with Khaleda Zia"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "bias": "center",
+     "lead": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3k3ampaRmFQX1gxN1N2M0Q2cjNNRldGNVpFaXlpTDUtQVNfWFZLQ1NoY1NqbFZ6WlJpQkJWQUZ2NU9nVjAxbjhjSU1HNVJBVmRidUVPTmlUbklJQjhnVmNHUXJMeDRnY1I0ejczYVJad0owU255V1k2eGZHR2lxbF9lZnVrNnhwWG1EbjZFbFd6T2JoLS04N2Y2R25wbVN1RExqQmJiSHBsT3FvdTZuekVaeXpISWRMOXlnVlJMU1dWdw?oc=5",
+     "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "3b31a3a6d62a",
    "sources": [
     {
      "name": "CBS News",
@@ -366,6 +562,14 @@
      "title": "Trump defends apparent deal for Red Cross site, says it would be good for White House expansion",
      "bias": "lean-left",
      "lead": "President Trump defended his administration's apparent deal with the American Red Cross to acquire its historic headquarters site, which the nonprofit says it was not consulted on. Jonah Kaplan reports."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+     "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+     "bias": "lean-left",
+     "lead": "The Trump administration agreed to sell the American Red Cross’s historic headquarters to a private foundation."
     },
     {
      "name": "BBC News",
@@ -382,51 +586,27 @@
      "title": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
      "bias": "lean-left",
      "lead": "The General Services Administration has agreed to sell the Washington, D.C., Red Cross headquarters complex to the Trump Library Foundation, raising a number of potentially thorny legal questions."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
-     "title": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
-     "bias": "right",
-     "lead": "The Trump administration's agreement to sell Red Cross Square to the Donald J. Trump Presidential Library Foundation faces swift pushback from Democrats."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5",
-     "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5",
-     "title": "Trump says his library foundation is buying Red Cross headquarters, a deal Democrats call corrupt",
-     "bias": "lean-left",
-     "lead": ""
     }
    ]
   },
   {
-   "id": "60620bcd863b",
+   "id": "b7d5f75e84a2",
    "sources": [
     {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
-     "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
      "bias": "unrated",
-     "lead": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the Lebanese capital including the main artery to the international airport, the state-run National News Agency (NNA) reported."
+     "lead": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm."
     },
     {
      "name": "New York Times",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-     "title": "What to Know About the Anti-Government Protests in Israel",
+     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+     "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
      "bias": "lean-left",
-     "lead": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent."
+     "lead": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict."
     },
     {
      "name": "BBC News",
@@ -437,75 +617,17 @@
      "lead": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
     },
     {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVBqb3ZnMm5LRGFENzh5cXU1dDBxN2hWblVTNS1RM1Rwcm9CWXc3SktMV0Iydk9nNkRFemFkRHRRNjF6a09WSmJNMEpaUk5CbnY5SWU4eElQVnZIZEcwaTBWendIY19Mbnp1d2UyTlpTRlRQeUJLNnQ2cVpMdlNXQUM2a0loMEJVejJEbnpDRnRXdzlqRjFvbnJwS0h2YjlQdmd0RnpScDQtQW9FaHhXTC1odXVSdm8?oc=5",
-     "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "91cbc64aba6d",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/iranian-consul-says-iraq-drone-attack-victims-targeted-for-their-nationality",
-     "title": "Iranian consul says Iraq drone attack victims targeted for their nationality",
-     "bias": "unrated",
-     "lead": "BASRA, Iraq, Dec 23 - Iran's consul general in the Iraqi city of Basra said all four people killed in an attack in Iraq this week were Iranian nationals, revising an earlier statement that identified only three as Iranian, and said they were targeted because of their nationality."
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d?mod=rss_worldnews",
-     "title": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit",
-     "bias": "center",
-     "lead": "Iraq said a drone strike killed a commander of an Iranian-backed militia, while Iran launched missiles at Kuwait."
-    },
-    {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
-     "title": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5",
+     "title": "Hezbollah steps up anti-government protests in Lebanon",
      "bias": "center",
      "lead": ""
     }
    ]
   },
   {
-   "id": "f26ad382ba85",
-   "sources": [
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
-     "title": "Live: ASX set to rise after strong results on Wall Street",
-     "bias": "unrated",
-     "lead": "The Aussie share market is set to open higher in morning trading following strong results on Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw?oc=5",
-     "title": "Wall Street drifts higher in its last full day of trading this week",
-     "bias": "lean-left",
-     "lead": ""
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-     "title": "Wall Street, dollar higher after US inflation report",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "f7d6e448ab05",
+   "id": "9c51c43cee28",
    "sources": [
     {
      "name": "France 24",
@@ -516,12 +638,12 @@
      "lead": "France's two-round presidential election has been brought forward to April 11 and 25, the Élysée Palace announced Wednesday, ending weeks of speculation after right-wing parties had protested initial plans to hold the runoff vote the day after May Day rallies. Andrew Smith, Reader in Modern History at Queen Mary University of London, shares further insights."
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/france-bring-presidential-election-forward-a-week",
-     "title": "France’s presidential election brought forward, to April 11 and 25",
-     "bias": "unrated",
-     "lead": "The move will avoid a runoff vote the day after politically charged labour day demonstrations."
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
+     "title": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
+     "bias": "lean-left",
+     "lead": "On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections."
     },
     {
      "name": "Reuters",
@@ -534,31 +656,31 @@
    ]
   },
   {
-   "id": "cb3b9ac7b65f",
+   "id": "0600169701fc",
    "sources": [
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/2027-the-year-of-unfinished-wars",
-     "title": "2027: The year of unfinished wars?",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
+     "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
      "bias": "unrated",
-     "lead": "DUBAI, Dec 23 - The world enters 2027 with wars unfinished, ceasefires fragile and adversaries still standing, exposing the inability of the US, its ally Israel or Russia to turn military dominance into lasting political gains."
+     "lead": "Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections following the discharge of its last patient. The outbreak started in October after ‌an infected traveller arrived in Kenya from the ⁠Democratic Republic of Congo via Uganda, exposing lapses in border screening systems."
     },
     {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/22/world-news/global-oil-surplus-expected-for-2027-as-us-gas-prices-is-7-month-low/",
-     "title": "Global oil surplus expected for 2027 as US gas prices hit record lows since start of Iran war",
-     "bias": "lean-right",
-     "lead": "The average price of regular gas in the US fell to $3.32 per gallon this week — the lowest recorded price since the early days of the war."
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/health/kenya-ebola-outbreak-over-9.7472785?cmp=rss",
+     "title": "Kenya declares end of Ebola outbreak after 42-day countdown",
+     "bias": "unrated",
+     "lead": "Kenya's outbreak was part of a continuing epidemic centered on Congo that is the second-largest on record globally."
     },
     {
-     "name": "Reuters",
+     "name": "BBC News",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YSGs1c1ZfS1h0RDFablRuVXlOUEtXNmpWYW9kWVRERFVFcndBV2VhRFBxVXdMT0MzUkdWZFhfSGMzdmN2eGlSME44RGRjQzNkYlN0UmdIRmJNRHAyTFdFNkxfcF9yY3hIUE5NRHZHZjIyanVxSGlqVUNYd09aak0?oc=5",
-     "title": "2027: The year of unfinished wars?",
+     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+     "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
      "bias": "center",
-     "lead": ""
+     "lead": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
     }
    ]
   },
@@ -621,15 +743,15 @@
    ]
   },
   {
-   "id": "146cd8195215",
+   "id": "6742a3329ca7",
    "sources": [
     {
-     "name": "The Hill",
+     "name": "Fox News",
      "country": "US",
-     "url": "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/",
-     "title": "Iranian drones targeting US forces in Middle East contained Nvidia chips: Report",
-     "bias": "center",
-     "lead": "Iranian drones that targeted U.S. forces stationed in the Middle East reportedly contained diverted Nvidia AI chips, according to a new report. The New York Times, citing officials who were not authorized to publicly discuss sensitive technology, reported that U.S. officers and their allies were able to trace certain components in the drones to smugglers..."
+     "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+     "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
+     "bias": "right",
+     "lead": "U.S. intelligence reportedly found Nvidia chips in Iranian drones targeting American forces, tracing the smuggled tech through China and Southeast Asia."
     },
     {
      "name": "Al Jazeera",
@@ -640,78 +762,12 @@
      "lead": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group."
     },
     {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
-     "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
-     "bias": "right",
-     "lead": "U.S. intelligence reportedly found Nvidia chips in Iranian drones targeting American forces, tracing the smuggled tech through China and Southeast Asia."
-    },
-    {
      "name": "New York Times",
      "country": "US",
      "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
      "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
      "bias": "lean-left",
      "lead": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise."
-    }
-   ]
-  },
-  {
-   "id": "4c0ce3fce13f",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/policy/defense/6300219-spacex-admits-starlink-ukraine-restrictions/",
-     "title": "SpaceX acknowledges it limited Starlink, drone warfare in Ukraine for first time",
-     "bias": "center",
-     "lead": "Elon Musk’s company SpaceX made a stunning admission Wednesday that it was behind restrictions on Ukraine’s access to the satellite-based Starlink network in mid-October, hindering the country’s military operations against Russia. In a statement posted to the company’s website, SpaceX said it placed “speed limits” on Starlink communications for Ukraine after it learned that the..."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorised-drone-use",
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-     "bias": "unrated",
-     "lead": "SpaceX's move disrupted Ukraine's military operations against invader Russia, officials say."
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be?mod=rss_worldnews",
-     "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
-     "bias": "center",
-     "lead": "Elon Musk’s company says its Pentagon-contracted service for Ukrainian forces was never intended to cover drones."
-    }
-   ]
-  },
-  {
-   "id": "2b9a2f6c01b0",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
-     "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
-     "bias": "unrated",
-     "lead": "Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, her political aide said. Despite facing a death sentence, Hasina has “expressed her determination and outlined plans” for a “homecoming” via the Benapole-Petrapole land crossing, the aide, Abu Obaidha Arin, said Wednesday. “This time, we are prepared, and…"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-     "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-     "bias": "center",
-     "lead": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3k3ampaRmFQX1gxN1N2M0Q2cjNNRldGNVpFaXlpTDUtQVNfWFZLQ1NoY1NqbFZ6WlJpQkJWQUZ2NU9nVjAxbjhjSU1HNVJBVmRidUVPTmlUbklJQjhnVmNHUXJMeDRnY1I0ejczYVJad0owU255V1k2eGZHR2lxbF9lZnVrNnhwWG1EbjZFbFd6T2JoLS04N2Y2R25wbVN1RExqQmJiSHBsT3FvdTZuekVaeXpISWRMOXlnVlJMU1dWdw?oc=5",
-     "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
-     "bias": "center",
-     "lead": ""
     }
    ]
   }

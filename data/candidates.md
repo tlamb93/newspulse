@@ -1,34 +1,48 @@
-# Briefing candidates, collected 2026-12-24T10:09:34.843Z
+# Briefing candidates, collected 2026-12-24T13:25:52.441Z
 
-## 4d3114db50d2
-0. The Hill (US): Trump signs farm bill into law
-   {beacon} Energy & Environment Energy & Environment The Big Story Trump signs farm bill President Trump signed the $1.4 trillion farm bill into law at Mar-a-Lago on Wednesday, reauthorizing farm programs for the next five years. © Jacquelyn Martin, Associated Press The law also delays the implementation of cuts to the Supplemental Nutrition Assistance...
+## 08c647ebc110
+0. The Hindu (India): Russia-Ukraine Christmas truce begins after deadly missile and drone attacks
+   A fragile 48-hour Christmas ceasefire between Russia and Ukraine is set to begin following deadly Russian missile and drone attacks across Ukraine. The strikes reportedly killed several people, damaged residential buildings and critical infrastructure, and disrupted electricity supplies. The temporary truce is the first of three planned ceasefires over the festive period. With previous ceasefires …
+1. France 24 (France): Ukraine: Christmas ceasefire begins after deadly Russian attacks
+   A fragile 48-hour ceasefire between Russia and Ukraine has come into effect, following a wave of Russian missile and drone attacks that killed at least a dozen people across Ukraine. The truce is due to last until Friday, December 25, although both sides remain wary of each other's intentions. US President Donald Trump says he expects both countries to fully respect the agreement.
+2. The Hill (US): Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire
+   As the first of the three planned 48-hour holiday ceasefires begins between Russia and Ukraine, President Trump and his administration officials commemorated the step that would bring temporary relief in the countries that have been at war for years. “This will be the FIRST Christmas Ceasefire, and the longest Holiday Pause in fighting, since this...
+3. CBC News (Canada): Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20
+   The first of three U.S.-brokered holiday ceasefires in Ukraine's war with Russia appeared to be mostly holding on Thursday, a day after Russian air strikes killed at least 20 people and dampened hopes for broader peace.
+4. Deutsche Welle (Germany): Could Russia-Ukraine Christmas truce lead to a longer ceasefire?
+   A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
+5. Sky News (UK): Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations
+   A two-day ceasefire between Russia and Ukraine has begun, with both sides warning they would "respond" if the other side violated the terms.
+
+## 620d406fa401
+0. South China Morning Post (Hong Kong): Suicide bomber kills at least 27 at funeral in northwestern Pakistan
+   A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan on Thursday, killing at least 27 people and wounding about 20 others in one of the deadliest attacks in the country in recent years, police and rescue officials said. The bombing took place in the village of Qambar Khel in Khyber Pakhtunkhwa province, which borders Afghanistan, sa…
+1. France 24 (France): At least 27 killed in suicide bombing in northwest Pakistan
+   At least 27 people were killed and dozens more wounded in an attack by a suicide bomber on a funeral in Pakistan's northwest Khyber Pakhtunkhwa province on Thursday, regional authorities said. Security forces in the border province are battling intensifying militancy which they say emanates from Afghanistan although the Taliban government denies the accusation.
+2. CBC News (Canada): Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police
+   A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said.
+3. NPR (US): Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan
+   A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.
+4. ABC News (Australia) (Australia): Suicide bomber kills at least 27, injures dozens at Pakistan funeral
+   At least 27 people have been killed and more than 20 wounded after a suicide bomber launched an attack on mourners at a funeral in Pakistan.
+5. Al Jazeera (Qatar): Suicide attack kills several at funeral in Pakistan
+   At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.
+
+## 9992c8464e5c
+0. NPR (US): U.S. and China agree to extend their trade truce for 6 months
+   The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.
 1. France 24 (France): US and China extend trade truce by six months, freezing tariffs until July
    The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until July 10 and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday.
-2. CBC News (Canada): Trump is caught between China and Congress on chip control bill
-   U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't.
-3. The Hindu (India): U.S., China agree to extend their trade truce for 6 months until July
+2. The Hindu (India): U.S., China agree to extend their trade truce for 6 months until July
    The truce, which will last until July 10, 2027, came after Trump waged a trade war in early 2025 with China, pushing up the tariffs on Chinese imports
-4. ABC News (Australia) (Australia): US says trade truce with China extended, but Beijing is silent
-   The apparent agreement comes about a week after Donald Trump and Xi Jinping met on the sidelines of the G20 summit in Miami.
-5. BBC News (UK): US and China agree to extend trade truce by six months
+3. BBC News (UK): US and China agree to extend trade truce by six months
    The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
+4. Straits Times (Singapore): US, China agree to extend trade truce for six months until July 10
+   The trade pact will be extended till July 10, 2027, said US Treasury Secretary Scott Bessent.
+5. Wall Street Journal (US): U.S. Extends Trade Truce With China to July
+   The six-month extension comes as President Trump considers whether to sign or veto legislation aimed at restricting microchips to China.
 
-## 7e9b90225542
-0. France 24 (France): Christmas truce takes effect in war-weary Ukraine
-   The first of ​three US-brokered holiday ceasefires in Ukraine's war with Russia appeared to be holding on Thursday, ​a day after Russian air strikes killed at least 20 people. Our correspondent Emmanuelle Chaze tells us more.
-1. Deutsche Welle (Germany): Could Russia-Ukraine Christmas truce lead to a longer ceasefire?
-   A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
-2. Fox News (US): Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'
-   President Donald Trump says the Christmas ceasefire between Russia and Ukraine is in effect through Dec. 26, with New Year's and Orthodox Christmas pauses ahead.
-3. Sky News (UK): Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations
-   A two-day ceasefire between Russia and Ukraine has begun, with both sides warning they would "respond" if the other side violated the terms.
-4. CBC News (Canada): Christmas ceasefire start time passes after day of deadly Russian bombing
-   The scheduled start time for a 48-hour Christmas ceasefire came and went in Ukraine after a day of deadly Russian bombing.
-5. The Hindu (India): Ukraine truce starts after day of massive Russian attacks
-   Hours before it started, both Kyiv and Moscow vowed to retaliate immediately if the other side violated the agreement
-
-## e30e9adbed85
+## 46da709459fa
 0. CBS News (US): Hollywood legends remember Clint Eastwood
    Clint Eastwood died on Tuesday at the age of 96. Described by Sylvester Stallone as a "cinematic giant," Eastwood's influence on Hollywood as an actor and director was unparalleled. Jonathan Vigliotti looks back at his life and work.
 1. CBC News (Canada): Clint Eastwood tributes: Hollywood stars celebrate icon's legacy
@@ -39,34 +53,22 @@
    Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.
 4. New York Times (US): Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood
    Mr. Eastwood, who died on Tuesday at 96, took refuge in Carmel, Calif., where he became mayor and was known to the locals simply as Clint.
-5. Fox News (US): Hollywood legend Clint Eastwood dead at 96 and more top headlines
+5. Fox News (US): Christmas comes early for Trump as federal judge tosses lawsuit and more top headlines
    Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.
 
-## c9e78e0571fb
-0. The Hill (US): SpaceX responsible for Ukraine Starlink restrictions
-   {beacon} Defense &National Security Defense &National Security The Big Story SpaceX admits it limited Ukraine's Starlink Elon Musk's company SpaceX has made a stunning admission that it was behind restrictions on Ukraine’s access to the satellite-based Starlink network in mid-October, hindering the country’s military operations against Russia. © Matt Rourke, Associated Press file In a statement...
-1. The Hindu (India): SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use
-   The Texas-based firm said it imposed the limits after learning that Ukraine was using the systems with drones, which it said was not permitted in SpaceX’s contracts
-2. BBC News (UK): Musk's SpaceX says it restricted Starlink in Ukraine over drone use
-   In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
-3. Al Jazeera (Qatar): SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’
-   Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.
-4. Straits Times (Singapore): SpaceX says it slowed Starlink in Ukraine over unauthorised drone use
-   SpaceX's move disrupted Ukraine's military operations against invader Russia, officials say.
+## 6ae9651c3fec
+0. France 24 (France): Bangladesh: Hasina plans return despite death sentence
+   Ousted Bangladeshi prime minister Sheikh Hasina reportedly plans to return to the country on Saturday, after more than two years in exile in India. Sentenced to death for crimes against humanity, her planned return has heightened political tensions, with at least 26 people killed in political clashes since November.
+1. The Hindu (India): Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26
+   Abu Obaidha Arin said that Ms. Hasina outlined plans for her homecoming “by the 26th night” of December and asked supporters to gather at the border between Bangladesh's Jashore district and West Bengal State
+2. New York Times (US): Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return
+   Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.
+3. BBC News (UK): Why Sheikh Hasina's vow to return is dividing Bangladesh
+   What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.
+4. AP News (US): Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says
+5. Reuters (UK): Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports
 
-## f7b53938184d
-0. France 24 (France): Guyana's Catherine Pollard sworn in as caretaker UN secretary-general
-   Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader Wednesday after the world body's General Assembly ratified her to fill in as secretary-general from January 1 to February 28. Her appointment as caretaker follows a two-month deadlock that saw UN members fail to agree on a new chief for the first time since 1961.
-1. Buenos Aires Times (Argentina): Guyanese diplomat Catherine Pollard sworn in as UN interim leader after deadlock
-   United Nations Security Council votes to name Guyanese diplomat Catherine Pollard, a top UN official, as the world body's interim leader after being unable to select a new permanent chief. Leer más
-2. Fox News (US): UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo
-   Catherine Pollard becomes the United Nations' first woman caretaker secretary-general, from Jan. 1 through Feb. 28, 2027, amid a deadlock over a successor.
-3. The Hindu (India): Catherine Pollard sworn in as UN interim chief
-   The Council has been engaged since July in a complex selection process to replace Portugal's Antonio Guterres, whose term ends on December 31
-4. Al Jazeera (Qatar): Catherine Pollard becomes first woman to lead UN on interim basis
-   The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.
-
-## be7f048925f3
+## 9ec60348f1e4
 0. NPR (US): Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump
    NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.
 1. CBC News (Canada): 'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot
@@ -77,47 +79,57 @@
    The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.
 4. Fox News (US): Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest
    President Donald Trump said U.S. military aid to Israel was also on the agenda during the Eiseknkot talks
-5. Reuters (UK): Israel agrees to Syria dialogue, Eisenkot says after meeting Trump
+5. New York Post (US): Eisenkot reveals plan to stop Iran chemical weapons program — while Trump suggests Israel may have to hit Hamas again
+   The Israeli prime minister and American president met face-to-face for the first time Tuesday.
 
-## e39297df90df
-0. Fox News (US): Federal judge blocks Somali refugee deportation policy through Jan. 8
-   A federal judge in Massachusetts temporarily blocked the Trump administration from enforcing its directive targeting thousands of Somali refugees for deportation.
-1. Al Jazeera (Qatar): US judge halts Trump administration’s bid to expel Somali refugees
-   Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.
-2. Reuters (UK): US judge temporarily blocks Trump effort to deport Somali refugees
-3. New York Times (US): Judge Pauses Trump Administration Effort to Deport Somali Refugees
-   The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge.
-4. CBS News (US): Judge pauses Trump administration's plan to deport Somali refugees
-   A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees.
-5. AP News (US): Federal judge halts Trump administration’s plan to deport thousands of Somali refugees
+## c6fdaa63b2d8
+0. South China Morning Post (Hong Kong): Dutch court orders Meta to halt smart glasses sales over privacy fears
+   A Dutch court on Thursday ordered US tech giant Meta Platforms to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed an unacceptable threat to privacy by enabling widespread covert ‌filming. Though limited in scope to the Netherlands, the interim ruling represents one of the world’s most far-reaching restrictions yet on camera-equipped smart glasses and c…
+1. ABC News (Australia) (Australia): Dutch court bans sale of Meta glasses, citing privacy concerns
+   A Dutch court has passed one of the world's most far-reaching restrictions yet on camera-equipped smart glasses, ordering the immediate halt in sales of Meta glasses.
+2. BBC News (UK): Sale of Meta smart glasses banned in Netherlands
+   Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
+3. Straits Times (Singapore): Dutch court orders Meta to halt sales of smart glasses in the Netherlands
+   The court said the glasses’ discreet design made it easier to film people without their knowledge.
+4. Reuters (UK): Dutch court orders Meta to halt sales of smart glasses in the Netherlands
 
-## ed589f2ed7da
-0. France 24 (France): Heavy rain and snow disrupt holiday air travel across the eastern US
-   Travelers in central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. Heavy rain starting overnight Thursday could cause flooding from New York to Maine during one of the busiest travel seasons of the year, while severe winds and thunderstorms are expected to stretch from the lower Great Lakes region down into the Carolinas and Florida.
+## 2ba6f8882a9f
+0. France 24 (France): SpaceX says it slowed Starlink in Ukraine over unauthorized drone use
+   Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. Philip Turle tells us more.
+1. The Hindu (India): SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use
+   The Texas-based firm said it imposed the limits after learning that Ukraine was using the systems with drones, which it said was not permitted in SpaceX’s contracts
+2. New York Post (US): SpaceX claims Ukraine can’t use its systems for drone warfare in first ‘throttling’ explanation
+   In a lengthy statement, the Texas-based company claimed it provides about 3,500 Starshield roaming lines through a contract with the US Air Force.
+3. BBC News (UK): Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare
+   In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
+4. AP News (US): SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use
+
+## 844ed03b1091
+0. France 24 (France): US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel
+   Snowstorms, heavy rain and fierce winds sweeping across the United States were disrupting holiday travel for millions on Wednesday, the busiest day of the year at US airports, with dangerous conditions expected through Christmas Day.
 1. NPR (US): Snow and heavy rains are making a mess of Christmas holiday travel
    More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what's expected to be the busiest travel day of the season.
 2. BBC News (UK): Severe weather threatens busy US holiday travel
    Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
 3. CBS News (US): Cross-country storm threatens holiday travel with snow, heavy rain
-   Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.
+   Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.
 4. AP News (US): Christmas Eve travelers can expect heavy rain and snow across the eastern US
 
-## 529119d68971
-0. The Hindu (India): Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26
-   Abu Obaidha Arin said that Ms. Hasina outlined plans for her homecoming “by the 26th night” of December and asked supporters to gather at the border between Bangladesh's Jashore district and West Bengal State
-1. BBC News (UK): Why Sheikh Hasina's vow to return is dividing Bangladesh
-   What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.
-2. AP News (US): Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says
-3. Reuters (UK): Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports
+## bed8a3226a4d
+0. CBC News (Canada): 'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push
+   The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status. Somali communities say the push is the latest example of scapegoating and discrimination amid years of relentless attacks from Trump.
+1. New York Times (US): Judge Pauses Trump Administration Effort to Deport Somali Refugees
+   The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge.
+2. Reuters (UK): US judge temporarily blocks Trump effort to deport Somali refugees
+3. CBS News (US): Judge pauses Trump administration's plan to deport Somali refugees
+   A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees.
+4. AP News (US): Federal judge halts Trump administration’s plan to deport thousands of Somali refugees
 
-## c5638b5b3711
-0. CBC News (Canada): Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms
-   Foreign Affairs Minister Anita Anand has confirmed a Russian drone strike in Kyiv on Tuesday damaged a building housing Canadian government accommodations, but all staff are "safe and accounted for." On Wednesday, Russia launched missiles and drones at Kyiv and other major cities, just hours before a Christmas ceasefire was due to begin.
-1. Straits Times (Singapore): Russia strikes Kyiv offices of International Committee of the Red Cross, Ukrainian minister says
-   Dec 23 - A Russian drone struck the Kyiv offices of the International Committee of the Red Cross on Wednesday, Ukraine's foreign minister said, slightly injuring one person and prompting the ICRC to demand that international humanitarian law be upheld.
-2. BBC News (UK): Deadly strike on Kyiv damages homes and school ahead of ceasefire
-   The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.
-3. Reuters (UK): Canada says Russian drone strike damaged diplomatic accommodation in Kyiv
+## 180545bf75be
+0. Straits Times (Singapore): Venezuelan man shot by US immigration agent in Texas is released from federal custody
+   Dec 23 - A Venezuelan man shot by a federal immigration agent in Austin, Texas, in September was released from federal custody on Wednesday after three months in detention, his lawyer said.
+1. Reuters (UK): Venezuelan man shot by US immigration agent in Texas is released from federal custody
+2. AP News (US): Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released
 
 ## 5c82cff69cac
 0. Straits Times (Singapore): Hezbollah suspends Lebanon protests for Christmas holiday
@@ -125,21 +137,6 @@
 1. Deutsche Welle (Germany): Hezbollah's protests grow as Lebanon, Israel push disarmament
    As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm.
 2. Reuters (UK): Hezbollah steps up anti-government protests in Lebanon
-
-## a4f1ab02cd72
-0. Straits Times (Singapore): Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom
-   Dec 24 - The Saudi-led coalition fighting Yemen's Houthis intercepted and destroyed a ballistic missile fired towards oil-rich eastern Saudi Arabia, it said on Thursday, as the Iran-aligned group claimed several attacks on the kingdom, with cross-border hostilities showing no signs of easing.
-1. Al Jazeera (Qatar): Saudi forces down missile, drones as Houthis claim hits on energy sites
-   Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj.
-2. Reuters (UK): Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom
-
-## 7c17f779e9bc
-0. South China Morning Post (Hong Kong): Dozens missing in Peru as mountain mudslide death toll passes 60
-   The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 61 on Wednesday, following the disaster triggered by rains linked to the El Nino weather phenomenon. There are now 61 confirmed deaths and 60 people missing from Monday’s mudslide, civil defence officials said in a report. The previous toll put the number of dead at 54. Crushed vehicles lay overturned in a riverbed…
-1. France 24 (France): Death toll from Peru mudslide linked to El Nino rises to 61
-   The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 61 on Wednesday, after the disaster triggered by rains linked to the El Nino weather phenomenon. There are now 61 confirmed deaths and 60 people missing from Monday's mudslide, civil defence officials said in a report seen by AFP.
-2. The Hindu (India): Death toll rises to 61 in Peru mudslide linked to El Nino
-   Authorities have declared a “state of emergency” in the San Gaban district because of the danger posed by ongoing heavy rains
 
 ## 32d82a2d188c
 0. The Hindu (India): Kenya officially Ebola-free: health ministry
@@ -149,11 +146,29 @@
 2. BBC News (UK): Kenya declares itself free of Ebola after 42 days with no new cases
    Kenya has had a total of nine cases and two deaths, all linked to the first infection.
 
-## 180545bf75be
-0. Straits Times (Singapore): Venezuelan man shot by US immigration agent in Texas is released from federal custody
-   Dec 23 - A Venezuelan man shot by a federal immigration agent in Austin, Texas, in September was released from federal custody on Wednesday after three months in detention, his lawyer said.
-1. Reuters (UK): Venezuelan man shot by US immigration agent in Texas is released from federal custody
-2. AP News (US): Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released
+## f03fe8d51541
+0. Fox News (US): UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo
+   Catherine Pollard becomes the United Nations' first woman caretaker secretary-general, from Jan. 1 through Feb. 28, 2027, amid a deadlock over a successor.
+1. Straits Times (Singapore): UN appoints caretaker chief amid deadlock over who will succeed Guterres
+   Deadlock over the next UN leader underscores the depth of the crisis at the world body.
+2. Reuters (UK): UN appoints senior insider as caretaker chief after deadlock
+
+## 01b7b3e4de20
+0. France 24 (France): Guyana's Catherine Pollard sworn in as caretaker UN secretary-general
+   Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader Wednesday after the world body's General Assembly ratified her to fill in as secretary-general from January 1 to February 28. Her appointment as caretaker follows a two-month deadlock that saw UN members fail to agree on a new chief for the first time since 1961.
+1. Buenos Aires Times (Argentina): Guyanese diplomat Catherine Pollard sworn in as UN interim leader after deadlock
+   United Nations Security Council votes to name Guyanese diplomat Catherine Pollard, a top UN official, as the world body's interim leader after being unable to select a new permanent chief. Leer más
+2. The Hindu (India): Catherine Pollard sworn in as UN interim chief
+   The Council has been engaged since July in a complex selection process to replace Portugal's Antonio Guterres, whose term ends on December 31
+
+## fc794bc1eb31
+0. New York Times (US): Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed
+   To pass the spending measure, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud.
+1. Straits Times (Singapore): Trump signs first US farm Bill since 2018 as growers struggle with high costs
+   The signing gives farmers and food programmes certainty about government policies.
+2. CBS News (US): Trump signs sweeping 5-year farm bill
+   The 1,370-page legislation is projected to cost roughly $1.4 trillion over the next decade. It's the first farm bill Congress has passed since 2018.
+3. AP News (US): A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law
 
 ## 04dd76060048
 0. New York Times (US): UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon
@@ -171,11 +186,3 @@
 2. New York Post (US): Taliban provides proof of American’s death after years of denying knowledge of his fate
    Although the Taliban denied involvement in his disappearance, several indicators over the years cut against the narrative.
 3. AP News (US): US confirms the death of a missing Afghan American businessman after Taliban provides DNA samples
-
-## 5d71b83c5340
-0. Fox News (US): Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia
-   President Volodymyr Zelenskyy announced Ukraine's FP-7 ballistic missile hit a Russian military target in the Kherson region, with Fire Point confirming.
-1. Al Jazeera (Qatar): What’s an FP-7, Ukraine’s first locally produced ballistic missile?
-   President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.
-2. New York Post (US): Moment Ukraine unleashes new homegrown ballistic missile on Russian forces
-   "Thank you to the developers. Thank you to the manufacturers. Thank you to the warriors for their accuracy. Glory to Ukraine!" President Zelensky said.

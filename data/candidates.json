@@ -1,69 +1,40 @@
 {
- "generatedAt": "2026-12-24T10:09:34.843Z",
+ "generatedAt": "2026-12-24T13:25:52.441Z",
  "stories": [
   {
-   "id": "4d3114db50d2",
+   "id": "08c647ebc110",
    "sources": [
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/",
-     "title": "Trump signs farm bill into law",
-     "bias": "center",
-     "lead": "{beacon} Energy & Environment Energy & Environment The Big Story Trump signs farm bill President Trump signed the $1.4 trillion farm bill into law at Mar-a-Lago on Wednesday, reauthorizing farm programs for the next five years. © Jacquelyn Martin, Associated Press The law also delays the implementation of cuts to the Supplemental Nutrition Assistance..."
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece",
+     "title": "Russia-Ukraine Christmas truce begins after deadly missile and drone attacks",
+     "bias": "unrated",
+     "lead": "A fragile 48-hour Christmas ceasefire between Russia and Ukraine is set to begin following deadly Russian missile and drone attacks across Ukraine. The strikes reportedly killed several people, damaged residential buildings and critical infrastructure, and disrupted electricity supplies. The temporary truce is the first of three planned ceasefires over the festive period. With previous ceasefires …"
     },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
-     "title": "US and China extend trade truce by six months, freezing tariffs until July",
+     "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
+     "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
      "bias": "unrated",
-     "lead": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until July 10 and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday."
+     "lead": "A fragile 48-hour ceasefire between Russia and Ukraine has come into effect, following a wave of Russian missile and drone attacks that killed at least a dozen people across Ukraine. The truce is due to last until Friday, December 25, although both sides remain wary of each other's intentions. US President Donald Trump says he expects both countries to fully respect the agreement."
+    },
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/policy/international/6300825-trump-administration-commemorate-ceasefire/",
+     "title": "Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire",
+     "bias": "center",
+     "lead": "As the first of the three planned 48-hour holiday ceasefires begins between Russia and Ukraine, President Trump and his administration officials commemorated the step that would bring temporary relief in the countries that have been at war for years. “This will be the FIRST Christmas Ceasefire, and the longest Holiday Pause in fighting, since this..."
     },
     {
      "name": "CBC News",
      "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
-     "title": "Trump is caught between China and Congress on chip control bill",
+     "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
+     "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
      "bias": "unrated",
-     "lead": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
-     "title": "U.S., China agree to extend their trade truce for 6 months until July",
-     "bias": "unrated",
-     "lead": "The truce, which will last until July 10, 2027, came after Trump waged a trade war in early 2025 with China, pushing up the tariffs on Chinese imports"
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346",
-     "title": "US says trade truce with China extended, but Beijing is silent",
-     "bias": "unrated",
-     "lead": "The apparent agreement comes about a week after Donald Trump and Xi Jinping met on the sidelines of the G20 summit in Miami."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "title": "US and China agree to extend trade truce by six months",
-     "bias": "center",
-     "lead": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
-    }
-   ]
-  },
-  {
-   "id": "7e9b90225542",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
-     "title": "Christmas truce takes effect in war-weary Ukraine",
-     "bias": "unrated",
-     "lead": "The first of ​three US-brokered holiday ceasefires in Ukraine's war with Russia appeared to be holding on Thursday, ​a day after Russian air strikes killed at least 20 people. Our correspondent Emmanuelle Chaze tells us more."
+     "lead": "The first of three U.S.-brokered holiday ceasefires in Ukraine's war with Russia appeared to be mostly holding on Thursday, a day after Russian air strikes killed at least 20 people and dampened hopes for broader peace."
     },
     {
      "name": "Deutsche Welle",
@@ -74,41 +45,123 @@
      "lead": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now."
     },
     {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
-     "title": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
-     "bias": "right",
-     "lead": "President Donald Trump says the Christmas ceasefire between Russia and Ukraine is in effect through Dec. 26, with New Year's and Orthodox Christmas pauses ahead."
-    },
-    {
      "name": "Sky News",
      "country": "UK",
      "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
      "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
      "bias": "unrated",
      "lead": "A two-day ceasefire between Russia and Ukraine has begun, with both sides warning they would \"respond\" if the other side violated the terms."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887?cmp=rss",
-     "title": "Christmas ceasefire start time passes after day of deadly Russian bombing",
-     "bias": "unrated",
-     "lead": "The scheduled start time for a 48-hour Christmas ceasefire came and went in Ukraine after a day of deadly Russian bombing."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
-     "title": "Ukraine truce starts after day of massive Russian attacks",
-     "bias": "unrated",
-     "lead": "Hours before it started, both Kyiv and Moscow vowed to retaliate immediately if the other side violated the agreement"
     }
    ]
   },
   {
-   "id": "e30e9adbed85",
+   "id": "620d406fa401",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+     "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+     "bias": "unrated",
+     "lead": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan on Thursday, killing at least 27 people and wounding about 20 others in one of the deadliest attacks in the country in recent years, police and rescue officials said. The bombing took place in the village of Qambar Khel in Khyber Pakhtunkhwa province, which borders Afghanistan, sa…"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+     "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+     "bias": "unrated",
+     "lead": "At least 27 people were killed and dozens more wounded in an attack by a suicide bomber on a funeral in Pakistan's northwest Khyber Pakhtunkhwa province on Thursday, regional authorities said. Security forces in the border province are battling intensifying militancy which they say emanates from Afghanistan although the Taliban government denies the accusation."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143?cmp=rss",
+     "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
+     "bias": "unrated",
+     "lead": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+     "bias": "lean-left",
+     "lead": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022",
+     "title": "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
+     "bias": "unrated",
+     "lead": "At least 27 people have been killed and more than 20 wounded after a suicide bomber launched an attack on mourners at a funeral in Pakistan."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+     "title": "Suicide attack kills several at funeral in Pakistan",
+     "bias": "lean-left",
+     "lead": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "9992c8464e5c",
+   "sources": [
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "title": "U.S. and China agree to extend their trade truce for 6 months",
+     "bias": "lean-left",
+     "lead": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+     "title": "US and China extend trade truce by six months, freezing tariffs until July",
+     "bias": "unrated",
+     "lead": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until July 10 and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+     "title": "U.S., China agree to extend their trade truce for 6 months until July",
+     "bias": "unrated",
+     "lead": "The truce, which will last until July 10, 2027, came after Trump waged a trade war in early 2025 with China, pushing up the tariffs on Chinese imports"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "title": "US and China agree to extend trade truce by six months",
+     "bias": "center",
+     "lead": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact",
+     "title": "US, China agree to extend trade truce for six months until July 10",
+     "bias": "unrated",
+     "lead": "The trade pact will be extended till July 10, 2027, said US Treasury Secretary Scott Bessent."
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews",
+     "title": "U.S. Extends Trade Truce With China to July",
+     "bias": "center",
+     "lead": "The six-month extension comes as President Trump considers whether to sign or veto legislation aimed at restricting microchips to China."
+    }
+   ]
+  },
+  {
+   "id": "46da709459fa",
    "sources": [
     {
      "name": "CBS News",
@@ -153,105 +206,68 @@
     {
      "name": "Fox News",
      "country": "US",
-     "url": "https://www.foxnews.com/us/hollywood-legend-clint-eastwood-more-top-headlines",
-     "title": "Hollywood legend Clint Eastwood dead at 96 and more top headlines",
+     "url": "https://www.foxnews.com/us/christmas-comes-early-trump-federal-judge-tosses-lawsuit-more-top-headlines",
+     "title": "Christmas comes early for Trump as federal judge tosses lawsuit and more top headlines",
      "bias": "right",
      "lead": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox."
     }
    ]
   },
   {
-   "id": "c9e78e0571fb",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
-     "title": "SpaceX responsible for Ukraine Starlink restrictions",
-     "bias": "center",
-     "lead": "{beacon} Defense &National Security Defense &National Security The Big Story SpaceX admits it limited Ukraine's Starlink Elon Musk's company SpaceX has made a stunning admission that it was behind restrictions on Ukraine’s access to the satellite-based Starlink network in mid-October, hindering the country’s military operations against Russia. © Matt Rourke, Associated Press file In a statement..."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
-     "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-     "bias": "unrated",
-     "lead": "The Texas-based firm said it imposed the limits after learning that Ukraine was using the systems with drones, which it said was not permitted in SpaceX’s contracts"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-     "bias": "center",
-     "lead": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-     "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-     "bias": "lean-left",
-     "lead": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorised-drone-use",
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-     "bias": "unrated",
-     "lead": "SpaceX's move disrupted Ukraine's military operations against invader Russia, officials say."
-    }
-   ]
-  },
-  {
-   "id": "f7b53938184d",
+   "id": "6ae9651c3fec",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
-     "title": "Guyana's Catherine Pollard sworn in as caretaker UN secretary-general",
+     "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
+     "title": "Bangladesh: Hasina plans return despite death sentence",
      "bias": "unrated",
-     "lead": "Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader Wednesday after the world body's General Assembly ratified her to fill in as secretary-general from January 1 to February 28. Her appointment as caretaker follows a two-month deadlock that saw UN members fail to agree on a new chief for the first time since 1961."
-    },
-    {
-     "name": "Buenos Aires Times",
-     "country": "Argentina",
-     "url": "https://www.batimes.com.ar/news/world/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader-after-deadlock.phtml",
-     "title": "Guyanese diplomat Catherine Pollard sworn in as UN interim leader after deadlock",
-     "bias": "unrated",
-     "lead": "United Nations Security Council votes to name Guyanese diplomat Catherine Pollard, a top UN official, as the world body's interim leader after being unable to select a new permanent chief. Leer más"
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo",
-     "title": "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo",
-     "bias": "right",
-     "lead": "Catherine Pollard becomes the United Nations' first woman caretaker secretary-general, from Jan. 1 through Feb. 28, 2027, amid a deadlock over a successor."
+     "lead": "Ousted Bangladeshi prime minister Sheikh Hasina reportedly plans to return to the country on Saturday, after more than two years in exile in India. Sentenced to death for crimes against humanity, her planned return has heightened political tensions, with at least 26 people killed in political clashes since November."
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
-     "title": "Catherine Pollard sworn in as UN interim chief",
+     "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
+     "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
      "bias": "unrated",
-     "lead": "The Council has been engaged since July in a complex selection process to replace Portugal's Antonio Guterres, whose term ends on December 31"
+     "lead": "Abu Obaidha Arin said that Ms. Hasina outlined plans for her homecoming “by the 26th night” of December and asked supporters to gather at the border between Bangladesh's Jashore district and West Bengal State"
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-     "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+     "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
      "bias": "lean-left",
-     "lead": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general."
+     "lead": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "bias": "center",
+     "lead": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGFfbVlCX2U5bXBBazRPRWFEbkl6TEo0UmRXNzBJM1NMUTZvZURWSHdUWlVXZUV0ejRYb1hHTno0VjdwLXoxbTcwU2hOdURvTmNTbklubVFKdFR4bWhUUkRMMl9xclF6QUtsYmc4S0t0ZFF4WkJSNmQ3bUZrQWtlXzdNcU94R0EwNkJ6eEE1TjFmanFQZDBDRjlpWXFXdw?oc=5",
+     "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+     "bias": "lean-left",
+     "lead": ""
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3k3ampaRmFQX1gxN1N2M0Q2cjNNRldGNVpFaXlpTDUtQVNfWFZLQ1NoY1NqbFZ6WlJpQkJWQUZ2NU9nVjAxbjhjSU1HNVJBVmRidUVPTmlUbklJQjhnVmNHUXJMeDRnY1I0ejczYVJad0owU255V1k2eGZHR2lxbF9lZnVrNnhwWG1EbjZFbFd6T2JoLS04N2Y2R25wbVN1RExqQmJiSHBsT3FvdTZuekVaeXpISWRMOXlnVlJMU1dWdw?oc=5",
+     "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
+     "bias": "center",
+     "lead": ""
     }
    ]
   },
   {
-   "id": "be7f048925f3",
+   "id": "9ec60348f1e4",
    "sources": [
     {
      "name": "NPR",
@@ -294,78 +310,115 @@
      "lead": "President Donald Trump said U.S. military aid to Israel was also on the agenda during the Eiseknkot talks"
     },
     {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
-     "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
-     "bias": "center",
-     "lead": ""
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/23/us-news/eisenkot-reveals-plan-to-stop-iran-chemical-weapons-program-while-trump-suggests-israel-may-have-to-hit-hamas-again/",
+     "title": "Eisenkot reveals plan to stop Iran chemical weapons program — while Trump suggests Israel may have to hit Hamas again",
+     "bias": "lean-right",
+     "lead": "The Israeli prime minister and American president met face-to-face for the first time Tuesday."
     }
    ]
   },
   {
-   "id": "e39297df90df",
+   "id": "c6fdaa63b2d8",
    "sources": [
     {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
-     "title": "Federal judge blocks Somali refugee deportation policy through Jan. 8",
-     "bias": "right",
-     "lead": "A federal judge in Massachusetts temporarily blocked the Trump administration from enforcing its directive targeting thousands of Somali refugees for deportation."
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
+     "title": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
+     "bias": "unrated",
+     "lead": "A Dutch court on Thursday ordered US tech giant Meta Platforms to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed an unacceptable threat to privacy by enabling widespread covert ‌filming. Though limited in scope to the Netherlands, the interim ruling represents one of the world’s most far-reaching restrictions yet on camera-equipped smart glasses and c…"
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-     "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-     "bias": "lean-left",
-     "lead": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'."
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098",
+     "title": "Dutch court bans sale of Meta glasses, citing privacy concerns",
+     "bias": "unrated",
+     "lead": "A Dutch court has passed one of the world's most far-reaching restrictions yet on camera-equipped smart glasses, ordering the immediate halt in sales of Meta glasses."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "title": "Sale of Meta smart glasses banned in Netherlands",
+     "bias": "center",
+     "lead": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands",
+     "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+     "bias": "unrated",
+     "lead": "The court said the glasses’ discreet design made it easier to film people without their knowledge."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
-     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+     "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
      "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
-     "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
-     "bias": "lean-left",
-     "lead": "The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
-     "title": "Judge pauses Trump administration's plan to deport Somali refugees",
-     "bias": "lean-left",
-     "lead": "A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURBa1NaQ1E?oc=5",
-     "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
-     "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "ed589f2ed7da",
+   "id": "2ba6f8882a9f",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
-     "title": "Heavy rain and snow disrupt holiday air travel across the eastern US",
+     "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
      "bias": "unrated",
-     "lead": "Travelers in central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. Heavy rain starting overnight Thursday could cause flooding from New York to Maine during one of the busiest travel seasons of the year, while severe winds and thunderstorms are expected to stretch from the lower Great Lakes region down into the Carolinas and Florida."
+     "lead": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. Philip Turle tells us more."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
+     "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+     "bias": "unrated",
+     "lead": "The Texas-based firm said it imposed the limits after learning that Ukraine was using the systems with drones, which it said was not permitted in SpaceX’s contracts"
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/24/us-news/spacex-claims-ukraine-cant-use-its-systems-for-drone-warfare-in-first-throttling-explanation/",
+     "title": "SpaceX claims Ukraine can’t use its systems for drone warfare in first ‘throttling’ explanation",
+     "bias": "lean-right",
+     "lead": "In a lengthy statement, the Texas-based company claimed it provides about 3,500 Starshield roaming lines through a contract with the US Air Force."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+     "bias": "center",
+     "lead": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5",
+     "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "844ed03b1091",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
+     "title": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
+     "bias": "unrated",
+     "lead": "Snowstorms, heavy rain and fierce winds sweeping across the United States were disrupting holiday travel for millions on Wednesday, the busiest day of the year at US airports, with dangerous conditions expected through Christmas Day."
     },
     {
      "name": "NPR",
@@ -389,7 +442,7 @@
      "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
      "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
      "bias": "lean-left",
-     "lead": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country."
+     "lead": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country."
     },
     {
      "name": "AP News",
@@ -402,75 +455,75 @@
    ]
   },
   {
-   "id": "529119d68971",
+   "id": "bed8a3226a4d",
    "sources": [
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
-     "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184?cmp=rss",
+     "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
      "bias": "unrated",
-     "lead": "Abu Obaidha Arin said that Ms. Hasina outlined plans for her homecoming “by the 26th night” of December and asked supporters to gather at the border between Bangladesh's Jashore district and West Bengal State"
+     "lead": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status. Somali communities say the push is the latest example of scapegoating and discrimination amid years of relentless attacks from Trump."
     },
     {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-     "bias": "center",
-     "lead": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence."
-    },
-    {
-     "name": "AP News",
+     "name": "New York Times",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGFfbVlCX2U5bXBBazRPRWFEbkl6TEo0UmRXNzBJM1NMUTZvZURWSHdUWlVXZUV0ejRYb1hHTno0VjdwLXoxbTcwU2hOdURvTmNTbklubVFKdFR4bWhUUkRMMl9xclF6QUtsYmc4S0t0ZFF4WkJSNmQ3bUZrQWtlXzdNcU94R0EwNkJ6eEE1TjFmanFQZDBDRjlpWXFXdw?oc=5",
-     "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+     "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
+     "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
      "bias": "lean-left",
-     "lead": ""
+     "lead": "The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3k3ampaRmFQX1gxN1N2M0Q2cjNNRldGNVpFaXlpTDUtQVNfWFZLQ1NoY1NqbFZ6WlJpQkJWQUZ2NU9nVjAxbjhjSU1HNVJBVmRidUVPTmlUbklJQjhnVmNHUXJMeDRnY1I0ejczYVJad0owU255V1k2eGZHR2lxbF9lZnVrNnhwWG1EbjZFbFd6T2JoLS04N2Y2R25wbVN1RExqQmJiSHBsT3FvdTZuekVaeXpISWRMOXlnVlJMU1dWdw?oc=5",
-     "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
+     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
      "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
+     "title": "Judge pauses Trump administration's plan to deport Somali refugees",
+     "bias": "lean-left",
+     "lead": "A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURBa1NaQ1E?oc=5",
+     "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
+     "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "c5638b5b3711",
+   "id": "180545bf75be",
    "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792?cmp=rss",
-     "title": "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
-     "bias": "unrated",
-     "lead": "Foreign Affairs Minister Anita Anand has confirmed a Russian drone strike in Kyiv on Tuesday damaged a building housing Canadian government accommodations, but all staff are \"safe and accounted for.\" On Wednesday, Russia launched missiles and drones at Kyiv and other major cities, just hours before a Christmas ceasefire was due to begin."
-    },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/russia-strikes-kyiv-offices-of-international-committee-of-the-red-cross-ukrainian-minister-says",
-     "title": "Russia strikes Kyiv offices of International Committee of the Red Cross, Ukrainian minister says",
+     "url": "https://www.straitstimes.com/world/venezuelan-man-shot-by-us-immigration-agent-in-texas-is-released-from-federal-custody",
+     "title": "Venezuelan man shot by US immigration agent in Texas is released from federal custody",
      "bias": "unrated",
-     "lead": "Dec 23 - A Russian drone struck the Kyiv offices of the International Committee of the Red Cross on Wednesday, Ukraine's foreign minister said, slightly injuring one person and prompting the ICRC to demand that international humanitarian law be upheld."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-     "bias": "center",
-     "lead": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten."
+     "lead": "Dec 23 - A Venezuelan man shot by a federal immigration agent in Austin, Texas, in September was released from federal custody on Wednesday after three months in detention, his lawyer said."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnRvZ0g5TUt1bHpPUFRsLW5uMEFWby1nV2liZ1FPOGhSN2JZdVVTeW4tR3I5ZEpReC1QUUR3QTY3SU9nWHJ5dlFVcTVERDNLWElYalc1YmRBTU12QUVfRXIzVFJYR19uMmhHblFjcHZ4Q01PMklBREtjMjI2NnhsMGpCYkc5Q2V0V3FyX1A3YWdSd1JNb0RCMGh4OEdTeWtmMks0eWxONVFmUE51bkkwNTVEaVU5eGxqaVNGbWl3?oc=5",
-     "title": "Canada says Russian drone strike damaged diplomatic accommodation in Kyiv",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQzIzQk1UNWc1MzRpNGZST2k3YVczR1dWRWhEVE1QVTFPZzR3WXhWVnV3ZmRuTTFJODBVZEhnNTMyM0FTNHl2aWdDTHRDek1ySDFyeUlrWHRpMUlpbkRvUmRCa1ZvLVJPWEw2eFFuNUtwYWJBWEVEYks1SUxJZlM4dDZva2ZQeTg3cHZfaU4xdzhXNG9TOUNQX09OVnVUc1ZHSWVMNjBvd0U2aGtScFNuSWk2amlMM3M2TmlDUTlMVE05SkJzU2FGX3lR?oc=5",
+     "title": "Venezuelan man shot by US immigration agent in Texas is released from federal custody",
      "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZjY0ZjJ2V3pXVWRzbkdLVE1TUTkzOFhNVVlzbUNOcC16dGR2OG9wWmY3eHJZRk1Kbnk2OFRoaEdKM0FFYW1ZbXVqRGptVTRmRmsxOFRTQVpBME0yc09WOHdabWpOeHAxRGVxRy1IMzhObEJfRlNOZld2MnNpX1ZnTEJoODhXOWtUYTRoSG00OW93cDR1MndUb3NuNXFHWlE?oc=5",
+     "title": "Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released",
+     "bias": "lean-left",
      "lead": ""
     }
    ]
@@ -505,64 +558,6 @@
    ]
   },
   {
-   "id": "a4f1ab02cd72",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-as-group-claims-attacks-on-kingdom",
-     "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
-     "bias": "unrated",
-     "lead": "Dec 24 - The Saudi-led coalition fighting Yemen's Houthis intercepted and destroyed a ballistic missile fired towards oil-rich eastern Saudi Arabia, it said on Thursday, as the Iran-aligned group claimed several attacks on the kingdom, with cross-border hostilities showing no signs of easing."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-     "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-     "bias": "lean-left",
-     "lead": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
-     "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "7c17f779e9bc",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
-     "title": "Dozens missing in Peru as mountain mudslide death toll passes 60",
-     "bias": "unrated",
-     "lead": "The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 61 on Wednesday, following the disaster triggered by rains linked to the El Nino weather phenomenon. There are now 61 confirmed deaths and 60 people missing from Monday’s mudslide, civil defence officials said in a report. The previous toll put the number of dead at 54. Crushed vehicles lay overturned in a riverbed…"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino",
-     "title": "Death toll from Peru mudslide linked to El Nino rises to 61",
-     "bias": "unrated",
-     "lead": "The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 61 on Wednesday, after the disaster triggered by rains linked to the El Nino weather phenomenon. There are now 61 confirmed deaths and 60 people missing from Monday's mudslide, civil defence officials said in a report seen by AFP."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
-     "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
-     "bias": "unrated",
-     "lead": "Authorities have declared a “state of emergency” in the San Gaban district because of the danger posed by ongoing heavy rains"
-    }
-   ]
-  },
-  {
    "id": "32d82a2d188c",
    "sources": [
     {
@@ -592,29 +587,95 @@
    ]
   },
   {
-   "id": "180545bf75be",
+   "id": "f03fe8d51541",
    "sources": [
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo",
+     "title": "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo",
+     "bias": "right",
+     "lead": "Catherine Pollard becomes the United Nations' first woman caretaker secretary-general, from Jan. 1 through Feb. 28, 2027, amid a deadlock over a successor."
+    },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/venezuelan-man-shot-by-us-immigration-agent-in-texas-is-released-from-federal-custody",
-     "title": "Venezuelan man shot by US immigration agent in Texas is released from federal custody",
+     "url": "https://www.straitstimes.com/world/middle-east/un-appoints-senior-insider-for-temporary-caretaker-after-deadlock",
+     "title": "UN appoints caretaker chief amid deadlock over who will succeed Guterres",
      "bias": "unrated",
-     "lead": "Dec 23 - A Venezuelan man shot by a federal immigration agent in Austin, Texas, in September was released from federal custody on Wednesday after three months in detention, his lawyer said."
+     "lead": "Deadlock over the next UN leader underscores the depth of the crisis at the world body."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQzIzQk1UNWc1MzRpNGZST2k3YVczR1dWRWhEVE1QVTFPZzR3WXhWVnV3ZmRuTTFJODBVZEhnNTMyM0FTNHl2aWdDTHRDek1ySDFyeUlrWHRpMUlpbkRvUmRCa1ZvLVJPWEw2eFFuNUtwYWJBWEVEYks1SUxJZlM4dDZva2ZQeTg3cHZfaU4xdzhXNG9TOUNQX09OVnVUc1ZHSWVMNjBvd0U2aGtScFNuSWk2amlMM3M2TmlDUTlMVE05SkJzU2FGX3lR?oc=5",
-     "title": "Venezuelan man shot by US immigration agent in Texas is released from federal custody",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDZNN3B1a29yY01BLTcyZXJFa2NRaDgtSnc4ZUJDX3g0dF9YOWNsd3VBb0doQ29HamNmbExnZXJjR05hSzF6aC05dTl6Wl9tNUU4X0FmeUdmTkpJN2tIYzBkNE94bjdzeUtkRnJDTF9kQm4zRUowU0VjV0JSV0lWakRsTnlSTDRoVF96NHFHNkg2aWlKdDRjSG1ybzhLLVc3Y3BjNDRB?oc=5",
+     "title": "UN appoints senior insider as caretaker chief after deadlock",
      "bias": "center",
      "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "01b7b3e4de20",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+     "title": "Guyana's Catherine Pollard sworn in as caretaker UN secretary-general",
+     "bias": "unrated",
+     "lead": "Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader Wednesday after the world body's General Assembly ratified her to fill in as secretary-general from January 1 to February 28. Her appointment as caretaker follows a two-month deadlock that saw UN members fail to agree on a new chief for the first time since 1961."
+    },
+    {
+     "name": "Buenos Aires Times",
+     "country": "Argentina",
+     "url": "https://www.batimes.com.ar/news/world/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader-after-deadlock.phtml",
+     "title": "Guyanese diplomat Catherine Pollard sworn in as UN interim leader after deadlock",
+     "bias": "unrated",
+     "lead": "United Nations Security Council votes to name Guyanese diplomat Catherine Pollard, a top UN official, as the world body's interim leader after being unable to select a new permanent chief. Leer más"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
+     "title": "Catherine Pollard sworn in as UN interim chief",
+     "bias": "unrated",
+     "lead": "The Council has been engaged since July in a complex selection process to replace Portugal's Antonio Guterres, whose term ends on December 31"
+    }
+   ]
+  },
+  {
+   "id": "fc794bc1eb31",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+     "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+     "bias": "lean-left",
+     "lead": "To pass the spending measure, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/trump-signs-first-us-farm-bill-since-2018-as-growers-struggle-with-high-costs",
+     "title": "Trump signs first US farm Bill since 2018 as growers struggle with high costs",
+     "bias": "unrated",
+     "lead": "The signing gives farmers and food programmes certainty about government policies."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+     "title": "Trump signs sweeping 5-year farm bill",
+     "bias": "lean-left",
+     "lead": "The 1,370-page legislation is projected to cost roughly $1.4 trillion over the next decade. It's the first farm bill Congress has passed since 2018."
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZjY0ZjJ2V3pXVWRzbkdLVE1TUTkzOFhNVVlzbUNOcC16dGR2OG9wWmY3eHJZRk1Kbnk2OFRoaEdKM0FFYW1ZbXVqRGptVTRmRmsxOFRTQVpBME0yc09WOHdabWpOeHAxRGVxRy1IMzhObEJfRlNOZld2MnNpX1ZnTEJoODhXOWtUYTRoSG00OW93cDR1MndUb3NuNXFHWlE?oc=5",
-     "title": "Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWJBd2l2QW4xUnFFbGg5R0l4UHdHRW04QUdRRVU5UzV4Rzh3TkwzRGNSZ0tkemNTbkVXVFhMZ2Ftbm12WmdDVXVhZTd3SkFoUXhGMkw1LWdGUzZSb3AwY1hLRC1WQU9sSGIxSTRQS1h2VjE0eEJ6WTE5a05YLV9tbWRvS09jYU5qZTJEcW9yOG9IRXNWTUF2eTNRdHVOdGVsV2c?oc=5",
+     "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
      "bias": "lean-left",
      "lead": ""
     }
@@ -691,35 +752,6 @@
      "title": "US confirms the death of a missing Afghan American businessman after Taliban provides DNA samples",
      "bias": "lean-left",
      "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "5d71b83c5340",
-   "sources": [
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops",
-     "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
-     "bias": "right",
-     "lead": "President Volodymyr Zelenskyy announced Ukraine's FP-7 ballistic missile hit a Russian military target in the Kherson region, with Fire Point confirming."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-     "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
-     "bias": "lean-left",
-     "lead": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/22/world-news/ukraine-launches-new-fp-7-missile-as-5000-russian-troops-wiped-out/",
-     "title": "Moment Ukraine unleashes new homegrown ballistic missile on Russian forces",
-     "bias": "lean-right",
-     "lead": "\"Thank you to the developers. Thank you to the manufacturers. Thank you to the warriors for their accuracy. Glory to Ukraine!\" President Zelensky said."
     }
    ]
   }

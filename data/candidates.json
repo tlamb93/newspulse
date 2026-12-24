@@ -1,61 +1,8 @@
 {
- "generatedAt": "2026-12-24T01:30:10.742Z",
+ "generatedAt": "2026-12-24T04:13:28.484Z",
  "stories": [
   {
-   "id": "5c47afb9f4d8",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
-     "title": "Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire",
-     "bias": "unrated",
-     "lead": "Russia launched missiles and drones at Ukraine’s capital Kyiv and other major cities on Wednesday just hours before a Christmas ceasefire was due to begin, after a heavy night of attacks that killed at least ‌19 people and left dozens injured. In the southeastern city of Zaporizhzhia, under increasingly ferocious attack in recent weeks, nine people were killed in overnight and morning attacks, loc…"
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792?cmp=rss",
-     "title": "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
-     "bias": "unrated",
-     "lead": "Foreign Affairs Minister Anita Anand has confirmed a Russian drone strike in Kyiv on Tuesday damaged a building housing Canadian government accommodations, but all staff are \"safe and accounted for.\" On Wednesday, Russia launched missiles and drones at Kyiv and other major cities, just hours before a Christmas ceasefire was due to begin."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
-     "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
-     "bias": "unrated",
-     "lead": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both sides have threatened immediate retaliation if the truce is breached."
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-     "bias": "unrated",
-     "lead": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/23/world-news/10-killed-after-russian-missile-barrages-slam-ukraine-on-eve-of-christmas-cease-fire/",
-     "title": "10 killed after Russian missile barrages slam Ukraine on eve of Christmas cease-fire",
-     "bias": "lean-right",
-     "lead": "“Ahead of the agreed Christmas cease-fire, Russia is displaying its utterly asinine evil and its desire to destroy lives,” Ukrainian President Volodymyr Zelensky said in a post on X."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
-     "title": "Russian attacks kill 17 in Ukraine hours before Christmas truce",
-     "bias": "unrated",
-     "lead": "The attacks came the night before Russia and Ukraine were set to begin the first of three ceasefires to coincide with Christmas and New Year"
-    }
-   ]
-  },
-  {
-   "id": "97ec09fc41d5",
+   "id": "7d3ba1cd4af0",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -82,12 +29,20 @@
      "lead": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until 10 July and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday."
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-     "title": "US and China extend trade truce by 6 months, Trump administration says",
-     "bias": "lean-left",
-     "lead": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027."
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
+     "title": "Trump is caught between China and Congress on chip control bill",
+     "bias": "unrated",
+     "lead": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346",
+     "title": "US says trade truce with China extended, but Beijing is silent",
+     "bias": "unrated",
+     "lead": "The apparent agreement comes about a week after Donald Trump and Xi Jinping met on the sidelines of the G20 summit in Miami."
     },
     {
      "name": "The Hindu",
@@ -96,20 +51,20 @@
      "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
      "bias": "unrated",
      "lead": "The Trump administration says the U.S. and China will extend their trade truce by six months until July 10, 2027"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "title": "US-China trade truce extended by six months",
-     "bias": "center",
-     "lead": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
     }
    ]
   },
   {
-   "id": "dbdb24dbc669",
+   "id": "236bcf3c3943",
    "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics",
+     "title": "Clint Eastwood: From Hollywood to politics",
+     "bias": "unrated",
+     "lead": "Clint Eastwood briefly ventured into politics, serving as mayor of the Californian town of Carmel for two years in the 1980s. He later made headlines at the 2012 Republican National Convention, where he endorsed presidential nominee Mitt Romney with a rambling speech addressed to an empty chair representing then-President Barack Obama, a performance that was widely mocked. US President Donald Trum…"
+    },
     {
      "name": "The Hindu",
      "country": "India",
@@ -125,14 +80,6 @@
      "title": "Hollywood legends remember Clint Eastwood",
      "bias": "lean-left",
      "lead": "Clint Eastwood died on Tuesday at the age of 96. Described by Sylvester Stallone as a \"cinematic giant,\" Eastwood's influence on Hollywood as an actor and director was unparalleled. Jonathan Vigliotti looks back at his life and work."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261223-clint-eastwood-oscar-winning-director-and-actor-dies-at-96",
-     "title": "Clint Eastwood: Oscar-winning director and actor dies at 96",
-     "bias": "unrated",
-     "lead": "American actor and director Clint Eastwood, a Hollywood icon known for his roles as tough-talking cowboys and cops and a series of award-winning efforts behind the camera, died Tuesday at age 96, a family representative said."
     },
     {
      "name": "CBC News",
@@ -154,15 +101,76 @@
      "name": "ABC News (Australia)",
      "country": "Australia",
      "url": "https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210",
-     "title": "Clint Eastwood's biggest hits and where to watch them",
+     "title": "The hit movies featuring Clint Eastwood to remember him by",
      "bias": "unrated",
      "lead": "From a gun-slinging drifter to a no-nonsense police inspector, take a look back at some of Clint Eastwood's memorable movie roles."
     }
    ]
   },
   {
-   "id": "10caf0ecb7de",
+   "id": "7ba818e42cc6",
    "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+     "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+     "bias": "unrated",
+     "lead": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both sides have threatened immediate retaliation if the truce is breached."
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+     "bias": "unrated",
+     "lead": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
+     "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+     "bias": "right",
+     "lead": "Russian missile attacks killed civilians in Ukraine hours before a planned Christmas ceasefire, as Volodymyr Zelenskyy slammed Vladimir Putin."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+     "bias": "center",
+     "lead": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+     "title": "Ukraine truce starts after day of massive Russian attacks",
+     "bias": "unrated",
+     "lead": "Hours before it started, both Kyiv and Moscow vowed to retaliate immediately if the other side violated the agreement"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+     "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+     "bias": "lean-left",
+     "lead": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire"
+    }
+   ]
+  },
+  {
+   "id": "043a2fe3d998",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
+     "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
+     "bias": "unrated",
+     "lead": "Guyanese diplomat Catherine Pollard was sworn in as the United Nations’ interim leader Wednesday after the Security Council was unable to select a new secretary general for the regular five-year term. The world body’s General Assembly ratified Pollard, a senior UN insider, to fill in as secretary general from January 1 to February 28. “I am mindful of the distinctive nature of my appointment. Whil…"
+    },
     {
      "name": "France 24",
      "country": "France",
@@ -202,19 +210,162 @@
      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
      "bias": "lean-left",
      "lead": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/un-appoints-senior-insider-for-temporary-caretaker-after-deadlock",
-     "title": "UN appoints caretaker amid deadlock over who will succeed UN chief Guterres",
-     "bias": "unrated",
-     "lead": "Deadlock over the next UN leader underscores the depth of the crisis at the UN."
     }
    ]
   },
   {
-   "id": "0bc2895dbf59",
+   "id": "ab16ffa45abf",
+   "sources": [
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
+     "title": "Federal judge blocks Somali refugee deportation policy through Jan. 8",
+     "bias": "right",
+     "lead": "A federal judge in Massachusetts temporarily blocked the Trump administration from enforcing its directive targeting thousands of Somali refugees for deportation."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+     "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+     "bias": "lean-left",
+     "lead": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees",
+     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+     "bias": "unrated",
+     "lead": "President Donald Trump has singled out Somali refugees for criticism repeatedly during his second term."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
+     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
+     "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
+     "bias": "lean-left",
+     "lead": "The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
+     "title": "Judge pauses Trump administration's plan to deport Somali refugees",
+     "bias": "lean-left",
+     "lead": "A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees."
+    }
+   ]
+  },
+  {
+   "id": "82dd4c77d9be",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use",
+     "title": "SpaceX acknowledges slowing Starlink in Ukraine over unauthorised drone use",
+     "bias": "unrated",
+     "lead": "Elon Musk’s SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine’s use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. The company said it took action after learning that satellite connections supplied under a US Air Force contract ‌for Ukraine were being used for drone warfare, an activity it said was no…"
+    },
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
+     "title": "SpaceX responsible for Ukraine Starlink restrictions",
+     "bias": "center",
+     "lead": "{beacon} Defense &National Security Defense &National Security The Big Story SpaceX admits it limited Ukraine's Starlink Elon Musk's company SpaceX has made a stunning admission that it was behind restrictions on Ukraine’s access to the satellite-based Starlink network in mid-October, hindering the country’s military operations against Russia. © Matt Rourke, Associated Press file In a statement..."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "bias": "center",
+     "lead": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+     "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+     "bias": "lean-left",
+     "lead": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorised-drone-use",
+     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+     "bias": "unrated",
+     "lead": "SpaceX's move disrupted Ukraine's military operations against invader Russia, officials say."
+    }
+   ]
+  },
+  {
+   "id": "42a4e1928538",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/player/play/9.7472708?cmp=rss",
+     "title": "Second deadly landslide in Peru kills 23 people | Hanomansing Live",
+     "bias": "unrated",
+     "lead": "At least 23 people have been killed after a landslide in San Gaban in Peru’s southern Puno department. This is the second major landslide to hit the country in two weeks following heavy rains linked to El Niño."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/death-toll-from-landslide-in-southern-peru-climbs-to-34/article71849104.ece",
+     "title": "Death toll from landslide in southern Peru climbs to 34",
+     "bias": "unrated",
+     "lead": "December 21 ​landslide struck ‌a 200-metre stretch of Peru's Interoceanic Highway, blocking transport between Puno and the country's Amazonian Madre de Dios ‌region."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+     "title": "Peru landslide death toll jumps as rescue efforts continue",
+     "bias": "center",
+     "lead": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/22/world-news/el-nino-triggers-landslide-in-peru-killing-at-least-23-people/",
+     "title": "At least 23 dead, dozens injured after landslide buries cars, buses on Peru highway",
+     "bias": "lean-right",
+     "lead": "Heavy El Niño rains triggered a landslide in Peru, killing at least 23 people on a highway and injuring 100 others, officials said."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZ3UDRNc1JKeDYtbU50WnFzS3hzRkpwdHRPa19NZzdzbUQzRXV3WTkxX1lQUzRKQnpjUVBRZUM3Q0hvTjl6TDM0RllGM3BPMndBVE1hcjNOaE0zNGhQNmtsRTA2OWdIZDVGTEJDV0lCRFFTMUg5dXl4U2pkdFA5SVdWRjBpVG1WQXlJRlozZ3E3ay1CR2hLdG11SWc?oc=5",
+     "title": "Latest landslide in southern Peru kills at least 23 people",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ1NwRm01eXY1c0xIME9SUHRoQU5kQ2dha25VT25ianJ5YkJDNUNhLWhXaDFUcmd5elI0LTdyM2lYWlVCcXN5VTRPdUI2NUdCclZnQjJHb18xeHEwWUhfS3ZGV2VRaG9NQ2NKOS1ueHdXdTFjVjR2c003RHRJOXBxaHp4REFXbWFpMXZkV1UtWk40M2xEU3c?oc=5",
+     "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "8f796242c4a5",
    "sources": [
     {
      "name": "France 24",
@@ -249,25 +400,25 @@
      "lead": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
     },
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/key-takeaways-from-donald-trump-gadi-eisenkot-meeting/article71847566.ece",
-     "title": "Key takeaways from Donald Trump-Gadi Eisenkot meeting",
-     "bias": "unrated",
-     "lead": "This is the first meeting between the two leaders after Mr. Eisenkot had taken charge as new Israeli PM"
-    },
-    {
      "name": "Fox News",
      "country": "US",
      "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
      "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
      "bias": "right",
      "lead": "President Donald Trump said U.S. military aid to Israel was also on the agenda during the Eiseknkot talks"
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
+     "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+     "bias": "center",
+     "lead": ""
     }
    ]
   },
   {
-   "id": "901cd7faaebf",
+   "id": "afad1fb7ac18",
    "sources": [
     {
      "name": "NPR",
@@ -284,14 +435,6 @@
      "title": "Bad weather threatens havoc on US holiday travel",
      "bias": "unrated",
      "lead": "Holiday travelers in the United States braced Wednesday for bruising winter storms that were expected to result in airport delays and dangerous road conditions."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/severe-storms-threaten-to-snarl-holiday-travel-in-us-as-seattle-faces-lingering-power-outages/article71847531.ece",
-     "title": "Severe storms threaten to snarl holiday travel in U.S. as Seattle faces lingering power outages",
-     "bias": "unrated",
-     "lead": "Transportation officials are racing to get the nation’s airports and highways ready for severe weather as storms threaten to disrupt holiday travel"
     },
     {
      "name": "BBC News",
@@ -320,202 +463,6 @@
    ]
   },
   {
-   "id": "8526b917b344",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/player/play/9.7472708?cmp=rss",
-     "title": "Second deadly landslide in Peru kills 23 people | Hanomansing Live",
-     "bias": "unrated",
-     "lead": "At least 23 people have been killed after a landslide in San Gaban in Peru’s southern Puno department. This is the second major landslide to hit the country in two weeks following heavy rains linked to El Niño."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/22/world-news/el-nino-triggers-landslide-in-peru-killing-at-least-23-people/",
-     "title": "At least 23 dead, dozens injured after landslide buries cars, buses on Peru highway",
-     "bias": "lean-right",
-     "lead": "Heavy El Niño rains triggered a landslide in Peru, killing at least 23 people on a highway and injuring 100 others, officials said."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
-     "title": "Dozens dead in second landslide to hit Peru in a week",
-     "bias": "lean-left",
-     "lead": "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-     "title": "Dozens killed in second deadly mudslide in Peru in a week",
-     "bias": "center",
-     "lead": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZ3UDRNc1JKeDYtbU50WnFzS3hzRkpwdHRPa19NZzdzbUQzRXV3WTkxX1lQUzRKQnpjUVBRZUM3Q0hvTjl6TDM0RllGM3BPMndBVE1hcjNOaE0zNGhQNmtsRTA2OWdIZDVGTEJDV0lCRFFTMUg5dXl4U2pkdFA5SVdWRjBpVG1WQXlJRlozZ3E3ay1CR2hLdG11SWc?oc=5",
-     "title": "Latest landslide in southern Peru kills at least 23 people",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ1NwRm01eXY1c0xIME9SUHRoQU5kQ2dha25VT25ianJ5YkJDNUNhLWhXaDFUcmd5elI0LTdyM2lYWlVCcXN5VTRPdUI2NUdCclZnQjJHb18xeHEwWUhfS3ZGV2VRaG9NQ2NKOS1ueHdXdTFjVjR2c003RHRJOXBxaHp4REFXbWFpMXZkV1UtWk40M2xEU3c?oc=5",
-     "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "b36eac754dd5",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use",
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-     "bias": "unrated",
-     "lead": "SpaceX said on Wednesday it imposed speed limits on its Starlink satellite internet service in Ukraine in October over suspected unauthorised drone use, a move Ukrainian officials have said disrupted military operations against Russia. Elon Musk’s space company said ‌it took action after learning that satellite connections supplied under a US Air Force contract for Ukraine were being used for dron…"
-    },
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
-     "title": "SpaceX responsible for Ukraine Starlink restrictions",
-     "bias": "center",
-     "lead": "{beacon} Defense &National Security Defense &National Security The Big Story SpaceX admits it limited Ukraine's Starlink Elon Musk's company SpaceX has made a stunning admission that it was behind restrictions on Ukraine’s access to the satellite-based Starlink network in mid-October, hindering the country’s military operations against Russia. © Matt Rourke, Associated Press file In a statement..."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-     "bias": "center",
-     "lead": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorised-drone-use",
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-     "bias": "unrated",
-     "lead": "SpaceX's move disrupted Ukraine's military operations against invader Russia, officials say."
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be?mod=rss_worldnews",
-     "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
-     "bias": "center",
-     "lead": "Elon Musk’s company says its Pentagon-contracted service for Ukrainian forces was never intended to cover drones."
-    }
-   ]
-  },
-  {
-   "id": "aaec53c4de17",
-   "sources": [
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
-     "title": "Federal judge blocks Somali refugee deportation policy through Jan. 8",
-     "bias": "right",
-     "lead": "A federal judge in Massachusetts temporarily blocked the Trump administration from enforcing its directive targeting thousands of Somali refugees for deportation."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees",
-     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-     "bias": "unrated",
-     "lead": "President Donald Trump has singled out Somali refugees for criticism repeatedly during his second term."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
-     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
-     "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
-     "bias": "lean-left",
-     "lead": "The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
-     "title": "Judge pauses Trump administration's plan to deport Somali refugees",
-     "bias": "lean-left",
-     "lead": "A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURBa1NaQ1E?oc=5",
-     "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "55dba1200074",
-   "sources": [
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/taliban-provides-proof-american-death-years-denying-knowledge-fate",
-     "title": "Taliban provides proof of American's death after years of denying knowledge of his fate",
-     "bias": "right",
-     "lead": "U.S. DNA testing confirms the death of Afghan American Mahmood Shah Habibi, missing since 2022, as his family calls for the return of his remains and accountability from the Taliban."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
-     "title": "US confirms death of Mahmood Habibi after more than four years missing",
-     "bias": "lean-left",
-     "lead": "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5",
-     "title": "US confirms death of missing Afghan-born American identified by DNA testing, family says",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
-     "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
-     "bias": "lean-left",
-     "lead": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHVLVjFoeEJON21ZR1JVeFY3LVFtVktDNW5seWlwZFNnLTVtRld5WWdncXc5TTc0MWtOSVZFOEg1dDFDM0V4QjRwcXFPTDZwSU1mOWpnUHpMeHdRLXRac0JfTjJVZGN6c2FST1pIa3YwVzBab0dmcEF4SW40XzZ5SmdsZ0xSZUsyMmw0?oc=5",
-     "title": "US confirms the death of a missing Afghan American businessman after Taliban provides DNA samples",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
    "id": "75d7acea9df9",
    "sources": [
     {
@@ -532,7 +479,7 @@
      "url": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece",
      "title": "Amid talks of her return, a look back at Sheikh Hasina’s first homecoming in 1981",
      "bias": "unrated",
-     "lead": "When Sheikh Hasina returned to Dhaka on May 17, 1981, after six years in exile, she took charge of a faction-ridden Awami League; within days, a mutiny had killed President Rahman, paving the way for Ershad, whose rule ended in 1990 under a movement she led jointly with Khaleda Zia"
+     "lead": "When Sheikh Hasina returned to Dhaka on May 17, 1981, after six years in exile, she took charge of a faction-ridden Awami League; within days, a mutiny had killed President Ziaur Rahman, paving the way for Ershad, whose rule ended in 1990 under a movement she led jointly with his widow Khaleda Zia"
     },
     {
      "name": "BBC News",
@@ -714,31 +661,31 @@
    ]
   },
   {
-   "id": "1bcd78fc07b6",
+   "id": "5ee9aa46b59f",
    "sources": [
     {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/argentina-maradona-doctors-sentencing-9.7471520?cmp=rss",
-     "title": "Diego Maradona's neurosurgeon, medical staff sentenced to prison for negligent homicide",
-     "bias": "unrated",
-     "lead": "An Argentine court on Tuesday handed down guilty verdicts to six members of Diego Maradona's medical team, who were charged with negligent homicide in the soccer legend's 2020 death. Leopoldo Luque, Maradona's neurosurgeon, received a sentence of 10 years in prison."
-    },
-    {
-     "name": "Buenos Aires Times",
-     "country": "Argentina",
-     "url": "https://www.batimes.com.ar/news/argentina/in-the-dock-the-defendants-on-trial-for-diego-maradonas-death.phtml",
-     "title": "In the dock – the defendants on trial for Diego Maradona's death",
-     "bias": "unrated",
-     "lead": "A trusted doctor, an addiction expert and a nursing coordinator who never laid eyes on Diego Maradona are among those on trial over the star's sudden death in 2020. Leer más"
-    },
-    {
-     "name": "Wall Street Journal",
+     "name": "Fox News",
      "country": "US",
-     "url": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8?mod=rss_worldnews",
-     "title": "Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death",
+     "url": "https://www.foxnews.com/world/taliban-provides-proof-american-death-years-denying-knowledge-fate",
+     "title": "Taliban provides proof of American's death after years of denying knowledge of his fate",
+     "bias": "right",
+     "lead": "U.S. DNA testing confirms the death of Afghan American Mahmood Shah Habibi, missing since 2022, as his family calls for the return of his remains and accountability from the Taliban."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5",
+     "title": "US confirms death of missing Afghan-born American identified by DNA testing, family says",
      "bias": "center",
-     "lead": "Five other members of the sports icon’s medical team were also convicted in a case that gripped Argentina."
+     "lead": ""
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHVLVjFoeEJON21ZR1JVeFY3LVFtVktDNW5seWlwZFNnLTVtRld5WWdncXc5TTc0MWtOSVZFOEg1dDFDM0V4QjRwcXFPTDZwSU1mOWpnUHpMeHdRLXRac0JfTjJVZGN6c2FST1pIa3YwVzBab0dmcEF4SW40XzZ5SmdsZ0xSZUsyMmw0?oc=5",
+     "title": "US confirms the death of a missing Afghan American businessman after Taliban provides DNA samples",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
@@ -768,6 +715,35 @@
      "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
      "bias": "lean-left",
      "lead": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise."
+    }
+   ]
+  },
+  {
+   "id": "165ad61bd7ae",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
+     "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+     "bias": "lean-left",
+     "lead": "News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
+     "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
+     "bias": "unrated",
+     "lead": "Pro-democracy activist Jimmy Lai, who is serving a 20-year prison sentence in Hong Kong, has been taken to hospital, according to the Financial Times."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+     "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+     "bias": "center",
+     "lead": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
     }
    ]
   }

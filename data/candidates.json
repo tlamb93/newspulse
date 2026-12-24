@@ -1,24 +1,24 @@
 {
- "generatedAt": "2026-12-24T19:11:42.883Z",
+ "generatedAt": "2026-12-24T21:56:46.988Z",
  "stories": [
   {
-   "id": "ee83633176ea",
+   "id": "0f2e40dfe0d0",
    "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
+     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "bias": "unrated",
+     "lead": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuffed a call from Kyiv for the truce to be extended. Ukrainian President Volodymyr Zelensky said most of the battlefield remained “calm” but a number of civilians had died in Russian attacks on the front line, without going…"
+    },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
-     "title": "Christmas: What do Ukrainians and Russians think about the truce?",
+     "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+     "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
      "bias": "unrated",
-     "lead": "The Christmas ceasefire between Russia and Ukraine appears to be largely holding, despite reports of violations from both sides. Ukraine's air force says it detected Russian drones over the south-eastern region of Zaporizhzhia after the truce began late on Wednesday. And in the eastern city of Kramatorsk, local officials say a Russian strike left residents without gas. Neither report could be inde…"
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
-     "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
-     "bias": "unrated",
-     "lead": "The U.S.-brokered ceasefire took effect at 11:01 p.m. Wednesday (2101 GMT) (December 23, 2026), after a Russian missile and drone barrage killed 17 people, wounded dozens and forced authorities to close a key bridge in Kyiv, officials said"
+     "lead": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked."
     },
     {
      "name": "CBC News",
@@ -37,33 +37,33 @@
      "lead": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine."
     },
     {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+     "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
+     "bias": "unrated",
+     "lead": "The ceasefire is the first of three 48-hour pauses planned over the holidays. The others are set for New Year’s, from December 31 to January 2, and Orthodox Christmas, from January 6 to January 8"
+    },
+    {
      "name": "Deutsche Welle",
      "country": "Germany",
      "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss",
      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
      "bias": "unrated",
      "lead": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
-     "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
-     "bias": "unrated",
-     "lead": "A two-day ceasefire between Russia and Ukraine has begun, with both sides warning they would \"respond\" if the other side violated the terms."
     }
    ]
   },
   {
-   "id": "3767885b2950",
+   "id": "d7b4da0b44cf",
    "sources": [
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled",
-     "title": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+     "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
      "bias": "unrated",
-     "lead": "Before the US and China extended their fragile trade agreement on Wednesday, it came close to unravelling. Just a week earlier in Miami, senior officials from both sides had a “very difficult conversation” regarding the extension of the Busan deal, amid the US tightening chip export controls, growing frustrations over a lack of progress on key outcomes from both sides and an erosion of trust among…"
+     "lead": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months. “I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News. “I’m not going to do a veto,” Trump added, saying that he wou…"
     },
     {
      "name": "The Hill",
@@ -72,6 +72,14 @@
      "title": "Trump says he will sign export control bill despite reservations",
      "bias": "center",
      "lead": "President Trump said Thursday he would sign the chip export package into law, despite previously expressing reservations about the legislation. “I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News in a phone interview. “I’m not going to do a veto.” He said he..."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures",
+     "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
+     "bias": "unrated",
+     "lead": "Dec 24 - US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips, drawing a warning of countermeasures from Beijing and raising the prospect of renewed trade tensions between the world's two biggest economies."
     },
     {
      "name": "Deutsche Welle",
@@ -96,19 +104,11 @@
      "title": "U.S., China agree to extend their trade truce for 6 months until July",
      "bias": "unrated",
      "lead": "The truce, which will last until July 10, 2027, came after Trump waged a trade war in early 2025 with China, pushing up the tariffs on Chinese imports"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "title": "US and China agree to extend trade truce by six months",
-     "bias": "center",
-     "lead": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
     }
    ]
   },
   {
-   "id": "0947089d40e6",
+   "id": "ffea344faa6c",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -157,6 +157,59 @@
      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
      "bias": "center",
      "lead": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+    }
+   ]
+  },
+  {
+   "id": "28f6a749f85d",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos",
+     "title": "Wretched weather in US prompts holiday travel chaos",
+     "bias": "unrated",
+     "lead": "A major winter storm was wreaking havoc during the busy US holiday travel period on Thursday, with heavy rain and winds prompting Christmas Eve flight disruptions in New York and elsewhere. Some airports in the US Midwest saw another day of meaningful delays after a difficult Wednesday, but the storm’s shifting trajectory steered much of the worst weather to the East Coast. A woeful forecast promp…"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
+     "title": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
+     "bias": "unrated",
+     "lead": "Snowstorms, heavy rain and fierce winds sweeping across the United States were disrupting holiday travel for millions on Wednesday, the busiest day of the year at US airports, with dangerous conditions expected through Christmas Day."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+     "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+     "bias": "lean-left",
+     "lead": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+     "title": "Severe weather threatens busy US holiday travel",
+     "bias": "center",
+     "lead": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Storms spark US holiday travel chaos",
+     "bias": "unrated",
+     "lead": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/wretched-weather-in-us-prompts-holiday-travel-chaos",
+     "title": "Wretched weather in US prompts holiday travel chaos",
+     "bias": "unrated",
+     "lead": "Heavy rain and wind prompted Christmas Eve flight disruptions in New York and elsewhere."
     }
    ]
   },
@@ -214,7 +267,60 @@
    ]
   },
   {
-   "id": "478fc9293d4a",
+   "id": "c1ef973422dd",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
+     "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+     "bias": "unrated",
+     "lead": "Two astronauts aboard the International Space Station (ISS) were making a Christmas Eve spacewalk on Thursday to replace a failed cooling pump on the orbiting laboratory. Canadian Joshua Kutryk and Nasa’s Anil Menon began the spacewalk at 7.22am, the first of three forays outside the ISS that Nasa says may be needed to replace the external cooling loop which shut down unexpectedly on Monday. Video…"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
+     "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
+     "bias": "unrated",
+     "lead": "Canadian astronaut Joshua Kutryk and NASA’s Anil Menon started a Christmas Eve spacewalk outside the International Space Station on Thursday to replace a failed external cooling pump. A follow-up spacewalk is scheduled for Saturday."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+     "title": "Urgent Christmas Eve spacewalk begins space station repair",
+     "bias": "lean-left",
+     "lead": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "bias": "center",
+     "lead": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+     "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+     "bias": "lean-left",
+     "lead": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump",
+     "title": "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump",
+     "bias": "unrated",
+     "lead": "The Dec 24 spacewalk is the first of several forays outside the ISS that Nasa says may be required."
+    }
+   ]
+  },
+  {
+   "id": "e874ca223b52",
    "sources": [
     {
      "name": "CBS News",
@@ -312,7 +418,81 @@
    ]
   },
   {
-   "id": "2ba6f8882a9f",
+   "id": "0e410584db5e",
+   "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
+     "title": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba",
+     "bias": "center",
+     "lead": "President Trump said Thursday that the U.S. will review whether it will take military action in Cuba and will “figure it out” within a few weeks, NBC News reported. “We don’t know, but over the next couple of weeks we’ll figure it out,” Trump told the outlet in a phone call. “We don’t know if..."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
+     "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
+     "bias": "unrated",
+     "lead": "After months of rising tensions between the Trump administration and Cuba, the US military is deployed for training exercises off the island's eastern coastline."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+     "title": "Why talk of US military action against Cuba is growing",
+     "bias": "center",
+     "lead": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/trump-tells-nbc-hell-decide-within-weeks-on-possible-cuba-military-action",
+     "title": "Trump tells NBC he’ll decide within weeks on possible Cuba military action",
+     "bias": "unrated",
+     "lead": "Trump was speaking in a Christmas Eve phone call to NBC News."
+    }
+   ]
+  },
+  {
+   "id": "af2beeeff03c",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-suspends-lebanon-protests-for-christmas-holiday",
+     "title": "Hezbollah suspends Lebanon protests for Christmas holiday",
+     "bias": "unrated",
+     "lead": "BEIRUT, Dec 24 - The Lebanese armed group Hezbollah said on Thursday that it would suspend anti-government protests on December 24 and 25, after growing fears that its demonstrations would disrupt Christmas celebrations."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+     "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+     "bias": "lean-left",
+     "lead": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+     "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+     "bias": "lean-left",
+     "lead": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+     "title": "Lebanon on the brink: On the protests by Hezbollah",
+     "bias": "unrated",
+     "lead": "Hezbollah is unlikely to give up arms if the Israeli occupation continues"
+    }
+   ]
+  },
+  {
+   "id": "2ae7e07e9b15",
    "sources": [
     {
      "name": "France 24",
@@ -345,95 +525,50 @@
      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
      "bias": "center",
      "lead": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+    }
+   ]
+  },
+  {
+   "id": "52777c3d14b5",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/indian-national-shot-dead-by-police-after-two-hour-bus-chase-21-injured/article71851831.ece",
+     "title": "Indian national shot dead by police after two-hour bus chase, 21 injured",
+     "bias": "unrated",
+     "lead": "Based on preliminary investigations, the man had a \"history of mental illness and exhibited signs of an altered state of mind\", police said in a statement"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+     "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+     "bias": "center",
+     "lead": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/24/world-news/singapore-police-kill-indian-bus-driver-after-he-rams-45-vehicles-and-injures-21-people/",
+     "title": "Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people",
+     "bias": "lean-right",
+     "lead": "The driver ignored several warnings to stop and rammed the bus into other vehicles."
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5",
-     "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZUppdmVxaG5iNV9TTmpPTFlZV3MtWC16cWZUb2I0Yjc5R3NIYVV3QVhkT0JBUEJ3T3BQdUY2QlVVZk5uNTFWcnFJZTJpSlZBdEVKWmF4QVc0RlZlX252R1Buako4azliV1ZVTzRCeHBkQTByQjRWeDlfMWM1ZloweHRmUWZPR3lNUXB4ajRDRng2WjdieGVOQmtnVVBjZ1lQeFowQXBkSEdVOS1YcHc?oc=5",
+     "title": "Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people",
      "bias": "lean-left",
      "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "5fbf63c9a230",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
-     "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
-     "bias": "unrated",
-     "lead": "Two astronauts aboard the International Space Station (ISS) were making a Christmas Eve spacewalk on Thursday to replace a failed cooling pump on the orbiting laboratory. Canadian Joshua Kutryk and Nasa’s Anil Menon began the spacewalk at 7.22am, the first of three forays outside the ISS that Nasa says may be needed to replace the external cooling loop which shut down unexpectedly on Monday. Video…"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
-     "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
-     "bias": "unrated",
-     "lead": "Canadian astronaut Joshua Kutryk and NASA’s Anil Menon started a Christmas Eve spacewalk outside the International Space Station on Thursday to replace a failed external cooling pump. A follow-up spacewalk is scheduled for Saturday."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
-     "title": "Urgent Christmas Eve spacewalk begins space station repair",
-     "bias": "lean-left",
-     "lead": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump",
-     "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
-     "bias": "unrated",
-     "lead": "The Dec 24 spacewalk is the first of what may be three needed to fix a failed cooling pump."
-    }
-   ]
-  },
-  {
-   "id": "876517f67684",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184?cmp=rss",
-     "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
-     "bias": "unrated",
-     "lead": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status. Somali communities say the push is the latest example of scapegoating and discrimination amid years of relentless attacks from Trump."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
-     "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
-     "bias": "lean-left",
-     "lead": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
-     "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejZuYXBscU56aWFYWERRbVp1NjBzSVFRalZvdWtVdC1KRkp1RjZ6U2g1TzBKNHJFVGFkZnpNcTJIRWp1Zng4d0k2WjM0OTdBN1p4bnYxUVFGc2FNLUdUNTRfZGFPOVczUnhxd3BMS0JpOFo5aGh5aGhrNzFaYndFNl9KVUdkZVhJZ2t6LVR3TmZMSkFMN3BWRjAtZDNyemRLX010Q2k1c3ZhaEhsUm55ejZuTU02QlVVZDRaZUh3U2NXeXl2TFhQOGNqaw?oc=5",
+     "title": "Singapore police shoot dead bus driver after 21 injured by dangerous driving",
      "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
-     "title": "Judge pauses Trump administration's plan to deport Somali refugees",
-     "bias": "lean-left",
-     "lead": "A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURBa1NaQ1E?oc=5",
-     "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
-     "bias": "lean-left",
      "lead": ""
     }
    ]
@@ -484,124 +619,58 @@
    ]
   },
   {
-   "id": "20250503e1b1",
+   "id": "67a2bcfe768f",
    "sources": [
     {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
-     "title": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/floods-kill-115-in-congos-capital-this-week-health-ministry-report-shows",
+     "title": "Floods kill 115 in Congo's capital this week, health ministry report shows",
      "bias": "unrated",
-     "lead": "Snowstorms, heavy rain and fierce winds sweeping across the United States were disrupting holiday travel for millions on Wednesday, the busiest day of the year at US airports, with dangerous conditions expected through Christmas Day."
+     "lead": "KINSHASA, Dec 24 - Flooding caused by torrential rains killed 115 people in Congo's capital this week, including 81 on Wednesday and Thursday alone, according to a report prepared by the health ministry and seen by Reuters."
     },
     {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-     "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
-     "bias": "lean-left",
-     "lead": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-     "title": "Severe weather threatens busy US holiday travel",
-     "bias": "center",
-     "lead": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+     "title": "At least 115 people killed in Congo during days of flooding",
+     "bias": "unrated",
+     "lead": "As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing."
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUN0OEpseFg1YTBBTUJ0N1pDMHppVUNqblUzRWZRNmNtY29yN2gxWmVNcnR2S2JKTlpMcUU3dXNoRl93d1JwQ3ZRbEx2cnV2TmxKRTlCWlg0UFBpNVg3QUNsR0k2X3hTemFCNlQxQ29ZbEc3R2p3c0FPdnNDbi0xbUpabWlVSkpWLXROSzZGU1hZMnZOZk1YcG5EYWxvLXluN0Y3MGtGck8wOHhL?oc=5",
-     "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
+     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
      "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "5c4c731171bd",
+   "id": "42068b56851c",
    "sources": [
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-suspends-lebanon-protests-for-christmas-holiday",
-     "title": "Hezbollah suspends Lebanon protests for Christmas holiday",
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
+     "title": "Thousands gather to mark Christmas Eve in Bethlehem",
      "bias": "unrated",
-     "lead": "BEIRUT, Dec 24 - The Lebanese armed group Hezbollah said on Thursday that it would suspend anti-government protests on December 24 and 25, after growing fears that its demonstrations would disrupt Christmas celebrations."
+     "lead": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region."
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-     "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+     "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
      "bias": "lean-left",
-     "lead": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched."
+     "lead": "Palestinians mark a muted Christmas Eve under occupation."
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVBqb3ZnMm5LRGFENzh5cXU1dDBxN2hWblVTNS1RM1Rwcm9CWXc3SktMV0Iydk9nNkRFemFkRHRRNjF6a09WSmJNMEpaUk5CbnY5SWU4eElQVnZIZEcwaTBWendIY19Mbnp1d2UyTlpTRlRQeUJLNnQ2cVpMdlNXQUM2a0loMEJVejJEbnpDRnRXdzlqRjFvbnJwS0h2YjlQdmd0RnpScDQtQW9FaHhXTC1odXVSdm8?oc=5",
-     "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "a0f5c41312a0",
-   "sources": [
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-24/australians-christmas-eve-last-minute-shopping/107532042",
-     "title": "Shoppers flock for seafood, last-minute presents on Christmas Eve",
-     "bias": "unrated",
-     "lead": "Amidst the retail chaos triggered by the hack of Woolworths, collapse of David Jones and rising interest rates, Australians raced to pick up their last-minute prawns and presents."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/whats-open-closed-christmas-eve-2026/",
-     "title": "What's open and closed on Christmas Eve?",
-     "bias": "lean-left",
-     "lead": "Most grocery stores and retailers are open on Christmas Eve, although some businesses may have reduced hours. Here's what to know."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-     "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "180545bf75be",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/venezuelan-man-shot-by-us-immigration-agent-in-texas-is-released-from-federal-custody",
-     "title": "Venezuelan man shot by US immigration agent in Texas is released from federal custody",
-     "bias": "unrated",
-     "lead": "Dec 23 - A Venezuelan man shot by a federal immigration agent in Austin, Texas, in September was released from federal custody on Wednesday after three months in detention, his lawyer said."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQzIzQk1UNWc1MzRpNGZST2k3YVczR1dWRWhEVE1QVTFPZzR3WXhWVnV3ZmRuTTFJODBVZEhnNTMyM0FTNHl2aWdDTHRDek1ySDFyeUlrWHRpMUlpbkRvUmRCa1ZvLVJPWEw2eFFuNUtwYWJBWEVEYks1SUxJZlM4dDZva2ZQeTg3cHZfaU4xdzhXNG9TOUNQX09OVnVUc1ZHSWVMNjBvd0U2aGtScFNuSWk2amlMM3M2TmlDUTlMVE05SkJzU2FGX3lR?oc=5",
-     "title": "Venezuelan man shot by US immigration agent in Texas is released from federal custody",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZjY0ZjJ2V3pXVWRzbkdLVE1TUTkzOFhNVVlzbUNOcC16dGR2OG9wWmY3eHJZRk1Kbnk2OFRoaEdKM0FFYW1ZbXVqRGptVTRmRmsxOFRTQVpBME0yc09WOHdabWpOeHAxRGVxRy1IMzhObEJfRlNOZld2MnNpX1ZnTEJoODhXOWtUYTRoSG00OW93cDR1MndUb3NuNXFHWlE?oc=5",
-     "title": "Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ29acWg4X2JGbEx1OWN0UHNTckV5ajBzT2M5YWJsbFVwSFVXR3llUnBubWpscVFhQWhEOWJiajF2dWJ3MEpkeFlXWE95U3AtYVdOMDVqUERRV1c5dVNPNXZlNU9NSzh4c3RMMjM4a2NFWXFIX2h1UFhGajVRN2FXNDBHVWI2V2dzR0g4blRyLUQ4bWFaNUJNRHNYVjl1UlowekFDNUFqa09UMDliRFZjVEZn?oc=5",
+     "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
      "bias": "lean-left",
      "lead": ""
     }
@@ -645,72 +714,6 @@
    ]
   },
   {
-   "id": "a7468c3b94f3",
-   "sources": [
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/taliban-provides-proof-american-death-years-denying-knowledge-fate",
-     "title": "Taliban provides proof of American's death after years of denying knowledge of his fate",
-     "bias": "right",
-     "lead": "U.S. DNA testing confirms the death of Afghan American Mahmood Shah Habibi, missing since 2022, as his family calls for the return of his remains and accountability from the Taliban."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5",
-     "title": "US confirms death of missing Afghan-born American identified by DNA testing, family says",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/24/world-news/afghan-american-mahmood-habibi-confirmed-dead-by-dna-given-by-taliban/",
-     "title": "Taliban provides proof of American’s death after years of denying knowledge of his fate",
-     "bias": "lean-right",
-     "lead": "Although the Taliban denied involvement in his disappearance, several indicators over the years cut against the narrative."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHVLVjFoeEJON21ZR1JVeFY3LVFtVktDNW5seWlwZFNnLTVtRld5WWdncXc5TTc0MWtOSVZFOEg1dDFDM0V4QjRwcXFPTDZwSU1mOWpnUHpMeHdRLXRac0JfTjJVZGN6c2FST1pIa3YwVzBab0dmcEF4SW40XzZ5SmdsZ0xSZUsyMmw0?oc=5",
-     "title": "US confirms the death of a missing Afghan American businessman after Taliban provides DNA samples",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "3701b2cd1c01",
-   "sources": [
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-     "title": "Why talk of US military action against Cuba is growing",
-     "bias": "center",
-     "lead": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/cuba-on-edge-as-rumors-of-potential-u-s-military-action-rattle-island",
-     "title": "Cuba on edge as rumours of potential US military action rattle island",
-     "bias": "unrated",
-     "lead": "Reports, while unconfirmed, have sparked anxiety and confusion on the streets of Havana."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
-     "title": "Cuba on edge as rumors of potential US military action rattle island",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
    "id": "22db03e800c8",
    "sources": [
     {
@@ -736,6 +739,35 @@
      "title": "US urges humanitarian release of jailed Hong Kong activist Jimmy Lai",
      "bias": "center",
      "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "287742e273f9",
+   "sources": [
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/taliban-provides-proof-american-death-years-denying-knowledge-fate",
+     "title": "Taliban provides proof of American's death after years of denying knowledge of his fate",
+     "bias": "right",
+     "lead": "U.S. DNA testing confirms the death of Afghan American Mahmood Shah Habibi, missing since 2022, as his family calls for the return of his remains and accountability from the Taliban."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5",
+     "title": "US confirms death of missing Afghan-born American identified by DNA testing, family says",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/24/world-news/afghan-american-mahmood-habibi-confirmed-dead-by-dna-given-by-taliban/",
+     "title": "Taliban provides proof of American’s death after years of denying knowledge of his fate",
+     "bias": "lean-right",
+     "lead": "Although the Taliban denied involvement in his disappearance, several indicators over the years cut against the narrative."
     }
    ]
   }

@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24T21:56:46.988Z",
+ "generatedAt": "2026-12-25T01:29:29.548Z",
  "stories": [
   {
-   "id": "0f2e40dfe0d0",
+   "id": "54e88a3f9482",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -55,7 +55,7 @@
    ]
   },
   {
-   "id": "d7b4da0b44cf",
+   "id": "14d7157b47a9",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -68,18 +68,10 @@
     {
      "name": "The Hill",
      "country": "US",
-     "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/",
-     "title": "Trump says he will sign export control bill despite reservations",
+     "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+     "title": "Trump says he'll sign chip export bill, but 'details' are up to him",
      "bias": "center",
-     "lead": "President Trump said Thursday he would sign the chip export package into law, despite previously expressing reservations about the legislation. “I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News in a phone interview. “I’m not going to do a veto.” He said he..."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures",
-     "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
-     "bias": "unrated",
-     "lead": "Dec 24 - US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips, drawing a warning of countermeasures from Beijing and raising the prospect of renewed trade tensions between the world's two biggest economies."
+     "lead": "President Trump confirmed Thursday he plans to sign the chip export control bills into law but suggested their implementation would be up to him. “I've seen it. It was just delivered, but I'll be reading it tonight,” Trump told reporters after answering some \"NORAD Tracks Santa\" hotline calls. “I’ll be reading it … shortly before..."
     },
     {
      "name": "Deutsche Welle",
@@ -90,25 +82,33 @@
      "lead": "US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power."
     },
     {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
-     "title": "Trump is caught between China and Congress on chip control bill",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/trump-says-will-not-veto-us-chip-export-control-bill-reports-nbc-news",
+     "title": "Trump to sign Bill restricting China’s access to AI chips; Beijing threatens retaliation",
      "bias": "unrated",
-     "lead": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't."
+     "lead": "The move raised the prospect of renewed trade tensions between the world’s two biggest economies."
     },
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
-     "title": "U.S., China agree to extend their trade truce for 6 months until July",
-     "bias": "unrated",
-     "lead": "The truce, which will last until July 10, 2027, came after Trump waged a trade war in early 2025 with China, pushing up the tariffs on Chinese imports"
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "title": "US and China agree to extend trade truce by six months",
+     "bias": "center",
+     "lead": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-to-tighten-ai-chip-export-restrictions/",
+     "title": "Trump says he'll sign bill to tighten AI chip export restrictions",
+     "bias": "lean-left",
+     "lead": "President Trump said Thursday he would sign a bill that tightens restrictions on enforcement of AI chip exports. He'd earlier expressed reservations about the bill because he said it would provoke a large-scale trade war with China. Jonah Kaplan reports."
     }
    ]
   },
   {
-   "id": "ffea344faa6c",
+   "id": "f89d14e28fed",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -143,73 +143,20 @@
      "lead": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said."
     },
     {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022",
-     "title": "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
-     "bias": "unrated",
-     "lead": "At least 27 people have been killed and more than 20 wounded after a suicide bomber launched an attack on mourners at a funeral in Pakistan."
-    },
-    {
      "name": "BBC News",
      "country": "UK",
      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
      "bias": "center",
      "lead": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
-    }
-   ]
-  },
-  {
-   "id": "28f6a749f85d",
-   "sources": [
+    },
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos",
-     "title": "Wretched weather in US prompts holiday travel chaos",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
+     "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
      "bias": "unrated",
-     "lead": "A major winter storm was wreaking havoc during the busy US holiday travel period on Thursday, with heavy rain and winds prompting Christmas Eve flight disruptions in New York and elsewhere. Some airports in the US Midwest saw another day of meaningful delays after a difficult Wednesday, but the storm’s shifting trajectory steered much of the worst weather to the East Coast. A woeful forecast promp…"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
-     "title": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
-     "bias": "unrated",
-     "lead": "Snowstorms, heavy rain and fierce winds sweeping across the United States were disrupting holiday travel for millions on Wednesday, the busiest day of the year at US airports, with dangerous conditions expected through Christmas Day."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-     "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-     "bias": "lean-left",
-     "lead": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-     "title": "Severe weather threatens busy US holiday travel",
-     "bias": "center",
-     "lead": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Storms spark US holiday travel chaos",
-     "bias": "unrated",
-     "lead": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/wretched-weather-in-us-prompts-holiday-travel-chaos",
-     "title": "Wretched weather in US prompts holiday travel chaos",
-     "bias": "unrated",
-     "lead": "Heavy rain and wind prompted Christmas Eve flight disruptions in New York and elsewhere."
+     "lead": ""
     }
    ]
   },
@@ -267,15 +214,23 @@
    ]
   },
   {
-   "id": "c1ef973422dd",
+   "id": "2902d095772b",
    "sources": [
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
-     "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+     "title": "Astronauts make Christmas Eve spacewalk to repair failed ISS cooling pump",
      "bias": "unrated",
-     "lead": "Two astronauts aboard the International Space Station (ISS) were making a Christmas Eve spacewalk on Thursday to replace a failed cooling pump on the orbiting laboratory. Canadian Joshua Kutryk and Nasa’s Anil Menon began the spacewalk at 7.22am, the first of three forays outside the ISS that Nasa says may be needed to replace the external cooling loop which shut down unexpectedly on Monday. Video…"
+     "lead": "Two astronauts aboard the International Space Station made a more than six-hour Christmas Eve spacewalk on Thursday to begin the replacement of a failed cooling pump on the orbiting laboratory. Canadian Joshua Kutryk and Nasa’s Anil Menon started the spacewalk at 7.22am Eastern Time (1222 GMT), the first of several forays outside the ISS that the US space agency says may be needed to replace the e…"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system",
+     "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
+     "bias": "unrated",
+     "lead": "Dec 24 - Two astronauts, one from the US and the other from Canada, concluded a six-hour-plus spacewalk on Thursday outside the International Space Station as the crew began repairs to a vital but faulty air-conditioning unit on the orbiting laboratory."
     },
     {
      "name": "France 24",
@@ -308,67 +263,104 @@
      "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
      "bias": "lean-left",
      "lead": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump",
-     "title": "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump",
-     "bias": "unrated",
-     "lead": "The Dec 24 spacewalk is the first of several forays outside the ISS that Nasa says may be required."
     }
    ]
   },
   {
-   "id": "e874ca223b52",
+   "id": "7e398e926be2",
    "sources": [
     {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/hollywood-legends-remember-clint-eastwood/",
-     "title": "Hollywood legends remember Clint Eastwood",
-     "bias": "lean-left",
-     "lead": "Clint Eastwood died on Tuesday at the age of 96. Described by Sylvester Stallone as a \"cinematic giant,\" Eastwood's influence on Hollywood as an actor and director was unparalleled. Jonathan Vigliotti looks back at his life and work."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-tributes-9.7473101?cmp=rss",
-     "title": "Clint Eastwood tributes: Hollywood stars celebrate icon's legacy",
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos",
+     "title": "Wretched weather in US prompts holiday travel chaos",
      "bias": "unrated",
-     "lead": "Legendary American actor and director Clint Eastwood died Tuesday at the age of 96. Stars such as Arnold Schwarzenegger, Steven Spielberg, Hilary Swank and Morgan Freeman posted tributes to the Hollywood icon."
+     "lead": "A major winter storm was wreaking havoc during the busy US holiday travel period on Thursday, with heavy rain and winds prompting Christmas Eve flight disruptions in New York and elsewhere. Some airports in the US Midwest saw another day of meaningful delays after a difficult Wednesday, but the storm’s shifting trajectory steered much of the worst weather to the East Coast. A woeful forecast promp…"
     },
     {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss",
-     "title": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
-     "bias": "center",
-     "lead": "Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city."
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
+     "title": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
+     "bias": "unrated",
+     "lead": "Snowstorms, heavy rain and fierce winds sweeping across the United States were disrupting holiday travel for millions on Wednesday, the busiest day of the year at US airports, with dangerous conditions expected through Christmas Day."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+     "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+     "bias": "lean-left",
+     "lead": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks."
     },
     {
      "name": "Deutsche Welle",
      "country": "Germany",
-     "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Clint Eastwood, Hollywood star and director, dies at 96",
+     "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Storms spark US holiday travel chaos",
      "bias": "unrated",
-     "lead": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024."
+     "lead": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel."
     },
     {
-     "name": "New York Times",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/wretched-weather-in-us-prompts-holiday-travel-chaos",
+     "title": "Wretched weather in US prompts holiday travel chaos",
+     "bias": "unrated",
+     "lead": "Heavy rain and wind prompted Christmas Eve flight disruptions in New York and elsewhere."
+    },
+    {
+     "name": "CBS News",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html",
-     "title": "Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood",
+     "url": "https://www.cbsnews.com/video/major-cross-country-christmas-storm-snarling-holiday-travel-plans-for-millions/",
+     "title": "Major cross-country Christmas storm snarling holiday travel plans for millions",
      "bias": "lean-left",
-     "lead": "Mr. Eastwood, who died on Tuesday at 96, took refuge in Carmel, Calif., where he became mayor and was known to the locals simply as Clint."
+     "lead": "A massive cross-country storm has paralyzed holiday travel this Christmas Eve. Lilia Luciano, Ash-har Quraishi and Andrew Kozak have more."
+    }
+   ]
+  },
+  {
+   "id": "ad3927acf49f",
+   "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
+     "title": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba",
+     "bias": "center",
+     "lead": "President Trump said Thursday that the U.S. will review whether it will take military action in Cuba and will “figure it out” within a few weeks, NBC News reported. “We don’t know, but over the next couple of weeks we’ll figure it out,” Trump told the outlet in a phone call. “We don’t know if..."
     },
     {
-     "name": "Fox News",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+     "title": "Trump says weighing whether Cuba military action necessary",
+     "bias": "unrated",
+     "lead": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+     "title": "Why talk of US military action against Cuba is growing",
+     "bias": "center",
+     "lead": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/trump-tells-nbc-hell-decide-within-weeks-on-possible-cuba-military-action",
+     "title": "Trump says weighing whether Cuba military action necessary: NBC",
+     "bias": "unrated",
+     "lead": "He insisted Cuba cannot have any offensive weapons that threaten the US."
+    },
+    {
+     "name": "Wall Street Journal",
      "country": "US",
-     "url": "https://www.foxnews.com/us/christmas-comes-early-trump-federal-judge-tosses-lawsuit-more-top-headlines",
-     "title": "Christmas comes early for Trump as federal judge tosses lawsuit and more top headlines",
-     "bias": "right",
-     "lead": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox."
+     "url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews",
+     "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
+     "bias": "center",
+     "lead": "The president suggested in an interview that while a strike could resemble the Venezuelan operation, Cuba has “a beautiful coastline” but “no oil.”"
     }
    ]
   },
@@ -418,81 +410,81 @@
    ]
   },
   {
-   "id": "0e410584db5e",
+   "id": "25b06a9ddbe1",
    "sources": [
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
-     "title": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba",
-     "bias": "center",
-     "lead": "President Trump said Thursday that the U.S. will review whether it will take military action in Cuba and will “figure it out” within a few weeks, NBC News reported. “We don’t know, but over the next couple of weeks we’ll figure it out,” Trump told the outlet in a phone call. “We don’t know if..."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
-     "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+     "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
      "bias": "unrated",
-     "lead": "After months of rising tensions between the Trump administration and Cuba, the US military is deployed for training exercises off the island's eastern coastline."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-     "title": "Why talk of US military action against Cuba is growing",
-     "bias": "center",
-     "lead": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trump-tells-nbc-hell-decide-within-weeks-on-possible-cuba-military-action",
-     "title": "Trump tells NBC he’ll decide within weeks on possible Cuba military action",
-     "bias": "unrated",
-     "lead": "Trump was speaking in a Christmas Eve phone call to NBC News."
-    }
-   ]
-  },
-  {
-   "id": "af2beeeff03c",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-suspends-lebanon-protests-for-christmas-holiday",
-     "title": "Hezbollah suspends Lebanon protests for Christmas holiday",
-     "bias": "unrated",
-     "lead": "BEIRUT, Dec 24 - The Lebanese armed group Hezbollah said on Thursday that it would suspend anti-government protests on December 24 and 25, after growing fears that its demonstrations would disrupt Christmas celebrations."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-     "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-     "bias": "lean-left",
-     "lead": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-     "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-     "bias": "lean-left",
-     "lead": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched."
+     "lead": "Bethlehem kicked off its Christmas celebrations Thursday with hopes for better days ahead, following a year marked by a resurgence of violence in the West Bank, ongoing Israeli strikes on Gaza and the US-Israeli war against Iran. The holiday comes two weeks after the creation of a new Israeli government under Prime Minister Gadi Eisenkot, who promised to crack down on settler violence in the occup…"
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
-     "title": "Lebanon on the brink: On the protests by Hezbollah",
+     "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
+     "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
      "bias": "unrated",
-     "lead": "Hezbollah is unlikely to give up arms if the Israeli occupation continues"
+     "lead": "Scouts from Palestinian Christian communities marched with drums and bagpipes to Christmas songs into Manger Square in the city in the Israeli-occupied West Bank, where a tree was decked out with red and gold ornaments"
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
+     "title": "Thousands gather to mark Christmas Eve in Bethlehem",
+     "bias": "unrated",
+     "lead": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ29acWg4X2JGbEx1OWN0UHNTckV5ajBzT2M5YWJsbFVwSFVXR3llUnBubWpscVFhQWhEOWJiajF2dWJ3MEpkeFlXWE95U3AtYVdOMDVqUERRV1c5dVNPNXZlNU9NSzh4c3RMMjM4a2NFWXFIX2h1UFhGajVRN2FXNDBHVWI2V2dzR0g4blRyLUQ4bWFaNUJNRHNYVjl1UlowekFDNUFqa09UMDliRFZjVEZn?oc=5",
+     "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
   {
-   "id": "2ae7e07e9b15",
+   "id": "ae51acaeda5e",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+     "bias": "unrated",
+     "lead": "Pope Leo on Thursday lamented the “tangled ⁠threads” of world ⁠affairs as he compared current geopolitical ⁠tensions to those at the height of the Cold War in the 1960s, and urged people in a Christmas Eve sermon to serve God by helping others. Leo, who has decried the direction of global leadership ‌over his 19-month papacy and pleaded for an end to conflicts in Ukraine, Iran and Gaza, said Jesus…"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+     "bias": "unrated",
+     "lead": "The Pope also lamented “the ⁠many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions.”"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+     "bias": "unrated",
+     "lead": "He compared current geopolitical tensions to those at the height of the Cold War in the 1960s."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "90c545c6dd5d",
    "sources": [
     {
      "name": "France 24",
@@ -519,12 +511,12 @@
      "lead": "In a lengthy statement, the Texas-based company claimed it provides about 3,500 Starshield roaming lines through a contract with the US Air Force."
     },
     {
-     "name": "BBC News",
+     "name": "Reuters",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
      "bias": "center",
-     "lead": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+     "lead": ""
     }
    ]
   },
@@ -574,45 +566,66 @@
    ]
   },
   {
-   "id": "8d610c0e89a2",
+   "id": "d6cc56991425",
    "sources": [
     {
-     "name": "NPR",
+     "name": "New York Times",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-     "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
+     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+     "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
      "bias": "lean-left",
-     "lead": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago."
+     "lead": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict."
     },
     {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685?cmp=rss",
-     "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+     "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+     "bias": "lean-left",
+     "lead": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+     "title": "Lebanon on the brink: On the protests by Hezbollah",
      "bias": "unrated",
-     "lead": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-     "bias": "center",
-     "lead": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+     "lead": "Hezbollah is unlikely to give up arms if the Israeli occupation continues"
     },
     {
      "name": "Fox News",
      "country": "US",
-     "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
-     "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
+     "url": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
+     "title": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
      "bias": "right",
-     "lead": "President Donald Trump said U.S. military aid to Israel was also on the agenda during the Eiseknkot talks"
+     "lead": "A new Christmas tree rises in Beirut's Martyrs' Square as Hezbollah pauses protests for Christmas and Lebanon's government orders a tougher crackdown."
+    }
+   ]
+  },
+  {
+   "id": "c8f4fd5477bc",
+   "sources": [
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/",
+     "title": "Cuban ambassador on talks with U.S., potential military action",
+     "bias": "lean-left",
+     "lead": "Ernesto Soberón Guzmán, Cuban ambassador to the United Nations, speaks with Matt Gutman about the increasing tension between his country and the U.S. and the potential for U.S. military action."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/cuba-on-edge-as-rumors-of-potential-u-s-military-action-rattle-island",
+     "title": "Cuba on edge as rumours of potential US military action rattle island",
+     "bias": "unrated",
+     "lead": "Reports, while unconfirmed, have sparked anxiety and confusion on the streets of Havana."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
-     "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+     "title": "Cuba on edge as rumors of potential US military action rattle island",
      "bias": "center",
      "lead": ""
     }
@@ -648,31 +661,68 @@
    ]
   },
   {
-   "id": "42068b56851c",
+   "id": "f1f8db5c9223",
    "sources": [
     {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
-     "title": "Thousands gather to mark Christmas Eve in Bethlehem",
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-tributes-9.7473101?cmp=rss",
+     "title": "Clint Eastwood tributes: Hollywood stars celebrate icon's legacy",
      "bias": "unrated",
-     "lead": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region."
+     "lead": "Legendary American actor and director Clint Eastwood died Tuesday at the age of 96. Stars such as Arnold Schwarzenegger, Steven Spielberg, Hilary Swank and Morgan Freeman posted tributes to the Hollywood icon."
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-     "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-     "bias": "lean-left",
-     "lead": "Palestinians mark a muted Christmas Eve under occupation."
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Clint Eastwood, Hollywood star and director, dies at 96",
+     "bias": "unrated",
+     "lead": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024."
     },
     {
-     "name": "AP News",
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+     "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+     "bias": "center",
+     "lead": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+    }
+   ]
+  },
+  {
+   "id": "0b45b826c7b5",
+   "sources": [
+    {
+     "name": "CBS News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ29acWg4X2JGbEx1OWN0UHNTckV5ajBzT2M5YWJsbFVwSFVXR3llUnBubWpscVFhQWhEOWJiajF2dWJ3MEpkeFlXWE95U3AtYVdOMDVqUERRV1c5dVNPNXZlNU9NSzh4c3RMMjM4a2NFWXFIX2h1UFhGajVRN2FXNDBHVWI2V2dzR0g4blRyLUQ4bWFaNUJNRHNYVjl1UlowekFDNUFqa09UMDliRFZjVEZn?oc=5",
-     "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+     "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
+     "title": "Megaspeed to face criminal charges in Singapore",
      "bias": "lean-left",
+     "lead": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
+     "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+     "bias": "center",
      "lead": ""
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/24/tech/cloud-firm-megaspeed-faces-two-charges-in-singapore/",
+     "title": "Cloud firm Megaspeed accused of smuggling Nvidia chips faces two charges in Singapore",
+     "bias": "lean-right",
+     "lead": "Singapore will charge cloud firm Megaspeed over criminal proceeds in a probe into a $2.5B scheme to smuggle Nvidia AI chips to China."
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews",
+     "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
+     "bias": "center",
+     "lead": "The company of Alice Huang, Jensen Huang’s former paramour, is also under investigation in the U.S."
     }
    ]
   },
@@ -710,64 +760,6 @@
      "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
      "bias": "lean-left",
      "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "22db03e800c8",
-   "sources": [
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
-     "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
-     "bias": "lean-left",
-     "lead": "News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
-     "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
-     "bias": "unrated",
-     "lead": "Pro-democracy activist Jimmy Lai, who is serving a 20-year prison sentence in Hong Kong, has been taken to hospital, according to the Financial Times."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTFJqcERuQkZQNy1XcDAzZ0ZhbzBRcjlYbEp0c05fZmQ5YUo5enB4ZFRvTUh0X2FON1IxU1FndF9qcV9YNjNsbmRkQ0lFVFBQMjdfY25iSkVHT1o0aHlPQVRxbzVrSnJzQzVtcklKamJGelRRQ003N0ZOZm80S2VldWVLSV9HaUpvUUJHQXQ0aktDSnJCQU83aTFvcFlSRXNBdXJvNVktaDN2TGFWc1VvOTZzTQ?oc=5",
-     "title": "US urges humanitarian release of jailed Hong Kong activist Jimmy Lai",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "287742e273f9",
-   "sources": [
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/taliban-provides-proof-american-death-years-denying-knowledge-fate",
-     "title": "Taliban provides proof of American's death after years of denying knowledge of his fate",
-     "bias": "right",
-     "lead": "U.S. DNA testing confirms the death of Afghan American Mahmood Shah Habibi, missing since 2022, as his family calls for the return of his remains and accountability from the Taliban."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5",
-     "title": "US confirms death of missing Afghan-born American identified by DNA testing, family says",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/24/world-news/afghan-american-mahmood-habibi-confirmed-dead-by-dna-given-by-taliban/",
-     "title": "Taliban provides proof of American’s death after years of denying knowledge of his fate",
-     "bias": "lean-right",
-     "lead": "Although the Taliban denied involvement in his disappearance, several indicators over the years cut against the narrative."
     }
    ]
   }

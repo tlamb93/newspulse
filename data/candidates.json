@@ -1,24 +1,16 @@
 {
- "generatedAt": "2026-12-25T04:15:55.077Z",
+ "generatedAt": "2026-12-25T07:34:42.764Z",
  "stories": [
   {
-   "id": "e324bb70b930",
+   "id": "03b65d258a2a",
    "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
-     "title": "Fragile Christmas truce largely holds in Ukraine as Kyiv and Moscow trade blame",
-     "bias": "unrated",
-     "lead": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuffed a call from Kyiv for the truce to be extended. Ukrainian President Volodymyr Zelensky said most of the battlefield remained “calm” but a number of civilians had died in Russian attacks on the front line, without going…"
-    },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-     "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+     "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+     "title": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
      "bias": "unrated",
-     "lead": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked."
+     "lead": "Russia rejected a call from Ukraine to extend their Christmas ceasefire, due to end on Friday, as both sides accused each other of violations. In Ukraine’s southern Zaporizhzhia region, four people were wounded in strikes in the past 24 hours, according to a regional official. Follow our liveblog for the latest updates."
     },
     {
      "name": "Straits Times",
@@ -51,19 +43,27 @@
      "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
      "bias": "unrated",
      "lead": "The ceasefire is the first of three 48-hour pauses planned over the holidays. The others are set for New Year’s, from December 31 to January 2, and Orthodox Christmas, from January 6 to January 8"
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+     "bias": "unrated",
+     "lead": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now."
     }
    ]
   },
   {
-   "id": "4111eb26714b",
+   "id": "4191e66ba690",
    "sources": [
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
-     "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits",
+     "title": "Trump signals selective China chip curbs by saying only ‘elite’ tech is off limits",
      "bias": "unrated",
-     "lead": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months. “I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News. “I’m not going to do a veto,” Trump added, saying that he wou…"
+     "lead": "US President Donald Trump has signalled that his administration could take a selective approach to enforcing new US restrictions on China’s access to advanced AI chips. He suggested the most sophisticated semiconductors would remain off-limits while less advanced chips could still be sold globally. Speaking at a Christmas Eve event, Trump said key decisions on how the new export controls were appl…"
     },
     {
      "name": "The Hill",
@@ -90,73 +90,20 @@
      "lead": "US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips."
     },
     {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+     "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+     "bias": "lean-left",
+     "lead": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China."
+    },
+    {
      "name": "Straits Times",
      "country": "Singapore",
      "url": "https://www.straitstimes.com/world/united-states/trump-says-will-not-veto-us-chip-export-control-bill-reports-nbc-news",
      "title": "Trump to sign Bill restricting China’s access to AI chips; Beijing threatens retaliation",
      "bias": "unrated",
      "lead": "The move raised the prospect of renewed trade tensions between the world’s two biggest economies."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "title": "US and China agree to extend trade truce by six months",
-     "bias": "center",
-     "lead": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
-    }
-   ]
-  },
-  {
-   "id": "8a7209f6292d",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
-     "title": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba",
-     "bias": "center",
-     "lead": "President Trump said Thursday that the U.S. will review whether it will take military action in Cuba and will “figure it out” within a few weeks, NBC News reported. “We don’t know, but over the next couple of weeks we’ll figure it out,” Trump told the outlet in a phone call. “We don’t know if..."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
-     "title": "Trump says weighing whether Cuba military action necessary: reports",
-     "bias": "unrated",
-     "lead": "Donald Trump said \"nobody knows\" whether U.S. military action in Cuba would precipitate a change in the country's communist leadership, which his administration has sought through a nearly year-long pressure campaign"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-     "title": "Trump says weighing whether Cuba military action necessary",
-     "bias": "unrated",
-     "lead": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
-     "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
-     "bias": "unrated",
-     "lead": "After months of rising tensions between the Trump administration and Cuba, the US military is deployed for training exercises off the island's eastern coastline."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-     "title": "Why talk of US military action against Cuba is growing",
-     "bias": "center",
-     "lead": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trump-tells-nbc-hell-decide-within-weeks-on-possible-cuba-military-action",
-     "title": "Trump says weighing whether Cuba military action necessary: NBC",
-     "bias": "unrated",
-     "lead": "He insisted Cuba cannot have any offensive weapons that threaten the US."
     }
    ]
   },
@@ -214,122 +161,61 @@
    ]
   },
   {
-   "id": "c4f3e8ff9828",
+   "id": "1740e86c6f5d",
    "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
-     "title": "Astronauts make Christmas Eve spacewalk to repair failed ISS cooling pump",
-     "bias": "unrated",
-     "lead": "Two astronauts aboard the International Space Station made a more than six-hour Christmas Eve spacewalk on Thursday to begin the replacement of a failed cooling pump on the orbiting laboratory. Canadian Joshua Kutryk and Nasa’s Anil Menon started the spacewalk at 7.22am Eastern Time (1222 GMT), the first of several forays outside the ISS that the US space agency says may be needed to replace the e…"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system",
-     "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
-     "bias": "unrated",
-     "lead": "Dec 24 - Two astronauts, one from the US and the other from Canada, concluded a six-hour-plus spacewalk on Thursday outside the International Space Station as the crew began repairs to a vital but faulty air-conditioning unit on the orbiting laboratory."
-    },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
-     "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
+     "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
+     "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
      "bias": "unrated",
-     "lead": "Canadian astronaut Joshua Kutryk and NASA’s Anil Menon started a Christmas Eve spacewalk outside the International Space Station on Thursday to replace a failed external cooling pump. A follow-up spacewalk is scheduled for Saturday."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
-     "title": "Urgent Christmas Eve spacewalk begins space station repair",
-     "bias": "lean-left",
-     "lead": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-     "bias": "center",
-     "lead": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-     "title": "A Christmas message from the International Space Station",
-     "bias": "lean-left",
-     "lead": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions."
-    }
-   ]
-  },
-  {
-   "id": "d934117b1227",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
-     "bias": "unrated",
-     "lead": "Pope Leo on Thursday lamented the “tangled ⁠threads” of world ⁠affairs as he compared current geopolitical ⁠tensions to those at the height of the Cold War in the 1960s, and urged people in a Christmas Eve sermon to serve God by helping others. Leo, who has decried the direction of global leadership ‌over his 19-month papacy and pleaded for an end to conflicts in Ukraine, Iran and Gaza, said Jesus…"
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
-     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-     "bias": "right",
-     "lead": "Donald Trump called Cuba a \"failed nation\" as the number of U.S. troops grows at Guantanamo Bay, saying Marco Rubio has been speaking with Havana about military threats."
+     "lead": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of his most intrepid adventures."
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+     "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
+     "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
      "bias": "unrated",
-     "lead": "The Pope also lamented “the ⁠many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions.”"
+     "lead": "Scouts from Palestinian Christian communities marched with drums and bagpipes to Christmas songs into Manger Square in the city in the Israeli-occupied West Bank, where a tree was decked out with red and gold ornaments"
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
-     "bias": "unrated",
-     "lead": "He compared current geopolitical tensions to those at the height of the Cold War in the 1960s."
-    },
-    {
-     "name": "Reuters",
+     "name": "Sky News",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-     "bias": "center",
-     "lead": ""
+     "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
+     "title": "Thousands gather to mark Christmas Eve in Bethlehem",
+     "bias": "unrated",
+     "lead": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region."
     },
     {
-     "name": "New York Post",
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
+     "title": "Pope hopes 'peace of Christmas' will spread around the world",
+     "bias": "unrated",
+     "lead": "While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine."
+    },
+    {
+     "name": "New York Times",
      "country": "US",
-     "url": "https://nypost.com/2026/12/24/us-news/trump-stunned-by-kid-who-never-heard-of-melania-during-christmas-eve-santa-calls/",
-     "title": "Trump stunned by kid who never heard of Melania during Christmas Eve Santa calls",
-     "bias": "lean-right",
-     "lead": "During a Christmas Eve NORAD call, President Trump was stunned when an 8-year-old child said they had never heard of First Lady Melania Trump."
+     "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+     "title": "Photos: Christmas Celebrations Around the World",
+     "bias": "lean-left",
+     "lead": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ29acWg4X2JGbEx1OWN0UHNTckV5ajBzT2M5YWJsbFVwSFVXR3llUnBubWpscVFhQWhEOWJiajF2dWJ3MEpkeFlXWE95U3AtYVdOMDVqUERRV1c5dVNPNXZlNU9NSzh4c3RMMjM4a2NFWXFIX2h1UFhGajVRN2FXNDBHVWI2V2dzR0g4blRyLUQ4bWFaNUJNRHNYVjl1UlowekFDNUFqa09UMDliRFZjVEZn?oc=5",
+     "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
   {
-   "id": "565e87823c86",
+   "id": "514f2fb49b3e",
    "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos",
-     "title": "Wretched weather in US prompts holiday travel chaos",
-     "bias": "unrated",
-     "lead": "A major winter storm was wreaking havoc during the busy US holiday travel period on Thursday, with heavy rain and winds prompting Christmas Eve flight disruptions in New York and elsewhere. Some airports in the US Midwest saw another day of meaningful delays after a difficult Wednesday, but the storm’s shifting trajectory steered much of the worst weather to the East Coast. A woeful forecast promp…"
-    },
     {
      "name": "France 24",
      "country": "France",
@@ -345,6 +231,14 @@
      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
      "bias": "lean-left",
      "lead": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/wretched-weather-in-us-prompts-holiday-travel-chaos/article71855658.ece",
+     "title": "Wretched weather in U.S. prompts holiday travel chaos",
+     "bias": "unrated",
+     "lead": "By 10:30 p.m. Eastern (0330 GMT), there were more than 7,400 flights delayed nationwide and 749 cancellations on Thursday alone, according to FlightAware"
     },
     {
      "name": "Deutsche Welle",
@@ -418,52 +312,192 @@
    ]
   },
   {
-   "id": "204f6c50889c",
+   "id": "919d6fe6c1d8",
    "sources": [
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
+     "title": "Trump says weighing whether Cuba military action necessary: reports",
+     "bias": "unrated",
+     "lead": "Donald Trump said \"nobody knows\" whether U.S. military action in Cuba would precipitate a change in the country's communist leadership, which his administration has sought through a nearly year-long pressure campaign"
+    },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
-     "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
+     "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+     "title": "Trump says weighing whether Cuba military action necessary",
      "bias": "unrated",
-     "lead": "Bethlehem kicked off its Christmas celebrations Thursday with hopes for better days ahead, following a year marked by a resurgence of violence in the West Bank, ongoing Israeli strikes on Gaza and the US-Israeli war against Iran. The holiday comes two weeks after the creation of a new Israeli government under Prime Minister Gadi Eisenkot, who promised to crack down on settler violence in the occup…"
+     "lead": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention."
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews",
+     "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
+     "bias": "center",
+     "lead": "The president suggested in an interview that while a strike could resemble the Venezuelan operation, Cuba has “a beautiful coastline” but “no oil.”"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+     "title": "Why talk of US military action against Cuba is growing",
+     "bias": "center",
+     "lead": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/trump-tells-nbc-hell-decide-within-weeks-on-possible-cuba-military-action",
+     "title": "Trump says weighing whether Cuba military action necessary: NBC",
+     "bias": "unrated",
+     "lead": "He insisted Cuba cannot have any offensive weapons that threaten the US."
+    }
+   ]
+  },
+  {
+   "id": "d88518183795",
+   "sources": [
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+     "bias": "right",
+     "lead": "Donald Trump called Cuba a \"failed nation\" as the number of U.S. troops grows at Guantanamo Bay, saying Marco Rubio has been speaking with Havana about military threats."
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
-     "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
+     "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
      "bias": "unrated",
-     "lead": "Scouts from Palestinian Christian communities marched with drums and bagpipes to Christmas songs into Manger Square in the city in the Israeli-occupied West Bank, where a tree was decked out with red and gold ornaments"
+     "lead": "The Pope also lamented “the ⁠many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions.”"
     },
     {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
-     "title": "Thousands gather to mark Christmas Eve in Bethlehem",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
      "bias": "unrated",
-     "lead": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region."
+     "lead": "He compared current geopolitical tensions to those at the height of the Cold War in the 1960s."
     },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
+     "title": "Pope Calls for Peace During Christmas Eve Mass",
+     "bias": "lean-left",
+     "lead": "Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world."
+    }
+   ]
+  },
+  {
+   "id": "b3bd213db450",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system",
+     "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
+     "bias": "unrated",
+     "lead": "Dec 24 - Two astronauts, one from the US and the other from Canada, concluded a six-hour-plus spacewalk on Thursday outside the International Space Station as the crew began repairs to a vital but faulty air-conditioning unit on the orbiting laboratory."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+     "title": "Urgent Christmas Eve spacewalk begins space station repair",
+     "bias": "lean-left",
+     "lead": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "bias": "center",
+     "lead": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+     "title": "A Christmas message from the International Space Station",
+     "bias": "lean-left",
+     "lead": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions."
+    }
+   ]
+  },
+  {
+   "id": "ee5f9fdfc214",
+   "sources": [
     {
      "name": "ABC News (Australia)",
      "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
-     "title": "Pope hopes 'peace of Christmas' will spread around the world",
+     "url": "https://www.abc.net.au/news/2026-12-25/jake-paul-cedric-doumbe/107536616",
+     "title": "Doumbe hands Jake Paul another devastating knockout loss",
      "bias": "unrated",
-     "lead": "While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine."
+     "lead": "Jake Paul suffers a stunning knockout loss to Cedric Doumbe in their cruiserweight contest in Dubai, with the Cameroon-born French fighter bringing an abrupt end to an otherwise underwhelming fight."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
+     "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+     "bias": "lean-left",
+     "lead": "YouTuber-turned-boxer Paul was knocked out by Doumbe in another brutal defeat on his return to the ring after a year."
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ29acWg4X2JGbEx1OWN0UHNTckV5ajBzT2M5YWJsbFVwSFVXR3llUnBubWpscVFhQWhEOWJiajF2dWJ3MEpkeFlXWE95U3AtYVdOMDVqUERRV1c5dVNPNXZlNU9NSzh4c3RMMjM4a2NFWXFIX2h1UFhGajVRN2FXNDBHVWI2V2dzR0g4blRyLUQ4bWFaNUJNRHNYVjl1UlowekFDNUFqa09UMDliRFZjVEZn?oc=5",
-     "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLW5tNVdzUkxKTy04eE5TZklGejc1emlVOEtESnNVcHZBcEFvcVZsNmRzcE1CeGNfX3lmSVk1UnlPM3BNRy1rY1FHbW5QakNLMXRoY0o1S0ZEcXl0aTVUUXNvcTI3ZDc5Rk81XzBSdDNwLWU4dFNiSGw1eVVGdGFsdXpPUkdHNkx3T1k1aUpJYjVWdjgtSlM1ZlFn?oc=5",
+     "title": "Cedric Doumbe knocks out YouTuber-turned-boxer Jake Paul in 6th round",
      "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "27878483c3a9",
+   "id": "6cdf1ed9cc86",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/iran-his-watches-home-alone-2-what-trump-told-kids-service-members-on-christmas-eve/article71855656.ece",
+     "title": "Iran, his watches, 'Home Alone 2’: What Trump told kids, service members on Christmas Eve",
+     "bias": "unrated",
+     "lead": "Between calls, he used comments to reporters to threaten Tehran: “If they don't behave, they're not gonna be around too long. Terrible thing to say at Christmas time”"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/iran-his-watches-and-home-alone-2-what-trump-told-kids-and-service-members-on-christmas-eve",
+     "title": "Iran, his watches and Home Alone 2: What Trump told kids and service members on Christmas Eve",
+     "bias": "unrated",
+     "lead": "He said said one of his top accomplishments of 2026 was ordering the raid that toppled the Venezuelan president."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVG16dVAwMTdEWWpJdUNVZzZUemtXZmFwSmthM1VvU0tHMTlwRGRNZnQ0ai1jUDBDYU5oUlp3Vm5YWTNZRTBhTEM2dVdjazBHTXNPUmpVTGxMWmpJNTlkM3FadlFGT1c4QW4yWllnV3Z1MmhaUHg0WUZ2TVhJRTQtMTdGaUlnc2ZXdzIyaDVUUmN3NVFIUS1B?oc=5",
+     "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "0fd5b8cb65e7",
    "sources": [
     {
      "name": "France 24",
@@ -472,14 +506,6 @@
      "title": "Bangladesh: Hasina plans return despite death sentence",
      "bias": "unrated",
      "lead": "Ousted Bangladeshi prime minister Sheikh Hasina reportedly plans to return to the country on Saturday, after more than two years in exile in India. Sentenced to death for crimes against humanity, her planned return has heightened political tensions, with at least 26 people killed in political clashes since November."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
-     "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
-     "bias": "unrated",
-     "lead": "Abu Obaidha Arin said that Ms. Hasina outlined plans for her homecoming “by the 26th night” of December and asked supporters to gather at the border between Bangladesh's Jashore district and West Bengal State"
     },
     {
      "name": "New York Times",
@@ -496,101 +522,6 @@
      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
      "bias": "center",
      "lead": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence."
-    }
-   ]
-  },
-  {
-   "id": "d6cc56991425",
-   "sources": [
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-     "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-     "bias": "lean-left",
-     "lead": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-     "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-     "bias": "lean-left",
-     "lead": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
-     "title": "Lebanon on the brink: On the protests by Hezbollah",
-     "bias": "unrated",
-     "lead": "Hezbollah is unlikely to give up arms if the Israeli occupation continues"
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
-     "title": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
-     "bias": "right",
-     "lead": "A new Christmas tree rises in Beirut's Martyrs' Square as Hezbollah pauses protests for Christmas and Lebanon's government orders a tougher crackdown."
-    }
-   ]
-  },
-  {
-   "id": "ffedbc572908",
-   "sources": [
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-     "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-     "bias": "lean-left",
-     "lead": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
-     "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-     "bias": "lean-left",
-     "lead": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties",
-     "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
-     "bias": "unrated",
-     "lead": "They discussed the situations in the Israeli-occupied West Bank and Gaza."
-    }
-   ]
-  },
-  {
-   "id": "9ab588c6753d",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power",
-     "title": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power",
-     "bias": "unrated",
-     "lead": "BENGHAZI, Dec 24 - Libya's eastern commander Khalifa Haftar said on Thursday he was handing over command of the armed forces to his son Saddam Haftar, formally stepping back in a succession that consolidates his family's grip over the east and much of the south of the divided country."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-     "title": "Libya’s eastern commander hands military command to son in succession move",
-     "bias": "lean-left",
-     "lead": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmtoVlRfaS1qamJZd1EwY0xUTlgwTncxWnhIWEhjUUdoTEZ2NEhVY0h4Qy1hR0pJa0t1NHRwM21lZHMzUnp6a3dLMDJpRWN6VXcyUmYzN2F6Z3d1NVYyQ0pkd1VjeTRqSmFWMXdaRTh3YVR1VUFKSXRUTFJZMWozMktDaUpsMFMtME40NVFsdDhDUUMxSWNMUmdHVXBSZUR3anJMYU1wVlpEMW1LSTRYNThoSDhJaEpaVlhn?oc=5",
-     "title": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power",
-     "bias": "center",
-     "lead": ""
     }
    ]
   },
@@ -653,6 +584,43 @@
    ]
   },
   {
+   "id": "b7fc66928414",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
+     "title": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
+     "bias": "unrated",
+     "lead": "Megaspeed International – the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia – will face criminal charges in its home territory on Monday, adding to the mounting scrutiny on the company. The charges were filed against Megaspeed under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) A…"
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
+     "title": "Megaspeed to face criminal charges in Singapore",
+     "bias": "lean-left",
+     "lead": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/24/tech/cloud-firm-megaspeed-faces-two-charges-in-singapore/",
+     "title": "Cloud firm Megaspeed accused of smuggling Nvidia chips faces two charges in Singapore",
+     "bias": "lean-right",
+     "lead": "Singapore will charge cloud firm Megaspeed over criminal proceeds in a probe into a $2.5B scheme to smuggle Nvidia AI chips to China."
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews",
+     "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
+     "bias": "center",
+     "lead": "The company of Alice Huang, Jensen Huang’s former paramour, is also under investigation in the U.S."
+    }
+   ]
+  },
+  {
    "id": "76948ff61f81",
    "sources": [
     {
@@ -690,43 +658,6 @@
    ]
   },
   {
-   "id": "0b45b826c7b5",
-   "sources": [
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
-     "title": "Megaspeed to face criminal charges in Singapore",
-     "bias": "lean-left",
-     "lead": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
-     "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/24/tech/cloud-firm-megaspeed-faces-two-charges-in-singapore/",
-     "title": "Cloud firm Megaspeed accused of smuggling Nvidia chips faces two charges in Singapore",
-     "bias": "lean-right",
-     "lead": "Singapore will charge cloud firm Megaspeed over criminal proceeds in a probe into a $2.5B scheme to smuggle Nvidia AI chips to China."
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews",
-     "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
-     "bias": "center",
-     "lead": "The company of Alice Huang, Jensen Huang’s former paramour, is also under investigation in the U.S."
-    }
-   ]
-  },
-  {
    "id": "89e2a98ae3cd",
    "sources": [
     {
@@ -752,6 +683,35 @@
      "title": "Inside NORAD's Santa tracker",
      "bias": "lean-left",
      "lead": "NORAD has been tracking Santa's gift-laden flight across the globe for 71 years now, a tradition that began with a snafu on a Sear's catalogue and a phone call to a top secret Cold War hotline. Matt Gutman reports on how the tradition began and the volunteers that keep it going."
+    }
+   ]
+  },
+  {
+   "id": "d61550e6f52c",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html",
+     "title": "Judge Dismisses Lawsuit Against Trump Presidential Library",
+     "bias": "lean-left",
+     "lead": "A federal judge in Florida said the plaintiffs lacked standing to block construction of a 47-story skyscraper in downtown Miami, saying their arguments were “based in speculation.”"
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOHdFRW9kb3BTWnhJSlFyVmUtU3ZHVUljN0hsbU5RVm81bXI3dU1oOWdSSlJBeGgzNDhBWGNOQWM4SXNXbzlUVUhBc0syT0NhQVJmVEV4UV9CNjNSQlJKMUV4d3hMY0lUT2VSQkxkVFN2SVNvSTNYTEpZSVN4M2ZmVDEwY2hySkQxWHZXam5jbjBKcm9FZEEzMzN6WVNERUM1UzJTVms3VmJlSFRFTUJDRVBQVU9GT3RzOEZOVk5B?oc=5",
+     "title": "US judge dismisses lawsuit to block Trump's presidential library in Florida",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/trump-miami-presidential-library-lawsuit-dismissed",
+     "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
+     "bias": "right",
+     "lead": "U.S. District Judge Rodolfo Ruiz tossed a challenge to Trump's proposed downtown Miami presidential library, noting plans remain in preliminary stages."
     }
    ]
   }

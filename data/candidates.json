@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-25T19:06:51.613Z",
+ "generatedAt": "2026-12-25T21:54:06.755Z",
  "stories": [
   {
-   "id": "9ad68803005b",
+   "id": "6f24ea29f6f3",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
-     "title": "Kyiv, Moscow trade blame over ceasefire violations",
+     "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+     "title": "Live: Christmas truce between Russia, Ukraine ends as Finland reports new airspace incursion",
      "bias": "unrated",
-     "lead": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked. Jack Pownall reports."
+     "lead": "The 48-hour Christmas truce between Russia and Ukraine came to an end at 2101 GMT Friday after both sides avoided launching large-scale attacks but reported violations. Moscow and Kyiv are set to hold two further ceasefire periods during the coming two weeks. Meanwhile, Finland's defence ministry said it had detected an apparent new violation of its airspace by what appeared to be a Russian milita…"
     },
     {
      "name": "New York Times",
@@ -29,12 +29,12 @@
      "lead": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce."
     },
     {
-     "name": "Sky News",
+     "name": "BBC News",
      "country": "UK",
-     "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
-     "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
-     "bias": "unrated",
-     "lead": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline."
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+     "bias": "center",
+     "lead": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas."
     },
     {
      "name": "The Hindu",
@@ -55,60 +55,7 @@
    ]
   },
   {
-   "id": "bfcd910dff76",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
-     "title": "Finland says downed unmanned object likely Russian missile, unlikely deliberate",
-     "bias": "unrated",
-     "lead": "Finland’s President Alexander Stubb said on Friday that an unmanned flying object that was shot down by its air force was likely a Russian missile, adding it did not appear to be a deliberate act against Finland. A Finnish fighter jet on Wednesday shot down an unmanned flying object in the area between Pihtiputaa and Pyhasalmi in central Finland that had crossed into the country over its 1,340km (…"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-     "title": "Live: NATO chief slams Finland airspace violation as 'dangerous' result of Russia-Ukraine war",
-     "bias": "unrated",
-     "lead": "NATO chief Mark Rutte said on Friday that the alliance stands in solidarity with Finland, which has accused Russia of violating its airspace with a missile earlier this week. Rutte spoke after Russia rejected a call from Ukraine to extend their Christmas ceasefire as both sides accused each other of violations. Follow our liveblog for the latest updates."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-     "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-     "bias": "lean-left",
-     "lead": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece",
-     "title": "Finnish President says downed object was likely Russian cruise missile",
-     "bias": "unrated",
-     "lead": "Alexander Stubb said at a news conference that there was “no reason to believe” the incident was a “deliberate directed act against Finland, at least not so far"
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/highly-likely-object-shot-down-by-finlands-fighter-jets-was-russian-cruise-missile-president-says-13627377",
-     "title": "UK expresses solidarity with Finland after president says object was shot down in its airspace",
-     "bias": "unrated",
-     "lead": "The UK has expressed solidarity with Finland after the Nordic nation said that a missile shot down on Wednesday was highly likely to be Russian."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-     "title": "Finland says it likely shot down an armed Russian cruise missile",
-     "bias": "lean-left",
-     "lead": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted."
-    }
-   ]
-  },
-  {
-   "id": "3d794c9e0993",
+   "id": "73b60e7a576b",
    "sources": [
     {
      "name": "The Hill",
@@ -127,14 +74,6 @@
      "lead": "A powerful winter storm threatened to disrupt holiday celebrations in the United States after heavy rain, snow and winds caused more than 700 flight cancellations so far on Friday. Some 239,000 households lost power on Christmas Day, mainly on the East Coast."
     },
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/wretched-weather-in-us-prompts-holiday-travel-chaos/article71855658.ece",
-     "title": "Wretched weather in U.S. prompts holiday travel chaos",
-     "bias": "unrated",
-     "lead": "By 10:30 p.m. Eastern (0330 GMT), there were more than 7,400 flights delayed nationwide and 749 cancellations on Thursday alone, according to FlightAware"
-    },
-    {
      "name": "Al Jazeera",
      "country": "Qatar",
      "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
@@ -146,9 +85,9 @@
      "name": "BBC News",
      "country": "UK",
      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-     "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
      "bias": "center",
-     "lead": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far."
+     "lead": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
     },
     {
      "name": "Deutsche Welle",
@@ -157,6 +96,120 @@
      "title": "Storms spark US holiday travel chaos",
      "bias": "unrated",
      "lead": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/us-weather-grinch-disrupts-christmas-travel-for-many",
+     "title": "US weather grinch disrupts Christmas travel for many",
+     "bias": "unrated",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "539af97e943e",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
+     "title": "Finland says downed unmanned object likely Russian missile, unlikely deliberate",
+     "bias": "unrated",
+     "lead": "Finland’s President Alexander Stubb said on Friday that an unmanned flying object that was shot down by its air force was likely a Russian missile, adding it did not appear to be a deliberate act against Finland. A Finnish fighter jet on Wednesday shot down an unmanned flying object in the area between Pihtiputaa and Pyhasalmi in central Finland that had crossed into the country over its 1,340km (…"
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+     "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+     "bias": "lean-left",
+     "lead": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece",
+     "title": "Finnish President says downed object was likely Russian cruise missile",
+     "bias": "unrated",
+     "lead": "Alexander Stubb said at a news conference that there was “no reason to believe” the incident was a “deliberate directed act against Finland, at least not so far"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+     "title": "Finland says it likely shot down an armed Russian cruise missile",
+     "bias": "lean-left",
+     "lead": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/finland-says-object-it-shot-down-was-a-russian-cruise-missile",
+     "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
+     "bias": "unrated",
+     "lead": "The Finnish President said there are currently no grounds to assume it was an act against Finland."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+     "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "10c301637e35",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
+     "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+     "bias": "unrated",
+     "lead": "Sheikh Hasina, ⁠who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many assassination attempts. She is now planning to embark on another risky gamble: returning from exile in India to a country that has sentenced her to death. A successful return – one that Bangladesh’s government has opposed unless she is extradited by India – would test whether Hasina, …"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+     "title": "Ex-PM Hasina plans to enter Bangladesh",
+     "bias": "unrated",
+     "lead": "Sheikh Hasina’s ousted party says the former Bangladeshi prime minister plans to return to the country on Monday, despite having been sentenced to death for crimes against humanity. After more than two years in exile in India, her potential return has heightened political tensions in Bangladesh, where at least 26 people have been killed in clashes since November. Jack Pownall reports."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
+     "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
+     "bias": "unrated",
+     "lead": "Awami League’s formal announcement urged the party supporters to reach Benapole Land Port to receive her and called on people from all corners of Bangladesh to raise their voices seeking her return home"
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+     "bias": "unrated",
+     "lead": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+     "bias": "center",
+     "lead": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+     "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+     "bias": "lean-left",
+     "lead": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland."
     }
    ]
   },
@@ -267,108 +320,55 @@
    ]
   },
   {
-   "id": "70fe1db62315",
+   "id": "f2ea4d7e2cbe",
    "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
-     "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
-     "bias": "unrated",
-     "lead": "Sheikh Hasina, ⁠who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many assassination attempts. She is now planning to embark on another risky gamble: returning from exile in India to a country that has sentenced her to death. A successful return – one that Bangladesh’s government has opposed unless she is extradited by India – would test whether Hasina, …"
-    },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-     "title": "Ex-PM Hasina plans to enter Bangladesh",
+     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+     "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
      "bias": "unrated",
-     "lead": "Sheikh Hasina’s ousted party says the former Bangladeshi prime minister plans to return to the country on Monday, despite having been sentenced to death for crimes against humanity. After more than two years in exile in India, her potential return has heightened political tensions in Bangladesh, where at least 26 people have been killed in clashes since November. Jack Pownall reports."
+     "lead": "Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households and left 12 people missing, according to a provincial health report."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "title": "DR Congo floods kill at least 115 in Kinshasa",
+     "bias": "center",
+     "lead": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
-     "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
+     "url": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
+     "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
      "bias": "unrated",
-     "lead": "Awami League’s formal announcement urged the party supporters to reach Benapole Land Port to receive her and called on people from all corners of Bangladesh to raise their voices seeking her return home"
+     "lead": "Kinshasa provincial governor Daniel Bumba said clogged rivers had overflowed and buildings collapsed."
     },
     {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/kinshasa-floods-leave-at-least-115-dead",
+     "title": "Kinshasa floods leave at least 115 dead",
      "bias": "unrated",
-     "lead": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters."
+     "lead": "Roads were swept away and homes buried in mud."
     },
     {
-     "name": "New York Times",
+     "name": "AP News",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
-     "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
+     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
      "bias": "lean-left",
-     "lead": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-     "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-     "bias": "lean-left",
-     "lead": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India."
-    }
-   ]
-  },
-  {
-   "id": "1b730c8ed302",
-   "sources": [
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-     "bias": "lean-left",
-     "lead": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
-     "title": "The US is tightening its grip on AI chips. Here's what it means",
-     "bias": "unrated",
-     "lead": "US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
-     "title": "China urges Trump to block U.S. chip Bill, warns of 'resolute' countermeasures",
-     "bias": "unrated",
-     "lead": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week"
+     "lead": ""
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-     "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1docGdVS0pPU3VRamM0SFRWUmxVMzVMVTF2RG9QV2tSNUQ3aTN2NnQwSnJNRXNNSVoyLTRCOEFaSEdmSjdzbDZoRElxRVlBdjIxVlpwVlc0ZWxvbDNYLVNuMHN2LXc3MXU3SzZDamRGY19SYVhtNzlRV3QtdFZfaV95UTQxSkFwOExWOTNTWGRQclNLdzE5TGY0LTVmc1piZ2JnbGlZLWxqSXhSWDVvN0l3YWszSGh3VHc?oc=5",
+     "title": "Floods kill 115 in Congo's capital this week, health ministry report shows",
      "bias": "center",
      "lead": ""
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
-     "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
-     "bias": "lean-left",
-     "lead": "President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
-     "title": "Trump says he will sign export controls bill into law",
-     "bias": "lean-left",
-     "lead": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\""
     }
    ]
   },
@@ -418,98 +418,16 @@
    ]
   },
   {
-   "id": "a02c4f8c85ef",
+   "id": "266283f390b4",
    "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
-     "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-     "bias": "unrated",
-     "lead": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of his most intrepid adventures."
-    },
     {
      "name": "New York Post",
      "country": "US",
-     "url": "https://nypost.com/2026/12/25/world-news/festive-folklore-dazzling-lights-and-sacred-rituals-mark-the-holiday-season-around-the-world-in-photos/",
-     "title": "Festive folklore, dazzling lights and sacred rituals mark the holiday season around the world: photos",
+     "url": "https://nypost.com/2026/12/25/world-news/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/",
+     "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
      "bias": "lean-right",
-     "lead": "From twinkling Christmas markets across Europe to celebrations honoring the Virgin of Guadalupe that usher in the fiestas navideñas in Mexico, the holiday season takes many forms around the world."
+     "lead": "A Christmas charity event in southern Nigeria ended in tragedy when a deadly stampede killed at least 19 people."
     },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
-     "title": "Thousands gather to mark Christmas Eve in Bethlehem",
-     "bias": "unrated",
-     "lead": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
-     "title": "Pope hopes 'peace of Christmas' will spread around the world",
-     "bias": "unrated",
-     "lead": "While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-     "title": "Photos: Christmas Celebrations Around the World",
-     "bias": "lean-left",
-     "lead": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ29acWg4X2JGbEx1OWN0UHNTckV5ajBzT2M5YWJsbFVwSFVXR3llUnBubWpscVFhQWhEOWJiajF2dWJ3MEpkeFlXWE95U3AtYVdOMDVqUERRV1c5dVNPNXZlNU9NSzh4c3RMMjM4a2NFWXFIX2h1UFhGajVRN2FXNDBHVWI2V2dzR0g4blRyLUQ4bWFaNUJNRHNYVjl1UlowekFDNUFqa09UMDliRFZjVEZn?oc=5",
-     "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "537d0e18ac31",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
-     "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
-     "bias": "unrated",
-     "lead": "Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households and left 12 people missing, according to a provincial health report."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-     "title": "DR Congo floods kill at least 115 in Kinshasa",
-     "bias": "center",
-     "lead": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/kinshasa-floods-leave-at-least-115-dead",
-     "title": "Kinshasa floods leave at least 115 dead",
-     "bias": "unrated",
-     "lead": "Roads were swept away and homes buried in mud."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
-     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "e3144ff79db9",
-   "sources": [
     {
      "name": "Al Jazeera",
      "country": "Qatar",
@@ -527,18 +445,108 @@
      "lead": "Fifteen women, three men and a minor died, according to police."
     },
     {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
+     "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+     "bias": "center",
+     "lead": ""
+    },
+    {
      "name": "AP News",
      "country": "US",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1R6WVBpN1Z2a3RUYTdNZEFkZjVMY1BkdHZIdlRKRDJrUk9Ua3JyY1JxSk1UU3h5aklVaFdiR2o5cllJakEwbzA0b2pkUDBKT3IyY3Bib2xqbzl5VlpFc3F0OHdQYzYxc2ZXZ0l6X0pfaHoxUkcybEhvZW1YVEJmMFNCbVZOMUNzbGdwTGlqaVZudW1LaDdmdklB?oc=5",
      "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
      "bias": "lean-left",
      "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "4b8c6da81309",
+   "sources": [
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+     "bias": "lean-left",
+     "lead": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
+     "title": "China urges Trump to block U.S. chip Bill, warns of 'resolute' countermeasures",
+     "bias": "unrated",
+     "lead": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week"
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
-     "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+     "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+     "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+     "bias": "lean-left",
+     "lead": "President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+     "title": "Trump says he will sign export controls bill into law",
+     "bias": "lean-left",
+     "lead": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\""
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews",
+     "title": "Trump Will Reluctantly Sign Chip-Export Bill",
+     "bias": "center",
+     "lead": "Plus, rain and gusting winds disrupted holiday travel, and inside a bizarre AI wedding."
+    }
+   ]
+  },
+  {
+   "id": "7a6ebd904dbd",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/drone-attacks-on-kuwait-were-launched-from-iraqi-territory-kuwait-foreign-ministry-says",
+     "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+     "bias": "unrated",
+     "lead": "Dec 25 - Iran's most powerful militia ally in Iraq said on Friday it attacked a US base in Kuwait on Thursday, shortly after Kuwait's foreign ministry said drone attacks on the Gulf state had been launched from Iraqi territory by armed groups and militias."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
+     "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+     "bias": "unrated",
+     "lead": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
+     "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+     "bias": "lean-left",
+     "lead": ""
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+     "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
      "bias": "center",
      "lead": ""
     }
@@ -577,6 +585,51 @@
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
      "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
      "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "8f2bf8ff69fb",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
+     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+     "bias": "unrated",
+     "lead": "US President Donald Trump on Thursday questioned whether Russia was responsible for deadly blasts this month at an explosives plant in Serbia, continuing his pattern of deference towards Moscow and the country’s leader, Vladimir Putin. Asked by a reporter if Russia was behind the December 12 blasts, Trump said that “I wouldn’t know” and asked, “Why would it be Russia?” The Associated Press reporte…"
+    },
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/",
+     "title": "Trump questions Serbia explosions: ‘Why would it be Russia?’",
+     "bias": "center",
+     "lead": "President Trump cast doubt on recent reporting that Russia was behind recent deadly explosions at a Serbian explosives factory. “No, that I wouldn't know. Why would it be Russia? Why would it be anybody that we'd know? Was it a blast that maybe was an accident? Nobody knows,” Trump told reporters Thursday. “From what I..."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
+     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+     "bias": "unrated",
+     "lead": "US and allied intelligence agencies suspect the Prva Iskra explosives plant incident was down to Russia."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+     "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+     "bias": "lean-left",
+     "lead": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
+     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+     "bias": "lean-left",
      "lead": ""
     }
    ]
@@ -664,72 +717,6 @@
    ]
   },
   {
-   "id": "0eb308e91d84",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
-     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-     "bias": "unrated",
-     "lead": "US President Donald Trump on Thursday questioned whether Russia was responsible for deadly blasts this month at an explosives plant in Serbia, continuing his pattern of deference towards Moscow and the country’s leader, Vladimir Putin. Asked by a reporter if Russia was behind the December 12 blasts, Trump said that “I wouldn’t know” and asked, “Why would it be Russia?” The Associated Press reporte…"
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
-     "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
-     "bias": "lean-left",
-     "lead": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
-     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-     "bias": "unrated",
-     "lead": "US and allied intelligence agencies suspect the Prva Iskra explosives plant incident was down to Russia."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
-     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "a4e1169e4a05",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/israeli-pm-eisenkot-speaks-with-top-democrats-to-reset-ties/article71857140.ece",
-     "title": "Israeli PM Eisenkot speaks with top Democrats to reset ties",
-     "bias": "unrated",
-     "lead": "Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' \"longstanding support for Israel\" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties",
-     "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
-     "bias": "unrated",
-     "lead": "They discussed the situations in the Israeli-occupied West Bank and Gaza."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVcwY19EMUJqZllNaWlCc1lIVVNOQWxCQ1o2amQ0cDctamVPb2o4U3R6UlB3b19UeFVmTmU5Q0wzVnNpUHF1dU1jUURjdU80V05uWnRadS1rNGpzZW9xdjZzLS1OLUNHTjE0bXNBSTduV01mTE5EMnp4bXZuTUZsbVJLeEx1eUNPUWR4Si16Rzd1dzJNMGt5N0cxRWxoZzV5MHNfVEF2RGlidHV4QWF6aTYzeUVHWWd5ZEE?oc=5",
-     "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
    "id": "f2de2dd379f6",
    "sources": [
     {
@@ -759,7 +746,44 @@
    ]
   },
   {
-   "id": "c386ba76c17b",
+   "id": "c5d79c8b4ee6",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
+     "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
+     "bias": "unrated",
+     "lead": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of his most intrepid adventures."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/25/world-news/festive-folklore-dazzling-lights-and-sacred-rituals-mark-the-holiday-season-around-the-world-in-photos/",
+     "title": "Festive folklore, dazzling lights and sacred rituals mark the holiday season around the world: photos",
+     "bias": "lean-right",
+     "lead": "From twinkling Christmas markets across Europe to celebrations honoring the Virgin of Guadalupe that usher in the fiestas navideñas in Mexico, the holiday season takes many forms around the world."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+     "title": "Photos: Christmas Celebrations Around the World",
+     "bias": "lean-left",
+     "lead": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOEpvVlZac2tPOHJlTjUxcU5RSk41Ukd6S2tuSEtpYlAzYTZnMVFvR2Rpd2RRQkxMVXlXd1JlLUVFQTRzLXpaVU9VZzViTjNhT1hCVmhESkdxbDYzZ3Z0a3lzbE1UakRmcVVrQ083WDNZbkdqYzJ6bzAwSGpzdVBPOElwZlFLVUdURlNmNDV2TEpwQkVWQy1NeEl6LXZDQTNKWVpGN2pYR3RKMl83YTZacHFQaEhmMnVfMkZsQ0NDLXI0MGZxM1lnSEJHSXhSMWxJUUREbVZqQmpMOEI0UW5MbjN3VU03aktK?oc=5",
+     "title": "Festive folklore, dazzling lights and sacred rituals mark the holiday season around the world, in photos",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "8c8915e0b55c",
    "sources": [
     {
      "name": "CBS News",
@@ -778,12 +802,12 @@
      "lead": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa."
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
-     "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
-     "bias": "lean-left",
-     "lead": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day."
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSGpqRzFCOU9UV2EySUJDODc5RFVxSkpKcXRSRzlhU1pjXy1YN2pHejY5R0FJT2xIYlo5Ti02Mk0xT2ppb25PN1dWcnNuUHNkelpZZmIxcTYyZzlvRUFXTDhtUy04aEpqUW1ISG1OWkdSNFZfOE9hYVhfYTVMZ3ZhcFdVNU9JVDAyZ0l2d21NckQ4ZVhZd3dGUjdZT1ktZ1RtRXkw?oc=5",
+     "title": "NORAD tracks Santa's Christmas Eve sleigh ride for 71st year",
+     "bias": "center",
+     "lead": ""
     }
    ]
   }

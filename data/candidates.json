@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-25T01:29:29.548Z",
+ "generatedAt": "2026-12-25T04:15:55.077Z",
  "stories": [
   {
-   "id": "54e88a3f9482",
+   "id": "e324bb70b930",
    "sources": [
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
-     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "title": "Fragile Christmas truce largely holds in Ukraine as Kyiv and Moscow trade blame",
      "bias": "unrated",
      "lead": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuffed a call from Kyiv for the truce to be extended. Ukrainian President Volodymyr Zelensky said most of the battlefield remained “calm” but a number of civilians had died in Russian attacks on the front line, without going…"
     },
@@ -19,6 +19,14 @@
      "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
      "bias": "unrated",
      "lead": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/ukrainian-front-line-soldiers-welcome-holiday-ceasefire-but-call-it-a-brief-respite",
+     "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
+     "bias": "unrated",
+     "lead": "ZAPORIZHZHIA REGION, Ukraine, Dec 24 - Ukrainian servicemen gathered for a Christmas Eve meal on the front line of the nearly five-year-old war with Russia welcomed a holiday ceasefire as a \\\"breath of fresh air\\\" but doubted it would produce long-term benefits."
     },
     {
      "name": "CBC News",
@@ -43,19 +51,11 @@
      "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
      "bias": "unrated",
      "lead": "The ceasefire is the first of three 48-hour pauses planned over the holidays. The others are set for New Year’s, from December 31 to January 2, and Orthodox Christmas, from January 6 to January 8"
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-     "bias": "unrated",
-     "lead": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now."
     }
    ]
   },
   {
-   "id": "14d7157b47a9",
+   "id": "4111eb26714b",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -82,6 +82,14 @@
      "lead": "US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power."
     },
     {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
+     "title": "The US is tightening its grip on AI chips. Here's what it means",
+     "bias": "unrated",
+     "lead": "US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips."
+    },
+    {
      "name": "Straits Times",
      "country": "Singapore",
      "url": "https://www.straitstimes.com/world/united-states/trump-says-will-not-veto-us-chip-export-control-bill-reports-nbc-news",
@@ -96,28 +104,65 @@
      "title": "US and China agree to extend trade truce by six months",
      "bias": "center",
      "lead": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-to-tighten-ai-chip-export-restrictions/",
-     "title": "Trump says he'll sign bill to tighten AI chip export restrictions",
-     "bias": "lean-left",
-     "lead": "President Trump said Thursday he would sign a bill that tightens restrictions on enforcement of AI chip exports. He'd earlier expressed reservations about the bill because he said it would provoke a large-scale trade war with China. Jonah Kaplan reports."
     }
    ]
   },
   {
-   "id": "f89d14e28fed",
+   "id": "8a7209f6292d",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
-     "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
-     "bias": "unrated",
-     "lead": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan on Thursday, killing at least 27 people and wounding about 20 others in one of the deadliest attacks in the country in recent years, police and rescue officials said. The bombing took place in the village of Qambar Khel in Khyber Pakhtunkhwa province, which borders Afghanistan, sa…"
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
+     "title": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba",
+     "bias": "center",
+     "lead": "President Trump said Thursday that the U.S. will review whether it will take military action in Cuba and will “figure it out” within a few weeks, NBC News reported. “We don’t know, but over the next couple of weeks we’ll figure it out,” Trump told the outlet in a phone call. “We don’t know if..."
     },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
+     "title": "Trump says weighing whether Cuba military action necessary: reports",
+     "bias": "unrated",
+     "lead": "Donald Trump said \"nobody knows\" whether U.S. military action in Cuba would precipitate a change in the country's communist leadership, which his administration has sought through a nearly year-long pressure campaign"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+     "title": "Trump says weighing whether Cuba military action necessary",
+     "bias": "unrated",
+     "lead": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
+     "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
+     "bias": "unrated",
+     "lead": "After months of rising tensions between the Trump administration and Cuba, the US military is deployed for training exercises off the island's eastern coastline."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+     "title": "Why talk of US military action against Cuba is growing",
+     "bias": "center",
+     "lead": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/trump-tells-nbc-hell-decide-within-weeks-on-possible-cuba-military-action",
+     "title": "Trump says weighing whether Cuba military action necessary: NBC",
+     "bias": "unrated",
+     "lead": "He insisted Cuba cannot have any offensive weapons that threaten the US."
+    }
+   ]
+  },
+  {
+   "id": "86c8e3e20342",
+   "sources": [
     {
      "name": "France 24",
      "country": "France",
@@ -157,64 +202,19 @@
      "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
      "bias": "unrated",
      "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "0542bf9406f3",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
-     "title": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
-     "bias": "unrated",
-     "lead": "A Dutch court on Thursday ordered US tech giant Meta Platforms to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed an unacceptable threat to privacy by enabling widespread covert ‌filming. Though limited in scope to the Netherlands, the interim ruling represents one of the world’s most far-reaching restrictions yet on camera-equipped smart glasses and c…"
     },
     {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098",
-     "title": "Dutch court bans sale of Meta glasses, citing privacy concerns",
-     "bias": "unrated",
-     "lead": "A Dutch court has passed one of the world's most far-reaching restrictions yet on camera-equipped smart glasses, ordering the immediate halt in sales of Meta glasses."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-     "title": "Sale of Meta smart glasses banned in Netherlands",
-     "bias": "center",
-     "lead": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands",
-     "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-     "bias": "unrated",
-     "lead": "The court said the glasses’ discreet design made it easier to film people without their knowledge."
-    },
-    {
-     "name": "New York Post",
+     "name": "New York Times",
      "country": "US",
-     "url": "https://nypost.com/2026/12/24/business/dutch-court-orders-immediate-meta-glasses-ban-over-privacy-concerns/",
-     "title": "Dutch court orders immediate Meta Glasses ban over privacy concerns",
-     "bias": "lean-right",
-     "lead": "The court explained “that any normal-looking pair of glasses might be Meta glasses.”"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
-     "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+     "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+     "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
      "bias": "lean-left",
-     "lead": "Meta says it will appeal after court finds smart glasses enable covert filming."
+     "lead": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence."
     }
    ]
   },
   {
-   "id": "2902d095772b",
+   "id": "c4f3e8ff9828",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -259,15 +259,68 @@
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
-     "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+     "title": "A Christmas message from the International Space Station",
      "bias": "lean-left",
-     "lead": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems."
+     "lead": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions."
     }
    ]
   },
   {
-   "id": "7e398e926be2",
+   "id": "d934117b1227",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+     "bias": "unrated",
+     "lead": "Pope Leo on Thursday lamented the “tangled ⁠threads” of world ⁠affairs as he compared current geopolitical ⁠tensions to those at the height of the Cold War in the 1960s, and urged people in a Christmas Eve sermon to serve God by helping others. Leo, who has decried the direction of global leadership ‌over his 19-month papacy and pleaded for an end to conflicts in Ukraine, Iran and Gaza, said Jesus…"
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+     "bias": "right",
+     "lead": "Donald Trump called Cuba a \"failed nation\" as the number of U.S. troops grows at Guantanamo Bay, saying Marco Rubio has been speaking with Havana about military threats."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+     "bias": "unrated",
+     "lead": "The Pope also lamented “the ⁠many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions.”"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+     "bias": "unrated",
+     "lead": "He compared current geopolitical tensions to those at the height of the Cold War in the 1960s."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/24/us-news/trump-stunned-by-kid-who-never-heard-of-melania-during-christmas-eve-santa-calls/",
+     "title": "Trump stunned by kid who never heard of Melania during Christmas Eve Santa calls",
+     "bias": "lean-right",
+     "lead": "During a Christmas Eve NORAD call, President Trump was stunned when an 8-year-old child said they had never heard of First Lady Melania Trump."
+    }
+   ]
+  },
+  {
+   "id": "565e87823c86",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -312,60 +365,105 @@
     {
      "name": "CBS News",
      "country": "US",
-     "url": "https://www.cbsnews.com/video/major-cross-country-christmas-storm-snarling-holiday-travel-plans-for-millions/",
-     "title": "Major cross-country Christmas storm snarling holiday travel plans for millions",
+     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+     "title": "Cross-country storm disrupts holiday travel with snow, heavy rain",
      "bias": "lean-left",
-     "lead": "A massive cross-country storm has paralyzed holiday travel this Christmas Eve. Lilia Luciano, Ash-har Quraishi and Andrew Kozak have more."
+     "lead": "Forecasters warned travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country."
     }
    ]
   },
   {
-   "id": "ad3927acf49f",
+   "id": "164d388c30f0",
    "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
-     "title": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba",
-     "bias": "center",
-     "lead": "President Trump said Thursday that the U.S. will review whether it will take military action in Cuba and will “figure it out” within a few weeks, NBC News reported. “We don’t know, but over the next couple of weeks we’ll figure it out,” Trump told the outlet in a phone call. “We don’t know if..."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-     "title": "Trump says weighing whether Cuba military action necessary",
-     "bias": "unrated",
-     "lead": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-     "title": "Why talk of US military action against Cuba is growing",
-     "bias": "center",
-     "lead": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying."
-    },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trump-tells-nbc-hell-decide-within-weeks-on-possible-cuba-military-action",
-     "title": "Trump says weighing whether Cuba military action necessary: NBC",
+     "url": "https://www.straitstimes.com/world/floods-kill-115-in-congos-capital-this-week-health-ministry-report-shows",
+     "title": "Floods kill 115 in Congo's capital this week, health ministry report shows",
      "bias": "unrated",
-     "lead": "He insisted Cuba cannot have any offensive weapons that threaten the US."
+     "lead": "KINSHASA, Dec 24 - Flooding caused by torrential rains killed 115 people in Congo's capital this week, including 81 on Wednesday and Thursday alone, according to a report prepared by the health ministry and seen by Reuters."
     },
     {
-     "name": "Wall Street Journal",
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+     "title": "At least 115 people killed in Congo during days of flooding",
+     "bias": "unrated",
+     "lead": "As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/congo-deaths-during-days-of-flooding-in-kinshasa/article71854619.ece",
+     "title": "At least 115 people killed in Congo during days of flooding in Kinshasa",
+     "bias": "unrated",
+     "lead": "At least 5,600 households have been affected, with 12 people reported missing, the Provincial Health Division report said"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
+     "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+     "bias": "lean-left",
+     "lead": "At least 115 people have been killed by flash floods in DR Congo’s capital, Kinshasa."
+    },
+    {
+     "name": "AP News",
      "country": "US",
-     "url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews",
-     "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
-     "bias": "center",
-     "lead": "The president suggested in an interview that while a strike could resemble the Venezuelan operation, Cuba has “a beautiful coastline” but “no oil.”"
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
+     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
   {
-   "id": "7dc66676d1da",
+   "id": "204f6c50889c",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+     "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
+     "bias": "unrated",
+     "lead": "Bethlehem kicked off its Christmas celebrations Thursday with hopes for better days ahead, following a year marked by a resurgence of violence in the West Bank, ongoing Israeli strikes on Gaza and the US-Israeli war against Iran. The holiday comes two weeks after the creation of a new Israeli government under Prime Minister Gadi Eisenkot, who promised to crack down on settler violence in the occup…"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
+     "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
+     "bias": "unrated",
+     "lead": "Scouts from Palestinian Christian communities marched with drums and bagpipes to Christmas songs into Manger Square in the city in the Israeli-occupied West Bank, where a tree was decked out with red and gold ornaments"
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
+     "title": "Thousands gather to mark Christmas Eve in Bethlehem",
+     "bias": "unrated",
+     "lead": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
+     "title": "Pope hopes 'peace of Christmas' will spread around the world",
+     "bias": "unrated",
+     "lead": "While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ29acWg4X2JGbEx1OWN0UHNTckV5ajBzT2M5YWJsbFVwSFVXR3llUnBubWpscVFhQWhEOWJiajF2dWJ3MEpkeFlXWE95U3AtYVdOMDVqUERRV1c5dVNPNXZlNU9NSzh4c3RMMjM4a2NFWXFIX2h1UFhGajVRN2FXNDBHVWI2V2dzR0g4blRyLUQ4bWFaNUJNRHNYVjl1UlowekFDNUFqa09UMDliRFZjVEZn?oc=5",
+     "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "27878483c3a9",
    "sources": [
     {
      "name": "France 24",
@@ -398,170 +496,6 @@
      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
      "bias": "center",
      "lead": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGFfbVlCX2U5bXBBazRPRWFEbkl6TEo0UmRXNzBJM1NMUTZvZURWSHdUWlVXZUV0ejRYb1hHTno0VjdwLXoxbTcwU2hOdURvTmNTbklubVFKdFR4bWhUUkRMMl9xclF6QUtsYmc4S0t0ZFF4WkJSNmQ3bUZrQWtlXzdNcU94R0EwNkJ6eEE1TjFmanFQZDBDRjlpWXFXdw?oc=5",
-     "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "25b06a9ddbe1",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
-     "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
-     "bias": "unrated",
-     "lead": "Bethlehem kicked off its Christmas celebrations Thursday with hopes for better days ahead, following a year marked by a resurgence of violence in the West Bank, ongoing Israeli strikes on Gaza and the US-Israeli war against Iran. The holiday comes two weeks after the creation of a new Israeli government under Prime Minister Gadi Eisenkot, who promised to crack down on settler violence in the occup…"
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
-     "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
-     "bias": "unrated",
-     "lead": "Scouts from Palestinian Christian communities marched with drums and bagpipes to Christmas songs into Manger Square in the city in the Israeli-occupied West Bank, where a tree was decked out with red and gold ornaments"
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
-     "title": "Thousands gather to mark Christmas Eve in Bethlehem",
-     "bias": "unrated",
-     "lead": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ29acWg4X2JGbEx1OWN0UHNTckV5ajBzT2M5YWJsbFVwSFVXR3llUnBubWpscVFhQWhEOWJiajF2dWJ3MEpkeFlXWE95U3AtYVdOMDVqUERRV1c5dVNPNXZlNU9NSzh4c3RMMjM4a2NFWXFIX2h1UFhGajVRN2FXNDBHVWI2V2dzR0g4blRyLUQ4bWFaNUJNRHNYVjl1UlowekFDNUFqa09UMDliRFZjVEZn?oc=5",
-     "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "ae51acaeda5e",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
-     "bias": "unrated",
-     "lead": "Pope Leo on Thursday lamented the “tangled ⁠threads” of world ⁠affairs as he compared current geopolitical ⁠tensions to those at the height of the Cold War in the 1960s, and urged people in a Christmas Eve sermon to serve God by helping others. Leo, who has decried the direction of global leadership ‌over his 19-month papacy and pleaded for an end to conflicts in Ukraine, Iran and Gaza, said Jesus…"
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-     "bias": "unrated",
-     "lead": "The Pope also lamented “the ⁠many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions.”"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
-     "bias": "unrated",
-     "lead": "He compared current geopolitical tensions to those at the height of the Cold War in the 1960s."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "90c545c6dd5d",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-     "bias": "unrated",
-     "lead": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. Philip Turle tells us more."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
-     "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-     "bias": "unrated",
-     "lead": "The Texas-based firm said it imposed the limits after learning that Ukraine was using the systems with drones, which it said was not permitted in SpaceX’s contracts"
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/24/us-news/spacex-claims-ukraine-cant-use-its-systems-for-drone-warfare-in-first-throttling-explanation/",
-     "title": "SpaceX claims Ukraine can’t use its systems for drone warfare in first ‘throttling’ explanation",
-     "bias": "lean-right",
-     "lead": "In a lengthy statement, the Texas-based company claimed it provides about 3,500 Starshield roaming lines through a contract with the US Air Force."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "52777c3d14b5",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/indian-national-shot-dead-by-police-after-two-hour-bus-chase-21-injured/article71851831.ece",
-     "title": "Indian national shot dead by police after two-hour bus chase, 21 injured",
-     "bias": "unrated",
-     "lead": "Based on preliminary investigations, the man had a \"history of mental illness and exhibited signs of an altered state of mind\", police said in a statement"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-     "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-     "bias": "center",
-     "lead": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/24/world-news/singapore-police-kill-indian-bus-driver-after-he-rams-45-vehicles-and-injures-21-people/",
-     "title": "Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people",
-     "bias": "lean-right",
-     "lead": "The driver ignored several warnings to stop and rammed the bus into other vehicles."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZUppdmVxaG5iNV9TTmpPTFlZV3MtWC16cWZUb2I0Yjc5R3NIYVV3QVhkT0JBUEJ3T3BQdUY2QlVVZk5uNTFWcnFJZTJpSlZBdEVKWmF4QVc0RlZlX252R1Buako4azliV1ZVTzRCeHBkQTByQjRWeDlfMWM1ZloweHRmUWZPR3lNUXB4ajRDRng2WjdieGVOQmtnVVBjZ1lQeFowQXBkSEdVOS1YcHc?oc=5",
-     "title": "Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people",
-     "bias": "lean-left",
-     "lead": ""
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejZuYXBscU56aWFYWERRbVp1NjBzSVFRalZvdWtVdC1KRkp1RjZ6U2g1TzBKNHJFVGFkZnpNcTJIRWp1Zng4d0k2WjM0OTdBN1p4bnYxUVFGc2FNLUdUNTRfZGFPOVczUnhxd3BMS0JpOFo5aGh5aGhrNzFaYndFNl9KVUdkZVhJZ2t6LVR3TmZMSkFMN3BWRjAtZDNyemRLX010Q2k1c3ZhaEhsUm55ejZuTU02QlVVZDRaZUh3U2NXeXl2TFhQOGNqaw?oc=5",
-     "title": "Singapore police shoot dead bus driver after 21 injured by dangerous driving",
-     "bias": "center",
-     "lead": ""
     }
    ]
   },
@@ -603,60 +537,89 @@
    ]
   },
   {
-   "id": "c8f4fd5477bc",
+   "id": "ffedbc572908",
    "sources": [
     {
-     "name": "CBS News",
+     "name": "New York Times",
      "country": "US",
-     "url": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/",
-     "title": "Cuban ambassador on talks with U.S., potential military action",
+     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+     "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
      "bias": "lean-left",
-     "lead": "Ernesto Soberón Guzmán, Cuban ambassador to the United Nations, speaks with Matt Gutman about the increasing tension between his country and the U.S. and the potential for U.S. military action."
+     "lead": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+     "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+     "bias": "lean-left",
+     "lead": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza."
     },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/cuba-on-edge-as-rumors-of-potential-u-s-military-action-rattle-island",
-     "title": "Cuba on edge as rumours of potential US military action rattle island",
+     "url": "https://www.straitstimes.com/world/united-states/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties",
+     "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
      "bias": "unrated",
-     "lead": "Reports, while unconfirmed, have sparked anxiety and confusion on the streets of Havana."
+     "lead": "They discussed the situations in the Israeli-occupied West Bank and Gaza."
+    }
+   ]
+  },
+  {
+   "id": "9ab588c6753d",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power",
+     "title": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power",
+     "bias": "unrated",
+     "lead": "BENGHAZI, Dec 24 - Libya's eastern commander Khalifa Haftar said on Thursday he was handing over command of the armed forces to his son Saddam Haftar, formally stepping back in a succession that consolidates his family's grip over the east and much of the south of the divided country."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+     "title": "Libya’s eastern commander hands military command to son in succession move",
+     "bias": "lean-left",
+     "lead": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
-     "title": "Cuba on edge as rumors of potential US military action rattle island",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmtoVlRfaS1qamJZd1EwY0xUTlgwTncxWnhIWEhjUUdoTEZ2NEhVY0h4Qy1hR0pJa0t1NHRwM21lZHMzUnp6a3dLMDJpRWN6VXcyUmYzN2F6Z3d1NVYyQ0pkd1VjeTRqSmFWMXdaRTh3YVR1VUFKSXRUTFJZMWozMktDaUpsMFMtME40NVFsdDhDUUMxSWNMUmdHVXBSZUR3anJMYU1wVlpEMW1LSTRYNThoSDhJaEpaVlhn?oc=5",
+     "title": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power",
      "bias": "center",
      "lead": ""
     }
    ]
   },
   {
-   "id": "67a2bcfe768f",
+   "id": "bbcdcca8c990",
    "sources": [
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/floods-kill-115-in-congos-capital-this-week-health-ministry-report-shows",
-     "title": "Floods kill 115 in Congo's capital this week, health ministry report shows",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
      "bias": "unrated",
-     "lead": "KINSHASA, Dec 24 - Flooding caused by torrential rains killed 115 people in Congo's capital this week, including 81 on Wednesday and Thursday alone, according to a report prepared by the health ministry and seen by Reuters."
+     "lead": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. Philip Turle tells us more."
     },
     {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
-     "title": "At least 115 people killed in Congo during days of flooding",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
+     "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
      "bias": "unrated",
-     "lead": "As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing."
+     "lead": "The Texas-based firm said it imposed the limits after learning that Ukraine was using the systems with drones, which it said was not permitted in SpaceX’s contracts"
     },
     {
-     "name": "AP News",
+     "name": "New York Post",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
-     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
-     "bias": "lean-left",
-     "lead": ""
+     "url": "https://nypost.com/2026/12/24/us-news/spacex-claims-ukraine-cant-use-its-systems-for-drone-warfare-in-first-throttling-explanation/",
+     "title": "SpaceX claims Ukraine can’t use its systems for drone warfare in first ‘throttling’ explanation",
+     "bias": "lean-right",
+     "lead": "In a lengthy statement, the Texas-based company claimed it provides about 3,500 Starshield roaming lines through a contract with the US Air Force."
     }
    ]
   },
@@ -686,6 +649,43 @@
      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
      "bias": "center",
      "lead": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+    }
+   ]
+  },
+  {
+   "id": "76948ff61f81",
+   "sources": [
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "title": "Sale of Meta smart glasses banned in Netherlands",
+     "bias": "center",
+     "lead": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/24/business/dutch-court-orders-immediate-meta-glasses-ban-over-privacy-concerns/",
+     "title": "Dutch court orders immediate Meta Glasses ban over privacy concerns",
+     "bias": "lean-right",
+     "lead": "The court explained “that any normal-looking pair of glasses might be Meta glasses.”"
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+     "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5",
+     "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
@@ -727,39 +727,31 @@
    ]
   },
   {
-   "id": "b6c8e299688d",
+   "id": "89e2a98ae3cd",
    "sources": [
     {
-     "name": "New York Times",
+     "name": "The Hill",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html",
-     "title": "Judge Dismisses Lawsuit Against Trump Presidential Library",
-     "bias": "lean-left",
-     "lead": "A federal judge in Florida said the plaintiffs lacked standing to block construction of a 47-story skyscraper in downtown Miami, saying their arguments were “based in speculation.”"
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOHdFRW9kb3BTWnhJSlFyVmUtU3ZHVUljN0hsbU5RVm81bXI3dU1oOWdSSlJBeGgzNDhBWGNOQWM4SXNXbzlUVUhBc0syT0NhQVJmVEV4UV9CNjNSQlJKMUV4d3hMY0lUT2VSQkxkVFN2SVNvSTNYTEpZSVN4M2ZmVDEwY2hySkQxWHZXam5jbjBKcm9FZEEzMzN6WVNERUM1UzJTVms3VmJlSFRFTUJDRVBQVU9GT3RzOEZOVk5B?oc=5",
-     "title": "US judge dismisses lawsuit to block Trump's presidential library in Florida",
+     "url": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/",
+     "title": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
      "bias": "center",
-     "lead": ""
+     "lead": "President Trump and first lady Melania Trump helped children get into the holiday spirit Thursday by fielding calls from kids wondering when Santa Claus will stop by their town. Trump and the first lady took calls from kids for the North American Aerospace Defense Command (NORAD) Santa Tracker hotline while in Mar-a-Lago, telling them where..."
     },
     {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/trump-miami-presidential-library-lawsuit-dismissed",
-     "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
-     "bias": "right",
-     "lead": "U.S. District Judge Rodolfo Ruiz tossed a challenge to Trump's proposed downtown Miami presidential library, noting plans remain in preliminary stages."
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+     "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+     "bias": "center",
+     "lead": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa."
     },
     {
-     "name": "AP News",
+     "name": "CBS News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGE0azJHVWZEeXZJTUtxa1pMbkdiZDFvSloyVVItcVVabktORDlHQzVDRjZPaWM0M0JDNVRiYTRmLXdEQmN4MVcwbXYwRjFzRjhDM18zX1AxRGI2ZzhOZ3NhY3Q3WjFvenlzMk1BVUVJdW81VzNELWNhaTJmX0NiQzZNM3c5VzdWSnJ2WVhNcUk?oc=5",
-     "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
+     "url": "https://www.cbsnews.com/video/inside-norads-santa-tracker/",
+     "title": "Inside NORAD's Santa tracker",
      "bias": "lean-left",
-     "lead": ""
+     "lead": "NORAD has been tracking Santa's gift-laden flight across the globe for 71 years now, a tradition that began with a snafu on a Sear's catalogue and a phone call to a top secret Cold War hotline. Matt Gutman reports on how the tradition began and the volunteers that keep it going."
     }
    ]
   }

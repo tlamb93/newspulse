@@ -1,24 +1,16 @@
 {
- "generatedAt": "2026-12-25T07:34:42.764Z",
+ "generatedAt": "2026-12-25T10:06:20.885Z",
  "stories": [
   {
-   "id": "03b65d258a2a",
+   "id": "9b465d02b25b",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
      "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-     "title": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+     "title": "Ukraine war live: Four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
      "bias": "unrated",
      "lead": "Russia rejected a call from Ukraine to extend their Christmas ceasefire, due to end on Friday, as both sides accused each other of violations. In Ukraine’s southern Zaporizhzhia region, four people were wounded in strikes in the past 24 hours, according to a regional official. Follow our liveblog for the latest updates."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/ukrainian-front-line-soldiers-welcome-holiday-ceasefire-but-call-it-a-brief-respite",
-     "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
-     "bias": "unrated",
-     "lead": "ZAPORIZHZHIA REGION, Ukraine, Dec 24 - Ukrainian servicemen gathered for a Christmas Eve meal on the front line of the nearly five-year-old war with Russia welcomed a holiday ceasefire as a \\\"breath of fresh air\\\" but doubted it would produce long-term benefits."
     },
     {
      "name": "CBC News",
@@ -51,11 +43,19 @@
      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
      "bias": "unrated",
      "lead": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
+     "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+     "bias": "unrated",
+     "lead": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline."
     }
    ]
   },
   {
-   "id": "4191e66ba690",
+   "id": "025e3211f626",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -92,10 +92,10 @@
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-     "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+     "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
      "bias": "lean-left",
-     "lead": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China."
+     "lead": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal."
     },
     {
      "name": "Straits Times",
@@ -108,108 +108,55 @@
    ]
   },
   {
-   "id": "86c8e3e20342",
+   "id": "c10b777322f6",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
-     "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+     "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+     "title": "Trump refuses to rule out military action against Cuba",
      "bias": "unrated",
-     "lead": "At least 27 people were killed and dozens more wounded in an attack by a suicide bomber on a funeral in Pakistan's northwest Khyber Pakhtunkhwa province on Thursday, regional authorities said. Security forces in the border province are battling intensifying militancy which they say emanates from Afghanistan although the Taliban government denies the accusation."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143?cmp=rss",
-     "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
-     "bias": "unrated",
-     "lead": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said. President Asif Ali Zardari called the targeting of mourners at funeral prayers \"an act of extreme cowardice and inhumanity.\""
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "bias": "lean-left",
-     "lead": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-     "bias": "center",
-     "lead": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+     "lead": "Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal, Trump replied: “We’ll see what happens.” He also told NBC he would decide within the “next couple of weeks” whether military operations were necessary, while insisting Cuba could not po…"
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
-     "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
+     "url": "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
+     "title": "Trump says weighing whether Cuba military action necessary: reports",
      "bias": "unrated",
-     "lead": ""
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-     "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-     "bias": "lean-left",
-     "lead": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence."
-    }
-   ]
-  },
-  {
-   "id": "1740e86c6f5d",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
-     "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-     "bias": "unrated",
-     "lead": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of his most intrepid adventures."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
-     "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
-     "bias": "unrated",
-     "lead": "Scouts from Palestinian Christian communities marched with drums and bagpipes to Christmas songs into Manger Square in the city in the Israeli-occupied West Bank, where a tree was decked out with red and gold ornaments"
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
-     "title": "Thousands gather to mark Christmas Eve in Bethlehem",
-     "bias": "unrated",
-     "lead": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region."
+     "lead": "Donald Trump said \"nobody knows\" whether U.S. military action in Cuba would precipitate a change in the country's communist leadership, which his administration has sought through a nearly year-long pressure campaign"
     },
     {
      "name": "ABC News (Australia)",
      "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
-     "title": "Pope hopes 'peace of Christmas' will spread around the world",
+     "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
+     "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
      "bias": "unrated",
-     "lead": "While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine."
+     "lead": "After months of rising tensions between the Trump administration and Cuba, the US military is deployed for training exercises off the island's eastern coastline."
     },
     {
-     "name": "New York Times",
+     "name": "Wall Street Journal",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-     "title": "Photos: Christmas Celebrations Around the World",
-     "bias": "lean-left",
-     "lead": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa."
+     "url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews",
+     "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
+     "bias": "center",
+     "lead": "The president suggested in an interview that while a strike could resemble the Venezuelan operation, Cuba has “a beautiful coastline” but “no oil.”"
     },
     {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ29acWg4X2JGbEx1OWN0UHNTckV5ajBzT2M5YWJsbFVwSFVXR3llUnBubWpscVFhQWhEOWJiajF2dWJ3MEpkeFlXWE95U3AtYVdOMDVqUERRV1c5dVNPNXZlNU9NSzh4c3RMMjM4a2NFWXFIX2h1UFhGajVRN2FXNDBHVWI2V2dzR0g4blRyLUQ4bWFaNUJNRHNYVjl1UlowekFDNUFqa09UMDliRFZjVEZn?oc=5",
-     "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
-     "bias": "lean-left",
-     "lead": ""
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "title": "Why are tensions high between the US and Cuba right now?",
+     "bias": "center",
+     "lead": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/trump-tells-nbc-hell-decide-within-weeks-on-possible-cuba-military-action",
+     "title": "Trump says weighing whether Cuba military action necessary: NBC",
+     "bias": "unrated",
+     "lead": "He insisted Cuba cannot have any offensive weapons that threaten the US."
     }
    ]
   },
@@ -267,16 +214,61 @@
    ]
   },
   {
-   "id": "164d388c30f0",
+   "id": "315b09c50619",
    "sources": [
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/floods-kill-115-in-congos-capital-this-week-health-ministry-report-shows",
-     "title": "Floods kill 115 in Congo's capital this week, health ministry report shows",
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143?cmp=rss",
+     "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
      "bias": "unrated",
-     "lead": "KINSHASA, Dec 24 - Flooding caused by torrential rains killed 115 people in Congo's capital this week, including 81 on Wednesday and Thursday alone, according to a report prepared by the health ministry and seen by Reuters."
+     "lead": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said. President Asif Ali Zardari called the targeting of mourners at funeral prayers \"an act of extreme cowardice and inhumanity.\""
     },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+     "bias": "lean-left",
+     "lead": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+     "bias": "center",
+     "lead": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+     "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+     "bias": "lean-left",
+     "lead": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/24/world-news/suicide-bomber-kills-27-wounds-20-during-pakistan-funeral/",
+     "title": "Suicide bomber kills 27, wounds 20 in tragic attack during Pakistan funeral",
+     "bias": "lean-right",
+     "lead": "At least 27 people were killed and 20 wounded after a suicide bomber targeted a funeral in northwestern Pakistan, local officials said."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+     "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "f999a53a6a40",
+   "sources": [
     {
      "name": "ABC News (Australia)",
      "country": "Australia",
@@ -312,129 +304,76 @@
    ]
   },
   {
-   "id": "919d6fe6c1d8",
+   "id": "d16a86bca2ae",
    "sources": [
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
-     "title": "Trump says weighing whether Cuba military action necessary: reports",
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
+     "title": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
      "bias": "unrated",
-     "lead": "Donald Trump said \"nobody knows\" whether U.S. military action in Cuba would precipitate a change in the country's communist leadership, which his administration has sought through a nearly year-long pressure campaign"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-     "title": "Trump says weighing whether Cuba military action necessary",
-     "bias": "unrated",
-     "lead": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention."
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews",
-     "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
-     "bias": "center",
-     "lead": "The president suggested in an interview that while a strike could resemble the Venezuelan operation, Cuba has “a beautiful coastline” but “no oil.”"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-     "title": "Why talk of US military action against Cuba is growing",
-     "bias": "center",
-     "lead": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trump-tells-nbc-hell-decide-within-weeks-on-possible-cuba-military-action",
-     "title": "Trump says weighing whether Cuba military action necessary: NBC",
-     "bias": "unrated",
-     "lead": "He insisted Cuba cannot have any offensive weapons that threaten the US."
-    }
-   ]
-  },
-  {
-   "id": "d88518183795",
-   "sources": [
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
-     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-     "bias": "right",
-     "lead": "Donald Trump called Cuba a \"failed nation\" as the number of U.S. troops grows at Guantanamo Bay, saying Marco Rubio has been speaking with Havana about military threats."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-     "bias": "unrated",
-     "lead": "The Pope also lamented “the ⁠many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions.”"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
-     "bias": "unrated",
-     "lead": "He compared current geopolitical tensions to those at the height of the Cold War in the 1960s."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
-     "title": "Pope Calls for Peace During Christmas Eve Mass",
-     "bias": "lean-left",
-     "lead": "Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world."
-    }
-   ]
-  },
-  {
-   "id": "b3bd213db450",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system",
-     "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
-     "bias": "unrated",
-     "lead": "Dec 24 - Two astronauts, one from the US and the other from Canada, concluded a six-hour-plus spacewalk on Thursday outside the International Space Station as the crew began repairs to a vital but faulty air-conditioning unit on the orbiting laboratory."
+     "lead": "Megaspeed International – the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia – will face criminal charges in its home territory on Monday, adding to the mounting scrutiny on the company. The charges were filed against Megaspeed under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) A…"
     },
     {
      "name": "CBS News",
      "country": "US",
-     "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
-     "title": "Urgent Christmas Eve spacewalk begins space station repair",
+     "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
+     "title": "Megaspeed to face criminal charges in Singapore",
      "bias": "lean-left",
-     "lead": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete."
+     "lead": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
+     "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/24/tech/cloud-firm-megaspeed-faces-two-charges-in-singapore/",
+     "title": "Cloud firm Megaspeed accused of smuggling Nvidia chips faces two charges in Singapore",
+     "bias": "lean-right",
+     "lead": "Singapore will charge cloud firm Megaspeed over criminal proceeds in a probe into a $2.5B scheme to smuggle Nvidia AI chips to China."
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews",
+     "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
+     "bias": "center",
+     "lead": "The company of Alice Huang, Jensen Huang’s former paramour, is also under investigation in the U.S."
+    }
+   ]
+  },
+  {
+   "id": "d55aea6d196f",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
+     "title": "Ousted PM Sheikh Hasina plans to return to Bangladesh by Saturday despite death sentence",
+     "bias": "unrated",
+     "lead": "An aide to Bangladesh's ousted prime minister Sheikh Hasina said Wednesday that she was planning to return to her country by Saturday night through a land border. Hasina postponed a previous plan mid-December, citing a lack of cooperation from the Dhaka government."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+     "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+     "bias": "lean-left",
+     "lead": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland."
     },
     {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
      "bias": "center",
-     "lead": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-     "title": "A Christmas message from the International Space Station",
-     "bias": "lean-left",
-     "lead": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions."
+     "lead": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence."
     }
    ]
   },
@@ -497,126 +436,60 @@
    ]
   },
   {
-   "id": "0fd5b8cb65e7",
+   "id": "45311bd3646c",
    "sources": [
     {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
-     "title": "Bangladesh: Hasina plans return despite death sentence",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system",
+     "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
      "bias": "unrated",
-     "lead": "Ousted Bangladeshi prime minister Sheikh Hasina reportedly plans to return to the country on Saturday, after more than two years in exile in India. Sentenced to death for crimes against humanity, her planned return has heightened political tensions, with at least 26 people killed in political clashes since November."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
-     "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
-     "bias": "lean-left",
-     "lead": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-     "bias": "center",
-     "lead": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence."
-    }
-   ]
-  },
-  {
-   "id": "bbcdcca8c990",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-     "bias": "unrated",
-     "lead": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. Philip Turle tells us more."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
-     "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-     "bias": "unrated",
-     "lead": "The Texas-based firm said it imposed the limits after learning that Ukraine was using the systems with drones, which it said was not permitted in SpaceX’s contracts"
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/24/us-news/spacex-claims-ukraine-cant-use-its-systems-for-drone-warfare-in-first-throttling-explanation/",
-     "title": "SpaceX claims Ukraine can’t use its systems for drone warfare in first ‘throttling’ explanation",
-     "bias": "lean-right",
-     "lead": "In a lengthy statement, the Texas-based company claimed it provides about 3,500 Starshield roaming lines through a contract with the US Air Force."
-    }
-   ]
-  },
-  {
-   "id": "f1f8db5c9223",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-tributes-9.7473101?cmp=rss",
-     "title": "Clint Eastwood tributes: Hollywood stars celebrate icon's legacy",
-     "bias": "unrated",
-     "lead": "Legendary American actor and director Clint Eastwood died Tuesday at the age of 96. Stars such as Arnold Schwarzenegger, Steven Spielberg, Hilary Swank and Morgan Freeman posted tributes to the Hollywood icon."
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Clint Eastwood, Hollywood star and director, dies at 96",
-     "bias": "unrated",
-     "lead": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-     "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-     "bias": "center",
-     "lead": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
-    }
-   ]
-  },
-  {
-   "id": "b7fc66928414",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
-     "title": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
-     "bias": "unrated",
-     "lead": "Megaspeed International – the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia – will face criminal charges in its home territory on Monday, adding to the mounting scrutiny on the company. The charges were filed against Megaspeed under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) A…"
+     "lead": "Dec 24 - Two astronauts, one from the US and the other from Canada, concluded a six-hour-plus spacewalk on Thursday outside the International Space Station as the crew began repairs to a vital but faulty air-conditioning unit on the orbiting laboratory."
     },
     {
      "name": "CBS News",
      "country": "US",
-     "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
-     "title": "Megaspeed to face criminal charges in Singapore",
+     "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+     "title": "Urgent Christmas Eve spacewalk begins space station repair",
      "bias": "lean-left",
-     "lead": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law."
+     "lead": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete."
     },
     {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/24/tech/cloud-firm-megaspeed-faces-two-charges-in-singapore/",
-     "title": "Cloud firm Megaspeed accused of smuggling Nvidia chips faces two charges in Singapore",
-     "bias": "lean-right",
-     "lead": "Singapore will charge cloud firm Megaspeed over criminal proceeds in a probe into a $2.5B scheme to smuggle Nvidia AI chips to China."
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews",
-     "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
      "bias": "center",
-     "lead": "The company of Alice Huang, Jensen Huang’s former paramour, is also under investigation in the U.S."
+     "lead": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
+    }
+   ]
+  },
+  {
+   "id": "377e70982519",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+     "title": "Bethlehem marks Christmas with hopes for a better future in the occupied West Bank",
+     "bias": "unrated",
+     "lead": "Bethlehem kicked off its Christmas celebrations Thursday with hopes for better days ahead, following a year marked by a resurgence of violence in the West Bank, ongoing Israeli strikes on Gaza and the US-Israeli war against Iran. The holiday comes two weeks after the creation of a new Israeli government under Prime Minister Gadi Eisenkot, who promised to crack down on settler violence in the occup…"
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
+     "title": "Thousands gather to mark Christmas Eve in Bethlehem",
+     "bias": "unrated",
+     "lead": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ29acWg4X2JGbEx1OWN0UHNTckV5ajBzT2M5YWJsbFVwSFVXR3llUnBubWpscVFhQWhEOWJiajF2dWJ3MEpkeFlXWE95U3AtYVdOMDVqUERRV1c5dVNPNXZlNU9NSzh4c3RMMjM4a2NFWXFIX2h1UFhGajVRN2FXNDBHVWI2V2dzR0g4blRyLUQ4bWFaNUJNRHNYVjl1UlowekFDNUFqa09UMDliRFZjVEZn?oc=5",
+     "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
@@ -712,6 +585,69 @@
      "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
      "bias": "right",
      "lead": "U.S. District Judge Rodolfo Ruiz tossed a challenge to Trump's proposed downtown Miami presidential library, noting plans remain in preliminary stages."
+    }
+   ]
+  },
+  {
+   "id": "d0bd4bf6ad51",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+     "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
+     "bias": "unrated",
+     "lead": "South ⁠Korea’s customs agency ⁠said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated ‌860,000 people. The suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks and other financial firms, the state utility and the justice ministry. The Korea Customs Service ⁠sa…"
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/25/world-news/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travelers/",
+     "title": "South Korea says suspected AI hack exposes data of 860,000 travelers",
+     "bias": "lean-right",
+     "lead": "The suspected hack comes amid a ​wave of cyberattacks in South Korea in recent ​months."
+    }
+   ]
+  },
+  {
+   "id": "6f2b19638fc6",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/ukrainian-front-line-soldiers-welcome-holiday-ceasefire-but-call-it-a-brief-respite",
+     "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
+     "bias": "unrated",
+     "lead": "ZAPORIZHZHIA REGION, Ukraine, Dec 24 - Ukrainian servicemen gathered for a Christmas Eve meal on the front line of the nearly five-year-old war with Russia welcomed a holiday ceasefire as a \\\"breath of fresh air\\\" but doubted it would produce long-term benefits."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdS1xZm43bE5VMHpsRzRkSmFvc21faHBOdjFCdDJPUzFUUXlwY2RsTU5Va0hWcm4wTE1lY3Vqck9xMXFZUmlRZGw4d2RYZlFkeEtpWUN2TnAxNTNmT1U0bm0yNGRVeDdGY01WNDkwMlpVOW5pX3VRLWl5XzBNd1lIbFN5d3RpazU1aFBlYV9kc201UVp3VVA0WENSUDlrN3d3cWpuRFlTVzNBYllJRlFXRjUzWkJvd3RYMFFleGFrTGNzRlhB?oc=5",
+     "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "a4984cfc3254",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
+     "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
+     "bias": "lean-left",
+     "lead": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/londons-biggest-christmas-tradition-is-turning-everything-off",
+     "title": "London’s biggest Christmas tradition is turning everything off",
+     "bias": "unrated",
+     "lead": "On Dec 25, London's streets look less like a scene from Love Actually than one from 28 Days Later."
     }
    ]
   }

@@ -1,24 +1,24 @@
 {
- "generatedAt": "2026-12-25T15:59:11.996Z",
+ "generatedAt": "2026-12-25T19:06:51.613Z",
  "stories": [
   {
-   "id": "21e4c06e06d5",
+   "id": "9ad68803005b",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
-     "title": "Ukraine: Is there any chance of an extension to the ceasefire?",
+     "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+     "title": "Kyiv, Moscow trade blame over ceasefire violations",
      "bias": "unrated",
-     "lead": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. We discuss this with France 24's Philip Turle and our correspondent in Kyiv, Emmanuelle Chaze."
+     "lead": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked. Jack Pownall reports."
     },
     {
      "name": "New York Times",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
-     "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
+     "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+     "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
      "bias": "lean-left",
-     "lead": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra."
+     "lead": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine."
     },
     {
      "name": "CBC News",
@@ -55,113 +55,7 @@
    ]
   },
   {
-   "id": "9cb7ca43adef",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
-     "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-     "bias": "unrated",
-     "lead": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of his most intrepid adventures."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
-     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-     "bias": "right",
-     "lead": "Donald Trump called Cuba a \"failed nation\" as the number of U.S. troops grows at Guantanamo Bay, saying Marco Rubio has been speaking with Havana about military threats."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
-     "title": "Thousands gather to mark Christmas Eve in Bethlehem",
-     "bias": "unrated",
-     "lead": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-     "bias": "unrated",
-     "lead": "The Pope also lamented “the ⁠many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions.”"
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
-     "title": "Pope hopes 'peace of Christmas' will spread around the world",
-     "bias": "unrated",
-     "lead": "While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
-     "bias": "unrated",
-     "lead": "He compared current geopolitical tensions to those at the height of the Cold War in the 1960s."
-    }
-   ]
-  },
-  {
-   "id": "57384b3fb41a",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
-     "title": "Trump says he'll sign chip export bill, but 'details' are up to him",
-     "bias": "center",
-     "lead": "President Trump confirmed Thursday he plans to sign the chip export control bills into law but suggested their implementation would be up to him. “I've seen it. It was just delivered, but I'll be reading it tonight,” Trump told reporters after answering some \"NORAD Tracks Santa\" hotline calls. “I’ll be reading it … shortly before..."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
-     "title": "The US is tightening its grip on AI chips. Here's what it means",
-     "bias": "unrated",
-     "lead": "US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
-     "title": "China urges Trump to block U.S. chip Bill, warns of 'resolute' countermeasures",
-     "bias": "unrated",
-     "lead": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-     "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-     "bias": "lean-left",
-     "lead": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "title": "US and China agree to extend trade truce by six months",
-     "bias": "center",
-     "lead": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-     "bias": "lean-left",
-     "lead": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell."
-    }
-   ]
-  },
-  {
-   "id": "b45d0cac8899",
+   "id": "bfcd910dff76",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -172,12 +66,20 @@
      "lead": "Finland’s President Alexander Stubb said on Friday that an unmanned flying object that was shot down by its air force was likely a Russian missile, adding it did not appear to be a deliberate act against Finland. A Finnish fighter jet on Wednesday shot down an unmanned flying object in the area between Pihtiputaa and Pyhasalmi in central Finland that had crossed into the country over its 1,340km (…"
     },
     {
-     "name": "The Hill",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+     "title": "Live: NATO chief slams Finland airspace violation as 'dangerous' result of Russia-Ukraine war",
+     "bias": "unrated",
+     "lead": "NATO chief Mark Rutte said on Friday that the alliance stands in solidarity with Finland, which has accused Russia of violating its airspace with a missile earlier this week. Rutte spoke after Russia rejected a call from Ukraine to extend their Christmas ceasefire as both sides accused each other of violations. Follow our liveblog for the latest updates."
+    },
+    {
+     "name": "New York Times",
      "country": "US",
-     "url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
-     "title": "Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile",
-     "bias": "center",
-     "lead": "Finnish President Alexander Stubb on Friday said that it is “highly likely” that an object shot down in his country’s airspace on Wednesday was a Russian cruise missile carrying explosives. “Finland is not facing a direct military threat,” Stubb said at a news conference according to a report from the Associated Press. “Nevertheless the incident..."
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+     "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+     "bias": "lean-left",
+     "lead": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries."
     },
     {
      "name": "The Hindu",
@@ -191,9 +93,9 @@
      "name": "Sky News",
      "country": "UK",
      "url": "https://news.sky.com/story/highly-likely-object-shot-down-by-finlands-fighter-jets-was-russian-cruise-missile-president-says-13627377",
-     "title": "'Highly likely' object shot down was Russian cruise missile, Finland's president says",
+     "title": "UK expresses solidarity with Finland after president says object was shot down in its airspace",
      "bias": "unrated",
-     "lead": "An object shot down by Finnish fighter jets was \"highly likely\" a Russian cruise missile carrying explosives, the country's president has said."
+     "lead": "The UK has expressed solidarity with Finland after the Nordic nation said that a missile shot down on Wednesday was highly likely to be Russian."
     },
     {
      "name": "Al Jazeera",
@@ -202,35 +104,27 @@
      "title": "Finland says it likely shot down an armed Russian cruise missile",
      "bias": "lean-left",
      "lead": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/finland-says-object-it-shot-down-was-a-russian-cruise-missile",
-     "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
-     "bias": "unrated",
-     "lead": "The Finnish President said there are currently no grounds to assume it was an act against Finland."
     }
    ]
   },
   {
-   "id": "d7e03336e8a7",
+   "id": "3d794c9e0993",
    "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/",
+     "title": "Winter storms disrupt Christmas travel",
+     "bias": "center",
+     "lead": "Winter storms are impacting parts of the United States, including its northern and eastern regions, and causing disruptions to Christmas Day travel with flight cancellations and delays Friday. More than 11,000 flights have been delayed on Friday with over 800 cancellations, according to flight tracking site FlightAware. This includes over 1,500 flights delayed within, into,..."
+    },
     {
      "name": "France 24",
      "country": "France",
      "url": "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos",
-     "title": "Wretched weather in US sparks holiday travel chaos",
+     "title": "Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos",
      "bias": "unrated",
-     "lead": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday, after heavy rain, snow and winds caused flight disruptions across the country. About 239,000 customers, mainly on the East Coast, had lost power as of 05:20 EST (10:00 GMT), according to Poweroutage.us."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-     "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-     "bias": "lean-left",
-     "lead": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks."
+     "lead": "A powerful winter storm threatened to disrupt holiday celebrations in the United States after heavy rain, snow and winds caused more than 700 flight cancellations so far on Friday. Some 239,000 households lost power on Christmas Day, mainly on the East Coast."
     },
     {
      "name": "The Hindu",
@@ -249,26 +143,34 @@
      "lead": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads."
     },
     {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+     "bias": "center",
+     "lead": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far."
+    },
+    {
      "name": "Deutsche Welle",
      "country": "Germany",
      "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-xml-mrss",
      "title": "Storms spark US holiday travel chaos",
      "bias": "unrated",
      "lead": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-     "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-     "bias": "center",
-     "lead": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled."
     }
    ]
   },
   {
-   "id": "81c5eb9af484",
+   "id": "c8ec2df02dc3",
    "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
+     "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
+     "bias": "center",
+     "lead": "Pope Leo XIV highlighted the suffering of children in Ukraine, Gaza and Sudan amid war and humanitarian crises in his Christmas Day address, calling for the “awakening” of conscience. “Let us wake up, let us rise and let us recover our awareness of what it means to be human and to act with humanity,” the pope..."
+    },
     {
      "name": "France 24",
      "country": "France",
@@ -278,12 +180,12 @@
      "lead": "Pope Leo XIV prayed for an end to the \"darkness of humanity\" fuelling the conflicts in Gaza, Sudan and Ukraine in his traditional \"Urbi et Orbi\" blessing on Friday as much of the world celebrated Christmas. France 24 correspondent Seema Gupta is in Rome reporting."
     },
     {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-     "bias": "lean-left",
-     "lead": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan."
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+     "bias": "center",
+     "lead": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
     },
     {
      "name": "Al Jazeera",
@@ -302,132 +204,87 @@
      "lead": "He denounced the suffering of civilians in Sudan, Ukraine and Gaza."
     },
     {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
-     "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "New York Post",
+     "name": "NPR",
      "country": "US",
-     "url": "https://nypost.com/2026/12/25/world-news/pope-leo-issues-christmas-wake-up-call-over-ai-and-global-wars/",
-     "title": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars",
-     "bias": "lean-right",
-     "lead": "Pope Leo exhorted the world in a fervent Christmas message on Friday to \"wake up\" to risks from artificial intelligence and to human suffering in Ukraine and Gaza."
-    }
-   ]
-  },
-  {
-   "id": "bce5a238d4a2",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
-     "title": "Trump refuses to rule out military action against Cuba",
-     "bias": "unrated",
-     "lead": "Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal, Trump replied: “We’ll see what happens.” He also told NBC he would decide within the “next couple of weeks” whether military operations were necessary, while insisting Cuba could not po…"
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
-     "title": "Trump says weighing whether Cuba military action necessary: reports",
-     "bias": "unrated",
-     "lead": "Donald Trump said \"nobody knows\" whether U.S. military action in Cuba would precipitate a change in the country's communist leadership, which his administration has sought through a nearly year-long pressure campaign"
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews",
-     "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
-     "bias": "center",
-     "lead": "The president suggested in an interview that while a strike could resemble the Venezuelan operation, Cuba has “a beautiful coastline” but “no oil.”"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-     "title": "Why are tensions high between the US and Cuba right now?",
-     "bias": "center",
-     "lead": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trump-tells-nbc-hell-decide-within-weeks-on-possible-cuba-military-action",
-     "title": "Trump says weighing whether Cuba military action necessary: NBC",
-     "bias": "unrated",
-     "lead": "He insisted Cuba cannot have any offensive weapons that threaten the US."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
-     "title": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
      "bias": "lean-left",
-     "lead": "Ernesto Soberón Guzmán, Cuba's ambassador to the U.N., says his country is ready to face a military operation, but is focused on dialogue."
+     "lead": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan."
     }
    ]
   },
   {
-   "id": "3670b323eacd",
+   "id": "948c4b959d4a",
    "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message",
+     "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+     "bias": "unrated",
+     "lead": "Britain’s King Charles used his annual Christmas message on Friday to deliver another warning about the rise of artificial intelligence, saying the “white heat of technology” should never be allowed to burn brighter than the light of humanity. Charles has also been prominent in British moves to bring in safeguards for AI development this year, hosting summits of senior figures from global companie…"
+    },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
-     "title": "Ndjili River overflows banks, causing landslides",
+     "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+     "title": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
      "bias": "unrated",
-     "lead": "At least 115 people have been killed by severe flooding in the Democratic Republic of Congo’s capital, Kinshasa, this week, according to authorities. Torrential rain began on Monday and continued into Thursday, triggering landslides and overwhelming the city’s already inadequate drainage systems, clogged waterways and poor infrastructure. Jack Pownall reports."
+     "lead": "Britain's King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity's \"light\" and the virtues of \"selfless humanity, the desire ... to help others in need\" in his annual Christmas Day broadcast."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+     "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+     "bias": "lean-left",
+     "lead": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”"
     },
     {
      "name": "ABC News (Australia)",
      "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
-     "title": "At least 115 people killed in Congo during days of flooding",
+     "url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784",
+     "title": "King warns of 'great harm' of new technology",
      "bias": "unrated",
-     "lead": "As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing."
+     "lead": "King Charles say the \"light of humanity\" must not be eclipsed by new technology in his annual Christmas message."
     },
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/congo-deaths-during-days-of-flooding-in-kinshasa/article71854619.ece",
-     "title": "At least 115 people killed in Congo during days of flooding in Kinshasa",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/king-charles-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances",
+     "title": "King Charles’ Christmas speech calls for compassion in an age of rapid tech advances",
      "bias": "unrated",
-     "lead": "At least 5,600 households have been affected, with 12 people reported missing, the Provincial Health Division report said"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-     "title": "DR Congo floods kill at least 115 in Kinshasa",
-     "bias": "center",
-     "lead": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
-     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
-     "bias": "lean-left",
-     "lead": ""
+     "lead": "Compassion and selflessness are what sets humans apart from machines, he says in annual message."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1docGdVS0pPU3VRamM0SFRWUmxVMzVMVTF2RG9QV2tSNUQ3aTN2NnQwSnJNRXNNSVoyLTRCOEFaSEdmSjdzbDZoRElxRVlBdjIxVlpwVlc0ZWxvbDNYLVNuMHN2LXc3MXU3SzZDamRGY19SYVhtNzlRV3QtdFZfaV95UTQxSkFwOExWOTNTWGRQclNLdzE5TGY0LTVmc1piZ2JnbGlZLWxqSXhSWDVvN0l3YWszSGh3VHc?oc=5",
-     "title": "Floods kill 115 in Congo's capital this week, health ministry report shows",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
+     "title": "King Charles warns AI must not eclipse humanity in Christmas message",
      "bias": "center",
      "lead": ""
     }
    ]
   },
   {
-   "id": "56783ad02dde",
+   "id": "70fe1db62315",
    "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
+     "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+     "bias": "unrated",
+     "lead": "Sheikh Hasina, ⁠who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many assassination attempts. She is now planning to embark on another risky gamble: returning from exile in India to a country that has sentenced her to death. A successful return – one that Bangladesh’s government has opposed unless she is extradited by India – would test whether Hasina, …"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+     "title": "Ex-PM Hasina plans to enter Bangladesh",
+     "bias": "unrated",
+     "lead": "Sheikh Hasina’s ousted party says the former Bangladeshi prime minister plans to return to the country on Monday, despite having been sentenced to death for crimes against humanity. After more than two years in exile in India, her potential return has heightened political tensions in Bangladesh, where at least 26 people have been killed in clashes since November. Jack Pownall reports."
+    },
     {
      "name": "The Hindu",
      "country": "India",
@@ -459,6 +316,268 @@
      "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
      "bias": "lean-left",
      "lead": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India."
+    }
+   ]
+  },
+  {
+   "id": "1b730c8ed302",
+   "sources": [
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+     "bias": "lean-left",
+     "lead": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
+     "title": "The US is tightening its grip on AI chips. Here's what it means",
+     "bias": "unrated",
+     "lead": "US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
+     "title": "China urges Trump to block U.S. chip Bill, warns of 'resolute' countermeasures",
+     "bias": "unrated",
+     "lead": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week"
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+     "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+     "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+     "bias": "lean-left",
+     "lead": "President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+     "title": "Trump says he will sign export controls bill into law",
+     "bias": "lean-left",
+     "lead": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\""
+    }
+   ]
+  },
+  {
+   "id": "fed3f089c5fc",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+     "title": "Trump refuses to rule out military action against Cuba",
+     "bias": "unrated",
+     "lead": "Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal, Trump replied: “We’ll see what happens.” He also told NBC he would decide within the “next couple of weeks” whether military operations were necessary, while insisting Cuba could not po…"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece",
+     "title": "China says U.S. should ‘cease threats of force’ against Cuba",
+     "bias": "unrated",
+     "lead": "Trump's remarks suggested he did not expect an intervention against the island before the end of the year, a timeline media reports had said his administration might be considering"
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
+     "title": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
+     "bias": "lean-left",
+     "lead": "Ernesto Soberón Guzmán, Cuba's ambassador to the U.N., says his country is ready to face a military operation, but is focused on dialogue."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "title": "Why are tensions high between the US and Cuba right now?",
+     "bias": "center",
+     "lead": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/china-says-us-should-cease-threats-of-force-against-cuba",
+     "title": "China says US should ‘cease threats of force’ against Cuba",
+     "bias": "unrated",
+     "lead": "US President Donald Trump said he would decide in the “next couple of weeks” whether to attack Cuba."
+    }
+   ]
+  },
+  {
+   "id": "a02c4f8c85ef",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
+     "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
+     "bias": "unrated",
+     "lead": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of his most intrepid adventures."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/25/world-news/festive-folklore-dazzling-lights-and-sacred-rituals-mark-the-holiday-season-around-the-world-in-photos/",
+     "title": "Festive folklore, dazzling lights and sacred rituals mark the holiday season around the world: photos",
+     "bias": "lean-right",
+     "lead": "From twinkling Christmas markets across Europe to celebrations honoring the Virgin of Guadalupe that usher in the fiestas navideñas in Mexico, the holiday season takes many forms around the world."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
+     "title": "Thousands gather to mark Christmas Eve in Bethlehem",
+     "bias": "unrated",
+     "lead": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
+     "title": "Pope hopes 'peace of Christmas' will spread around the world",
+     "bias": "unrated",
+     "lead": "While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+     "title": "Photos: Christmas Celebrations Around the World",
+     "bias": "lean-left",
+     "lead": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ29acWg4X2JGbEx1OWN0UHNTckV5ajBzT2M5YWJsbFVwSFVXR3llUnBubWpscVFhQWhEOWJiajF2dWJ3MEpkeFlXWE95U3AtYVdOMDVqUERRV1c5dVNPNXZlNU9NSzh4c3RMMjM4a2NFWXFIX2h1UFhGajVRN2FXNDBHVWI2V2dzR0g4blRyLUQ4bWFaNUJNRHNYVjl1UlowekFDNUFqa09UMDliRFZjVEZn?oc=5",
+     "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "537d0e18ac31",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+     "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+     "bias": "unrated",
+     "lead": "Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households and left 12 people missing, according to a provincial health report."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "title": "DR Congo floods kill at least 115 in Kinshasa",
+     "bias": "center",
+     "lead": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/kinshasa-floods-leave-at-least-115-dead",
+     "title": "Kinshasa floods leave at least 115 dead",
+     "bias": "unrated",
+     "lead": "Roads were swept away and homes buried in mud."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
+     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "e3144ff79db9",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+     "title": "Stampede at Nigeria Christmas charity event kills 19",
+     "bias": "lean-left",
+     "lead": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout",
+     "title": "Nigeria food handout stampede kills 19 on Christmas day",
+     "bias": "unrated",
+     "lead": "Fifteen women, three men and a minor died, according to police."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1R6WVBpN1Z2a3RUYTdNZEFkZjVMY1BkdHZIdlRKRDJrUk9Ua3JyY1JxSk1UU3h5aklVaFdiR2o5cllJakEwbzA0b2pkUDBKT3IyY3Bib2xqbzl5VlpFc3F0OHdQYzYxc2ZXZ0l6X0pfaHoxUkcybEhvZW1YVEJmMFNCbVZOMUNzbGdwTGlqaVZudW1LaDdmdklB?oc=5",
+     "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
+     "bias": "lean-left",
+     "lead": ""
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
+     "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "c5026a11e635",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+     "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
+     "bias": "unrated",
+     "lead": "South ⁠Korea’s customs agency ⁠said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated ‌860,000 people. The suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks and other financial firms, the state utility and the justice ministry. The Korea Customs Service ⁠sa…"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+     "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+     "bias": "lean-left",
+     "lead": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/25/world-news/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travelers/",
+     "title": "South Korea says suspected AI hack exposes data of 860,000 travelers",
+     "bias": "lean-right",
+     "lead": "The suspected hack comes amid a ​wave of cyberattacks in South Korea in recent ​months."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+     "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+     "bias": "center",
+     "lead": ""
     }
    ]
   },
@@ -508,6 +627,43 @@
    ]
   },
   {
+   "id": "3001f9b84d45",
+   "sources": [
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+     "bias": "right",
+     "lead": "Donald Trump called Cuba a \"failed nation\" as the number of U.S. troops grows at Guantanamo Bay, saying Marco Rubio has been speaking with Havana about military threats."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/article71856190.ece",
+     "title": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity",
+     "bias": "unrated",
+     "lead": "Pope Leo XIV has warned against prioritizing economic interests over human life in a Christmas Day homily"
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
+     "title": "Pope Calls for Peace During Christmas Eve Mass",
+     "bias": "lean-left",
+     "lead": "Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world."
+    }
+   ]
+  },
+  {
    "id": "0eb308e91d84",
    "sources": [
     {
@@ -545,31 +701,60 @@
    ]
   },
   {
-   "id": "a667bc88b268",
+   "id": "a4e1169e4a05",
    "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
-     "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
-     "bias": "unrated",
-     "lead": "Sheikh Hasina, ⁠who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many assassination attempts. She is now planning to embark on another risky gamble: returning from exile in India to a country that has sentenced her to death. A successful return – one that Bangladesh’s government has opposed unless she is extradited by India – would test whether Hasina, …"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
-     "title": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
-     "bias": "unrated",
-     "lead": "Bangladesh's ousted prime minister Sheikh Hasina is planning to return to her country by Monday through a land border, her party said. Hasina postponed a previous plan mid-December, citing a lack of cooperation from the Dhaka government. Here are details of her plans."
-    },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/mahinda-rajapaksas-party-urges-bangladesh-to-ensure-sheikh-hasinas-safety-praises-india-for-providing-her-protection/article71856253.ece",
-     "title": "Mahinda Rajapaksa's party urges Bangladesh to ensure Sheikh Hasina's safety; praises India for providing her protection",
+     "url": "https://www.thehindu.com/news/international/israeli-pm-eisenkot-speaks-with-top-democrats-to-reset-ties/article71857140.ece",
+     "title": "Israeli PM Eisenkot speaks with top Democrats to reset ties",
      "bias": "unrated",
-     "lead": "In a statement, the SLPP said it was closely following developments related to the return of the 79-year-old former premier Sheikh Hasina to Bangladesh"
+     "lead": "Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' \"longstanding support for Israel\" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties",
+     "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+     "bias": "unrated",
+     "lead": "They discussed the situations in the Israeli-occupied West Bank and Gaza."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVcwY19EMUJqZllNaWlCc1lIVVNOQWxCQ1o2amQ0cDctamVPb2o4U3R6UlB3b19UeFVmTmU5Q0wzVnNpUHF1dU1jUURjdU80V05uWnRadS1rNGpzZW9xdjZzLS1OLUNHTjE0bXNBSTduV01mTE5EMnp4bXZuTUZsbVJLeEx1eUNPUWR4Si16Rzd1dzJNMGt5N0cxRWxoZzV5MHNfVEF2RGlidHV4QWF6aTYzeUVHWWd5ZEE?oc=5",
+     "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "f2de2dd379f6",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues",
+     "title": "Sudan's military and rival RSF battle near Ethiopian border",
+     "bias": "unrated",
+     "lead": "Dec 25 - The rival armies in Sudan's civil war clashed near the border with Ethiopia on Friday after the Sudanese Armed Forces and local residents said the paramilitary Rapid Support Forces had launched an attack from within Ethiopian territory."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/25/world-news/sudans-military-says-rsf-launched-cross-border-attacks-from-ethiopia-killing-injuring-dozens-of-fighters/",
+     "title": "Sudan’s military says RSF launched cross-border attacks from Ethiopia — killing, injuring dozens of fighters",
+     "bias": "lean-right",
+     "lead": "The Sudanese Armed Forces said troops killed and wounded dozens of fighters who attacked positions in Gedaref state."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+     "title": "Sudan accuses RSF of launching attacks from Ethiopia",
+     "bias": "lean-left",
+     "lead": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif"
     }
    ]
   },
@@ -599,151 +784,6 @@
      "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
      "bias": "lean-left",
      "lead": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day."
-    }
-   ]
-  },
-  {
-   "id": "32d3b17ed6eb",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece",
-     "title": "Sudan's military says RSF crossed border from Ethiopia, fighting continues",
-     "bias": "unrated",
-     "lead": "Sudan's military-led government has been warning for weeks that the ​RSF was amassing forces on the Ethiopian side ⁠of the border in an attempt to open a new front in the three-year civil war"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues",
-     "title": "Sudan repels RSF cross-border attack from Ethiopia, military says",
-     "bias": "unrated",
-     "lead": "Dec 25 - Sudan repelled cross-border attacks from Ethiopia by the paramilitary Rapid Support Forces on Friday, its military said."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-     "title": "Sudan accuses RSF of launching attacks from Ethiopia",
-     "bias": "lean-left",
-     "lead": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif"
-    }
-   ]
-  },
-  {
-   "id": "438e5951f8da",
-   "sources": [
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
-     "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
-     "bias": "lean-left",
-     "lead": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-     "title": "Japan boosts five-year spending on US troops to record $10.25bn",
-     "bias": "lean-left",
-     "lead": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5",
-     "title": "Japan agrees record $10 bln in US troop hosting payment",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "d3b7afdeb84a",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
-     "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
-     "bias": "unrated",
-     "lead": "South ⁠Korea’s customs agency ⁠said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated ‌860,000 people. The suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks and other financial firms, the state utility and the justice ministry. The Korea Customs Service ⁠sa…"
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/25/world-news/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travelers/",
-     "title": "South Korea says suspected AI hack exposes data of 860,000 travelers",
-     "bias": "lean-right",
-     "lead": "The suspected hack comes amid a ​wave of cyberattacks in South Korea in recent ​months."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
-     "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "6cdf1ed9cc86",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/iran-his-watches-home-alone-2-what-trump-told-kids-service-members-on-christmas-eve/article71855656.ece",
-     "title": "Iran, his watches, 'Home Alone 2’: What Trump told kids, service members on Christmas Eve",
-     "bias": "unrated",
-     "lead": "Between calls, he used comments to reporters to threaten Tehran: “If they don't behave, they're not gonna be around too long. Terrible thing to say at Christmas time”"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/iran-his-watches-and-home-alone-2-what-trump-told-kids-and-service-members-on-christmas-eve",
-     "title": "Iran, his watches and Home Alone 2: What Trump told kids and service members on Christmas Eve",
-     "bias": "unrated",
-     "lead": "He said said one of his top accomplishments of 2026 was ordering the raid that toppled the Venezuelan president."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVG16dVAwMTdEWWpJdUNVZzZUemtXZmFwSmthM1VvU0tHMTlwRGRNZnQ0ai1jUDBDYU5oUlp3Vm5YWTNZRTBhTEM2dVdjazBHTXNPUmpVTGxMWmpJNTlkM3FadlFGT1c4QW4yWllnV3Z1MmhaUHg0WUZ2TVhJRTQtMTdGaUlnc2ZXdzIyaDVUUmN3NVFIUS1B?oc=5",
-     "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "45311bd3646c",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system",
-     "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
-     "bias": "unrated",
-     "lead": "Dec 24 - Two astronauts, one from the US and the other from Canada, concluded a six-hour-plus spacewalk on Thursday outside the International Space Station as the crew began repairs to a vital but faulty air-conditioning unit on the orbiting laboratory."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
-     "title": "Urgent Christmas Eve spacewalk begins space station repair",
-     "bias": "lean-left",
-     "lead": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-     "bias": "center",
-     "lead": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
     }
    ]
   }

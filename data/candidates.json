@@ -1,9 +1,17 @@
 {
- "generatedAt": "2026-12-26T01:26:59.464Z",
+ "generatedAt": "2026-12-26T04:06:05.133Z",
  "stories": [
   {
-   "id": "e415b5fa9127",
+   "id": "22e84c13a78d",
    "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
+     "title": "Ukraine’s Kyiv hit by missiles after Christmas ceasefire ends, mayor says",
+     "bias": "unrated",
+     "lead": "Ukraine’s capital, Kyiv, was ⁠attacked by missiles after a 48-hour Christmas ceasefire ended, Mayor Vitali Klitschko said on Saturday, urging residents to stay in shelters. The first of three planned holiday pauses in fighting in the Russia-Ukraine war ended at 2101 ‌GMT on Friday, just over an hour before Klitschko reported the attack. Russia’s Tass news agency confirmed the end of the Christmas …"
+    },
     {
      "name": "France 24",
      "country": "France",
@@ -43,19 +51,11 @@
      "title": "Russian missiles target Kyiv after Christmas truce ends",
      "bias": "unrated",
      "lead": "At least two explosions were heard on either side of midnight (2200 GMT) in the Ukrainian capital, about an hour after the 48-hour truce had finished"
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
-     "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
-     "bias": "unrated",
-     "lead": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline."
     }
    ]
   },
   {
-   "id": "e581c873dbad",
+   "id": "cf81e8067267",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -92,23 +92,23 @@
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece",
-     "title": "Finnish President says downed object was likely Russian cruise missile",
+     "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
+     "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
      "bias": "unrated",
-     "lead": "Alexander Stubb said at a news conference that there was “no reason to believe” the incident was a “deliberate directed act against Finland, at least not so far"
+     "lead": "The Defence Ministry said the plane was monitored over the Gulf of Finland near the southern city of Porvoo"
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-     "title": "Finland says it likely shot down an armed Russian cruise missile",
-     "bias": "lean-left",
-     "lead": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted."
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/finland-says-object-it-shot-down-was-a-russian-cruise-missile",
+     "title": "Finland says object shot down was ‘highly likely’ Russian missile, reports new airspace violation",
+     "bias": "unrated",
+     "lead": "A Russian military aircraft was suspected of violating Finnish airspace on the evening of Dec 25."
     }
    ]
   },
   {
-   "id": "10c301637e35",
+   "id": "05160bed436d",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -161,7 +161,60 @@
    ]
   },
   {
-   "id": "8fcb8d726951",
+   "id": "b752770049f7",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
+     "title": "Pope seeks end to humanity's darkness",
+     "bias": "unrated",
+     "lead": "Pope Leo XIV prayed for an end to the \"darkness of humanity\" fuelling the conflicts in Gaza, Sudan and Ukraine in his traditional \"Urbi et Orbi\" blessing on Friday as much of the world celebrated Christmas. France 24 correspondent Seema Gupta is in Rome reporting."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+     "bias": "lean-left",
+     "lead": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+     "bias": "center",
+     "lead": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/pope-leo-sounds-alarm-about-ai-in-christmas-sermon",
+     "title": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars",
+     "bias": "unrated",
+     "lead": "He denounced the suffering of civilians in Sudan, Ukraine and Gaza."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+     "bias": "right",
+     "lead": "Donald Trump called Cuba a \"failed nation\" as the number of U.S. troops grows at Guantanamo Bay, saying Marco Rubio has been speaking with Havana about military threats."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/25/world-news/pope-leo-issues-christmas-wake-up-call-over-ai-and-global-wars/",
+     "title": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars",
+     "bias": "lean-right",
+     "lead": "The pontiff, who has repeatedly called for placing guardrails on AI, urged that a set of international rules be established for tech giants to follow."
+    }
+   ]
+  },
+  {
+   "id": "edf550ca2aff",
    "sources": [
     {
      "name": "The Hill",
@@ -204,17 +257,17 @@
      "lead": ""
     },
     {
-     "name": "New York Post",
+     "name": "NPR",
      "country": "US",
-     "url": "https://nypost.com/2026/12/25/us-news/powerful-christmas-storm-causes-travel-chaos-power-outages-across-us/",
-     "title": "Powerful Christmas storm causes travel chaos, plunges homes into darkness across US",
-     "bias": "lean-right",
-     "lead": "A powerful winter storm system battered the central and eastern US on Friday -- causing travel chaos and plunging hundreds of thousands of homes and businesses into darkness."
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+     "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+     "bias": "lean-left",
+     "lead": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend."
     }
    ]
   },
   {
-   "id": "8c77608ba728",
+   "id": "50f00a7f53ee",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -251,10 +304,10 @@
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/king-charles-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances",
-     "title": "King Charles’ Christmas speech calls for compassion in an age of rapid tech advances",
+     "url": "https://www.straitstimes.com/world/europe/britains-queen-camilla-to-miss-christmas-church-service-as-she-recovers-from-flu",
+     "title": "King Charles leads royal family to Christmas church service without flu-hit Camilla",
      "bias": "unrated",
-     "lead": "Compassion and selflessness are what sets humans apart from machines, he says in annual message."
+     "lead": "The palace said Camilla was disappointed to miss the service."
     },
     {
      "name": "Reuters",
@@ -267,113 +320,7 @@
    ]
   },
   {
-   "id": "1926931cf39b",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379321/beyond-beijing-why-so-many-world-leaders-went-chinas-industrial-hubs-2026",
-     "title": "Beyond Beijing: why so many world leaders went to China’s industrial hubs in 2026",
-     "bias": "unrated",
-     "lead": "Beijing is no longer the whole story for visiting world leaders, who increasingly moved beyond the red-carpet protocols of the capital and into the industrial heartland during their trips to China in 2026. More than 50 foreign leaders visited China in the past 12 months. Notably, many routed their itineraries straight through manufacturing hubs, particularly the Yangtze River Delta, tailoring thei…"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
-     "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-     "bias": "unrated",
-     "lead": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of his most intrepid adventures."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/25/world-news/festive-folklore-dazzling-lights-and-sacred-rituals-mark-the-holiday-season-around-the-world-in-photos/",
-     "title": "Festive folklore, dazzling lights and sacred rituals mark the holiday season around the world: photos",
-     "bias": "lean-right",
-     "lead": "From twinkling Christmas markets across Europe to celebrations honoring the Virgin of Guadalupe that usher in the fiestas navideñas in Mexico, the holiday season takes many forms around the world."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-     "bias": "unrated",
-     "lead": "The Pope also lamented “the ⁠many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions.”"
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
-     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
-     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-     "bias": "right",
-     "lead": "Donald Trump called Cuba a \"failed nation\" as the number of U.S. troops grows at Guantanamo Bay, saying Marco Rubio has been speaking with Havana about military threats."
-    }
-   ]
-  },
-  {
-   "id": "61ba8139101f",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
-     "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
-     "bias": "center",
-     "lead": "Pope Leo XIV highlighted the suffering of children in Ukraine, Gaza and Sudan amid war and humanitarian crises in his Christmas Day address, calling for the “awakening” of conscience. “Let us wake up, let us rise and let us recover our awareness of what it means to be human and to act with humanity,” the pope..."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
-     "title": "Pope seeks end to humanity's darkness",
-     "bias": "unrated",
-     "lead": "Pope Leo XIV prayed for an end to the \"darkness of humanity\" fuelling the conflicts in Gaza, Sudan and Ukraine in his traditional \"Urbi et Orbi\" blessing on Friday as much of the world celebrated Christmas. France 24 correspondent Seema Gupta is in Rome reporting."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-     "bias": "center",
-     "lead": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/pope-leo-sounds-alarm-about-ai-in-christmas-sermon",
-     "title": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars",
-     "bias": "unrated",
-     "lead": "He denounced the suffering of civilians in Sudan, Ukraine and Gaza."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-     "bias": "lean-left",
-     "lead": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/25/world-news/pope-leo-issues-christmas-wake-up-call-over-ai-and-global-wars/",
-     "title": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars",
-     "bias": "lean-right",
-     "lead": "The pontiff, who has repeatedly called for placing guardrails on AI, urged that a set of international rules be established for tech giants to follow."
-    }
-   ]
-  },
-  {
-   "id": "7c21fc6e9ff0",
+   "id": "d366fdfccd2e",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -384,20 +331,20 @@
      "lead": "A stampede in southern Nigeria killed at least 19 people on Friday, as crowds gathered to collect food and other items at a Christmas charity event, police said. Another 12 people were injured at the event organised by a senator at the City Boy Movement secretariat in Calabar, the capital of Cross River state, police spokesman Sunday Eitokpah said. City Boy Movement is a youth-led group seeking th…"
     },
     {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
+     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+     "bias": "unrated",
+     "lead": "City Boy Movement is a youth-led group seeking the reelection of President Bola Tinubu in January's election. The group said that although its premises were used for the event, it did not organise it"
+    },
+    {
      "name": "New York Times",
      "country": "US",
      "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
      "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
      "bias": "lean-left",
      "lead": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-     "title": "Stampede at Nigeria Christmas charity event kills 19",
-     "bias": "lean-left",
-     "lead": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity."
     },
     {
      "name": "Straits Times",
@@ -426,15 +373,15 @@
    ]
   },
   {
-   "id": "8c821b87763a",
+   "id": "329b85d6f8ea",
    "sources": [
     {
-     "name": "NPR",
+     "name": "Washington Times",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-     "bias": "lean-left",
-     "lead": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell."
+     "url": "https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/",
+     "title": "Trump to sign AI chip export ban despite his fears of renewed trade war with China",
+     "bias": "right",
+     "lead": "President Trump said Thursday he will sign sweeping bipartisan legislation restricting China's access to advanced American artificial intelligence chips, despite his concerns that the measure could hurt the U.S. economy and jeopardize his hard-fought trade truce with Beijing."
     },
     {
      "name": "The Hindu",
@@ -447,10 +394,18 @@
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-     "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3BBVmdUQUFIX3NvSWJWbk5PeDhEd2R0Vm5YVHBsNVBhWGZfdjV0UEhqMVJzcW5xZkkxd1ktZ1lDLVlQXzRzOTZqUTFqVng4S3dPUTF5ZENiUXllbGQzOXYxYlIwcXQzYm4xVDJjNEZEUE5Sb0NuVGhHM0kzNy1kaG1kb3Q0VVdKTUxEdUZ3cTl2a2JVelRaOFhVNnNtZkNvSDBaVkhuY0lPMHViY05ZcmJnTktjNlZzeU5tWlpLWWYwaWRMYXJV?oc=5",
+     "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips?",
      "bias": "center",
      "lead": ""
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+     "bias": "lean-left",
+     "lead": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell."
     },
     {
      "name": "New York Times",
@@ -467,14 +422,6 @@
      "title": "Trump says he will sign export controls bill into law",
      "bias": "lean-left",
      "lead": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\""
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews",
-     "title": "Trump Will Reluctantly Sign Chip-Export Bill",
-     "bias": "center",
-     "lead": "Plus, rain and gusting winds disrupted holiday travel, and inside a bizarre AI wedding."
     }
    ]
   },
@@ -524,6 +471,96 @@
    ]
   },
   {
+   "id": "0b72b96ced24",
+   "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/",
+     "title": "Trump shares Christmas message on crime, midterm losses",
+     "bias": "center",
+     "lead": "President Trump touted his administration's accomplishments in a Christmas Day message zeroing in on crime as well as the GOP's sweeping midterm losses. “MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick,”..."
+    },
+    {
+     "name": "Buenos Aires Times",
+     "country": "Argentina",
+     "url": "https://www.batimes.com.ar/news/op-ed/house-in-order-merry-christmas.phtml",
+     "title": "‘House in order, Merry Christmas’",
+     "bias": "unrated",
+     "lead": "President Javier Milei seems to have recognised for almost the first time that violet need not be a synonym of violent. Could it be festive cheer? Leer más"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+     "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+     "bias": "lean-left",
+     "lead": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses."
+    },
+    {
+     "name": "Washington Times",
+     "country": "US",
+     "url": "https://www.washingtontimes.com/news/2026/dec/25/trump-uses-christmas-message-cheer-falling-crime-lament-violence-nyc/",
+     "title": "Trump uses Christmas message to cheer falling crime, lament violence in NYC, Chicago, L.A.",
+     "bias": "right",
+     "lead": "President Trump hailed falling crime rates in a Christmas message, saying he could deliver the same results to Democratic-led cities \"in weeks or months\" if they allow it."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/25/us-news/california-family-of-6-narrowly-escapes-christmas-house-fire/",
+     "title": "California family of 6 escapes devastating Christmas house fire with only the clothes on their backs",
+     "bias": "lean-right",
+     "lead": "An Orange County immigrant family of six from Vietnam escaped a perilous house fire on Christmas Eve with nothing left but the clothes they were wearing."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/iconic-white-house-christmas-tradition-honors-fallen-troops",
+     "title": "How an iconic White House Christmas tradition honors fallen troops",
+     "bias": "right",
+     "lead": "The 18-foot White House Christmas tree honors Gold Star Families with 5,000 gold stars, delivered by Army veteran and FedEx Freight driver Chuck Jensen."
+    }
+   ]
+  },
+  {
+   "id": "539fe0d4a031",
+   "sources": [
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/",
+     "title": "US warship spotted off Cuba over Christmas amid potential military strike",
+     "bias": "lean-right",
+     "lead": "The US Navy warship Hershel \"Woody\" Williams was spotted 12 kilometers off the coast of Cuba amid growing fears of a US military strike."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+     "title": "US warship spotted off Cuban coast as fears of strike grow",
+     "bias": "lean-left",
+     "lead": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
+     "title": "US warship spotted off Cuba as fears of military strike mount",
+     "bias": "unrated",
+     "lead": "Passengers on a cruise ship also saw helicopters on the warship."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+     "title": "US warship spotted off Cuba as fears of military strike mount",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
    "id": "7a6ebd904dbd",
    "sources": [
     {
@@ -561,84 +598,84 @@
    ]
   },
   {
-   "id": "c5026a11e635",
+   "id": "5f1278ceb585",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
-     "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/vessel-struck-at-yemens-ras-isa-port-military-sources-say",
+     "title": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say",
      "bias": "unrated",
-     "lead": "South ⁠Korea’s customs agency ⁠said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated ‌860,000 people. The suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks and other financial firms, the state utility and the justice ministry. The Korea Customs Service ⁠sa…"
+     "lead": "Dec 25 - An air attack hit a vessel attempting to unload a fuel cargo at Yemen's Ras Isa port on Friday, two Yemeni military sources told Reuters, as fighting continues between Yemen's Iran-aligned Houthis and the Saudi-led coalition."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/vessel-struck-at-yemens-ras-isa-port-military-sources-say/article71856564.ece",
+     "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
+     "bias": "unrated",
+     "lead": "Ras ⁠Isa, on the Red Sea coast in Yemen's western Hodeidah province, is a key ​entry point ‌for fuel imports into Houthi-controlled areas"
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-     "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+     "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
      "bias": "lean-left",
-     "lead": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/25/world-news/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travelers/",
-     "title": "South Korea says suspected AI hack exposes data of 860,000 travelers",
-     "bias": "lean-right",
-     "lead": "The suspected hack comes amid a ​wave of cyberattacks in South Korea in recent ​months."
+     "lead": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
-     "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
+     "title": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say",
      "bias": "center",
      "lead": ""
     }
    ]
   },
   {
-   "id": "8f2bf8ff69fb",
+   "id": "3fbd083c5da3",
    "sources": [
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
-     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379321/beyond-beijing-why-so-many-world-leaders-went-chinas-industrial-hubs-2026",
+     "title": "Beyond Beijing: why so many world leaders went to China’s industrial hubs in 2026",
      "bias": "unrated",
-     "lead": "US President Donald Trump on Thursday questioned whether Russia was responsible for deadly blasts this month at an explosives plant in Serbia, continuing his pattern of deference towards Moscow and the country’s leader, Vladimir Putin. Asked by a reporter if Russia was behind the December 12 blasts, Trump said that “I wouldn’t know” and asked, “Why would it be Russia?” The Associated Press reporte…"
+     "lead": "Beijing is no longer the whole story for visiting world leaders, who increasingly moved beyond the red-carpet protocols of the capital and into the industrial heartland during their trips to China in 2026. More than 50 foreign leaders visited China in the past 12 months. Notably, many routed their itineraries straight through manufacturing hubs, particularly the Yangtze River Delta, tailoring thei…"
     },
     {
-     "name": "The Hill",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
+     "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
+     "bias": "unrated",
+     "lead": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of his most intrepid adventures."
+    },
+    {
+     "name": "New York Post",
      "country": "US",
-     "url": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/",
-     "title": "Trump questions Serbia explosions: ‘Why would it be Russia?’",
-     "bias": "center",
-     "lead": "President Trump cast doubt on recent reporting that Russia was behind recent deadly explosions at a Serbian explosives factory. “No, that I wouldn't know. Why would it be Russia? Why would it be anybody that we'd know? Was it a blast that maybe was an accident? Nobody knows,” Trump told reporters Thursday. “From what I..."
+     "url": "https://nypost.com/2026/12/25/world-news/festive-folklore-dazzling-lights-and-sacred-rituals-mark-the-holiday-season-around-the-world-in-photos/",
+     "title": "Festive folklore, dazzling lights and sacred rituals mark the holiday season around the world: photos",
+     "bias": "lean-right",
+     "lead": "From twinkling Christmas markets across Europe to celebrations honoring the Virgin of Guadalupe that usher in the fiestas navideñas in Mexico, the holiday season takes many forms around the world."
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
-     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-     "bias": "unrated",
-     "lead": "US and allied intelligence agencies suspect the Prva Iskra explosives plant incident was down to Russia."
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/video/how-the-world-celebrated-christmas-2026/",
+     "title": "How the world celebrated Christmas 2026",
+     "bias": "lean-left",
+     "lead": "Imtiaz Tyab reports on how the world marked this year's Christmas holiday, from the Vatican to the Middle East and beyond."
     },
     {
      "name": "New York Times",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
-     "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+     "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+     "title": "Photos: Christmas Celebrations Around the World",
      "bias": "lean-left",
-     "lead": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
-     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-     "bias": "lean-left",
-     "lead": ""
+     "lead": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa."
     }
    ]
   },
@@ -688,35 +725,6 @@
    ]
   },
   {
-   "id": "3d663ca9271f",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/vessel-struck-at-yemens-ras-isa-port-military-sources-say",
-     "title": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say",
-     "bias": "unrated",
-     "lead": "Dec 25 - An air attack hit a vessel attempting to unload a fuel cargo at Yemen's Ras Isa port on Friday, two Yemeni military sources told Reuters, as fighting continues between Yemen's Iran-aligned Houthis and the Saudi-led coalition."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/vessel-struck-at-yemens-ras-isa-port-military-sources-say/article71856564.ece",
-     "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
-     "bias": "unrated",
-     "lead": "Ras ⁠Isa, on the Red Sea coast in Yemen's western Hodeidah province, is a key ​entry point ‌for fuel imports into Houthi-controlled areas"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-     "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-     "bias": "lean-left",
-     "lead": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz."
-    }
-   ]
-  },
-  {
    "id": "b2525f4e8fe9",
    "sources": [
     {
@@ -746,51 +754,59 @@
    ]
   },
   {
-   "id": "8c8915e0b55c",
+   "id": "fc99ae3a872d",
    "sources": [
     {
-     "name": "CBS News",
+     "name": "The Hill",
      "country": "US",
-     "url": "https://www.cbsnews.com/video/inside-norads-santa-tracker/",
-     "title": "Inside NORAD's Santa tracker",
+     "url": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/",
+     "title": "Trump questions Serbia explosions: ‘Why would it be Russia?’",
+     "bias": "center",
+     "lead": "President Trump cast doubt on recent reporting that Russia was behind recent deadly explosions at a Serbian explosives factory. “No, that I wouldn't know. Why would it be Russia? Why would it be anybody that we'd know? Was it a blast that maybe was an accident? Nobody knows,” Trump told reporters Thursday. “From what I..."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
+     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+     "bias": "unrated",
+     "lead": "US and allied intelligence agencies suspect the Prva Iskra explosives plant incident was down to Russia."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+     "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
      "bias": "lean-left",
-     "lead": "NORAD has been tracking Santa's gift-laden flight across the globe for 71 years now, a tradition that began with a snafu on a Sear's catalogue and a phone call to a top secret Cold War hotline. Matt Gutman reports on how the tradition began and the volunteers that keep it going."
+     "lead": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner."
     },
     {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-     "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-     "bias": "center",
-     "lead": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSGpqRzFCOU9UV2EySUJDODc5RFVxSkpKcXRSRzlhU1pjXy1YN2pHejY5R0FJT2xIYlo5Ti02Mk0xT2ppb25PN1dWcnNuUHNkelpZZmIxcTYyZzlvRUFXTDhtUy04aEpqUW1ISG1OWkdSNFZfOE9hYVhfYTVMZ3ZhcFdVNU9JVDAyZ0l2d21NckQ4ZVhZd3dGUjdZT1ktZ1RtRXkw?oc=5",
-     "title": "NORAD tracks Santa's Christmas Eve sleigh ride for 71st year",
-     "bias": "center",
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
+     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+     "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "0b5be787bec2",
+   "id": "eb4782fc295d",
    "sources": [
     {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/cross-country-storm-clears-out-but-great-lakes-and-west-coast-see-new-weather-woes/",
-     "title": "Cross-country storm clears out, but Great Lakes and West Coast see new weather woes",
-     "bias": "lean-left",
-     "lead": "Much of the East Coast is drying out after a cross-country storm brought Christmas Eve flooding from the Carolinas up the Northeast Corridor. Meanwhile, a new round of dangerous weather is hitting the Great Lakes region and the West Coast. Ash-har Quraishi and Andrew Kozak have the latest."
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379376/christmas-mass-syrias-idlib-signals-villages-comeback-after-years-dispossession",
+     "title": "Christmas mass in Syria’s Idlib signals village’s comeback after years of dispossession",
+     "bias": "unrated",
+     "lead": "More than 100 worshippers filed into the stone church in the Syrian village of al-Quniyah Friday for Christmas morning mass among white columns decked out with wreaths and red ribbons. Their numbers have swelled since last year’s holidays, congregants say, a sign of improving times in the village surrounded by olive groves, one of a few Christian enclaves in Idlib province. For years during Syria’…"
     },
     {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzdWclU2UFVaTkNYUHBBMDZTZ3k5N2hISlpTa19ib0tDMDFpVUxIUE95eFNONWJuZnk2NEFuZDdrZFpmdWFMek9xUGxucnUxckJ0R2swMnFyY0tSVjRWdUJvcERjelczMWt6NU5VbXNKUFJOYWFCaHg5VllRR3VYdVhLUFdIVlc0NnBaRFhseGdUWkp6NVdpcGNaSzQ2Q0tzbWVHOGtLQndVVm42bm03c3EwTkFQZ00?oc=5",
-     "title": "Australia's east coast battered by rare Christmas Day storms",
-     "bias": "center",
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ09idXJwemc0WEYtc29Jc2RPZGN5M1JjSWdoZThpd0hobWtHdEUzZzZtTHZNZ0V2OHpXcVhkMG44b0JFTi1Qcld0c21oSEhNWWM0a0U4OXU3ODhLWDdEbUtXaWNqVUw2T2hqT05TMUp6SmtaLVVBckEtb3dMVUJORmwydzYyc0ZMZlBoMlI2bnJoVGZBX19COGdEWXZibFFGQzVZc0UtWlZxNlhfSjIw?oc=5",
+     "title": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession",
+     "bias": "lean-left",
      "lead": ""
     }
    ]

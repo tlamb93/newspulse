@@ -1,32 +1,32 @@
 {
- "generatedAt": "2026-12-26T13:13:23.731Z",
+ "generatedAt": "2026-12-26T15:53:57.414Z",
  "stories": [
   {
-   "id": "1b6e2c44a8df",
+   "id": "04825af75136",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-     "title": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
+     "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+     "title": "Russia restarts strikes across Ukraine",
      "bias": "unrated",
-     "lead": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Follow our liveblog for the latest developments."
+     "lead": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital. The 48-hour truce had raised hopes of a temporary pause in the fighting, with President Volodymyr Zelensky calling for it to be extended throughout the festive peri…"
     },
     {
-     "name": "New York Post",
+     "name": "The Hill",
      "country": "US",
-     "url": "https://nypost.com/2026/12/25/us-news/russia-bombards-ukrainian-capital-with-ballistic-missiles-minutes-after-cease-fire-ends/",
-     "title": "Russia bombards Ukrainian capital with ballistic missiles minutes after cease-fire ends",
-     "bias": "lean-right",
-     "lead": "Kyiv was hit about 10 minutes after the first of three 48-hour cease-fires expired, leaving a residential building damaged and 11 people injured, the Kyiv Independent reported, citing city officials."
+     "url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+     "title": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
+     "bias": "center",
+     "lead": "Russia attacked Ukraine’s capital shortly after a Christmas truce brokered by the Trump administration concluded early Saturday, according to Ukrainian officials. Fourteen people were injured — with seven in serious condition — and one person died on Saturday, according to Kyiv Mayor Vitali Klitschko. He reported the attack on Telegram a little over an hour..."
     },
     {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss",
-     "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire",
+     "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
      "bias": "unrated",
-     "lead": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce."
+     "lead": "Dec 26 - Russia attacked Ukraine's capital, Kyiv, with missiles and drones shortly after a 48-hour Christmas ceasefire ended, killing one person, wounding 13 and cutting power to parts of the capital, Ukrainian officials said."
     },
     {
      "name": "The Hindu",
@@ -37,25 +37,25 @@
      "lead": "At least two explosions were heard on either side of midnight (2200 GMT) in the Ukrainian capital, about an hour after the 48-hour truce had finished"
     },
     {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971?cmp=rss",
+     "title": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach",
+     "bias": "unrated",
+     "lead": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said."
+    },
+    {
      "name": "Sky News",
      "country": "UK",
      "url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
      "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
      "bias": "unrated",
      "lead": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/russian-missiles-target-kyiv-after-christmas-truce-ends",
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 and wounding 13",
-     "bias": "unrated",
-     "lead": "At least two explosions were heard in the Ukrainian capital about an hour after the 48-hour truce had ended."
     }
    ]
   },
   {
-   "id": "13fabd572a58",
+   "id": "2b9c30f06ec9",
    "sources": [
     {
      "name": "France 24",
@@ -66,14 +66,6 @@
      "lead": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the army said on Friday. Army spokesman General Chanane Issakha Acheikh said more than 200 of the group’s militants had been killed in the fighting."
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
-     "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
-     "bias": "unrated",
-     "lead": "N'DJAMENA, Dec 26 - An attack by Boko Haram militants killed 56 Chadian soldiers and injured 145 others, the army said in a statement late on Friday, one of the deadliest recent cross-border attacks by the Nigeria-based jihadist group."
-    },
-    {
      "name": "The Hindu",
      "country": "India",
      "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
@@ -82,12 +74,20 @@
      "lead": "The attack happened on December 24th in the Lake Chad region when the armed group stormed a military patrol in one of the deadliest attacks against the military of the central African country"
     },
     {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
+     "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
+     "bias": "unrated",
+     "lead": "N'DJAMENA, Dec 26 - The president of Chad, Mahamat Idriss Deby, said on Saturday that Boko Haram militants who killed 56 Chadian soldiers and wounded 145 others had fled to Niger."
+    },
+    {
      "name": "CBC News",
      "country": "Canada",
      "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969?cmp=rss",
-     "title": "Boko Haram killed 56 soldiers in Lake Chad region, army spokesperson says",
+     "title": "Boko Haram militants fled to Niger after killing 56 soldiers, Chadian president says",
      "bias": "unrated",
-     "lead": "An attack by Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said in a late Friday broadcast."
+     "lead": "The president of Chad, Mahamat Idriss Déby, said on Saturday that Boko Haram militants who killed 56 Chadian soldiers and wounded 145 others had fled to Niger."
     },
     {
      "name": "BBC News",
@@ -108,60 +108,113 @@
    ]
   },
   {
-   "id": "ad40f62ff31d",
+   "id": "8d50980c0bb8",
    "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/europe/article/3379382/pope-leo-urges-awakening-worlds-conscience-christmas-message",
-     "title": "Pope Leo urges awakening of the world’s conscience in Christmas message",
-     "bias": "unrated",
-     "lead": "Pope Leo called for an awakening of the world’s conscience in his traditional Christmas Day message, lamenting “the darkness and cold” suffered by children in Ukraine, Gaza and Sudan. “Let us wake up, let us rise and let us recover our awareness of what it means to be human and to act with humanity,” Leo told some 25,000 faithful gathered in St. Peter’s Square for the “Urbi et Orbi” address, Latin…"
-    },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
-     "title": "Pope seeks end to humanity's darkness",
+     "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+     "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
      "bias": "unrated",
-     "lead": "Pope Leo XIV prayed for an end to the \"darkness of humanity\" fuelling the conflicts in Gaza, Sudan and Ukraine in his traditional \"Urbi et Orbi\" blessing on Friday as much of the world celebrated Christmas. France 24 correspondent Seema Gupta is in Rome reporting."
+     "lead": "Finland's foreign ministry on Friday summoned Russia's ambassador over the \"serious and exceptional\" violation of the country's airspace earlier this week in which a Finnish fighter jet shot down an object believed to be a Russian cruise missile. The cruise missile, known as a Kh-101, has been extensively used in Russian attacks on Ukrainian cities and energy infrastructure."
     },
     {
-     "name": "NPR",
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss",
+     "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
+     "bias": "unrated",
+     "lead": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia invaded Ukraine."
+    },
+    {
+     "name": "New York Times",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+     "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
      "bias": "lean-left",
-     "lead": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan."
+     "lead": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries."
     },
     {
      "name": "ABC News (Australia)",
      "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106",
-     "title": "Pope Leo urges world to 'wake up' in Christmas message",
+     "url": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
+     "title": "Object shot down likely a Russian cruise missile, Finland says",
      "bias": "unrated",
-     "lead": "Pope Leo laments the \"darkness\" of the world's wars, urges people to \"wake up\" to human suffering and sounds the alarm about AI in his Christmas Day addresses."
+     "lead": "Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine."
     },
     {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
      "bias": "center",
-     "lead": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
+     "lead": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
     },
     {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
-     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-     "bias": "right",
-     "lead": "Donald Trump called Cuba a \"failed nation\" as the number of U.S. troops grows at Guantanamo Bay, saying Marco Rubio has been speaking with Havana about military threats."
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
+     "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+     "bias": "unrated",
+     "lead": "The Defence Ministry said the plane was monitored over the Gulf of Finland near the southern city of Porvoo"
     }
    ]
   },
   {
-   "id": "f8f1f759f27b",
+   "id": "e01e3d2c1052",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+     "title": "Ex PM Hasina to return to Bangladesh on Monday",
+     "bias": "unrated",
+     "lead": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two years in exile in India, is facing a death sentence in Bangladesh over her role in the 2024 crackdown on protesters, which the UN estimates killed up to 1,400 people. Tensions have …"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece",
+     "title": "Sheikh Hasina vows to return to Bangladesh, says death warrant will not deter her",
+     "bias": "unrated",
+     "lead": "Hasina’s remarks came a day after the Awami League announced that she will return home on the morning of December 28 through the Benapole land port on the India-Bangladesh border; however, it is not immediately clear how she will travel without the necessary travel documents"
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+     "bias": "unrated",
+     "lead": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+     "bias": "center",
+     "lead": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+     "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+     "bias": "lean-left",
+     "lead": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/26/world-news/bangladeshs-exiled-prime-minister-has-a-death-sentence-and-a-plan-to-return-home/",
+     "title": "Bangladesh’s exiled prime minister has a death sentence and a plan to return home",
+     "bias": "lean-right",
+     "lead": "Return of the queen"
+    }
+   ]
+  },
+  {
+   "id": "1c9b8b7fe402",
    "sources": [
     {
      "name": "France 24",
@@ -214,166 +267,52 @@
    ]
   },
   {
-   "id": "53cdc2da10d7",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
-     "title": "Ex PM Hasina to return to Bangladesh on Monday",
-     "bias": "unrated",
-     "lead": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two years in exile in India, is facing a death sentence in Bangladesh over her role in the 2024 crackdown on protesters, which the UN estimates killed up to 1,400 people. Tensions have …"
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece",
-     "title": "Sheikh Hasina vows to return to Bangladesh, says death warrant will not deter her",
-     "bias": "unrated",
-     "lead": "Hasina’s remarks came a day after the Awami League announced that she will return home on the morning of December 28 through the Benapole land port on the India-Bangladesh border; however, it is not immediately clear how she will travel without the necessary travel documents"
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-     "bias": "unrated",
-     "lead": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-     "bias": "center",
-     "lead": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/26/world-news/bangladeshs-ousted-prime-minister-sheikh-hasina-to-return-after-exile/",
-     "title": "Bangladesh’s ousted leader Hasina to return home as tensions rise in the country",
-     "bias": "lean-right",
-     "lead": "Ousted Prime Minister Sheikh Hasina plans to return to Bangladesh on Monday via a land border despite facing a death sentence."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-     "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-     "bias": "lean-left",
-     "lead": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails."
-    }
-   ]
-  },
-  {
-   "id": "21f3dc736663",
+   "id": "4bcb890a8d91",
    "sources": [
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
-     "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
+     "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+     "title": "Fire in Brazil retirement home kills 14 people",
      "bias": "unrated",
-     "lead": "At ‌least 17 people were killed in landslides triggered by heavy rains in northern Ecuador as the country grappled with the El Nino weather phenomenon, Infrastructure Minister Roberto Luque said on Friday. The deaths occurred in the cantons of Esmeraldas and Atacames in ⁠the coastal province of Esmeraldas, Luque posted on social media, without providing ‌details about the victims. The rains, which…"
+     "lead": "A fire which broke out in a retirement home in southern Brazil killed 14 people, officials said Saturday. The blaze, which has now been extinguished, broke out at around 7.30pm local time on Friday in Lirios do Campo, a home for the elderly in the city of Porto Belo. Footage on social media showed a dense cloud of smoke billowing from the home, which is located in a densely populated area. Captain…"
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/ecuador-landslides-triggered-by-heavy-rains-kill-17",
-     "title": "Ecuador landslides triggered by heavy rains kill 17",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
+     "title": "Retirement home fire kills 14, injures eight in Brazil",
      "bias": "unrated",
-     "lead": "QUITO, Dec 25 - At least 17 people were killed in landslides triggered by heavy rains in northern Ecuador as the country grapples with the El Nino weather phenomenon, Infrastructure Minister Roberto Luque said on Friday."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-     "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-     "bias": "unrated",
-     "lead": "Floods and landslides have killed at least 17 people in Ecuador’s northwestern Esmeraldas region after torrential rains linked to the El Nino weather phenomenon, government officials said on Friday."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-     "title": "Rescuers search for survivors after deadly Ecuador landslides",
-     "bias": "center",
-     "lead": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
+     "lead": "The Santa Catarina Military Fire Department responded to the fire in southern Brazil, reporting that the fire \"is now under control\""
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
-     "title": "17 people killed in landslides and floods in Ecuador",
+     "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+     "title": "At least 14 people killed in retirement home fire in southern Brazil",
      "bias": "lean-left",
-     "lead": "At least 17 people have been killed in northern Ecuador amid a national emergency over El Nino."
+     "lead": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover."
     },
     {
-     "name": "Sky News",
+     "name": "BBC News",
      "country": "UK",
-     "url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
-     "title": "Landslides in South America kill dozens",
+     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+     "bias": "center",
+     "lead": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/brazil-retirement-home-fire-kills-at-least-14-on-christmas-day",
+     "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
      "bias": "unrated",
-     "lead": "Dozens of people have died following landslides in Peru and Ecuador."
+     "lead": "Firefighters were still searching the building late on Dec 25."
     }
    ]
   },
   {
-   "id": "f444bd2776a7",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
-     "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-     "bias": "unrated",
-     "lead": "Finland's foreign ministry on Friday summoned Russia's ambassador over the \"serious and exceptional\" violation of the country's airspace earlier this week in which a Finnish fighter jet shot down an object believed to be a Russian cruise missile. The cruise missile, known as a Kh-101, has been extensively used in Russian attacks on Ukrainian cities and energy infrastructure."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss",
-     "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
-     "bias": "unrated",
-     "lead": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia invaded Ukraine."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-     "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-     "bias": "lean-left",
-     "lead": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
-     "title": "Object shot down likely a Russian cruise missile, Finland says",
-     "bias": "unrated",
-     "lead": "Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-     "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
-     "title": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
-     "bias": "center",
-     "lead": "Officials say a Russian military aircraft breached its skies on Friday, after a cruise missile was shot down earlier in the week."
-    }
-   ]
-  },
-  {
-   "id": "7a9cef2fe1c0",
+   "id": "7a39a6b2a019",
    "sources": [
     {
      "name": "France 24",
@@ -408,12 +347,12 @@
      "lead": "Passengers on a cruise ship also saw helicopters on the warship."
     },
     {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-     "title": "US warship spotted off Cuba as fears of military strike mount",
-     "bias": "center",
-     "lead": ""
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+     "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+     "bias": "right",
+     "lead": "The USS Hershel \"Woody\" Williams was filmed off Cuba near Playa Covarrubias carrying at least four MH-60 helicopters, fueling invasion fears."
     },
     {
      "name": "New York Post",
@@ -426,89 +365,255 @@
    ]
   },
   {
-   "id": "123e954a54cb",
+   "id": "619df9a27c65",
    "sources": [
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
-     "title": "Retirement home fire kills 14, injures eight in Brazil",
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3379382/pope-leo-urges-awakening-worlds-conscience-christmas-message",
+     "title": "Pope Leo urges awakening of the world’s conscience in Christmas message",
      "bias": "unrated",
-     "lead": "The Santa Catarina Military Fire Department responded to the fire in southern Brazil, reporting that the fire \"is now under control\""
+     "lead": "Pope Leo called for an awakening of the world’s conscience in his traditional Christmas Day message, lamenting “the darkness and cold” suffered by children in Ukraine, Gaza and Sudan. “Let us wake up, let us rise and let us recover our awareness of what it means to be human and to act with humanity,” Leo told some 25,000 faithful gathered in St. Peter’s Square for the “Urbi et Orbi” address, Latin…"
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-     "title": "At least 14 people killed in retirement home fire in southern Brazil",
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
      "bias": "lean-left",
-     "lead": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover."
+     "lead": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106",
+     "title": "Pope Leo urges world to 'wake up' in Christmas message",
+     "bias": "unrated",
+     "lead": "Pope Leo laments the \"darkness\" of the world's wars, urges people to \"wake up\" to human suffering and sounds the alarm about AI in his Christmas Day addresses."
     },
     {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
      "bias": "center",
-     "lead": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/brazil-retirement-home-fire-kills-at-least-14-on-christmas-day",
-     "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
-     "bias": "unrated",
-     "lead": "Firefighters were still searching the building late on Dec 25."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
-     "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
-     "bias": "center",
-     "lead": ""
+     "lead": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
     }
    ]
   },
   {
-   "id": "75d54600b951",
+   "id": "d756775ff134",
    "sources": [
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+     "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+     "bias": "lean-left",
+     "lead": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "title": "US storm continues to disrupt holiday travel",
+     "bias": "center",
+     "lead": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning."
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Storms spark US holiday travel chaos",
+     "bias": "unrated",
+     "lead": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+     "title": "Cross-country storm disrupts holiday travel with snow, heavy rain",
+     "bias": "lean-left",
+     "lead": "Forecasters warned travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country."
+    }
+   ]
+  },
+  {
+   "id": "f1c80d8cd97e",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
+     "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
+     "bias": "unrated",
+     "lead": "A ⁠Houthi drone strike killed seven civilians ⁠and wounded 60 others on Saturday at a school sheltering displaced people in the central Yemeni city of Taiz, the military spokesperson for Yemen’s internationally recognised government said on social media. The strike came amid escalating fighting ‌between Yemen’s Iran-aligned Houthis and government forces. Military spokesperson Majed Abdullah Al-Nuz…"
+    },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
-     "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+     "url": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
+     "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
      "bias": "unrated",
-     "lead": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down."
+     "lead": "The Houthis have stepped ‌up their efforts to seize Taiz and said ​this week they had captured Mount al-Arous overlooking the government-controlled city"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says",
+     "title": "7 killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz, official says",
+     "bias": "unrated",
+     "lead": "The seven who were killed were civilians taking shelter at the school, according to medical workers."
+    }
+   ]
+  },
+  {
+   "id": "dac52c373484",
+   "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+     "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+     "bias": "center",
+     "lead": "Iraq’s interior ministry issued a heavy security force response in the country’s capital city after an Iran-backed militia threatened the U.S. Embassy in Baghdad on Saturday. Interior Minister Yasser al-Maliki directed the ministry’s security forces to deploy in large numbers across Baghdad after the heavily armed militia, Kataib Hezbollah, warned residents to “stay at least..."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+     "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+     "bias": "lean-left",
+     "lead": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy."
     },
     {
      "name": "Straits Times",
      "country": "Singapore",
      "url": "https://www.straitstimes.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away",
-     "title": "Iraqi militia warns residents near US embassy in Baghdad to leave",
+     "title": "Iraq puts forces on highest alert after threat from Iran-backed militia",
      "bias": "unrated",
-     "lead": "The Iran-backed group also urged depositors at a bank it linked to Iraq’s premier to withdraw funds."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
-     "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
-     "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
-     "bias": "lean-left",
-     "lead": ""
+     "lead": "Iraqi PM Ali al-Zaidi has been seeking to rein in the heavily armed, Iran-backed Kataib Hezbollah militia."
     }
    ]
   },
   {
-   "id": "643518027693",
+   "id": "3795b0ad0d9e",
+   "sources": [
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "North Korea's Kim opens ski resort in tourism drive",
+     "bias": "unrated",
+     "lead": "Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border",
+     "title": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
+     "bias": "right",
+     "lead": "Kim Jong Un marked the opening of the Samjiyon ski resort with his wife and daughter Kim Ju Ae, as state media touted a \"level of civilized life.\""
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+     "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+     "bias": "lean-left",
+     "lead": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border."
+    }
+   ]
+  },
+  {
+   "id": "3befab97774d",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
+     "title": "South America is grappling with El Niño weather phenomenon",
+     "bias": "unrated",
+     "lead": "Ecuadorian officials say at least 17 people have been killed in landslides triggered by torrential rain linked to the El Niño weather phenomenon. The disaster comes as a mudslide in neighbouring Peru has claimed more than 70 lives, while the Paraguay River has reached record levels in the capital, Asunción. But what exactly is El Niño, and how does it trigger such extreme weather events? Jack Pown…"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/ecuador-landslides-triggered-by-heavy-rains-kill-17",
+     "title": "Ecuador landslides triggered by heavy rains kill 17",
+     "bias": "unrated",
+     "lead": "QUITO, Dec 25 - At least 17 people were killed in landslides triggered by heavy rains in northern Ecuador as the country grapples with the El Nino weather phenomenon, Infrastructure Minister Roberto Luque said on Friday."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+     "title": "Rescuers search for survivors after deadly Ecuador landslides",
+     "bias": "center",
+     "lead": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
+    }
+   ]
+  },
+  {
+   "id": "9b7253e184b7",
+   "sources": [
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/25/world-news/reality-tv-influencer-found-stabbed-to-death-on-christmas-eve/",
+     "title": "Reality TV influencer found stabbed to death on Christmas Eve",
+     "bias": "lean-right",
+     "lead": "The fashion influencer's body was found on Thursday, eight years after survived a horrific car wreck that left her in a coma with multiple broken bones."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+     "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+     "bias": "lean-left",
+     "lead": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+     "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+     "bias": "center",
+     "lead": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
+    }
+   ]
+  },
+  {
+   "id": "3eb152c5bf55",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+     "title": "What to Know About the Anti-Government Protests in Israel",
+     "bias": "lean-left",
+     "lead": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
+     "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+     "bias": "unrated",
+     "lead": "The Lebanese government is seeking to disarm the group, which opposes the effort and has cast its current stand-off with the authorities in existential terms"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume",
+     "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+     "bias": "unrated",
+     "lead": "President Joseph Aoun offers dialogue but maintains the government’s decisions cannot be overturned."
+    }
+   ]
+  },
+  {
+   "id": "5be397cad7ec",
    "sources": [
     {
      "name": "Straits Times",
@@ -533,154 +638,6 @@
      "title": "Sudan’s military says RSF launched cross-border attacks from Ethiopia — killing, injuring dozens of fighters",
      "bias": "lean-right",
      "lead": "The Sudanese Armed Forces said troops killed and wounded dozens of fighters who attacked positions in Gedaref state."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLU1fYWYyVWxjbXRWZUdRQzZaWUJNek9VY3k3RVBnYXRaWXhIdmZtSEVyekh0YkVLZW4wa09xNVJjbWgwdWp4ck1hVFMwaEo2NnZyRDU1SXBQVnJjalEwSGlCdzR2V2I3R0xPRy1CMzBETjg5QTVUMVo3Q0dKSjJySS1yeVZpRW9ZVzVZakJFS0VqMzVwdUVNbTFsbWd2M2JXcmZUNWduR21jalNTZm9SXzdUSTFISkRXYWl1LXdBR2d0WlBXVnBZ?oc=5",
-     "title": "Ethiopia calls Sudan border conflict alarming, denies attacks came from its territory",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "ea18064865c5",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
-     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-     "bias": "unrated",
-     "lead": "City Boy Movement is a youth-led group seeking the reelection of President Bola Tinubu in January's election. The group said that although its premises were used for the event, it did not organise it"
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-     "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-     "bias": "lean-left",
-     "lead": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
-     "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/25/world-news/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/",
-     "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
-     "bias": "lean-right",
-     "lead": "A Christmas charity event in southern Nigeria ended in tragedy when a deadly stampede killed at least 19 people."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1R6WVBpN1Z2a3RUYTdNZEFkZjVMY1BkdHZIdlRKRDJrUk9Ua3JyY1JxSk1UU3h5aklVaFdiR2o5cllJakEwbzA0b2pkUDBKT3IyY3Bib2xqbzl5VlpFc3F0OHdQYzYxc2ZXZ0l6X0pfaHoxUkcybEhvZW1YVEJmMFNCbVZOMUNzbGdwTGlqaVZudW1LaDdmdklB?oc=5",
-     "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "7fcf2444141e",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
-     "title": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
-     "bias": "unrated",
-     "lead": "Britain's King Charles III warned that new technologies must not be allowed to \"eclipse\" the \"light of humanity\" and described the desire to help those in need as \"the very essence ... of what it means to be human\" in his annual Christmas Day broadcast."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
-     "title": "King Charles Warns of A.I. Dangers in Christmas Address",
-     "bias": "lean-left",
-     "lead": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”"
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
-     "title": "King Charles warns AI must not eclipse humanity in Christmas message",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVNsSC02RkM4TllnaDBlRjBqRGhfN3NKamt1NEVEZDVReVNuNm5NOEdXR1hkbFByMklhTkJIRlBkWGRSYVN3UVN1bEZKR0hqNmc2WHVvM2Z6eXFVMVhRZlpnY3M5ZUlkR2NicUZPYUNiTjdDMjFHZG5ZVkl5bDBabTlIUzlZQ3Y5NjFFQm96WmJmX2NXMXllN2JFLVQ1TEk?oc=5",
-     "title": "King Charles’s Christmas speech calls for compassion in an age of rapid tech advances",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "847b08154ac2",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-to-blame-russia",
-     "title": "Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
-     "bias": "unrated",
-     "lead": "BELGRADE, Dec 25 - Radomir Saicic, the Serbian chemistry professor widely favoured to be elected his country's president in two days, said on Friday the cause of a deadly blast at an explosives factory was still unknown and it was wrong to blame Russia too soon."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/26/world-news/serbias-presidential-frontrunner-says-its-irresponsible-to-blame-russia-for-factory-blast-that-killed-20/",
-     "title": "Serbia’s presidential frontrunner says it’s ‘irresponsible’ to blame Russia for factory blast that killed 20",
-     "bias": "lean-right",
-     "lead": "Radomir Saicic also claimed it's 'immoral' to blame Moscow for the catastrophe."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5",
-     "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "53dc7baecd4a",
-   "sources": [
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-     "title": "DR Congo floods kill at least 115 in Kinshasa",
-     "bias": "center",
-     "lead": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
-     "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
-     "bias": "unrated",
-     "lead": "Kinshasa provincial governor Daniel Bumba said clogged rivers had overflowed and buildings collapsed."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/kinshasa-floods-leave-at-least-115-dead",
-     "title": "Kinshasa floods leave at least 115 dead",
-     "bias": "unrated",
-     "lead": "Roads were swept away and homes buried in mud."
     }
    ]
   },
@@ -722,68 +679,47 @@
    ]
   },
   {
-   "id": "87158d06a34d",
+   "id": "b501e4466d38",
    "sources": [
+    {
+     "name": "Washington Times",
+     "country": "US",
+     "url": "https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/",
+     "title": "Trump to sign AI chip export ban despite his fears of renewed trade war with China",
+     "bias": "right",
+     "lead": "President Trump said Thursday he will sign sweeping bipartisan legislation restricting China's access to advanced American artificial intelligence chips, despite his concerns that the measure could hurt the U.S. economy and jeopardize his hard-fought trade truce with Beijing."
+    },
     {
      "name": "NPR",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
-     "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
      "bias": "lean-left",
-     "lead": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend."
+     "lead": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell."
     },
     {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Storms spark US holiday travel chaos",
-     "bias": "unrated",
-     "lead": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel."
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+     "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+     "bias": "lean-left",
+     "lead": "President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure."
     },
     {
      "name": "CBS News",
      "country": "US",
-     "url": "https://www.cbsnews.com/video/winter-storm-hinders-travel-with-snow-rain-flooding/",
-     "title": "Winter storm hinders travel with snow, rain, flooding",
+     "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+     "title": "Trump says he will sign export controls bill into law",
      "bias": "lean-left",
-     "lead": "Thousands of flights were canceled or delayed on Christmas Eve amid a widespread winter storm system. Michael George and Tony Sadiku have more on the weather."
+     "lead": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\""
     },
     {
-     "name": "AP News",
+     "name": "Wall Street Journal",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWdSY29ZUzZ1MU1INTBMYkttc2tlUTFIcVJ1c1ZfUS1sa196TEk5bU10SXZqVGIxeHp5RU40djVLeEtnc2o0T3hndGRxeFhXRjd2OHF2UE1JLWR1bFRPUEx6VlQ5d0t5bUNIcjhlVDF2SzJIbU1EdkhGVVREMkJLV0JieTVUUmJDT0pfVG9rZGYza2JyelE?oc=5",
-     "title": "Storms are still disrupting travel as the holidays provide no break from winter’s grasp",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "a4b1fc825a8f",
-   "sources": [
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/26/us-news/more-states-rolling-out-safeguards-for-kids-use-of-social-media-in-2027/",
-     "title": "More states rolling out safeguards for kids’ use of social media in 2027 — what parents need to know",
-     "bias": "lean-right",
-     "lead": "The Post breaks down which states are imposing new laws to protect kids against social media and what parents need to know."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
-     "title": "What the Middle East needs in 2027",
-     "bias": "lean-left",
-     "lead": "The region needs states that protect their people, not governments that prioritise their own survival."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/giving-bikes-to-kids-in-need/",
-     "title": "Giving bikes to kids in need",
-     "bias": "lean-left",
-     "lead": "Texan John Carona recently set a new Guinness World Record, giving 1,000 bicycles away in an hour to children in need."
+     "url": "https://www.wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews",
+     "title": "Trump Will Reluctantly Sign Chip-Export Bill",
+     "bias": "center",
+     "lead": "Plus, rain and gusting winds disrupted holiday travel, and inside a bizarre AI wedding."
     }
    ]
   }

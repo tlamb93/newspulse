@@ -1,46 +1,59 @@
-# Briefing candidates, collected 2026-12-27T04:12:00.669Z
+# Briefing candidates, collected 2026-12-27T07:24:59.517Z
 
-## fe055a87452e
+## 430406b7cc3c
 0. South China Morning Post (Hong Kong): Israel says it killed Hezbollah chief of staff in Lebanon
-   The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon. Lebanese security sources reported that at least one person was killed in the strike, with the possibility of further casualties. Hezbollah has not yet issued a statement. The army identified the target as Abu Issa, saying he “assumed the position of Hezbollah’s Chief of Staff a…
+   The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon. Lebanese security sources reported that at least one person was killed in the strike, with the possibility of further casualties. The army identified the target as Abu Issa, saying he “assumed the position of Hezbollah’s Chief of Staff approximately one year ago”. The statement …
+1. France 24 (France): Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut
+   A senior Hezbollah military commander, Mohammad Ali Sharaf also known as 'Hajj Abu Issa', was killed in an Israeli strike south of Beirut, the group confirmed on Sunday. Saturday's strike in the Mount ​Lebanon area ‌was the closest to the capital, Beirut since Israel and Lebanon agreed to a US-brokered ceasefire ⁠in June. Follow our liveblog for the latest updates.
+2. The Hill (US): Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike
+   The Israeli army said that the soldier, who was abducted by Hamas over three years ago, was killed two days later by an airstrike while being held in a building in Gaza. Staff Sgt. Tamir Nimrodi was one of 251 people who were taken hostage in Hamas’ attack on Oct. 7, 2023, which sparked the...
+3. ABC News (Australia) (Australia): Israel strikes Lebanon while protesters clash with police in Tel Aviv
+   The Iran-backed Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.
+4. The Hindu (India): Hezbollah senior commander killed in Israeli strike, armed group confirms
+   The strike in the ‌Mount Lebanon ​area was the closest ⁠to the capital since Israel ‌and Hezbollah agreed to a U.S.-brokered ceasefire in June
+5. BBC News (UK): Hezbollah's top military commander killed in Israeli air strike
+   It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
+
+## b52b1d46f9ac
+0. South China Morning Post (Hong Kong): Israel’s new PM warns against incitement as anti-government protest turns violent
+   Thousands of Israelis gathered for the latest anti-government protests on Saturday night, some lighting fires and throwing bottles, while the new prime minister warned against “dangerous incitement” and said several people had been arrested for threatening elected officials and “plotting murder”. The sometimes violent demonstrations against Prime Minister Gadi Eisenkot’s government have included s…
 1. CBC News (Canada): Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters
    Israeli police reported "severe violence" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.
-2. New York Post (US): IDF targets Hezbollah military chief in major strike near Beirut
-   Hezbollah Chief of Staff Bilal Abu Issa was struck in a hideout in Mount Lebanon in order to prevent an "immediate threat," the IDF announced in a post on X.
-3. The Hindu (India): Israeli military says it struck Hezbollah’s chief of staff
-   The strike in the ‌Mount Lebanon ​area was the closest ⁠to the capital since Israel ‌and Hezbollah agreed to a U.S.-brokered ceasefire in June
-4. ABC News (Australia) (Australia): Israel strikes Lebanon while protesters clash with police in Tel Aviv
-   The first such strikes on Lebanon under Gadi Eisenkot's leadership targeted Hezbollah's chief of staff, according to Israel's military.
-5. Sky News (UK): Israel says it 'struck' Hezbollah chief at 'hideout' near Beirut
-   Hezbollah's chief of staff has been "struck" at a "hideout" in an airstrike south of Beirut, Israel's military has said.
+2. New York Post (US): Nearly 70 people, including a dozen cops, injured during anti-government protests in Tel Aviv
+   Thousands of Israelis returned to the streets of Tel Aviv Saturday to protest recently-elected Prime Minister Gadi Eisenkot and his government, leaving nearly 70 people injured, including a dozen police officers.
+3. Sky News (UK): Israeli PM warns against 'dangerous incitement' as at least 74 injured in protests
+   At least 74 people have been injured in the latest round of anti-government protests in Israel, as former prime minister Benjamin Netanyahu repeated calls for the new coalition to fall.
+4. The Hindu (India): Hezbollah supporters block Beirut airport as anti-government protests resume
+   The Lebanese government is seeking to disarm the group, which opposes the effort and has cast its current stand-off with the authorities in existential terms
+5. Straits Times (Singapore): Israeli protest against new government turns violent as Eisenkot warns against incitement
+   Ousted Israeli prime minister Benjamin Netanyahu has urged protests against the country's new government.
 
-## 210aaddb6f01
-0. South China Morning Post (Hong Kong): Fire at Brazil retirement home kills at least 14 on Christmas Day
-   A fire at a retirement ⁠home killed at least 14 people on Christmas Day in Porto Belo, a coastal city in southern Brazil’s Santa Catarina state, the local authorities said. The fire was reported at 7.24pm local time, according to the state’s fire department, which ‌said seven people had been rescued alive and taken to hospitals. At a press conference on Saturday, Lieutenant Colonel Silva Martins s…
-1. France 24 (France): Israeli strikes on Gaza kill at least 11, including child
+## ba88d57ad35b
+0. France 24 (France): Israeli strikes on Gaza kill at least 11, including child
    Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government took office on December 10, according to the territory's health ministry.
-2. NPR (US): Israeli fire kills at least 4 people in Gaza, and other Mideast news
+1. NPR (US): Israeli fire kills at least 4 people in Gaza, and other Mideast news
    Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.
-3. The Hindu (India): Israeli strikes in Gaza kill eight people, Palestinian officials say
+2. The Hindu (India): Israeli strikes in Gaza kill eight people, Palestinian officials say
    At least 57 Palestinians have been killed in attacks since Gadi Eisenkot ​took office, among them ‌at least seven children and four women, according to Palestinian health officials
-4. CBC News (Canada): Israeli strikes kill 8 in Gaza, Palestinian Civil Defence says
+3. CBC News (Canada): Israeli strikes kill 8 in Gaza, Palestinian Civil Defence says
    Israeli strikes killed eight Palestinians, including one child, in Gaza on Saturday, according to the Palestinian Civil Defence in Gaza.
-5. BBC News (UK): At least 14 elderly people killed in retirement home fire in Brazil
+4. BBC News (UK): At least 14 elderly people killed in retirement home fire in Brazil
    A number of others were rescued from the facility in the southern Santa Catarina state, officials say.
+5. Straits Times (Singapore): Israeli forces kill 11 in Gaza, including top Hamas official
+   At least 78 Palestinians have been killed since Gadi Eisenkot’s new government took office on Dec 10.
 
-## 664c06ab7ec1
-0. France 24 (France): Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends
-   Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Jack Pownall reports.
-1. New York Post (US): Russia bombards Ukraine after Christmas cease-fire ends, killing at least 4 and wounding 25
-   Russian forces unleashed a deadly bombardment of Kyiv Saturday after a US-brokered Christmas cease-fire expired, killing at least 4 people, wounding 25 and plunging parts of the Ukrainian capital into darkness.
-2. CBC News (Canada): Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach
-   Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.
-3. Al Jazeera (Qatar): Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant
-   Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.
-4. Fox News (US): Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends
-   Kyiv Mayor Vitali Klitschko says a deadly Russian ballistic missile attack struck the capital an hour after the Trump-brokered Christmas ceasefire ended.
-5. NPR (US): Russia hits Kyiv with missiles after Christmas truce ends
-   Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.
+## 650059252843
+0. France 24 (France): Ex PM Hasina to return to Bangladesh on Monday
+   Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two years in exile in India, is facing a death sentence in Bangladesh over her role in the 2024 crackdown on protesters, which the UN estimates killed up to 1,400 people. Tensions have …
+1. The Hindu (India): Sheikh Hasina to be ‘arrested immediately’ if she returns: Bangladesh chief prosecutor
+   Officials and Bangladeshi newspapers reported that clashes spread to at least eight districts, disrupting road connectivity between Dhaka and 21 southern and southwestern districts through the crucial Padma Bridge
+2. Deutsche Welle (Germany): Bangladesh braces for possible return of ex-PM Sheikh Hasina
+   The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.
+3. BBC News (UK): Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return
+   Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.
+4. New York Post (US): Bangladesh’s exiled prime minister has a death sentence and a plan to return home
+   Return of the queen
+5. AP News (US): Bangladesh’s ousted leader Hasina to return home Monday as tensions rise
 
 ## 474c1e79e0bc
 0. South China Morning Post (Hong Kong): Man kills 4, including 3 children, in Florida stabbing
@@ -55,84 +68,69 @@
 5. Fox News (US): Police find 3 children, woman stabbed to death in Florida apartment complex after 911 call: 'Horrific'
    Three children and a woman were found dead in their St. Petersburg apartment after a 911 caller said he killed his family, police said.
 
-## 07cb0d409dae
+## 541fabc2dec1
+0. France 24 (France): Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends
+   Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Jack Pownall reports.
+1. New York Post (US): Russia bombards Ukraine after Christmas cease-fire ends, killing at least 4 and wounding 25
+   Russian forces unleashed a deadly bombardment of Kyiv Saturday after a US-brokered Christmas cease-fire expired, killing at least 4 people, wounding 25 and plunging parts of the Ukrainian capital into darkness.
+2. CBC News (Canada): Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach
+   Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.
+3. Fox News (US): Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends
+   Kyiv Mayor Vitali Klitschko says a deadly Russian ballistic missile attack struck the capital an hour after the Trump-brokered Christmas ceasefire ended.
+4. NPR (US): Russia hits Kyiv with missiles after Christmas truce ends
+   Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.
+5. Wall Street Journal (US): Finland Says Russia Has Violated Its Airspace a Second Time This Week
+   Officials say a Russian military aircraft breached its skies on Friday, after a cruise missile was shot down earlier in the week.
+
+## 7f87aba682d3
 0. The Hindu (India): 2 women killed in Saudi capital by debris from intercepted missile
    The Saudi Civil Defence said the dead were an Egyptian and a Syrian national; the injured included eight Saudis, with the rest from Yemen, Syria, Egypt, Bangladesh, the Philippines, India and Ethiopia
 1. New York Times (US): Two Killed in Houthi Attack on Saudi Capital, Authorities Say
    Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.
-2. Al Jazeera (Qatar): Missile debris kills two women in Riyadh as Yemen fighting intensifies
-   First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.
-3. Straits Times (Singapore): 2 women killed, 24 hurt in Riyadh by debris from missile blamed on Houthis
+2. Straits Times (Singapore): 2 women killed, 24 hurt in Riyadh by debris from missile blamed on Houthis
    The Houthis claimed attacks on two power stations, and Saudi Arabia reported 24 other people injured.
-4. Reuters (UK): Two women killed in Riyadh by shrapnel from intercepted Houthi missile
-5. Wall Street Journal (US): Houthi Attack Kills Two in Saudi Capital
+3. Reuters (UK): Two women killed in Riyadh by shrapnel from intercepted Houthi missile
+4. Wall Street Journal (US): Houthi Attack Kills Two in Saudi Capital
    The missile strike comes as the kingdom targets the Iranian-backed rebels’ energy infrastructure and the war escalates.
+5. AP News (US): Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed
 
-## 5f143e4a1c3d
+## ac27c0ea0309
 0. France 24 (France): Boko Haram attacks kill 56 in Chad
    Chad says 56 of its soldiers have been killed and another 145 wounded in an assault blamed on Boko Haram. Hundreds of attackers were also reportedly killed. The latest violence underscores the continued threat posed by jihadist groups operating around the Lake Chad basin, despite years of joint regional military operations aimed at curbing their activities. Maya-Anais Yagathène reports.
-1. The Hindu (India): Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead
-   The attack happened on December 24th in the Lake Chad region when the armed group stormed a military patrol in one of the deadliest attacks against the military of the central African country
-2. CBC News (Canada): Boko Haram militants fled to Niger after killing 56 soldiers, Chadian president says
+1. CBC News (Canada): Boko Haram militants fled to Niger after killing 56 soldiers, Chadian president says
    The president of Chad, Mahamat Idriss Déby, said on Saturday that Boko Haram militants who killed 56 Chadian soldiers and wounded 145 others had fled to Niger.
-3. BBC News (UK): Boko Haram kills 56 Chad soldiers near Niger border, army says
+2. BBC News (UK): Boko Haram kills 56 Chad soldiers near Niger border, army says
    The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
-4. NPR (US): Boko Haram attack kills dozens of Chadian soldiers
+3. NPR (US): Boko Haram attack kills dozens of Chadian soldiers
    Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.
-5. Reuters (UK): Chad President Deby says Boko Haram militants who killed 56 fled to Niger
+4. Reuters (UK): Chad President Deby says Boko Haram militants who killed 56 fled to Niger
+5. AP News (US): A Boko Haram raid kills 56 Chadian soldiers
 
-## 1acdff343d86
-0. France 24 (France): Ex PM Hasina to return to Bangladesh on Monday
-   Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two years in exile in India, is facing a death sentence in Bangladesh over her role in the 2024 crackdown on protesters, which the UN estimates killed up to 1,400 people. Tensions have …
-1. Deutsche Welle (Germany): Bangladesh braces for possible return of ex-PM Sheikh Hasina
-   The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.
-2. The Hindu (India): Bangladesh witnesses fresh unrest after Hasina’s party announces December 28 return
-   Local media reported attacks on Bangladesh Nationalist Party (BNP) activists, arson targeting vehicles, clashes involving Awami League supporters and security personnel
-3. BBC News (UK): Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return
-   Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.
-4. New York Post (US): Bangladesh’s exiled prime minister has a death sentence and a plan to return home
-   Return of the queen
-5. AP News (US): Bangladesh’s ousted leader Hasina to return home Monday as tensions rise
-
-## 1f06cbb1d907
+## 632e15cfd03b
 0. South China Morning Post (Hong Kong): 20 women killed in second Nigeria stampede during Christmas food distribution: officials
    A new stampede in the northeastern Nigerian state of Bauchi left at least 20 women dead, the state governor and police said on Saturday. The incident happened at the state house of the state government where locals were gathered to receive a food handout. This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Chris…
 1. New York Times (US): At Least 19 Killed During Christmas Day Stampede in Nigeria
    The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and holiday packages.
-2. Straits Times (Singapore): Back-to-back holiday stampedes kill dozens in Nigeria
-   The stampedes happened during a food distribution on Dec 25 and a Christmas charity event on Dec 26.
-3. BBC News (UK): Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria
+2. BBC News (UK): Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria
    The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.
-4. New York Post (US): 20 women killed during food distribution stampede day after 19 died in Christmas stampede in Nigeria
+3. New York Post (US): 20 women killed during food distribution stampede day after 19 died in Christmas stampede in Nigeria
    The tragedy comes one day after a stampede that killed 19 people during a Christmas charity event.
-5. Sky News (UK): Almost 40 people killed in crushes in Nigeria
+4. Sky News (UK): Almost 40 people killed in crushes in Nigeria
    Almost 40 people have been killed in two crushes in Nigeria over the Christmas period.
+5. Reuters (UK): Christmas crowd crush kills at least 20 in northern Nigeria, governor says
 
-## f5c0bfc29a93
-0. South China Morning Post (Hong Kong): Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access
-   Hezbollah on ⁠Saturday ⁠staged its longest sit-in ⁠yet outside Lebanon’s main airport, blocking travellers’ access for hours. The Iran-backed group has been protesting for ‌weeks in a bid to reverse government decisions banning its military activities. After suspending protests over Christmas Eve and Christmas Day, Hezbollah resumed its demonstrations ⁠on Saturday by creating a sand berm ‌outside …
-1. France 24 (France): Hezbollah supporters keep up Beirut airport roads blockade in fresh protests
+## 4cf387082a57
+0. France 24 (France): Hezbollah supporters keep up Beirut airport roads blockade in fresh protests
    Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese authorities, who are seeking to disarm the Iran-backed group.
-2. Straits Times (Singapore): Beirut airport suspends flights as Hezbollah supporters blockade roads
-   Trucks dumped rubble and dirt to block airport roads as tyres burned near the entrance of Beirut’s main commercial airport.
-3. BBC News (UK): Beirut suspends all flights as protests block roads again after Christmas pause
+1. BBC News (UK): Beirut suspends all flights as protests block roads again after Christmas pause
    Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.
-4. Al Jazeera (Qatar): Beirut airport to suspend flights as Hezbollah stages longest sit-in yet
-   Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.
-5. Reuters (UK): Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights
+2. Straits Times (Singapore): Hezbollah supporters to suspend Beirut airport road blockade
+   The move is intended to allow mourners to attend the funeral of a senior commander killed in an Israeli strike.
+3. Al Jazeera (Qatar): Hezbollah suspends longest sit-in after Beirut airport halts flights
+   Lebanon’s national carrier cancels 36 flights after Hezbollah supporters blocked roads to airport.
+4. Reuters (UK): Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights
 
-## 60777aea2271
-0. The Hindu (India): Maldives reassures tourists over Christmas celebrations after ban drew criticism
-   The Islamic Indian Ocean nation's ‌Ministry ⁠of Tourism and Civil Aviation said, "Tourist ⁠resorts continue to host Christmas and New Year celebrations as usual. Resorts are not required to alter ​their existing ‌festive programmes or arrangements."
-1. New York Post (US): Trump administration warns American tourists of reported Christmas ban in tropical island
-   The U.S. State Department warned travelers after a Maldives directive banned Christmas despite Tourism Ministry officials saying that resort events continue as usual.
-2. Straits Times (Singapore): Maldives says Christmas, New Year celebrations at resorts can continue after criticism over ban
-   The government says resorts can keep festive programmes, while an unapproved notice is under review.
-3. Reuters (UK): Maldives reassures tourists over Christmas celebrations after ban drew criticism
-4. Fox News (US): Trump administration warns American tourists of reported Christmas ban in Maldives
-   The State Department is vowing to help U.S. citizens after a reported Maldives directive called for banning Christmas celebrations across the island nation.
-
-## 88c090c743ae
+## 634389c6083a
 0. CBC News (Canada): Iraq puts nationwide security forces on highest alert after militia threat
    Iraq put its security and military forces on the highest alert on Saturday after the Iran-backed militia Kataib Hezbollah told people living near the U.S. Embassy in Baghdad to move away and threatened business partners of Prime Minister Ali al-Zaidi.
 1. New York Times (US): Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate
@@ -140,15 +138,8 @@
 2. Al Jazeera (Qatar): Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know
    Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.
 3. Reuters (UK): Iraq puts security forces on highest alert after militia threat
-
-## dc0186f6e700
-0. France 24 (France): King Charles III says technology must not 'eclipse' humanity in annual Christmas message
-   Britain's King Charles III warned that new technologies must not be allowed to "eclipse" the "light of humanity" and described the desire to help those in need as "the very essence ... of what it means to be human" in his annual Christmas Day broadcast.
-1. ABC News (Australia) (Australia): Fire experts warn of dangers lurking in popular Christmas gifts
-   Modifying e-bikes and e-scooters, using unsuitable batteries or leaving devices charging unsupervised could prove fatal, according to fire investigators.
-2. New York Times (US): King Charles Warns of A.I. Dangers in Christmas Address
-   The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”
-3. Reuters (UK): King Charles warns AI must not eclipse humanity in Christmas message
+4. New York Post (US): Iraq puts forces on highest alert after Kataib Hezbollah warns residents near US Embassy to leave
+   The Iran-backed militia Kataib Hezbollah threatened business partners of Prime Minister Ali al-Zaidi.
 
 ## 9b5251584613
 0. South China Morning Post (Hong Kong): Brazil’s Lula to return to Davos after 20 years in push for multilateralism
@@ -165,20 +156,29 @@
 1. Deutsche Welle (Germany): DR Congo: Ebola outbreak death toll tops 7,000
    Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.
 2. Sky News (UK): More than 7,000 dead in DR Congo Ebola outbreak, government data shows
-   Congo's Ebola outbreak has killed more than 7,000 people, according to government data
+   Congo's Ebola outbreak has killed more than 7,000 people, according to government data.
 3. AP News (US): Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response
 
-## d00dacfe7f95
-0. NPR (US): Trump says he will sign a bill curbing China's access to advanced U.S. computing chips
-   President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.
-1. BBC News (UK): China warns of global economic chaos over US chip law
-   Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
-2. Al Jazeera (Qatar): Can the US block China’s access to AI chips?
-   Trump says he will sign a bill tightening export controls.
-3. New York Times (US): U.S. Chip Crackdown Could Buy Time in the A.I. Race With China
-   After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.
-4. CBS News (US): 12/26: CBS Saturday Morning
-   The holiday truce between Russia and Ukraine is over. President Trump says he'll sign a bill restricting China's chip access. All this and more.
+## db7b8bfa529f
+0. The Hindu (India): Maldives reassures tourists over Christmas celebrations after ban drew criticism
+   The Islamic Indian Ocean nation's ‌Ministry ⁠of Tourism and Civil Aviation said, "Tourist ⁠resorts continue to host Christmas and New Year celebrations as usual. Resorts are not required to alter ​their existing ‌festive programmes or arrangements."
+1. New York Post (US): Trump administration warns American tourists of reported Christmas ban in tropical island
+   The U.S. State Department warned travelers after a Maldives directive banned Christmas despite Tourism Ministry officials saying that resort events continue as usual.
+2. Reuters (UK): Maldives reassures tourists over Christmas celebrations after ban drew criticism
+3. Fox News (US): Trump administration warns American tourists of reported Christmas ban in Maldives
+   The State Department is vowing to help U.S. citizens after a reported Maldives directive called for banning Christmas celebrations across the island nation.
+4. Washington Times (US): Maldives issues Christmas ban for tourists; Trump team calls out country
+   The Maldives, the South Asian island country where citizens are legally required to be Muslim, issued a ban on Christmas celebrations.
+
+## e43f1bf140fb
+0. Fox News (US): Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says
+   Mike Waltz claims the Cuban regime is "shaky" and more isolated than ever after a U.S. Navy warship was spotted off Cuba on Christmas Eve amid tensions.
+1. BBC News (UK): US ambassador says Cuba's regime is 'shaky' as military activity draws attention
+   UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
+2. Al Jazeera (Qatar): US ambassador says Cuba is the ‘most isolated’ it has ever been
+   US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.
+3. Washington Times (US): Waltz: Cuban regime about to collapse
+   Ambassador to the U.N. Mike Waltz on Saturday said the Cuban regime is on the brink of collapse due to U.S. pressure.
 
 ## 86a81c2c491c
 0. France 24 (France): US warship spotted off the coast of Cuba amid mounting tensions
@@ -189,15 +189,17 @@
 3. New York Post (US): US warship spotted off Cuba over Christmas amid potential military strike
    The US Navy warship Hershel "Woody" Williams was spotted 12 kilometers off the coast of Cuba amid growing fears of a US military strike.
 
+## dc9cb1d24874
+0. France 24 (France): Serbia to hold presidential election
+   More than six million Serbians are expected to head to the polls this Sunday for a presidential election overshadowed by a deadly explosion at an arms factory just weeks ago, which killed at least 20 people. Front-runner Radomir Saičić, the Students List candidate, is campaigning on closer integration with the European Union. The vote follows the movement's landslide victory in October's parliamen…
+1. Al Jazeera (Qatar): Serbia heads to presidential polls in shadow of deadly factory blasts
+   Student-backed candidate seen as frontrunner in presidential race after deadly factory blasts disrupted campaigning.
+2. The Hindu (India): Serbia votes in presidential election in the wake of deadly factory blasts
+   Voting is underway in Serbia’s presidential election, with a student movement expected to win
+
 ## 703670c8969f
 0. South China Morning Post (Hong Kong): Poland says Russian drone crashed on its territory
    A Russian drone breached Polish airspace on Saturday, the Polish army said, amid rising tensions on Nato’s eastern flank after a series of similar incidents. Airspace incursions from Finland to Romania have stoked fears that Russia’s war ‌in Ukraine could spill over on to Nato territory. These worries were exacerbated on Friday when Finland said an object it shot down in its airspace two days earl…
 1. France 24 (France): Polish army says airspace breached by Russian drone
    A Russian drone breached Polish airspace on Saturday, the Polish army said, amid rising tensions on NATO's eastern ​flank after ‌a series of similar incidents. Earlier, Russian strikes on Ukraine's capital Kyiv killed at least one person and wounded 13 others after a 48-hour Christmas ceasefire ended. Read about the day’s events as they unfolded on our liveblog.
 2. Straits Times (Singapore): Poland says Russian drone crashed on its territory
-
-## 48b3870cb1cd
-0. The Hindu (India): South Korean begins work on nuclear submarine, seeks fuel from U.S.
-   South Korea's Defence Ministry in May officially announced plans to build conventionally armed, nuclear-propelled submarines fueled by low-enriched uranium from the United States
-1. AP News (US): South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved
-2. Reuters (UK): South Korea to begin work on nuclear-powered submarine, seeks US fuel

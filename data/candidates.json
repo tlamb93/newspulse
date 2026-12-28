@@ -1,17 +1,62 @@
 {
- "generatedAt": "2026-12-28T04:24:57.539Z",
+ "generatedAt": "2026-12-28T07:52:18.472Z",
  "stories": [
   {
-   "id": "3bd9abef7ace",
+   "id": "7619616e9620",
    "sources": [
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
-     "title": "In U-turn, Trump says he won’t sign ‘misguided’ China chip bill but will let it become law",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump",
+     "title": "US carries out strike against Cuba targeting drone and missile programme: Trump",
      "bias": "unrated",
-     "lead": "US President Donald Trump said on Sunday he would not sign the China-focused chip control legislation but would allow the “misguided legislation” to move forward, reversing his earlier commitment to put pen to paper. In a lengthy statement on social media, Trump said the legislation is “not necessary” and would do “serious damage” to US-China relations. He argued that the US already has the legal …"
+     "lead": "The United States has launched and completed a precision strike against Cuba to “eliminate its offensive drone and missile programme”, US President Donald Trump announced on social media. “We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling and testing various attack drones, both amphibious and aerial, that…"
     },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba",
+     "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+     "bias": "unrated",
+     "lead": "WASHINGTON, Dec 27 - Democratic lawmakers and some Republicans voiced alarm over the weekend at the possibility that President Donald Trump will take military action against Cuba amid tensions heightened by the presence of a US warship off the island's coast."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece",
+     "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+     "bias": "unrated",
+     "lead": "House Minority Leader Hakeem Jeffries, a New York Democrat who will become House speaker when ​his party takes control of Congress on January 3, ‌called any military strike against Cuba a war of aggression"
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+     "title": "What are the Trump administration's goals with Cuba?",
+     "bias": "lean-left",
+     "lead": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in Cuba."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
+     "title": "Live: US launches 'precision strike' against Cuba, Trump says",
+     "bias": "unrated",
+     "lead": "President Donald Trump says US forces have launched a \"precision strike\" against Cuba, destroying a military facility and shipyard in Havana. Follow live."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988",
+     "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
+     "bias": "unrated",
+     "lead": "President Donald Trump has been warned \"a war of aggression is not the answer\" amid growing concerns he could launch military action in Cuba."
+    }
+   ]
+  },
+  {
+   "id": "09080206867b",
+   "sources": [
     {
      "name": "France 24",
      "country": "France",
@@ -50,118 +95,20 @@
      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
      "bias": "center",
-     "lead": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature."
-    }
-   ]
-  },
-  {
-   "id": "d0a817cfd861",
-   "sources": [
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
-     "title": "Concert stampede kills 21 people in Cameroon",
-     "bias": "unrated",
-     "lead": "The stampede happened late on Saturday evening in the capital Yaoundé as thousands of fans headed for the concert, part of French rapper Tiakola's African tour to promote his latest album."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-     "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-     "bias": "lean-left",
-     "lead": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and holiday packages."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss",
-     "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
-     "bias": "unrated",
-     "lead": "A stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead and 31 others injured, authorities said Sunday."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/several-dead-in-crowd-crush-at-rapper-concert-in-cameroon/article71863133.ece",
-     "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
-     "bias": "unrated",
-     "lead": "The concert had been due to take place on Saturday ‌(December 26, 2026) evening at a military stadium in the capital Yaounde"
+     "lead": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
-     "title": "Third Christmas stampede in Nigeria kills 12",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+     "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
      "bias": "lean-left",
-     "lead": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/organisers-of-french-rappers-show-in-cameroon-arrested-after-at-least-21-die-in-crowd-crush",
-     "title": "Organisers of French rapper’s show in Cameroon arrested after at least 21 die in crowd crush",
-     "bias": "unrated",
-     "lead": "The authorities said the organisers were apprehended “for the purposes of the investigation”."
+     "lead": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China."
     }
    ]
   },
   {
-   "id": "e109fb1d9476",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
-     "title": "After toppling Vucic, Serbia’s student movement declares presidential victory",
-     "bias": "unrated",
-     "lead": "The student movement in Serbia declared a sweeping victory for its candidate Radomir Saicic in the country’s presidential election on Sunday, held two months after students toppled former long-ruling strongman Aleksandar Vucic in a seismic political shift. Saicic, a 65-year-old chemistry academic at the University of Belgrade, won 86.6 per cent of the ballots while outgoing interior minister and S…"
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-     "bias": "lean-left",
-     "lead": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/serbia-election-result-radomir-saicic-president-december-28-2026/article71863137.ece",
-     "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
-     "bias": "unrated",
-     "lead": "Official results are yet to be released, but an early official tally of votes counted at fewer than half of the polling stations also gave Mr. Saicic an unsurmountable lead of around 82%"
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Serbia's student movement declares victory in presidential election",
-     "bias": "unrated",
-     "lead": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/serbias-saicic-set-to-win-presidential-vote-pollster",
-     "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
-     "bias": "unrated",
-     "lead": "Saicic is set to win a presidential race boycotted by the main opposition party and overshadowed by a deadly munitions plant explosion."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-     "title": "Serbia's student-led movement declares victory in presidential election",
-     "bias": "center",
-     "lead": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
-    }
-   ]
-  },
-  {
-   "id": "ceda563aca99",
+   "id": "43dc76038ca6",
    "sources": [
     {
      "name": "France 24",
@@ -204,70 +151,229 @@
      "lead": "Israel has warned it will strike its enemies \"with an iron fist and without mercy\" after killing Hezbollah's chief of staff in Lebanon."
     },
     {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
-     "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
-     "bias": "right",
-     "lead": "The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became prime minister."
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+     "title": "Israeli air strike interrupts live report in eastern Lebanon",
+     "bias": "lean-left",
+     "lead": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report."
     }
    ]
   },
   {
-   "id": "b7a3b6c67a42",
+   "id": "cfe94cd5c2dc",
    "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20",
+     "title": "Bangladesh’s ousted PM Hasina heads home as clashes kill 1, injure 20",
+     "bias": "unrated",
+     "lead": "Bangladesh’s ousted Prime Minister Sheikh Hasina made her first public appearance since 2024 at the Indian border on Monday, ahead of a planned return home from self-imposed exile, as violence flared in her nation, leaving at least one dead and 20 injured. The 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled ‌her government, plans to return via Benapole lan…"
+    },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
-     "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
+     "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+     "title": "Ex PM Hasina to return to Bangladesh",
      "bias": "unrated",
-     "lead": "US lawmakers warned on Sunday against military action in Cuba as a US military buildup in the region fuelled concerns about a possible attack. President Donald Trump told Fox News that Washington had “a chance to free Cuba” and expressed concern over the country's growing arsenal of drones and missiles."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba",
-     "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
-     "bias": "unrated",
-     "lead": "WASHINGTON, Dec 27 - Democratic lawmakers and some Republicans voiced alarm over the weekend at the possibility that President Donald Trump will take military action against Cuba amid tensions heightened by the presence of a US warship off the island's coast."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
-     "title": "U.S. lawmakers warn Trump against military action in Cuba",
-     "bias": "lean-left",
-     "lead": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional."
+     "lead": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in absentia for crimes against humanity over a deadly crackdown on protesters in 2024, charges she denies. Security has been tightened at the Benapole border crossing…"
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece",
-     "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece",
+     "title": "Sheikh Hasina denied entry to Bangladesh, to return to New Delhi | LIVE",
      "bias": "unrated",
-     "lead": "House Minority Leader Hakeem Jeffries, a New York Democrat who will become House speaker when ​his party takes control of Congress on January 3, ‌called any military strike against Cuba a war of aggression"
+     "lead": "“They (Bangladesh side) did not tell us anything. They put everything under lock and key and started throwing bombs. We cannot risk lives of so many people,” says Ms. Hasina after an unsuccessful attempt to reach her homeland."
     },
     {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
-     "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "NPR",
+     "name": "New York Times",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
-     "title": "What are the Trump administration's goals with Cuba?",
+     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+     "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
      "bias": "lean-left",
-     "lead": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in Cuba."
+     "lead": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town on Monday. She faces the death penalty in her homeland."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330",
+     "title": "Bangladesh's ousted PM Hasina plans risky return despite death sentence",
+     "bias": "unrated",
+     "lead": "The ousted leader visits the Indian border in her first public appearance since 2024, ahead of a planned return home from self-imposed exile."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+     "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+     "bias": "lean-left",
+     "lead": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border"
     }
    ]
   },
   {
-   "id": "96a2f69e72bd",
+   "id": "623f04174dd6",
+   "sources": [
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "bias": "lean-left",
+     "lead": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/radomir-saicic-from-chemistry-professor-to-serbias-president/article71863789.ece",
+     "title": "Radomir Saicic, from chemistry professor to Serbia's President",
+     "bias": "unrated",
+     "lead": "His victory came three months after nationalist leader Aleksandar Vucic, who dominated Serbian politics for 14 years, cut short his second presidential term to run for prime minister, only to suffer a crushing electoral defeat"
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Serbia's student movement declares victory in presidential election",
+     "bias": "unrated",
+     "lead": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/serbias-saicic-set-to-win-presidential-vote-pollster",
+     "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+     "bias": "unrated",
+     "lead": "His victory came three months after nationalist leader Aleksandar Vucic cut short his presidential term to run for PM."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "title": "Serbia's student-led movement declares victory in presidential election",
+     "bias": "center",
+     "lead": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+     "title": "Serbia’s Saicic set to win presidential vote",
+     "bias": "lean-left",
+     "lead": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory."
+    }
+   ]
+  },
+  {
+   "id": "bc5bf436e8b9",
+   "sources": [
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+     "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "bias": "lean-left",
+     "lead": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558",
+     "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+     "bias": "unrated",
+     "lead": "Singapore prosecutors charge cloud-computing firm Megaspeed, under investigation on suspicion of helping to smuggle advanced Nvidia chips into China, with two offences."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+     "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+     "bias": "lean-left",
+     "lead": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip-smuggling scandal."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "bias": "center",
+     "lead": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece",
+     "title": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
+     "bias": "unrated",
+     "lead": "U.S. authorities have been probing Megaspeed since 2024 over potential violations of export controls"
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews",
+     "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+     "bias": "center",
+     "lead": "Authorities said the company whose executive had an affair with Jensen Huang conspired to illegally transfer nearly $162 million worth of servers."
+    }
+   ]
+  },
+  {
+   "id": "c6a3767bf12d",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss",
+     "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
+     "bias": "unrated",
+     "lead": "A stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead and 31 others injured, authorities said Sunday."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876",
+     "title": "At least 21 die in stampede before rapper's concert, say authorities",
+     "bias": "unrated",
+     "lead": "At least 21 people have been killed in a stampede ahead of a concert in Cameroon’s capital, the country's prime minister's office has said."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+     "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+     "bias": "lean-left",
+     "lead": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/organisers-of-french-rappers-show-in-cameroon-arrested-after-at-least-21-die-in-crowd-crush",
+     "title": "Organisers of French rapper’s show in Cameroon arrested after at least 21 die in crowd crush",
+     "bias": "unrated",
+     "lead": "The authorities said the organisers were apprehended “for the purposes of the investigation”."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+     "title": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
+     "bias": "unrated",
+     "lead": ""
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/27/world-news/at-least-11-killed-in-stampede-at-french-rapper-tiakolas-concert/",
+     "title": "At least 11 killed during stampede at French rapper’s concert",
+     "bias": "lean-right",
+     "lead": "The Minister of Territorial Administration Paul Atanga Nji has not shared an official death toll."
+    }
+   ]
+  },
+  {
+   "id": "927f0774fa4a",
    "sources": [
     {
      "name": "France 24",
@@ -288,18 +394,18 @@
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/russian-strikes-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
-     "title": "Russian strikes kill 12 in Ukraine as European nations report drone crashes and incursions",
+     "url": "https://www.straitstimes.com/world/europe/ukrainian-drone-strikes-injure-9-in-southern-russia-officials-say",
+     "title": "Ukrainian drone strikes injure 9 in southern Russia, officials say",
      "bias": "unrated",
-     "lead": "Kyiv mayor said that one person was killed in the Ukrainian capital when a Russian drone hit a five-story apartment block."
+     "lead": "Dec 28 - Ukrainian drone attacks injured nine people in southern Russia, local officials said on Telegram on Monday, as both sides resumed strikes after the first of three winter holiday ceasefires."
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
-     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
+     "url": "https://www.thehindu.com/news/international/ukrainian-drone-strikes-injure-nine-in-southern-russia-officials-say/article71864048.ece",
+     "title": "Ukrainian drone strikes injure nine in southern Russia, officials say",
      "bias": "unrated",
-     "lead": "Zelenskyy said that a Russian drone attack had partially destroyed a Red Cross warehouse in Ukraine’s Odesa region"
+     "lead": "Russian officials say six people were hurt in the Rostov region and three in Stavropol, as both sides resumed strikes after the first of three winter holiday ceasefires"
     },
     {
      "name": "Reuters",
@@ -315,149 +421,6 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
      "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "f7455d0eb699",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/",
-     "title": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
-     "bias": "center",
-     "lead": "President Trump on Sunday announced a plan to bar transfers of money from the United States to Somalia, citing alleged welfare fraud by the Somali community in the U.S. “[Former President] Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American..."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/trump-seeks-to-ban-remittances-from-us-to-somalia",
-     "title": "Trump seeks to ban remittances from US to Somalia",
-     "bias": "unrated",
-     "lead": "Dec 27 - US President Donald Trump posted on Sunday that he would soon issue an executive order to ban remittances from the United States to Somalia, alleging, without offering evidence, that money sent to the African country by Somali immigrants was routinely reaching \\\"criminals, terrorists, and radical jihadists.\\\""
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
-     "title": "Trump says he plans to ban US cash transfers to Somalia",
-     "bias": "center",
-     "lead": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
-     "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-     "bias": "lean-left",
-     "lead": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
-     "title": "Trump seeks to ban remittances from U.S. to Somalia",
-     "bias": "unrated",
-     "lead": "Mr. Trump ‌has singled out Somali refugees ​for criticism repeatedly during his second term in the White House"
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
-     "title": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
-     "bias": "right",
-     "lead": "President Donald Trump says an executive order will ban remittances from the United States to Somalia, claiming the money transfers fund criminals and terrorists."
-    }
-   ]
-  },
-  {
-   "id": "fb366a08b50e",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
-     "title": "What to know about rising tensions between the U.S. and Cuba",
-     "bias": "unrated",
-     "lead": "The U.S. Military is conducting maritime and amphibious training exercises in the Caribbean Sea and has announced plans to send additional personnel and resources to the U.S. naval base at Guantanamo Bay"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-     "title": "Why are tensions high between the US and Cuba right now?",
-     "bias": "center",
-     "lead": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-     "bias": "lean-left",
-     "lead": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/explainer-what-to-know-about-rising-tensions-between-the-us-and-cuba",
-     "title": "Explainer: What to know about rising tensions between the US and Cuba",
-     "bias": "unrated",
-     "lead": "Ties are at lowest point in decades amid Trump's new curbs bocking nearly all oil imports to Cuba."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw?oc=5",
-     "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "d8dd52663d5c",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
-     "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
-     "bias": "unrated",
-     "lead": "Bangladesh’s ousted prime minister Sheikh Hasina pressed ahead with plans to return from exile in India on Monday, despite facing a death sentence and threats of immediate arrest. Authorities tightened security at the Benapole border crossing as her Awami League party urged supporters to gather, raising fears of renewed unrest."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece",
-     "title": "Former Bangladesh PM Sheikh Hasina arrives in Kolkata | LIVE",
-     "bias": "unrated",
-     "lead": "Notwithstanding a death sentence she faces in her country, Hasina vowed to cross into Bangladesh via the Petrapole-Benapole frontier from West Bengal"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-     "bias": "center",
-     "lead": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-     "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
-     "bias": "lean-left",
-     "lead": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5",
-     "title": "Ousted former Bangladesh PM Hasina nears border for risky return",
-     "bias": "center",
      "lead": ""
     }
    ]
@@ -485,7 +448,7 @@
      "name": "Al Jazeera",
      "country": "Qatar",
      "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
-     "title": "Japan executes two death-row inmates, local media report",
+     "title": "Japan executes two death-row inmates",
      "bias": "lean-left",
      "lead": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home."
     },
@@ -494,6 +457,43 @@
      "country": "US",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmQwUEUxblhtMUxPXzcwTmRFYl9WUzE5SW4tb01Genc3Tk82N0JyM2xqeFAyY1VrT0hFUGdDaDRTNGljWEx0dk5lN3FtNGlvcFlOWU5JUUJwT1RUejhCZXozaVdnSWU1TkZzX1NqRGotSWZOS3BkNFJJc0hidEFIMElNVGxicmRJYkdj?oc=5",
      "title": "Japan executes 2 death row inmates including 2016 care home killer",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "c909fa67ce6d",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
+     "title": "What to know about rising tensions between the U.S. and Cuba",
+     "bias": "unrated",
+     "lead": "The U.S. Military is conducting maritime and amphibious training exercises in the Caribbean Sea and has announced plans to send additional personnel and resources to the U.S. naval base at Guantanamo Bay"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "title": "Why are tensions high between the US and Cuba right now?",
+     "bias": "center",
+     "lead": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/explainer-what-to-know-about-rising-tensions-between-the-us-and-cuba",
+     "title": "Explainer: What to know about rising tensions between the US and Cuba",
+     "bias": "unrated",
+     "lead": "Ties are at lowest point in decades amid Trump's new curbs bocking nearly all oil imports to Cuba."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQek9hcWNBQXp5bTRBYTNEY3VQTlFKdVlYUkhWNGU5aElVR2k1TFZ3RWtRNzVkV3NBOXVYN0YwYW1WNlNiMXZUdlQ3RlNSYTJSaFlJWWl2aUNTZWtTd3pKLWkzTHY5MERSZ1YzSTBGLWllRzlvamhBeHV3WkVwZmRTOFBCakowXzR6X2pvNUhLUHctV2JWamtYdEw0N19CY2c?oc=5",
+     "title": "What to know about rising tensions between the US and Cuba",
      "bias": "lean-left",
      "lead": ""
     }
@@ -533,6 +533,178 @@
      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
      "bias": "center",
      "lead": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+    }
+   ]
+  },
+  {
+   "id": "900edcd9dfec",
+   "sources": [
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/27/us-news/mass-shooting-at-california-sikh-temple-leaves-multiple-hospitalized-suspect-arrested/",
+     "title": "Mass shooting at California Sikh temple leaves multiple hospitalized, suspect arrested",
+     "bias": "lean-right",
+     "lead": "A shooting at a Sikh temple in San Joaquin County sent seven people to the hospital Sunday evening, with authorities taking one suspect into custody. Deputies responded to reports of gunfire at the Gurdwara Sri Guru Hargobind Sahib ji temple on Manthey Road in French Camp shortly after 5 p.m., according to the San Joaquin..."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/shooting-at-gurdwara-in-california-one-arrested/article71864024.ece",
+     "title": "Six injured in shooting at gurdwara in California; one arrested",
+     "bias": "unrated",
+     "lead": "The San Joaquin County Sheriff's Office said it was investigating a shooting at the Sikh temple on Manthey Road in French Camp"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/six-people-hospitalised-after-shooting-at-sikh-temple-in-california",
+     "title": "Six people hospitalised after shooting at Sikh temple in California",
+     "bias": "unrated",
+     "lead": "The San Joaquin County Sheriff’s Office said one person had been arrested."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple",
+     "title": "Six injured in shooting at California Sikh temple, suspect arrested",
+     "bias": "right",
+     "lead": "Six people were injured Sunday in a shooting at a Sikh temple in California and one suspect has been arrested, authorities said."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU9RQUlMMjJuQWMtV2l4Q3hDQmxwRTJaUlNlYVVDOER3YjlORnYxRkkybkJtc0R6Z0JnV3NsSjE4REtvcVVza3FWRDFjZDB1ekVJN2JMNnBIODA3aUJzUTlIY3Fzek5SRjRaWEI5OTFuYjIxYWZNQWlzRVhVWmtSQVFnTzdCY2hpdlIwRm8yX3NpazJXOXhlUzBrcXg3UzMxM0NXeHZBR0dUMXVadUxUaXh3?oc=5",
+     "title": "6 people hospitalized after shooting at northern California Sikh temple, police say",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "d24dc0af810b",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
+     "title": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
+     "bias": "lean-left",
+     "lead": "The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/dna-match-leads-to-arrest-56-years-after-1970-killing-of-us-cheerleader",
+     "title": "DNA match leads to arrest 56 years after 1970 killing of US cheerleader",
+     "bias": "unrated",
+     "lead": "A 75-year-old man living in an assisted living facility has been arrested over the 1970 killing of Marilee Burt."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/man-charged-over-death-of-marilee-burt-1970/107540228",
+     "title": "Man charged over 1970 killing of teenage girl in Colorado",
+     "bias": "unrated",
+     "lead": "After 56 years, police have made an arrest in relation to the killing of US 15-year-old Marilee Burt."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/us/male-suspect-75-charged-1970-killing-teen-cheerleader-found-near-creek-canyon",
+     "title": "Male suspect, 75, charged in 1970 killing of teen cheerleader found near creek canyon",
+     "bias": "right",
+     "lead": "Colorado authorities say an arrest has been made in the decades-old killing of a 15-year-old cheerleader who disappeared after a basketball game."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONGhwUHZTV0xLZTRvdEl0dnBpV1Q5VTl5WVI5SC1URDI0M0l5WkktTUgxX19RRjFLbEdjSHhSVGprdmhFX2I5UXUycHVMMXlCN1E5LUwxT041NF80aVNPSDVELUFUYlMxbWlCdkJWenNtd0E0T0lKZ0dfakRiaDFiU1VkMDlXNm1fNm5RMGNFV1pGZ2cxOEE?oc=5",
+     "title": "Man arrested in 1970 killing of teen in Colorado",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "2139d85013e3",
+   "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/",
+     "title": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
+     "bias": "center",
+     "lead": "President Trump on Sunday announced a plan to bar transfers of money from the United States to Somalia, citing alleged welfare fraud by the Somali community in the U.S. “[Former President] Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American..."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/trump-seeks-to-ban-remittances-from-us-to-somalia",
+     "title": "Trump seeks to ban remittances from US to Somalia",
+     "bias": "unrated",
+     "lead": "Dec 27 - US President Donald Trump posted on Sunday that he would soon issue an executive order to ban remittances from the United States to Somalia, alleging, without offering evidence, that money sent to the African country by Somali immigrants was routinely reaching \\\"criminals, terrorists, and radical jihadists.\\\""
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump says he plans to ban US cash transfers to Somalia",
+     "bias": "center",
+     "lead": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
+     "title": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
+     "bias": "right",
+     "lead": "President Donald Trump says an executive order will ban remittances from the United States to Somalia, claiming the money transfers fund criminals and terrorists."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
+     "title": "Trump seeks to ban remittances from US to Somalia",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "a34593b653fe",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+     "title": "Third Christmas stampede in Nigeria kills 12",
+     "bias": "lean-left",
+     "lead": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/26/world-news/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution/",
+     "title": "20 women killed during food distribution stampede day after 19 died in Christmas stampede in Nigeria",
+     "bias": "lean-right",
+     "lead": "The tragedy comes one day after a stampede that killed 19 people during a Christmas charity event."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+     "title": "More than 50 people killed in three crushes in Nigeria",
+     "bias": "unrated",
+     "lead": "More than 50 people have been killed in three crushes in Nigeria over the Christmas period."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOREpmTGh4QTd2NUlSZVhzUzBvSlJuRGh6SWhXY3pyOUppV240TXl1RWJja3lrNTJpRUdfZDYxcnhMU3lzUXBHeS1OVUxURU9NbHFIV0ljdW5NRjg3VGotblNDeEFWMVR3eGc3Z1NBWGxFTzNhRk1qZ2pHS2x6d3JGS2FXVFB5UHNqbUtkQVY0MWhRVVFicEx0X25FVQ?oc=5",
+     "title": "A third stampede in Nigeria in 2 days kills 12 people",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
@@ -658,122 +830,6 @@
      "country": "US",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "56b7cf04088e",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi",
-     "title": "Japan’s education minister quits in second cabinet exit under Takaichi",
-     "bias": "unrated",
-     "lead": "Japan’s education ⁠minister, Yoshihiro Seki, resigned on Monday to become the second minister to leave Prime Minister ‌Sanae Takaichi’s cabinet. Seki had been under fire for months over his political fundraising. He drew criticism after admitting to having invited bureaucrats to his political fundraising parties from 2024 to 2026 and asking them to explain policy matters to corporate representativ…"
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/japanese-education-minister-resigns-over-fundraising-scandal/article71863827.ece",
-     "title": "Japanese Education Minister resigns over fundraising scandal",
-     "bias": "unrated",
-     "lead": "Grilled in parliament by opposition lawmakers since the issue surfaced in October, Seki had apologised over the incidents"
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5",
-     "title": "Japanese education minister resigns over fundraising scandal, second cabinet exit",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "f2d1276ff000",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/americas/20261228-haiti-2027-elections-former-presidents-barred",
-     "title": "Haiti bars two former presidents and slain leader’s widow from 2027 elections",
-     "bias": "unrated",
-     "lead": "Haiti’s electoral council on Sunday barred former presidents Michel Martelly and Jocelerme Privert and Martine Moise, widow of assassinated president Jovenel Moise, from running in next year’s elections. The council approved 19 of 31 presidential candidates. Those excluded can appeal before the final list is published on January 18."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/haiti-omits-former-president-from-candidate-list-for-2027-presidential-election",
-     "title": "Haiti omits former president from candidate list for 2027 presidential election",
-     "bias": "unrated",
-     "lead": "PORT-AU-PRINCE, Dec 27 - Haiti's electoral council has excluded former President Michel Martelly and other prominent figures from a list of candidates for next year's presidential election, as the country struggles to restore democratic rule amid widespread gang violence."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxXQVc1VFdLbkNMY1psckc2MEZlSmtaTUU0b1pWYW9UZEJMaGJ1UkpPQ2xzelhKamZoc0lIN1dPXy1KbFdXdjdTTm05dU56ZVowdjhoemFtUFMxRWZLc2Y4V1dDaXNwUjNVdjZnUkk5dWNMYkRzVzJMcmNCUXZtWGRPYUh4SHVIdTQyaWFuc3F4dFpUdUNGN0daUFZtOXZxR1E2clJKcFFibURzOHp1ZjdPZm9ESjJFRmNTdklB?oc=5",
-     "title": "Haiti omits former president from candidate list for 2027 presidential election",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "53744776ccb6",
-   "sources": [
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
-     "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
-     "bias": "lean-left",
-     "lead": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/us-asked-iran-for-direct-talks-says-senior-iranian-official",
-     "title": "US asked Iran for direct talks, says senior Iranian official",
-     "bias": "unrated",
-     "lead": "The reported overture comes amid a US-Iran deadlock over Tehran’s nuclear programme and security guarantees."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
-     "title": "US asked Iran for direct talks, says senior Iranian official",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "eb918af3528e",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/at-least-six-killed-as-boat-capsizes-off-ecuadors-coast-as-heavy-rains-linked-to-el-nino-lash-region/article71862960.ece",
-     "title": "At least six killed as boat capsizes off Ecuador’s coast as heavy rains linked to El Niño lash region",
-     "bias": "unrated",
-     "lead": "At least six people have been killed and three reported as missing after a boat capsized off the coast of Ecuador, in an area of the country that has been recently affected by heavy rains and floods linked to the El Niño weather pattern"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-as-heavy-rain-linked-to-el-nino-lashes-region",
-     "title": "At least 6 killed as boat capsizes off Ecuador’s coast as heavy rain linked to El Nino lashes region",
-     "bias": "unrated",
-     "lead": "El Nino has unleashed heavy rain in Ecuador and Peru, leading to fatal landslides and floods in several cities."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWc2M1JoMHVxc28yNnUzcVJTMHVqaGZicUNiWEFXZndKWllzNEc3R3RjRWtBMGs1ZXFkSjNHRTl5Q2NGQUNIMDdWcVd5WXhnRVZQTi1BallnRW1NZjFwLVFKQkpkNVpoQVEtN2MxbngzWExvdjN0aWN3T3dxTS1kbW1UVlFtQVpjSmE3elFPSy12MUpDWGRna3Bn?oc=5",
-     "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
      "bias": "lean-left",
      "lead": ""
     }

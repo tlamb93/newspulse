@@ -1,24 +1,32 @@
 {
- "generatedAt": "2026-12-28T19:15:27.813Z",
+ "generatedAt": "2026-12-28T21:57:11.461Z",
  "stories": [
   {
-   "id": "f0beb82b24ed",
+   "id": "4361555dad9d",
    "sources": [
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/us/diplomacy/article/3379596/trumps-cuba-strikes-trigger-global-backlash",
-     "title": "Trump’s Cuba strikes trigger global backlash",
+     "url": "https://www.scmp.com/news/world/article/3379602/lacks-credibility-democratic-lawmakers-vow-stop-trumps-war-cuba",
+     "title": "‘Lacks credibility’: Democratic lawmakers vow to stop Trump’s war on Cuba",
      "bias": "unrated",
-     "lead": "Governments across Latin America, Europe and Asia on Monday condemned the US bombing of a naval shipyard in Havana, and some of Washington’s own allies said it broke international law. US President Donald Trump said the shipyard was used to build and test attack drones that could threaten the US. Cuba is the third country he has attacked this year after Venezuela and Iran. Cuba said it held no off…"
+     "lead": "US Democratic lawmakers vowed on Monday to challenge President Donald Trump’s military action against Cuba, just six days before their party takes control of both chambers of Congress, setting the stage for a showdown over presidential war powers. The strikes also prompted questions from members of Trump’s own Republican Party about the justification for the operation and his decision to proceed w…"
     },
     {
-     "name": "New York Post",
+     "name": "The Hill",
      "country": "US",
-     "url": "https://nypost.com/2026/12/28/world-news/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
-     "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-     "bias": "lean-right",
-     "lead": "Megaspeed International, which is at the center of a US investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips. Singapore police said the cloud-computing firm faces two charges alleging the transfer of 576 servers containing Nvidia’s advanced chips to another Singapore fir…"
+     "url": "https://thehill.com/homenews/administration/6304833-trump-cuba-strikes-criticism/",
+     "title": "Le Pen criticizes Cuba strikes; Trump lashes out at Macron",
+     "bias": "center",
+     "lead": "President Trump is facing criticism from both sides of the political spectrum in France for his overnight strikes on Cuba, with both French President Emmanuel Macron and right-wing candidate Marine Le Pen weighing in. Le Pen, who is running for the 2027 French presidency with a right-wing party, called for France to “condemn” strikes. “International..."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
+     "title": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
+     "bias": "unrated",
+     "lead": "While south Florida's Cuban diaspora appears to be celebrating amid hopes of imminent regime change in Havana, news of the US strikes on Cuba has divided Republicans and drawn widespread condemnation from Democrats, less than a week before control of Congress changes hands."
     },
     {
      "name": "CBC News",
@@ -37,25 +45,17 @@
      "lead": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut."
     },
     {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-29/donald-trump-warns-more-cuba-strikes-could-come/107541960",
-     "title": "Trump says Cuba faces 'overwhelming attack' if it retaliates against strike",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/national/left-parties-condemn-us-attack-on-cuba-urge-india-to-press-washington-to-halt-aggression/article71866101.ece",
+     "title": "Left parties condemn U.S. attack on Cuba, urge India to press Washington to halt aggression",
      "bias": "unrated",
-     "lead": "The US president accuses Cuba of posing a direct threat to the US and claims \"something would have happened\" if he had not authorised a strike on its capital, Havana."
-    },
-    {
-     "name": "Buenos Aires Times",
-     "country": "Argentina",
-     "url": "https://www.batimes.com.ar/news/latin-america/trump-launches-precision-strike-against-cuba.phtml",
-     "title": "Trump launches 'precision strike' against Cuba",
-     "bias": "unrated",
-     "lead": "US president says United States launched a strike against Cuba's drone and missile programme, hitting a military facility and naval shipyard in Havana. Leer más"
+     "lead": "CPI(M) rejects Washington's justification that Cuba posed a security threat to the U.S., saying the United States had a history of military aggression and covert operations against the island nation"
     }
    ]
   },
   {
-   "id": "c53ba6bd325d",
+   "id": "5522537c18cb",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -98,17 +98,17 @@
      "lead": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
     },
     {
-     "name": "Wall Street Journal",
+     "name": "New York Post",
      "country": "US",
-     "url": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f?mod=rss_worldnews",
-     "title": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
-     "bias": "center",
-     "lead": "Trump’s protest against legislation intended to keep China from getting advanced semiconductors raised the prospect that U.S. relationships with Beijing and Taiwan are in trouble."
+     "url": "https://nypost.com/2026/12/27/us-news/trump-wont-veto-china-chip-ban-despite-warning-of-harms-including-to-taiwan/",
+     "title": "Trump says he won’t veto China chip ban — despite warning of ‘dangerous harms,’ including to Taiwan",
+     "bias": "lean-right",
+     "lead": "President Trump on Sunday said he won’t sign a bill cutting China off from America’s top AI chips — but added that he won't veto it, either, leaving the measure on track to become law without him."
     }
    ]
   },
   {
-   "id": "ee8c537b403e",
+   "id": "b031270f1d25",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -117,6 +117,14 @@
      "title": "Finnish president says Putin blames ‘technical malfunction’ for missile entering Finland",
      "bias": "unrated",
      "lead": "Finnish President Alexander Stubb said on Monday that Russian counterpart Vladimir Putin told him a Russian cruise missile downed over Finland last week had entered the Nordic country’s airspace due to a “technical malfunction”. Stubb said in a statement that the two leaders had spoken by phone at Putin’s initiative, and that key allies had been informed before the call. “President Putin acknowled…"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+     "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+     "bias": "unrated",
+     "lead": "Russian President Vladimir Putin told his Finnish counterpart Alexander Stubb that a Russian cruise missile shot down last week over central Finland had entered the Nordic country's airspace due to a \"technical malfunction\", Finland's presidency said Monday. The incident triggered diplomatic outrage among NATO and European allies and led Finland to summon Russia's ambassador."
     },
     {
      "name": "CBC News",
@@ -137,191 +145,32 @@
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
-     "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
+     "url": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece",
+     "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
      "bias": "unrated",
-     "lead": "Russia's Defence Ministry said that air defences downed 198 Ukrainian drones overnight, as Kyiv's forces target military plants and oil refineries"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-     "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-     "bias": "lean-left",
-     "lead": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
-     "title": "Putin confirms Russian missile crossed into Finland last week in ‘unintentional’ incident",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "58b3202377ed",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/us/diplomacy/article/3379599/us-strike-cuba-brings-anxiety-havana-and-jubilation-miami",
-     "title": "US strike on Cuba brings anxiety to Havana and jubilation to Miami",
-     "bias": "unrated",
-     "lead": "In Havana, residents heard explosions. In Miami, Cuban exiles took to the streets to dance. On opposite sides of the Florida Straits, Monday’s US military strike on Cuba unfolded against dramatically different backdrops. Residents of the Cuban capital reported hearing at least six explosions coming from the city’s port in the early hours of Monday, as American fighter jets struck a naval shipyard …"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/miamis-little-havana-erupts-in-celebration-after-us-strikes-on-cuba",
-     "title": "Miami's Little Havana erupts in celebration after US strikes on Cuba",
-     "bias": "unrated",
-     "lead": "MIAMI, Dec 28 - Waving Cuban and US flags, singing Cuba's national anthem and chanting \\\"long live free Cuba,\\\" crowds of people took to the streets of Miami's Little Havana neighborhood before dawn on Monday to celebrate US military strikes on the communist-run island."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/how-cubans-in-miami-are-reacting-to-us-military-action/",
-     "title": "How Cubans in Miami are reacting to U.S. military action",
-     "bias": "lean-left",
-     "lead": "Cubans in Miami gathered in the city's Little Havana district following reports of U.S. military action at the Port of Havana in Cuba. Cristian Benavides reports."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/videos/cjg44596rw00o?at_medium=RSS&at_campaign=rss",
-     "title": "'Freedom': People in Miami's Little Havana celebrate US strike on Cuba",
-     "bias": "center",
-     "lead": "Crowds gathered overnight in Miami's Little Havana neighbourhood."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
-     "title": "Cubans in Miami celebrate US strikes on Cuba",
-     "bias": "lean-left",
-     "lead": "Cubans in Miami celebrate US strikes on Cuba"
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajZKcmg4NHoxNlYzSFM3VVJ2WE15UDFjNWZHZVdoZXM5U3pMd0NEdHZZZ05JbkFqVEFsWlYtWlFVNDhYSXlIZUZWVVZ5dnF2Q2g2UlVrRnV0d2dERkpJaURQczlVTjR3X010X1AyZHdNSDhWbm5SS3FDcWY1VjRsdC1EV1RPTU0yS1VrekZVM0xPam5YV0dGQzNpUUgyWHNfZG5oQWZwSm5rWG9EZDRlcA?oc=5",
-     "title": "Hundreds celebrate US strikes on Cuba in Miami’s Little Havana neighborhood",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "8db2c2e42f2c",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379597/shooting-california-sikh-temple-leaves-6-hospitalised",
-     "title": "Shooting at California Sikh temple leaves 6 hospitalised",
-     "bias": "unrated",
-     "lead": "A shooting at a Sikh temple in Northern California left six people hospitalised on Sunday, authorities said on Monday. The shooting was reported at the Gurdwara Sri Guru Hargobind Sahib Ji in French Camp just after 5pm, the San Joaquin County Sheriff’s Office said. Six people were taken to an area hospital, according to police, but details of their injuries were not immediately available. Police h…"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/six-people-wounded-in-shooting-at-sikh-place-of-worship-in-california",
-     "title": "Six wounded in shooting at Sikh temple in California",
-     "bias": "unrated",
-     "lead": "Dec 28 - Six people were wounded in a shooting at a Sikh temple in Northern California on Sunday, authorities said, adding that they had detained a person for questioning but had yet to establish a motive for the attack."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/28/us-news/video-shows-california-sikh-temple-mass-shooting-aftermath/",
-     "title": "Chaotic video shows aftermath of California Sikh temple mass shooting",
-     "bias": "lean-right",
-     "lead": "The video, shared on TikTok, shows several members of the Sikh community lying on the ground, some appearing unresponsive, as others crouch beside them in an apparent attempt to help."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
-     "title": "Sikh temple shooting in California leaves multiple injured",
-     "bias": "lean-left",
-     "lead": "Six people have been injured after a shooting occurred at a Sikh temple in California’s San Joaquin County."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
-     "title": "6 People Are Injured in Shooting at Sikh Temple in California",
-     "bias": "lean-left",
-     "lead": "The authorities detained one person but have not established a connection to the shooting, in Northern California. The severity of the victims’ injuries was not immediately clear."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/police-investigate-shooting-at-sikh-temple-in-california/",
-     "title": "Police investigate shooting at Sikh temple in California",
-     "bias": "lean-left",
-     "lead": "Police are investigating an overnight shooting at a Sikh temple in San Joaquin County, California, that injured at least 6 people. Carter Evans reports."
-    }
-   ]
-  },
-  {
-   "id": "f7824bd3ff11",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss",
-     "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
-     "bias": "unrated",
-     "lead": "A stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead and 31 others injured, authorities said Sunday."
+     "lead": "Finnish fighter jets shot down the missile over a forested area in an incident that deepened European fears about Moscow’s ambitions on the continent"
     },
     {
      "name": "Sky News",
      "country": "UK",
-     "url": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876",
-     "title": "At least 21 die in stampede before rapper's concert, say authorities",
+     "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+     "title": "Putin admits Russian missile crossed into Finland",
      "bias": "unrated",
-     "lead": "At least 21 people have been killed in a stampede ahead of a concert in Cameroon’s capital, the country's prime minister's office has said."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-     "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
-     "bias": "lean-left",
-     "lead": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-     "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-     "bias": "center",
-     "lead": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/27/world-news/at-least-11-killed-in-stampede-at-french-rapper-tiakolas-concert/",
-     "title": "At least 11 killed during stampede at French rapper’s concert",
-     "bias": "lean-right",
-     "lead": "The Minister of Territorial Administration Paul Atanga Nji has not shared an official death toll."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5",
-     "title": "At least 21 killed in Cameroon stadium crush ahead of concert",
-     "bias": "center",
-     "lead": ""
+     "lead": "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week."
     }
    ]
   },
   {
-   "id": "52d9da575d6c",
+   "id": "e0c5570b2eaf",
    "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/player/play/9.7475864?cmp=rss",
+     "title": "Fact check: Old video does not show U.S. strikes on Cuba",
+     "bias": "unrated",
+     "lead": "The U.S. launched a military strike on Cuba early Monday morning, but that's not what this video shows. CBC's Fact Check team reviews the old video circulating online and verifies real videos filmed in Havana."
+    },
     {
      "name": "NPR",
      "country": "US",
@@ -357,9 +206,99 @@
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSG9jR3hTYjA2U0c4S24zWFhrUjNfSWZybExqWUNfUkJWRTd6X3NXR1VWVjUwX3Uwa0d4LU5QZ09VTjRfcUFyS0VOT2lNSDN5UDZjTzItQkthNDUwTWxIbjM4MWkxY3JLNUlIR0JZUWZlbXBqYWVIR01fWFVmWDQ2VXRWWXg5R3JVMjdFdjR4c1VjczU4ZVotUXZDNjdtOEtzc0FuLS1RUV90czctdUhzbmZLU1l3VWJIZWZYSGRLazRHdw?oc=5",
-     "title": "Havana falls silent after US strikes target a Cuban naval shipyard",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTM1TjZFUWw2bFk4dzZGUFQ1VDUwdkx5ZkRWRTdPNEhmc01WM1J5ejFjQ1RBeHh1T3huUi1WZFpzLWhNeEtwdjgwaXVhUzY1QkZ3blpUcEpFdlRCR05OTHdEQ19FQk1saUxiWFdNRnFlUFZvb09QLW5mbzZNQVRCOWkzcHI1WGNONjlWLUtsWVByeGVjUzZibXl0U2oxNmdha3gweXVWV1BsZjFWeDhyT0g5UlhGTC1KalNYUA?oc=5",
+     "title": "Photos show Havana after US strikes on a naval shipyard and reactions in Miami and beyond",
      "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "09481b51b519",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379597/shooting-california-sikh-temple-leaves-6-hospitalised",
+     "title": "Shooting at California Sikh temple leaves 6 hospitalised",
+     "bias": "unrated",
+     "lead": "A shooting at a Sikh temple in Northern California left six people hospitalised on Sunday, authorities said on Monday. The shooting was reported at the Gurdwara Sri Guru Hargobind Sahib Ji in French Camp just after 5pm, the San Joaquin County Sheriff’s Office said. Six people were taken to an area hospital, according to police, but details of their injuries were not immediately available. Police h…"
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/28/us-news/1-killed-in-california-sikh-temple-shooting-as-police-reveal-new-details/",
+     "title": "1 killed in mass shooting at California Sikh temple as cops reveal new details of violent outburst",
+     "bias": "lean-right",
+     "lead": "A man was killed after a gunman opened fire at a Sikh temple in San Joaquin County Sunday, police said a day after the terrifying attack. The unidentified victim was one of six adult men injured in the violent outburst at Gurdwara Sri Guru Hargobind Sahib Ji temple in French Camp, the San Joaquin County..."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+     "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+     "bias": "lean-left",
+     "lead": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
+     "title": "6 People Are Injured in Shooting at Sikh Temple in California",
+     "bias": "lean-left",
+     "lead": "The authorities detained one person but have not established a connection to the shooting, in Northern California. The severity of the victims’ injuries was not immediately clear."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/video/police-investigate-shooting-at-sikh-temple-in-california/",
+     "title": "Police investigate shooting at Sikh temple in California",
+     "bias": "lean-left",
+     "lead": "Police are investigating an overnight shooting at a Sikh temple in San Joaquin County, California, that injured at least 6 people. Carter Evans reports."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple",
+     "title": "Six injured in shooting at California Sikh temple, suspect arrested",
+     "bias": "right",
+     "lead": "Six people were injured Sunday in a shooting at a Sikh temple in California and one suspect has been arrested, authorities said."
+    }
+   ]
+  },
+  {
+   "id": "b0ca92a2fff4",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/us-prepared-for-cuba-retaliation-that-never-came",
+     "title": "US prepared for Cuba retaliation that never came",
+     "bias": "unrated",
+     "lead": "Dec 28 - The Pentagon prepared for possible counterattacks by Cuba and a risky evacuation of US diplomats from Havana before it carried out a surprise airstrike on Monday against what it said were drone facilities on the island, the US military said."
+    },
+    {
+     "name": "Buenos Aires Times",
+     "country": "Argentina",
+     "url": "https://www.batimes.com.ar/news/latin-america/cuban-president-says-us-attack-is-totally-unjustified.phtml",
+     "title": "Cuban president says US attack is 'totally unjustified'",
+     "bias": "unrated",
+     "lead": "International leaders condemn attack on Cuba; Trump's strikes come after months of pressure on the island's Communist government to leave power. Leer más"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece",
+     "title": "U.S. strikes Cuba LIVE updates: Cuban President says island 'will never attack the U.S.'",
+     "bias": "unrated",
+     "lead": "'We are prepared to go all the way; Cuba will be free,' says U.S. President Donald Trump"
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5",
+     "title": "US prepared for Cuba retaliation that never came",
+     "bias": "center",
      "lead": ""
     }
    ]
@@ -410,6 +349,88 @@
    ]
   },
   {
+   "id": "013872f521e0",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss",
+     "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
+     "bias": "unrated",
+     "lead": "A stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead and 31 others injured, authorities said Sunday."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876",
+     "title": "At least 21 die in stampede before rapper's concert, say authorities",
+     "bias": "unrated",
+     "lead": "At least 21 people have been killed in a stampede ahead of a concert in Cameroon’s capital, the country's prime minister's office has said."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+     "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+     "bias": "lean-left",
+     "lead": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/27/world-news/at-least-11-killed-in-stampede-at-french-rapper-tiakolas-concert/",
+     "title": "At least 11 killed during stampede at French rapper’s concert",
+     "bias": "lean-right",
+     "lead": "The Minister of Territorial Administration Paul Atanga Nji has not shared an official death toll."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnFBMDNteUs3MVhfSkxjTlVsY1RHeXhzRUhFcHdCSm1lMGtQbDJmeUNmR0pQRHJzRGdkVElJeGg1NzljQTNjMHFVeGtsMjdveVJFRXYweVMyUFY5N2dvOFgzT2UySzdjbE83c0RKaERkcUpwRnhBYTc2QTAzb0Y4cjZINEYwWWlRcDVpWUNEanpyeW1UY0pRV2dHMWNlTDFWajJld21LV3hoU1pNLWx1b2gzY1lZdkVS?oc=5",
+     "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "2dad89ea6467",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+     "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+     "bias": "unrated",
+     "lead": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Moscow was preparing \"a new massive strike\" later this week."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
+     "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
+     "bias": "unrated",
+     "lead": "Russia's Defence Ministry said that air defences downed 198 Ukrainian drones overnight, as Kyiv's forces target military plants and oil refineries"
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/28/world-news/russia-kills-4-in-ukraine-bombing-before-truce/",
+     "title": "Russia kills 4, cuts power in Kyiv during latest Ukraine bombing — days before second temporary truce",
+     "bias": "lean-right",
+     "lead": "Ukrainian president Volodymyr Zelensky called Russia's strikes “an outright mockery of diplomacy.\""
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
+     "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
    "id": "c4ed2789da88",
    "sources": [
     {
@@ -447,29 +468,58 @@
    ]
   },
   {
-   "id": "1a65d28cbdfd",
+   "id": "b7a2820f8e0e",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case",
-     "title": "Thai court suspends 25 senators in vote rigging case",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
+     "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
      "bias": "unrated",
-     "lead": "Thailand’s Supreme Court accepted a petition from ⁠the Election Commission ⁠on Monday against 77 people ⁠accused of manipulating the Senate selection process in 2024, effectively suspending 25 sitting senators from their duties, a statement from the court said. The case stems from complaints by other ‌candidates about alleged irregularities during the June 2024 senate selection process, including …"
+     "lead": "Responding to Dhaka’s request for extradition, India says the former Bangladesh Prime Minister has expressed her intention to return to her country of her own free will"
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
-     "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+     "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
      "bias": "lean-left",
-     "lead": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election."
+     "lead": "Ousted prime minister seeks to return despite facing death sentence at home."
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbTVHMzJCS09FUUNYTEN3WFppZkRYWGdZeDJIeWY2NlYwZUxQMkJ2Y0k1RXo0NFFmQThFeDZFUklPZjZieXI0cDh5eXJHSEhjYkxuUEctNjBNRU96bXlNbFMwLXlWYXBNNTJYRnpmRENQYTRhWG5vWmdnWkVRUXJ3dEhwZ21WN2VMX2tTMlpxQ3RKblBhOVFjNmFJaTAxLTBGUkE0Z0EtOGtkUQ?oc=5",
-     "title": "Thailand’s Supreme Court suspends 25 senators over alleged vote-rigging in 2024 Senate election",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
+     "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "718d0ffafcf9",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/africa/article/3379585/gunmen-mozambique-kill-least-8-christmas-day-attack-market",
+     "title": "Gunmen in Mozambique kill at least 8 in Christmas Day attack on market",
+     "bias": "unrated",
+     "lead": "At least eight people, including four members of Mozambique’s security forces, were killed when gunmen opened fire at a market in the northern province of Cabo Delgado on Christmas Day, local police said on Monday. The shooting came days after an attack in neighbouring Niassa province, where police said 34 people were killed and 16 remained missing. Mozambique’s deputy police commander, Aquilasse …"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/gunmen-kill-at-least-18-in-nigeria-village-lawmaker-and-residents-say",
+     "title": "Gunmen kill at least 18 in Nigeria village, lawmaker and residents say",
+     "bias": "unrated",
+     "lead": "MAIDUGURI, Nigeria, Dec 28 - Gunmen riding motorcycles killed at least 18 people in an attack on a village in Nigeria's northwestern Zamfara state, a lawmaker and residents said on Monday, the latest violence in a region plagued by armed gangs that have killed and abducted thousands."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQndteFd1Q2NfdmRSNHQ2d0Q1a3hMaEluOTJEZU0yMHBqTkVKbkZyWU81ZHlpVDZOTWxRZHlRMk1qQVJaVnFaMG1SYjM3ekNHVENSU2Q5VTkyUTBnN0I4b3FTSHNodUZ1dGhPdWJ5LUJEejhHT0NYaWdVRG10bnN5M3pvRERQcEM5QkJHVjE1RU9FajNWNWc?oc=5",
+     "title": "An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
      "bias": "lean-left",
      "lead": ""
     }
@@ -534,64 +584,6 @@
    ]
   },
   {
-   "id": "aa6383fe2936",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/africa/article/3379585/gunmen-mozambique-kill-least-8-christmas-day-attack-market",
-     "title": "Gunmen in Mozambique kill at least 8 in Christmas Day attack on market",
-     "bias": "unrated",
-     "lead": "At least eight people, including four members of Mozambique’s security forces, were killed when gunmen opened fire at a market in the northern province of Cabo Delgado on Christmas Day, local police said on Monday. The shooting came days after an attack in neighbouring Niassa province, where police said 34 people were killed and 16 remained missing. Mozambique’s deputy police commander, Aquilasse …"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/gunmen-kill-at-least-18-in-nigeria-village-lawmaker-and-residents-say",
-     "title": "Gunmen kill at least 18 in Nigeria village, lawmaker and residents say",
-     "bias": "unrated",
-     "lead": "MAIDUGURI, Nigeria, Dec 28 - Gunmen riding motorcycles killed at least 18 people in an attack on a village in Nigeria's northwestern Zamfara state, a lawmaker and residents said on Monday, the latest violence in a region plagued by armed gangs that have killed and abducted thousands."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHRleHljZGxyb3JPMjY1UlU4aU53R3paTEtBNjk4QVZXQ0pyQmdSSkdaUWRBaVN3RHZ1NlU1UkRpaFhjdW9ReUxsOC1xbFRvdVU3U2xucjNkSFhLMUZUaXFMNVpBY2tMVzVwQXFKRWtuWkZYd3lJM2pUNHpyTGViTFNkUVhLWktTalRodjVJUW50QjI2aFI5NHB5M284bVVzcWw2bE9OdVBCenVoS1Y3YlJEMWNfTWM?oc=5",
-     "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "b7060b2c3c16",
-   "sources": [
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330",
-     "title": "Ousted Bangladesh PM says she was turned back from border crossing",
-     "bias": "unrated",
-     "lead": "Ousted former prime minister Sheikh Hasina says she has been turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
-     "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
-     "bias": "unrated",
-     "lead": "Responding to Dhaka’s request for extradition, India says the former Bangladesh Prime Minister has expressed her intention to return to her country of her own free will"
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
-     "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
    "id": "a9322accb923",
    "sources": [
     {
@@ -621,89 +613,89 @@
    ]
   },
   {
-   "id": "4419b47c56f5",
+   "id": "41792410366b",
    "sources": [
     {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Serbia's student movement declares victory in presidential election",
-     "bias": "unrated",
-     "lead": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-     "title": "Serbia's student-led movement declares victory in presidential election",
-     "bias": "center",
-     "lead": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
-     "title": "Serbia's Saicic set to win presidential vote-pollster",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "d81b58ca46fd",
-   "sources": [
-    {
-     "name": "NPR",
+     "name": "New York Times",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-     "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html",
+     "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
      "bias": "lean-left",
-     "lead": "A powerful nor'easter will \"explosively intensify,\" bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service."
+     "lead": "The official, Bruno Rodríguez, said in the wake of U.S. strikes that the Cuban government had ordered American diplomats out of the country."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+     "title": "Major airlines halt flights to Cuba after US air strikes",
+     "bias": "lean-left",
+     "lead": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace."
     },
     {
      "name": "CBS News",
      "country": "US",
-     "url": "https://www.cbsnews.com/video/powerful-noreaster-causes-travel-snags-on-east-coast-as-west-coast-sees-major-floods/",
-     "title": "Powerful Nor'easter causes travel snags on East Coast as West Coast sees major floods",
+     "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+     "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
      "bias": "lean-left",
-     "lead": "A powerful Nor'easter is causing travel cancellations and delays on the East Coast, while king tides caused major floods on the West Coast. Rob Marciano reports."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/28/us-news/super-el-nino-fueled-noreaster-slams-east-coast/",
-     "title": "Powerful nor’easter slams East Coast, sparking travel disruptions after Christmas storm",
-     "bias": "lean-right",
-     "lead": "A Super El Niño bomb cyclone is slamming the East Coast, threatening over 80 million people with heavy rain, snow, and 50 mph wind gusts."
+     "lead": "The FAA banned U.S. airlines from Cuban airspace until Monday afternoon due to risks posed by the military operation."
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHd3YlkzT0VkUHA2VVY3ZHk2WmhPMi1RVC1SY19SWF9Dd3ZZNDBpejRpbXRtUFY2eHdtUmQ3blpyM3ItZXhRcktxWUlZV0xRRXk5TjR6RHNoNXhnTDFsa0JoOWItZG9MeWNFcHBCNDR0T21MUlNJZkRxdkRLTklFUks3d1AyeFBLLUZTLQ?oc=5",
-     "title": "Powerful US storms bring heavy rain and snow to the East and West coasts",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajZKcmg4NHoxNlYzSFM3VVJ2WE15UDFjNWZHZVdoZXM5U3pMd0NEdHZZZ05JbkFqVEFsWlYtWlFVNDhYSXlIZUZWVVZ5dnF2Q2g2UlVrRnV0d2dERkpJaURQczlVTjR3X010X1AyZHdNSDhWbm5SS3FDcWY1VjRsdC1EV1RPTU0yS1VrekZVM0xPam5YV0dGQzNpUUgyWHNfZG5oQWZwSm5rWG9EZDRlcA?oc=5",
+     "title": "Cuban Americans mark US strikes on Cuba with a mix of celebration and concern",
      "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "629e709ee5fe",
+   "id": "4ced134d9fa5",
    "sources": [
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/policy/transportation/6304205-trump-strikes-havana-military-targets/",
-     "title": "FAA bars commercial flights from Cuban airspace",
-     "bias": "center",
-     "lead": "The Federal Aviation Administration (FAA) on Monday barred American commercial flights from flying in Cuban airspace, after U.S. forces struck Cuban military targets. The FAA’s Notice to Air Missions (NOTAM) bars commercial pilots from flying at all altitudes in the Havana region because of safety risks “associated with ongoing military activity.” American Airlines typically offers..."
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379601/israels-netanyahu-calls-more-anti-government-protests",
+     "title": "Israel’s Netanyahu calls for more anti-government protests",
+     "bias": "unrated",
+     "lead": "Former Israeli premier Benjamin Netanyahu called on Monday for more protests against his successor Gadi Eisenkot, whose government has struggled to contain the violence that marred earlier rallies. Netanyahu, who lost office following October elections, has spent recent weeks denouncing his successor’s government as illegitimate because of its reliance on parties representing Israel’s Arab-Israeli…"
     },
     {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejFPVEhCYXBwYjRCeEFfTlBISE5UMl90YkxaSXQ1WEc1YXJHMkJKanpHTDNfYWkxR29yVy1Qa1RxRzA0ZE9KN0oyckR1bEVDR2FSc0FqTm9lUmd6cGJ1ZU5veG1IeFM3R0h3Q0RqdmhxUHBGZ3R0RjQ1NU5sSUhqeGRWRm9ZWHdJODZZSzhDS2tJb1pVTnZJVnFNUFdyczdOMndacG1R?oc=5",
-     "title": "US strikes, Cuban airspace bans raise fears of regional flight delays",
-     "bias": "center",
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+     "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+     "bias": "lean-left",
+     "lead": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
+     "title": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news",
+     "bias": "lean-left",
      "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "48a6e28dc452",
+   "sources": [
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/good-news-you-may-have-missed-in-2026/",
+     "title": "Good news you may have missed in 2026",
+     "bias": "lean-left",
+     "lead": "There was much good news this past year that only managed to make smaller headlines. David Pogue catches us up on some of 2026's best underreported stories."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-29-2026",
+     "title": "While You Were Sleeping: 5 stories you might have missed, Dec 29, 2026",
+     "bias": "unrated",
+     "lead": "While You Were Sleeping: 5 stories you might have missed, Dec 29, 2026"
     }
    ]
   }

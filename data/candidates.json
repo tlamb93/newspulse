@@ -1,61 +1,61 @@
 {
- "generatedAt": "2026-12-28T10:21:43.932Z",
+ "generatedAt": "2026-12-28T13:32:05.145Z",
  "stories": [
   {
-   "id": "8d4bbccaaca0",
+   "id": "f077af545c82",
    "sources": [
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump",
-     "title": "Trump says Cuba ‘ready to talk’ after US strikes drone and missile sites",
+     "url": "https://www.scmp.com/news/china/military/article/3379579/us-attack-cuba-what-where-and-why-it-was-carried-out",
+     "title": "The US attack on Cuba: what, where and why it was carried out",
      "bias": "unrated",
-     "lead": "The United States launched and completed a precision strike against Cuba to “eliminate its offensive drone and missile programme”, US President Donald Trump announced on social media on Monday. “We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling and testing various attack drones, both amphibious and aerial…"
+     "lead": "Smoke rising from a warehouse at a Cuban naval base gave a glimpse of a dramatic escalation in the Caribbean on Monday. Cuban President Miguel Diaz-Canel said one person was wounded in a US attack on the base in Havana but the full extent of the damage remained unclear. Nearly a year after the United States seized Venezuelan leader Nicolas Maduro in a military raid in Caracas, US President Donald …"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/trump-us-cuba-9.7475509?cmp=rss",
+     "title": "Trump says the U.S. has carried out a 'precision strike' on Cuba",
+     "bias": "unrated",
+     "lead": "President Donald Trump says the U.S. has launched a military strike on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living conditions for ordinary Cubans. Canada says the situation is \"tense and could escalate quickly\" in new travel advisory."
     },
     {
      "name": "The Hill",
      "country": "US",
-     "url": "https://thehill.com/policy/defense/6303450-us-military-strikes-cuba-facility/",
-     "title": "Trump says US destroyed Cuban military facility, shipyard in strike",
+     "url": "https://thehill.com/homenews/administration/6303604-trump-defends-cuba-military-strikes/",
+     "title": "Trump defends Cuba strike; to hold press conference Monday morning",
      "bias": "center",
-     "lead": "President Trump said early Monday morning that the U.S. military destroyed a military facility and naval shipyard in the Port of Havana, Cuba, after weeks of signaling intent to carry out an attack against the communist regime. The president said the facility and shipyard are where the Cuban regime has been “building, assembling and testing..."
+     "lead": "President Trump is defending his decision to launch military strikes on Cuba, arguing that the island's communist government had amassed a stockpile of weapons that posed a threat to the United States. Trump, who is scheduled to hold a press conference Monday at 9:30 a.m. EST from his Mar-a-Lago resort in Florida, said in a..."
     },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-will-havana-respond-militarily",
-     "title": "US strikes on Cuba: Will Havana respond militarily?",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground",
+     "title": "US strikes on Cuba: The situation on the ground",
      "bias": "unrated",
-     "lead": "President Donald Trump said on December 28 that the US had struck military facilities and destroyed offensive drones in Cuba's capital, Havana, after long threatening its communist leadership. We discuss this with our guest, Alexandre Vautravers, editor-in-chief of Revue militaire suisse (RMS)."
+     "lead": "President Donald Trump said December 28 that the US launched military strikes on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living conditions for ordinary Cubans."
     },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/south-africa-condemns-us-military-strikes-against-cuba-foreign-ministry-says",
-     "title": "South Africa condemns US military strikes against Cuba, foreign ministry says",
+     "url": "https://www.straitstimes.com/world/cubans-jolted-out-of-bed-by-us-military-strikes-on-havana-port",
+     "title": "Cubans jolted out of bed by US military strikes on Havana port",
      "bias": "unrated",
-     "lead": "JOHANNESBURG, Dec 28 - South Africa on Monday condemned United States military strikes against Cuba, accusing Washington of violating international law and calling for urgent United Nations intervention."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece",
-     "title": "U.S. hit military targets in Cuba, says Trump",
-     "bias": "unrated",
-     "lead": "Trump ‌said that the strike destroyed ​a ‌military facility and naval shipyard in ‌the capital Havana, ​was completely successful, and ⁠eliminated all offensive weapons"
+     "lead": "HAVANA, Dec 28 - Ordenis Boloy was asleep in his home on the outskirts of Cuba's capital Havana early on Monday morning when he heard the powerful explosions from 35 fighter jets striking Cuban military installations some 100 meters (330 feet) from his house."
     },
     {
      "name": "ABC News (Australia)",
      "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
-     "title": "Live: US launches 'precision strike' against Cuba, Trump says",
+     "url": "https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536",
+     "title": "US launches 'precision strikes' on Cuba in 32-bomb operation",
      "bias": "unrated",
-     "lead": "President Donald Trump says US forces have launched a \"precision strike\" against Cuba, destroying a military facility and shipyard in Havana. Follow live."
+     "lead": "Under the cover of night, US military jets launch \"precision strikes\" on a Havana shipyard Donald Trump says had housed the island's \"offensive drone and missile program\"."
     }
    ]
   },
   {
-   "id": "a126cd937b94",
+   "id": "1ec064b6dfb3",
    "sources": [
     {
      "name": "France 24",
@@ -66,14 +66,6 @@
      "lead": "US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the bill earlier this month, drawing condemnation from Beijing, which threatened countermeasures and warned of deteriorating ties."
     },
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/",
-     "title": "Trump says he will not sign chip export bill because it's 'not necessary'",
-     "bias": "center",
-     "lead": "President Trump announced he would not be signing an export control package that was passed by Congress to combat computer chip smuggling, but he would let it become law, arguing that “it is not necessary.” “I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does..."
-    },
-    {
      "name": "CBC News",
      "country": "Canada",
      "url": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394?cmp=rss",
@@ -82,12 +74,20 @@
      "lead": "A package of new export controls, including tougher requirements for highly advanced computer chips leaving the U.S., will become law on Jan. 1 after President Donald Trump said Sunday he would refuse to sign the legislation but would allow it to move forward."
     },
     {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/27/us-news/trump-wont-veto-china-chip-ban-despite-warning-of-harms-including-to-taiwan/",
+     "title": "Trump says he won’t veto China chip ban — despite warning of ‘dangerous harms,’ including to Taiwan",
+     "bias": "lean-right",
+     "lead": "President Trump on Sunday said he won’t sign a bill cutting China off from America’s top AI chips — but added that he won't veto it, either, leaving the measure on track to become law without him."
+    },
+    {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/article71864302.ece",
-     "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
+     "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+     "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
      "bias": "unrated",
-     "lead": "U.S. news outlet Axios reported that the U.S. President warned Republican lawmakers about the bill, saying it would spark a feud with Beijing that could lead to an invasion of Taiwan, the self-ruled democracy that China claims as part of its territory"
+     "lead": "The U.S. President called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on U.S. technology"
     },
     {
      "name": "BBC News",
@@ -108,7 +108,7 @@
    ]
   },
   {
-   "id": "c866ba486a18",
+   "id": "49b2382734ac",
    "sources": [
     {
      "name": "CBC News",
@@ -161,167 +161,16 @@
    ]
   },
   {
-   "id": "6a1f258d6ea5",
+   "id": "b1a83374d036",
    "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20",
-     "title": "Bangladesh’s ousted PM Hasina heads home as clashes kill 1, injure 20",
-     "bias": "unrated",
-     "lead": "Bangladesh’s ousted Prime Minister Sheikh Hasina made her first public appearance since 2024 at the Indian border on Monday, ahead of a planned return home from self-imposed exile, as violence flared in her nation, leaving at least one dead and 20 injured. The 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled ‌her government, plans to return via Benapole lan…"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
-     "title": "Ousted PM Hasina says she was denied entry into Bangladesh",
-     "bias": "unrated",
-     "lead": "Ousted Bangladesh Prime Minister Sheikh Hasina said Monday she was turned back while trying to enter the country from India, where she has been living in exile for more than two years. Hasina had announced she would return to Bangladesh despite facing a death sentence."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330",
-     "title": "Ousted Bangladesh PM says she was turned back from border crossing",
-     "bias": "unrated",
-     "lead": "Ousted former prime minister Sheikh Hasina says she has been turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/sheikh-hasina-unsuccessful-attempt-to-return-to-bangladesh-december-28-latest-updates/article71864587.ece",
-     "title": "Sheikh Hasina’s unsuccessful attempt to return to Bangladesh: Here’s what happened",
-     "bias": "unrated",
-     "lead": "Sheikh Hasina’s ouster from power in 2024 and eventual attempt to return to Bangladesh two years later has been a closely watched international development across the globe"
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
-     "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-     "bias": "lean-left",
-     "lead": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town on Monday. She faces the death penalty in her homeland."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
-     "title": "Ousted Bangladeshi leader, threatened with death penalty, says she was blocked from returning",
-     "bias": "unrated",
-     "lead": "Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India."
-    }
-   ]
-  },
-  {
-   "id": "60c9c6a68bac",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss",
-     "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
-     "bias": "unrated",
-     "lead": "A stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead and 31 others injured, authorities said Sunday."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876",
-     "title": "At least 21 die in stampede before rapper's concert, say authorities",
-     "bias": "unrated",
-     "lead": "At least 21 people have been killed in a stampede ahead of a concert in Cameroon’s capital, the country's prime minister's office has said."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-     "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
-     "bias": "lean-left",
-     "lead": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out."
-    },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/organisers-of-french-rappers-show-in-cameroon-arrested-after-at-least-21-die-in-crowd-crush",
-     "title": "Organisers of French rapper’s show in Cameroon arrested after at least 21 die in crowd crush",
+     "url": "https://www.straitstimes.com/world/europe/landslide-win-in-serbias-presidential-vote-underlines-student-movements-ascendancy",
+     "title": "Landslide win in Serbia's presidential vote underlines student movement's ascendancy",
      "bias": "unrated",
-     "lead": "The authorities said the organisers were apprehended “for the purposes of the investigation”."
+     "lead": "BELGRADE, Dec 28 - Radomir Saicic's landslide win in Serbia's presidential election on Sunday has underscored the ascendancy of the country's student-led movement following its October parliamentary triumph, boosting supporters' hopes for reform and progress on EU accession."
     },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
-     "title": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
-     "bias": "unrated",
-     "lead": ""
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-     "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-     "bias": "center",
-     "lead": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
-    }
-   ]
-  },
-  {
-   "id": "bc5bf436e8b9",
-   "sources": [
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-     "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-     "bias": "lean-left",
-     "lead": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558",
-     "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-     "bias": "unrated",
-     "lead": "Singapore prosecutors charge cloud-computing firm Megaspeed, under investigation on suspicion of helping to smuggle advanced Nvidia chips into China, with two offences."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-     "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-     "bias": "lean-left",
-     "lead": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip-smuggling scandal."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-     "bias": "center",
-     "lead": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece",
-     "title": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
-     "bias": "unrated",
-     "lead": "U.S. authorities have been probing Megaspeed since 2024 over potential violations of export controls"
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews",
-     "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
-     "bias": "center",
-     "lead": "Authorities said the company whose executive had an affair with Jensen Huang conspired to illegally transfer nearly $162 million worth of servers."
-    }
-   ]
-  },
-  {
-   "id": "59555c4679d8",
-   "sources": [
     {
      "name": "NPR",
      "country": "US",
@@ -357,15 +206,166 @@
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-     "title": "Political earthquake: Serbia elects student-backed professor as president",
+     "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
+     "title": "Who is Radomir Saicic, Serbia’s new president?",
      "bias": "lean-left",
-     "lead": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power."
+     "lead": "Chemistry professor's decisive first-round victory caps change of power in Serbia."
     }
    ]
   },
   {
-   "id": "48acd3ebe616",
+   "id": "5ef5c103d50b",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
+     "title": "Bangladesh: Who is Sheikh Hasina, the former PM barred from returning to her own country?",
+     "bias": "unrated",
+     "lead": "Ousted Bangladeshi Prime Minister Sheikh Hasina is unlikely to make another attempt ​to return home until the government changes, her son told Reuters on December 28, after she said she was turned back from a heavily fortified land border crossing by Bangladeshi authorities."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330",
+     "title": "Ousted Bangladesh PM says she was turned back from border crossing",
+     "bias": "unrated",
+     "lead": "Ousted former prime minister Sheikh Hasina says she has been turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-exile-timeline-from-resignation-and-exile-to-december-28-return-to-bangladesh/article71858442.ece",
+     "title": "Sheikh Hasina exile timeline: From 2024 ouster to December 28 return to Bangladesh",
+     "bias": "unrated",
+     "lead": "Bangladesh has called the deposed prime minister’s planned entry “illegal”; here’s a timeline detailing Sheikh Hasina’s exile in India and planned return to her home country."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+     "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+     "bias": "lean-left",
+     "lead": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town with great fanfare but could not cross into her homeland."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
+     "title": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
+     "bias": "unrated",
+     "lead": "Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+     "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+     "bias": "center",
+     "lead": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
+    }
+   ]
+  },
+  {
+   "id": "ebf63a8b17c4",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+     "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+     "bias": "unrated",
+     "lead": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along the front line has stagnated."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319?cmp=rss",
+     "title": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries",
+     "bias": "unrated",
+     "lead": "Ukrainian President Volodymyr Zelenskyy said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included a 48-hour ceasefire that ended on Christmas Day."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
+     "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
+     "bias": "unrated",
+     "lead": "Russia's Defence Ministry said that air defences downed 198 Ukrainian drones overnight, as Kyiv's forces target military plants and oil refineries"
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
+     "title": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "7e11dbc26642",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/cameroon-detains-rap-concert-organizers-after-crowd-crush-kills-21",
+     "title": "Cameroon detains rap concert organizers after crowd crush kills 21",
+     "bias": "unrated",
+     "lead": "YAOUNDE, Dec 28 - Cameroon authorities have detained the organisers of a concert by French-Congolese rap artist Tiakola after a crowd crush at the event killed at least 21 people, the Central African country's communications ministry said."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss",
+     "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
+     "bias": "unrated",
+     "lead": "A stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead and 31 others injured, authorities said Sunday."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876",
+     "title": "At least 21 die in stampede before rapper's concert, say authorities",
+     "bias": "unrated",
+     "lead": "At least 21 people have been killed in a stampede ahead of a concert in Cameroon’s capital, the country's prime minister's office has said."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+     "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+     "bias": "lean-left",
+     "lead": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/27/world-news/at-least-11-killed-in-stampede-at-french-rapper-tiakolas-concert/",
+     "title": "At least 11 killed during stampede at French rapper’s concert",
+     "bias": "lean-right",
+     "lead": "The Minister of Territorial Administration Paul Atanga Nji has not shared an official death toll."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5",
+     "title": "At least 21 killed in Cameroon stadium crush ahead of concert",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "17974d90c438",
    "sources": [
     {
      "name": "New York Post",
@@ -376,6 +376,14 @@
      "lead": "A shooting at a Sikh temple in San Joaquin County sent seven people to the hospital Sunday evening, with authorities taking one suspect into custody. Deputies responded to reports of gunfire at the Gurdwara Sri Guru Hargobind Sahib ji temple on Manthey Road in French Camp shortly after 5 p.m., according to the San Joaquin..."
     },
     {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/six-people-wounded-in-shooting-at-sikh-place-of-worship-in-california",
+     "title": "Six people wounded in shooting at Sikh place of worship in California",
+     "bias": "unrated",
+     "lead": "Dec 28 - Six people were wounded in a shooting at a Sikh place of worship in California on Sunday, with the local sheriff's office saying the shooting appeared to be a targeted incident but its motives were being investigated."
+    },
+    {
      "name": "The Hindu",
      "country": "India",
      "url": "https://www.thehindu.com/news/international/shooting-at-gurdwara-in-california-one-arrested/article71864024.ece",
@@ -384,20 +392,12 @@
      "lead": "The San Joaquin County Sheriff's Office said it was investigating a shooting at the Sikh temple on Manthey Road in French Camp"
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/six-people-hospitalised-after-shooting-at-sikh-temple-in-california",
-     "title": "Six people hospitalised after shooting at Sikh temple in California",
-     "bias": "unrated",
-     "lead": "The San Joaquin County Sheriff’s Office said one person had been arrested."
-    },
-    {
      "name": "New York Times",
      "country": "US",
      "url": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
-     "title": "6 Injured in Suspected Targeted Attack at California Sikh Temple",
+     "title": "6 People Are Injured in Attack at Sikh Temple in California",
      "bias": "lean-left",
-     "lead": "The authorities detained one person but have not established a connection to the shooting, which happened in Northern California. The severity of the victims’ injuries was not immediately clear."
+     "lead": "The authorities detained one person but have not established a connection to the shooting, in Northern California. The severity of the victims’ injuries was not immediately clear."
     },
     {
      "name": "Fox News",
@@ -406,220 +406,6 @@
      "title": "Six injured in shooting at California Sikh temple, suspect arrested",
      "bias": "right",
      "lead": "Six people were injured Sunday in a shooting at a Sikh temple in California and one suspect has been arrested, authorities said."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU9RQUlMMjJuQWMtV2l4Q3hDQmxwRTJaUlNlYVVDOER3YjlORnYxRkkybkJtc0R6Z0JnV3NsSjE4REtvcVVza3FWRDFjZDB1ekVJN2JMNnBIODA3aUJzUTlIY3Fzek5SRjRaWEI5OTFuYjIxYWZNQWlzRVhVWmtSQVFnTzdCY2hpdlIwRm8yX3NpazJXOXhlUzBrcXg3UzMxM0NXeHZBR0dUMXVadUxUaXh3?oc=5",
-     "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "5206d91972ea",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/japan-executes-two-death-row-inmates-including-2016-care-home-killer/article71863844.ece",
-     "title": "Japan executes two death row inmates including 2016 care home killer",
-     "bias": "unrated",
-     "lead": "One of them was Satoshi Uematsu, who was convicted of killing 19 people and injuring 26 at the Yamayuri-en residential centre near Tokyo"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
-     "title": "Japan executes two death-row inmates",
-     "bias": "lean-left",
-     "lead": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-     "title": "Japan executes man who stabbed 19 people in a care home",
-     "bias": "center",
-     "lead": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmQwUEUxblhtMUxPXzcwTmRFYl9WUzE5SW4tb01Genc3Tk82N0JyM2xqeFAyY1VrT0hFUGdDaDRTNGljWEx0dk5lN3FtNGlvcFlOWU5JUUJwT1RUejhCZXozaVdnSWU1TkZzX1NqRGotSWZOS3BkNFJJc0hidEFIMElNVGxicmRJYkdj?oc=5",
-     "title": "Japan executes 2 death row inmates including 2016 care home killer",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "bec72cc4897d",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171?cmp=rss",
-     "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
-     "bias": "unrated",
-     "lead": "Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway."
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
-     "bias": "unrated",
-     "lead": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-     "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-     "bias": "lean-left",
-     "lead": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-     "bias": "center",
-     "lead": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
-    }
-   ]
-  },
-  {
-   "id": "a34593b653fe",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
-     "title": "Third Christmas stampede in Nigeria kills 12",
-     "bias": "lean-left",
-     "lead": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/26/world-news/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution/",
-     "title": "20 women killed during food distribution stampede day after 19 died in Christmas stampede in Nigeria",
-     "bias": "lean-right",
-     "lead": "The tragedy comes one day after a stampede that killed 19 people during a Christmas charity event."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
-     "title": "More than 50 people killed in three crushes in Nigeria",
-     "bias": "unrated",
-     "lead": "More than 50 people have been killed in three crushes in Nigeria over the Christmas period."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOREpmTGh4QTd2NUlSZVhzUzBvSlJuRGh6SWhXY3pyOUppV240TXl1RWJja3lrNTJpRUdfZDYxcnhMU3lzUXBHeS1OVUxURU9NbHFIV0ljdW5NRjg3VGotblNDeEFWMVR3eGc3Z1NBWGxFTzNhRk1qZ2pHS2x6d3JGS2FXVFB5UHNqbUtkQVY0MWhRVVFicEx0X25FVQ?oc=5",
-     "title": "A third stampede in Nigeria in 2 days kills 12 people",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "f1b3c88f580b",
-   "sources": [
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-     "bias": "lean-left",
-     "lead": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths."
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "DR Congo: Ebola outbreak death toll tops 7,000",
-     "bias": "unrated",
-     "lead": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472",
-     "title": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
-     "bias": "unrated",
-     "lead": "Congo's Ebola outbreak has killed more than 7,000 people, according to government data."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQnNqNFgwRFZkYVJNd0c0QnNPQmtQeTdHcUF0Q19GMUd4Y3pUeUlraWo3d3RJVWMyQlZVTW9FVFdBVDRmSThab3B3VWZLNG81THg3MktISm5xS253b2RCcmhFbzZhNTZHdGM4V0FQOUNjRFBlZEVSQWc1V1RyeHZrdGh3dktTUG8?oc=5",
-     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "20614be4709f",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/kremlin-calls-us-strike-on-cuba-an-unprovoked-act-of-aggression-that-may-hurt-us-russia-ties",
-     "title": "Kremlin calls US strike on Cuba an 'unprovoked act of aggression' that may hurt US-Russia ties",
-     "bias": "unrated",
-     "lead": "MOSCOW, Dec 28 - The Kremlin on Monday called the US strike on Cuba an \\\"unprovoked act of aggression\\\" and said the hostile action could affect US-Russia ties in some way."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWpnUVB0d1lzdnVOdWdIXzYtekxmV2puTGs0emN4enZIQ3VmRnpvX3cwMFRocXlYcnRhQ1AwTlVCN1lBR0poUUNSX3kwdWh0ekx0azVzZ0I2SDQzUVV4MVpOUWUtQTJaODBUQVh6ejB3RTViZ0M1eE9lT2d2MjdIUE4xMW5yQ2VvSU5Ia1J1MFF5Z19MM1ptS1IyamdaR2RDQzNaMWx4ZmZzZVVnaWg5bEh6Q0REZzF0cUxmeTlYazJHVlk?oc=5",
-     "title": "Kremlin calls US strike on Cuba an 'unprovoked act of aggression' that may hurt US-Russia ties",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-     "title": "🔴 Live: Kremlin condemns 'unprovoked' US strikes on Cuba as 'blatant aggression'",
-     "bias": "unrated",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "6c287f68d050",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/europe/article/3379526/block-flats-collapses-germany-11-people-missing",
-     "title": "Block of flats collapses in Germany, leaving 1 dead and others missing",
-     "bias": "unrated",
-     "lead": "One person was killed and four injured after an explosion caused a block of flats to collapse in the western German city of ‌Leverkusen early on Monday, public broadcaster WDR said, citing state interior minister Herbert Reul. Around 300 emergency workers were searching the rubble for survivors, with several residents already pulled out alive and others still missing. The four-storey building in ⁠…"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/one-dead-four-injured-after-apartment-building-collapses-in-western-germany",
-     "title": "One dead, four injured after apartment building collapses in western Germany",
-     "bias": "unrated",
-     "lead": "Around 300 emergency workers were searching the rubble for survivors."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc?oc=5",
-     "title": "One dead, four injured after apartment building collapses in western Germany",
-     "bias": "center",
-     "lead": ""
     }
    ]
   },
@@ -653,82 +439,66 @@
    ]
   },
   {
-   "id": "7b0c7a510eec",
+   "id": "0d58714e855b",
    "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
-     "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
-     "bias": "unrated",
-     "lead": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along the front line has stagnated."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319?cmp=rss",
-     "title": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries",
-     "bias": "unrated",
-     "lead": "Ukrainian President Volodymyr Zelenskyy said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included a 48-hour ceasefire that ended on Christmas Day."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
-     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "729fe8f0e8bd",
-   "sources": [
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
-     "title": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
-     "bias": "lean-left",
-     "lead": "The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death."
-    },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/dna-match-leads-to-arrest-56-years-after-1970-killing-of-us-cheerleader",
-     "title": "DNA match leads to arrest 56 years after 1970 killing of US cheerleader",
+     "url": "https://www.straitstimes.com/world/europe/presidents-of-finland-ukraine-discuss-russian-cruise-missile-incident",
+     "title": "Finland briefs Ukraine on Russian cruise missile incident",
      "bias": "unrated",
-     "lead": "A 75-year-old man living in an assisted living facility has been arrested over the 1970 killing of Marilee Burt."
+     "lead": "HELSINKI, Dec 28 - Finland briefed Ukraine on Monday on its investigation into the Russian cruise missile it shot down in Finnish airspace last week — the first reported downing of a Russian cruise missile in a European NATO country since Russia invaded Ukraine."
     },
     {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/us/male-suspect-75-charged-1970-killing-teen-cheerleader-found-near-creek-canyon",
-     "title": "Male suspect, 75, charged in 1970 killing of teen cheerleader found near creek canyon",
-     "bias": "right",
-     "lead": "Colorado authorities say an arrest has been made in the decades-old killing of a 15-year-old cheerleader who disappeared after a basketball game."
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "bias": "center",
+     "lead": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
     },
     {
-     "name": "AP News",
+     "name": "New York Times",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONGhwUHZTV0xLZTRvdEl0dnBpV1Q5VTl5WVI5SC1URDI0M0l5WkktTUgxX19RRjFLbEdjSHhSVGprdmhFX2I5UXUycHVMMXlCN1E5LUwxT041NF80aVNPSDVELUFUYlMxbWlCdkJWenNtd0E0T0lKZ0dfakRiaDFiU1VkMDlXNm1fNm5RMGNFV1pGZ2cxOEE?oc=5",
-     "title": "Man arrested in 1970 killing of teen in Colorado",
+     "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+     "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
      "bias": "lean-left",
-     "lead": ""
+     "lead": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia."
     }
    ]
   },
   {
-   "id": "fc98a45d1ec7",
+   "id": "a9322accb923",
    "sources": [
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/",
-     "title": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
-     "bias": "center",
-     "lead": "President Trump on Sunday announced a plan to bar transfers of money from the United States to Somalia, citing alleged welfare fraud by the Somali community in the U.S. “[Former President] Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American..."
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171?cmp=rss",
+     "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
+     "bias": "unrated",
+     "lead": "Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway."
     },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "bias": "unrated",
+     "lead": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+     "bias": "center",
+     "lead": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+    }
+   ]
+  },
+  {
+   "id": "808fd736818a",
+   "sources": [
     {
      "name": "BBC News",
      "country": "UK",
@@ -750,6 +520,156 @@
      "country": "UK",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
      "title": "Trump seeks to ban remittances from US to Somalia",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "d0167b9d2eb2",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html",
+     "title": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
+     "bias": "lean-left",
+     "lead": "Speaking on “The Charlie Kirk Show,” the president’s son echoed JD Vance’s criticism of the Iran war while defending much of his father’s broader agenda."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece",
+     "title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
+     "bias": "unrated",
+     "lead": "The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation"
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wVk5Dek1LUTk3V2t2cml3Q0lRWEhETXdYUzNTaUtrYW9ZYU5ybFVkbFduc3ZvV3VVTDVXMkl1NktRX3l6OU56M0h2MA?oc=5",
+     "title": "Donald Trump",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "5a91d6a9abc8",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338?cmp=rss",
+     "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
+     "bias": "unrated",
+     "lead": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government that has fueled speculation about a possible U.S. military intervention."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/27/world-news/dominican-republic-seizes-70k-diesel-gallons-from-cuba-bound-ship/",
+     "title": "Dominican Republic seizes 70K diesel gallons from Cuba-bound ship",
+     "bias": "lean-right",
+     "lead": "The move follows the Trump administration's increased pressure on Cuba."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5",
+     "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "7d7d4d496668",
+   "sources": [
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/26/world-news/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution/",
+     "title": "20 women killed during food distribution stampede day after 19 died in Christmas stampede in Nigeria",
+     "bias": "lean-right",
+     "lead": "The tragedy comes one day after a stampede that killed 19 people during a Christmas charity event."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+     "title": "More than 50 people killed in three crushes in Nigeria",
+     "bias": "unrated",
+     "lead": "More than 50 people have been killed in three crushes in Nigeria over the Christmas period."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOREpmTGh4QTd2NUlSZVhzUzBvSlJuRGh6SWhXY3pyOUppV240TXl1RWJja3lrNTJpRUdfZDYxcnhMU3lzUXBHeS1OVUxURU9NbHFIV0ljdW5NRjg3VGotblNDeEFWMVR3eGc3Z1NBWGxFTzNhRk1qZ2pHS2x6d3JGS2FXVFB5UHNqbUtkQVY0MWhRVVFicEx0X25FVQ?oc=5",
+     "title": "A third stampede in Nigeria in 2 days kills 12 people",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "bd8714276d00",
+   "sources": [
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/blog-sydney-hobart-yacht-race-finish-2026/107540926",
+     "title": "Tribeca Loyal takes out Sydney Hobart win, as it happened",
+     "bias": "unrated",
+     "lead": "The supermaxi pulled far ahead of its competition to power to a speedy finish in Hobart, taking out Line Honours for 2026."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia?traffic_source=rss",
+     "title": "Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia",
+     "bias": "lean-left",
+     "lead": "Olympic champion Tom Slingsby helps Tribeca Loyal take line honours in one of the world's toughest ocean races."
+    }
+   ]
+  },
+  {
+   "id": "b84f415897b2",
+   "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/",
+     "title": "Sanders calls for immediate AI regulation, stresses ‘urgency of the moment’",
+     "bias": "center",
+     "lead": "Sen. Bernie Sanders (I-Vt.) renewed his calls for Congress to pass an immediate AI guardrail regulation, stressing that lawmakers needed to meet the “urgency of the moment.” “Now, what I got to tell you, the good news is, in the House and the Senate, all over this country, people are aware that we're facing a..."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
+     "title": "Bernie Sanders calls for urgent guardrails on AI",
+     "bias": "lean-left",
+     "lead": "Senator Bernie Sanders has renewed his calls for the US Congress to pass an immediate AI ‘guardrail regulation’ bill."
+    }
+   ]
+  },
+  {
+   "id": "71aad5035fba",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/27/us/court-blocks-construction-of-border-wall.html",
+     "title": "Appeals Court Temporarily Blocks Border Wall in Fight Over Tribal Rights",
+     "bias": "lean-left",
+     "lead": "An appellate panel temporarily halted the building of the barrier, which was scheduled to begin on Sunday. A binational tribe has refused to allow access to its roads for the wall’s construction."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSDhQaWU1TkJOSTVIc2NrYTJkbHMxRnhFeF9rbmFxUk14ajA2dVV1Uzc0ZGZhdjBENllxMWxMNnN0a1VfQzhvNVotUFI0R0IwNUxJbWRleFBSUGhiakxrY19IRzlOSmk5MmVnTjlSUldDTkRWYmNkUGJCQkRXejZBYVJMeWwyZzZYSk9SeUc0cWhjclhManVCTlpOSGpycWI4TndlS0huZUtrMHZBUHFVOUVRQWVpVGMyQTdIUA?oc=5",
+     "title": "US court temporarily blocks border wall opposed by Native Americans",
      "bias": "center",
      "lead": ""
     }

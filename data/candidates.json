@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28T01:36:51.939Z",
+ "generatedAt": "2026-12-28T04:24:57.539Z",
  "stories": [
   {
-   "id": "2c9e764db6ad",
+   "id": "3bd9abef7ace",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -55,69 +55,8 @@
    ]
   },
   {
-   "id": "865fdfc7da76",
+   "id": "d0a817cfd861",
    "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
-     "title": "Hezbollah warns commander’s killing will have ‘dangerous consequences’",
-     "bias": "unrated",
-     "lead": "Hezbollah warned on Sunday that Israel’s killing of the group’s military commander would have “dangerous consequences”, while also vowing to keep up long-running protests against government efforts to disarm it. Hezbollah’s backer Iran called Saturday’s deadly strike on commander Bilal Abu Issa, also known as Mohammad Ali Sharaf, a “terrorist act”, while Lebanon’s president condemned the latest Is…"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
-     "title": "Hezbollah commander killed near Beirut",
-     "bias": "unrated",
-     "lead": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death of its senior commander, condemning what it called a “treacherous Israeli attack”, and said a funeral…"
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205?cmp=rss",
-     "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
-     "bias": "unrated",
-     "lead": "Israel's military says it struck a senior member of Hezbollah's military wing near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in months. Israel also carried out a series of strikes in eastern Lebanon in what Lebanese President Joseph Aoun called a \"dangerous escalation.\""
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-     "bias": "unrated",
-     "lead": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-     "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-     "bias": "lean-left",
-     "lead": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/three-israeli-strikes-target-beiruts-southern-suburbs-two-lebanese-security-sources-say",
-     "title": "Three Israeli strikes target Beirut's southern suburbs, two Lebanese security sources say",
-     "bias": "unrated",
-     "lead": "Dec 28 - Three Israeli strikes targeted Beirut's southern suburbs, a Hezbollah stronghold known as Dahiyeh, two Lebanese security sources told Reuters on Monday."
-    }
-   ]
-  },
-  {
-   "id": "271fc857b628",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
-     "title": "At least 21 killed in Cameroon crowd crush before French rapper’s show",
-     "bias": "unrated",
-     "lead": "At least 21 people were crushed to death and 31 injured as crowds entered a stadium in Cameroon’s capital where a French rapper was set to perform, the office of the country’s prime minister said on Sunday. The 27-year-old artist Tiakola, who is on a regional tour to promote his new album, had not performed after the deadly crush took place late on Saturday at the Ngoa-Ekelle military stadium, wit…"
-    },
     {
      "name": "ABC News (Australia)",
      "country": "Australia",
@@ -125,6 +64,14 @@
      "title": "Concert stampede kills 21 people in Cameroon",
      "bias": "unrated",
      "lead": "The stampede happened late on Saturday evening in the capital Yaoundé as thousands of fans headed for the concert, part of French rapper Tiakola's African tour to promote his latest album."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+     "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+     "bias": "lean-left",
+     "lead": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and holiday packages."
     },
     {
      "name": "CBC News",
@@ -135,14 +82,6 @@
      "lead": "A stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead and 31 others injured, authorities said Sunday."
     },
     {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876",
-     "title": "At least 21 die in stampede before rapper's concert, say authorities",
-     "bias": "unrated",
-     "lead": "At least 21 people have been killed in a stampede ahead of a concert in Cameroon’s capital, the country's prime minister's office has said."
-    },
-    {
      "name": "The Hindu",
      "country": "India",
      "url": "https://www.thehindu.com/news/international/several-dead-in-crowd-crush-at-rapper-concert-in-cameroon/article71863133.ece",
@@ -151,17 +90,25 @@
      "lead": "The concert had been due to take place on Saturday ‌(December 26, 2026) evening at a military stadium in the capital Yaounde"
     },
     {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-     "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+     "title": "Third Christmas stampede in Nigeria kills 12",
      "bias": "lean-left",
-     "lead": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out."
+     "lead": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/organisers-of-french-rappers-show-in-cameroon-arrested-after-at-least-21-die-in-crowd-crush",
+     "title": "Organisers of French rapper’s show in Cameroon arrested after at least 21 die in crowd crush",
+     "bias": "unrated",
+     "lead": "The authorities said the organisers were apprehended “for the purposes of the investigation”."
     }
    ]
   },
   {
-   "id": "990cd9dc0e72",
+   "id": "e109fb1d9476",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -214,16 +161,61 @@
    ]
   },
   {
-   "id": "0aa970d3ef86",
+   "id": "ceda563aca99",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
-     "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+     "title": "Hezbollah commander killed near Beirut",
      "bias": "unrated",
-     "lead": "Democratic lawmakers and some Republicans voiced alarm over the weekend at the possibility that President Donald Trump will take military action against Cuba amid tensions heightened by the presence of a US warship off the island’s coast. The lawmakers said an attack without congressional approval would be illegal and could plunge the United States into another costly war, following the US-Israeli…"
+     "lead": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death of its senior commander, condemning what it called a “treacherous Israeli attack”, and said a funeral…"
     },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205?cmp=rss",
+     "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
+     "bias": "unrated",
+     "lead": "Israel's military says it struck a senior member of Hezbollah's military wing near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in months. Israel also carried out a series of strikes in eastern Lebanon in what Lebanese President Joseph Aoun called a \"dangerous escalation.\""
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+     "bias": "unrated",
+     "lead": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+     "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+     "bias": "lean-left",
+     "lead": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948",
+     "title": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
+     "bias": "unrated",
+     "lead": "Israel has warned it will strike its enemies \"with an iron fist and without mercy\" after killing Hezbollah's chief of staff in Lebanon."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+     "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+     "bias": "right",
+     "lead": "The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became prime minister."
+    }
+   ]
+  },
+  {
+   "id": "b7a3b6c67a42",
+   "sources": [
     {
      "name": "France 24",
      "country": "France",
@@ -251,10 +243,10 @@
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/maldives-reverses-christmas-ban-after-us-backlash/article71862328.ece",
-     "title": "Maldives reverses Christmas ban after U.S. backlash",
+     "url": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece",
+     "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
      "bias": "unrated",
-     "lead": "The Ministry of Islamic Affairs and Endowments sparked concern this week after issuing an order prohibiting public displays of non-Islamic religious symbols, gatherings and celebrations"
+     "lead": "House Minority Leader Hakeem Jeffries, a New York Democrat who will become House speaker when ​his party takes control of Congress on January 3, ‌called any military strike against Cuba a war of aggression"
     },
     {
      "name": "Reuters",
@@ -263,20 +255,73 @@
      "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
      "bias": "center",
      "lead": ""
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+     "title": "What are the Trump administration's goals with Cuba?",
+     "bias": "lean-left",
+     "lead": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in Cuba."
     }
    ]
   },
   {
-   "id": "b984d9e8b4df",
+   "id": "96a2f69e72bd",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
-     "title": "Trump seeks to ban money transfers from US to Somalia",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+     "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
      "bias": "unrated",
-     "lead": "US ⁠President Donald Trump posted on ⁠Sunday that he would soon ⁠issue an executive order to ban remittances from the United States to Somalia, alleging, without offering evidence, that money sent to the African country by Somali immigrants was routinely reaching “criminals, terrorists, and radical jihadists”. “To stop these scammers, and ‌protect American National Security, I am directing my Admi…"
+     "lead": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along the front line has stagnated."
     },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319?cmp=rss",
+     "title": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries",
+     "bias": "unrated",
+     "lead": "Ukrainian President Volodymyr Zelenskyy said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included a 48-hour ceasefire that ended on Christmas Day."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/russian-strikes-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+     "title": "Russian strikes kill 12 in Ukraine as European nations report drone crashes and incursions",
+     "bias": "unrated",
+     "lead": "Kyiv mayor said that one person was killed in the Ukrainian capital when a Russian drone hit a five-story apartment block."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
+     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
+     "bias": "unrated",
+     "lead": "Zelenskyy said that a Russian drone attack had partially destroyed a Red Cross warehouse in Ukraine’s Odesa region"
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
+     "title": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "f7455d0eb699",
+   "sources": [
     {
      "name": "The Hill",
      "country": "US",
@@ -316,73 +361,147 @@
      "title": "Trump seeks to ban remittances from U.S. to Somalia",
      "bias": "unrated",
      "lead": "Mr. Trump ‌has singled out Somali refugees ​for criticism repeatedly during his second term in the White House"
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
+     "title": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
+     "bias": "right",
+     "lead": "President Donald Trump says an executive order will ban remittances from the United States to Somalia, claiming the money transfers fund criminals and terrorists."
     }
    ]
   },
   {
-   "id": "412a3c5c03ae",
+   "id": "fb366a08b50e",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
-     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
+     "title": "What to know about rising tensions between the U.S. and Cuba",
      "bias": "unrated",
-     "lead": "Russian attacks across Ukraine killed 12 people, officials said on Sunday, as neighbouring countries reported drone incursions and crashes. Four people were killed in Ukraine’s frontline Donetsk region, local head Vadym Filashkin said, with strikes partially destroying two blocks of flats and damaging 10 more. Another four people were killed in Russian attacks on the northeastern Kharkiv region, t…"
+     "lead": "The U.S. Military is conducting maritime and amphibious training exercises in the Caribbean Sea and has announced plans to send additional personnel and resources to the U.S. naval base at Guantanamo Bay"
     },
     {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
-     "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
-     "bias": "unrated",
-     "lead": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along the front line has stagnated."
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "title": "Why are tensions high between the US and Cuba right now?",
+     "bias": "center",
+     "lead": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+     "bias": "lean-left",
+     "lead": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island."
     },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/russian-strikes-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
-     "title": "Russian strikes kill 12 in Ukraine as European nations report drone crashes and incursions",
+     "url": "https://www.straitstimes.com/world/united-states/explainer-what-to-know-about-rising-tensions-between-the-us-and-cuba",
+     "title": "Explainer: What to know about rising tensions between the US and Cuba",
      "bias": "unrated",
-     "lead": "Kyiv mayor said that one person was killed in the Ukrainian capital when a Russian drone hit a five-story apartment block."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
-     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
-     "bias": "unrated",
-     "lead": "Zelenskyy said that a Russian drone attack had partially destroyed a Red Cross warehouse in Ukraine’s Odesa region"
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
-     "title": "Russian drone strikes on Ukraine's Kyiv kill one, four dead in other regions",
-     "bias": "center",
-     "lead": ""
+     "lead": "Ties are at lowest point in decades amid Trump's new curbs bocking nearly all oil imports to Cuba."
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
-     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw?oc=5",
+     "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
      "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "521270a5c79b",
+   "id": "d8dd52663d5c",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
-     "title": "Pro-Netanyahu supporters clash with police, set fires",
+     "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+     "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
      "bias": "unrated",
-     "lead": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netanyahu clashed with police during demonstrations in Tel Aviv, leaving dozens injured, including at least 31 security personnel. Netanyahu has accused his successo…"
+     "lead": "Bangladesh’s ousted prime minister Sheikh Hasina pressed ahead with plans to return from exile in India on Monday, despite facing a death sentence and threats of immediate arrest. Authorities tightened security at the Benapole border crossing as her Awami League party urged supporters to gather, raising fears of renewed unrest."
     },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece",
+     "title": "Former Bangladesh PM Sheikh Hasina arrives in Kolkata | LIVE",
+     "bias": "unrated",
+     "lead": "Notwithstanding a death sentence she faces in her country, Hasina vowed to cross into Bangladesh via the Petrapole-Benapole frontier from West Bengal"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+     "bias": "center",
+     "lead": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+     "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+     "bias": "lean-left",
+     "lead": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5",
+     "title": "Ousted former Bangladesh PM Hasina nears border for risky return",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "b6d5069fc664",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3379483/japan-executes-killer-behind-2016-care-centre-mass-murder-19",
+     "title": "Japan executes killer behind care centre mass murder of 19",
+     "bias": "unrated",
+     "lead": "Japan on Monday executed two death row inmates, including a man convicted of a 2016 mass murder at a care centre near Tokyo, justice officials said. Satoshi Uematsu was convicted of killing 19 people and injuring 26 at the Yamayuri-en residential centre near Tokyo in a case that horrified the country. During the investigation and trial, Uematsu, a former employee of the care centre, repeatedly sai…"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/japan-executes-two-death-row-inmates-including-2016-care-home-killer/article71863844.ece",
+     "title": "Japan executes two death row inmates including 2016 care home killer",
+     "bias": "unrated",
+     "lead": "One of them was Satoshi Uematsu, who was convicted of killing 19 people and injuring 26 at the Yamayuri-en residential centre near Tokyo"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+     "title": "Japan executes two death-row inmates, local media report",
+     "bias": "lean-left",
+     "lead": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmQwUEUxblhtMUxPXzcwTmRFYl9WUzE5SW4tb01Genc3Tk82N0JyM2xqeFAyY1VrT0hFUGdDaDRTNGljWEx0dk5lN3FtNGlvcFlOWU5JUUJwT1RUejhCZXozaVdnSWU1TkZzX1NqRGotSWZOS3BkNFJJc0hidEFIMElNVGxicmRJYkdj?oc=5",
+     "title": "Japan executes 2 death row inmates including 2016 care home killer",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "bec72cc4897d",
+   "sources": [
     {
      "name": "CBC News",
      "country": "Canada",
@@ -414,109 +533,11 @@
      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
      "bias": "center",
      "lead": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-     "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-     "bias": "center",
-     "lead": ""
     }
    ]
   },
   {
-   "id": "fb366a08b50e",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
-     "title": "What to know about rising tensions between the U.S. and Cuba",
-     "bias": "unrated",
-     "lead": "The U.S. Military is conducting maritime and amphibious training exercises in the Caribbean Sea and has announced plans to send additional personnel and resources to the U.S. naval base at Guantanamo Bay"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-     "title": "Why are tensions high between the US and Cuba right now?",
-     "bias": "center",
-     "lead": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/explainer-what-to-know-about-rising-tensions-between-the-us-and-cuba",
-     "title": "Explainer: What to know about rising tensions between the US and Cuba",
-     "bias": "unrated",
-     "lead": "Trump has kept a low profile while repeating, “We’ll see what happens,” as fears grow over US military action against Cuba."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-     "bias": "lean-left",
-     "lead": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw?oc=5",
-     "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "e296fbc75441",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
-     "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
-     "bias": "unrated",
-     "lead": "Bangladesh’s ousted prime minister Sheikh Hasina pressed ahead with plans to return from exile in India on Monday, despite facing a death sentence and threats of immediate arrest. Authorities tightened security at the Benapole border crossing as her Awami League party urged supporters to gather, raising fears of renewed unrest."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
-     "title": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
-     "bias": "unrated",
-     "lead": "Cultural organisation erects stage in Petrapole for Sheikh Hasina’s address; Awami League yet to confirm if it will take place"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-     "bias": "center",
-     "lead": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
-     "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
-     "bias": "lean-left",
-     "lead": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
-     "title": "India's West Bengal promises security for Sheikh Hasina, Bangladesh vows to arrest her",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "24bebb03eb8b",
+   "id": "f1b3c88f580b",
    "sources": [
     {
      "name": "NPR",
@@ -525,14 +546,6 @@
      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
      "bias": "lean-left",
      "lead": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-     "title": "Ebola cases soar to 14,000 in DR Congo",
-     "bias": "lean-left",
-     "lead": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak."
     },
     {
      "name": "Deutsche Welle",
@@ -561,16 +574,8 @@
    ]
   },
   {
-   "id": "0c780a1abe73",
+   "id": "029ab46b392c",
    "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
-     "title": "100 arrested, 31 police injured in Israel’s anti-government riots",
-     "bias": "unrated",
-     "lead": "According to a police statement, 31 officers were wounded during December 26 protest, while a police horse was injured by a sharp object; A police vehicle was also set ablaze, the second such incident in Tel Aviv in a week."
-    },
     {
      "name": "New York Post",
      "country": "US",
@@ -607,45 +612,8 @@
      "name": "AP News",
      "country": "US",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
-     "title": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
+     "title": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news",
      "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "1832b840a10f",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379459/nepal-helicopter-crash-kills-4",
-     "title": "Nepal helicopter crash kills 4",
-     "bias": "unrated",
-     "lead": "A helicopter crashed in eastern Nepal on Sunday, killing all four people aboard, including the pilot, police said. Nepal has a woeful track record on aviation safety and the Himalayan republic has suffered a spate of deadly light plane and helicopter crashes over the decades. The helicopter, operated by the private company Simrik Air, was heading to a hydropower plant in Dolakha district from the …"
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/nepal-helicopter-accident-updates/article71861507.ece",
-     "title": "At least four killed as Simrik Air helicopter crashes in Nepal’s Dolakha",
-     "bias": "unrated",
-     "lead": "The helicopter, bearing call sign 9N-AKD, reportedly struck a cable bridge connecting Lamabagar with Riku in Gaurishankar Rural Municipality before crashing. The exact circumstances of the accident have not been established"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-     "title": "Helicopter crash in Nepal kills all four on board",
-     "bias": "lean-left",
-     "lead": "The aircraft was carrying workers and construction supplies to a hydroelectric power project."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5",
-     "title": "Four killed in Nepal helicopter crash",
-     "bias": "center",
      "lead": ""
     }
    ]
@@ -696,6 +664,64 @@
    ]
   },
   {
+   "id": "56b7cf04088e",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi",
+     "title": "Japan’s education minister quits in second cabinet exit under Takaichi",
+     "bias": "unrated",
+     "lead": "Japan’s education ⁠minister, Yoshihiro Seki, resigned on Monday to become the second minister to leave Prime Minister ‌Sanae Takaichi’s cabinet. Seki had been under fire for months over his political fundraising. He drew criticism after admitting to having invited bureaucrats to his political fundraising parties from 2024 to 2026 and asking them to explain policy matters to corporate representativ…"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/japanese-education-minister-resigns-over-fundraising-scandal/article71863827.ece",
+     "title": "Japanese Education Minister resigns over fundraising scandal",
+     "bias": "unrated",
+     "lead": "Grilled in parliament by opposition lawmakers since the issue surfaced in October, Seki had apologised over the incidents"
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5",
+     "title": "Japanese education minister resigns over fundraising scandal, second cabinet exit",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "f2d1276ff000",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/americas/20261228-haiti-2027-elections-former-presidents-barred",
+     "title": "Haiti bars two former presidents and slain leader’s widow from 2027 elections",
+     "bias": "unrated",
+     "lead": "Haiti’s electoral council on Sunday barred former presidents Michel Martelly and Jocelerme Privert and Martine Moise, widow of assassinated president Jovenel Moise, from running in next year’s elections. The council approved 19 of 31 presidential candidates. Those excluded can appeal before the final list is published on January 18."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/haiti-omits-former-president-from-candidate-list-for-2027-presidential-election",
+     "title": "Haiti omits former president from candidate list for 2027 presidential election",
+     "bias": "unrated",
+     "lead": "PORT-AU-PRINCE, Dec 27 - Haiti's electoral council has excluded former President Michel Martelly and other prominent figures from a list of candidates for next year's presidential election, as the country struggles to restore democratic rule amid widespread gang violence."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxXQVc1VFdLbkNMY1psckc2MEZlSmtaTUU0b1pWYW9UZEJMaGJ1UkpPQ2xzelhKamZoc0lIN1dPXy1KbFdXdjdTTm05dU56ZVowdjhoemFtUFMxRWZLc2Y4V1dDaXNwUjNVdjZnUkk5dWNMYkRzVzJMcmNCUXZtWGRPYUh4SHVIdTQyaWFuc3F4dFpUdUNGN0daUFZtOXZxR1E2clJKcFFibURzOHp1ZjdPZm9ESjJFRmNTdklB?oc=5",
+     "title": "Haiti omits former president from candidate list for 2027 presidential election",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
    "id": "53744776ccb6",
    "sources": [
     {
@@ -712,7 +738,7 @@
      "url": "https://www.straitstimes.com/world/middle-east/us-asked-iran-for-direct-talks-says-senior-iranian-official",
      "title": "US asked Iran for direct talks, says senior Iranian official",
      "bias": "unrated",
-     "lead": "US Vice-President J.D. Vance’s invitation for direct talks, sent three weeks ago, included a WhatsApp number, says an Iranian official."
+     "lead": "The reported overture comes amid a US-Iran deadlock over Tehran’s nuclear programme and security guarantees."
     },
     {
      "name": "Reuters",
@@ -749,64 +775,6 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWc2M1JoMHVxc28yNnUzcVJTMHVqaGZicUNiWEFXZndKWllzNEc3R3RjRWtBMGs1ZXFkSjNHRTl5Q2NGQUNIMDdWcVd5WXhnRVZQTi1BallnRW1NZjFwLVFKQkpkNVpoQVEtN2MxbngzWExvdjN0aWN3T3dxTS1kbW1UVlFtQVpjSmE3elFPSy12MUpDWGRna3Bn?oc=5",
      "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
      "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "34e492f67423",
-   "sources": [
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Fact check: Did you fall for these viral fakes in 2026?",
-     "bias": "unrated",
-     "lead": "From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in 2026. Here are the narratives that defined the year."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/good-news-you-may-have-missed-in-2026/",
-     "title": "Good news you may have missed in 2026",
-     "bias": "lean-left",
-     "lead": "There was much good news this past year that only managed to make smaller headlines. David Pogue catches us up on some of 2026's best underreported stories."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-28-2026",
-     "title": "While You Were Sleeping: 5 stories you might have missed, Dec 28, 2026",
-     "bias": "unrated",
-     "lead": "While You Were Sleeping: 5 stories you might have missed, Dec 28, 2026"
-    }
-   ]
-  },
-  {
-   "id": "f177361eeddd",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iran-backed-militia",
-     "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-     "bias": "unrated",
-     "lead": "Dec 27 - Iraq appointed new commanders to its navy and air defence forces on Sunday, the state news agency reported, amid escalating tensions between Prime Minister Ali al-Zaidi's government and the powerful Iran-backed armed group Kataib Hezbollah."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iran-backed-militia/article71862664.ece",
-     "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-     "bias": "unrated",
-     "lead": "The appointments come a day after Iraq raised its ‌security and military readiness to the highest level following threats by the group against Zaidi's business partners and a warning to residents near ‌the U.S. embassy in Baghdad to move away"
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5",
-     "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-     "bias": "center",
      "lead": ""
     }
    ]

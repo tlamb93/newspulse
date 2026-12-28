@@ -1,108 +1,151 @@
-# Briefing candidates, collected 2026-12-28T16:09:44.386Z
+# Briefing candidates, collected 2026-12-28T19:15:27.813Z
 
-## c8d11debc05f
-0. South China Morning Post (Hong Kong): US strike on Cuba raises questions over Trump’s wider ambitions in western hemisphere
-   The US military strike on Cuba on Monday after weeks of sabre rattling sent shock waves around the globe, an operation that US President Donald Trump described as “completely successful” and that several world leaders condemned. The split screen epitomises the Trump presidency, keen to break tradition, plough through norms even as it brushes aside multilateralism and democratic norms in pursuit of…
-1. The Hill (US): Trump on Cuba: 'We may go all the way'
-   President Trump warned Cuba on Monday that broader military attacks could be coming if discussions between the U.S. and Cuba don’t progress quickly. “Now we'll be talking,” Trump said, adding that Secretary of State Marco Rubio “in particular” will be engaging with the Cuban government. “I will be probably talking to the leadership, and we'll...
-2. CBC News (Canada): Senior Hezbollah figure killed in Israeli strike near Beirut
-   Israel's military says it struck a senior member of Hezbollah's military wing near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in months. Israel also carried out a series of strikes in eastern Lebanon in what Lebanese President Joseph Aoun called a "dangerous escalation."
-3. France 24 (France): US strikes Cuba: Military response would be 'suicide' for regime
-   The US has attacked a military shipyard in Cuba, with President Donald Trump saying the strike was aimed at destroying the island nation's drone and missile programme. We discuss this with our guest Christopher Sabatini, director of Chatham House's Latin America Programme.
-4. Straits Times (Singapore): Trump's Cuba strikes defy voters' midterm rebuke
-   PALM BEACH, Florida, Dec 28 - President Donald Trump's decision to bomb Cuba on Monday has offered a decisive answer to the question of whether his party's crushing midterm defeat would curb his appetite for military intervention abroad.
-5. Deutsche Welle (Germany): Israel hits east Lebanon after strike kills Hezbollah leader
+## f0beb82b24ed
+0. South China Morning Post (Hong Kong): Trump’s Cuba strikes trigger global backlash
+   Governments across Latin America, Europe and Asia on Monday condemned the US bombing of a naval shipyard in Havana, and some of Washington’s own allies said it broke international law. US President Donald Trump said the shipyard was used to build and test attack drones that could threaten the US. Cuba is the third country he has attacked this year after Venezuela and Iran. Cuba said it held no off…
+1. New York Post (US): Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips
+   Megaspeed International, which is at the center of a US investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips. Singapore police said the cloud-computing firm faces two charges alleging the transfer of 576 servers containing Nvidia’s advanced chips to another Singapore fir…
+2. CBC News (Canada): What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?
+   As world leaders react to U.S. military strikes on Cuba, U.S. President Donald Trump has cited his administration's push to exert American dominance in the western hemisphere as part of his reasoning for the attack.
+3. Deutsche Welle (Germany): Israel hits east Lebanon after strike kills Hezbollah leader
    Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.
+4. ABC News (Australia) (Australia): Trump says Cuba faces 'overwhelming attack' if it retaliates against strike
+   The US president accuses Cuba of posing a direct threat to the US and claims "something would have happened" if he had not authorised a strike on its capital, Havana.
+5. Buenos Aires Times (Argentina): Trump launches 'precision strike' against Cuba
+   US president says United States launched a strike against Cuba's drone and missile programme, hitting a military facility and naval shipyard in Havana. Leer más
 
-## dbd48439228a
+## c53ba6bd325d
 0. South China Morning Post (Hong Kong): Inside the new US chip bill: what it targets, how China might retaliate, and what’s next
    Just three days after pledging to sign sweeping legislation tightening chip export controls on China, US President Donald Trump has reversed course. Calling the bill “ridiculous”, he said on Sunday he would neither sign nor veto it, allowing the measure to become law without his signature in early January. The back and forth underscores the delicate balancing act Washington faces: curbing China’s …
-1. CBC News (Canada): Trump says chips export control bill can become law, but he won't sign it
+1. The Hill (US): Trump signs major veteran benefits bill into law
+   President Trump on Monday signed a major veterans benefits package into law, extending benefits and compensation for veterans, families and caregivers. The Major Richard Star Take Care of America’s Veterans Act, a bill that received bipartisan support, will allow combat-wounded, medically retired veterans to receive retirement pay and disability compensation simultaneously without facing any penal…
+2. CBC News (Canada): Trump says chips export control bill can become law, but he won't sign it
    A package of new export controls, including tougher requirements for highly advanced computer chips leaving the U.S., will become law on Jan. 1 after President Donald Trump said Sunday he would refuse to sign the legislation but would allow it to move forward.
-2. Wall Street Journal (US): With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan
-   Trump’s protest against legislation intended to keep China from getting advanced semiconductors raised the prospect that U.S. relationships with Beijing and Taiwan are in trouble.
 3. The Hindu (India): Donald Trump won’t sign China AI chip Bill but will let it become law
    The U.S. President called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on U.S. technology
 4. BBC News (UK): Trump says he will not sign bill that puts tight limits on AI chip exports
    Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
-5. CBS News (US): Trump says he won't sign chip export bill, but will allow it to move forward
-   The bill, known as the Export Controls Modernization Act, aims to stem the flow of advanced chips to China and other countries, while improving oversight of the chips.
+5. Wall Street Journal (US): With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan
+   Trump’s protest against legislation intended to keep China from getting advanced semiconductors raised the prospect that U.S. relationships with Beijing and Taiwan are in trouble.
 
-## e40d57650588
-0. France 24 (France): Serbia election: Who is Radomir Saicic, the declared winner?
-   Official results are yet to be released in Serbia's presidential election, but the Student List has declared a sweeping victory for its candidate, Radomir Saicic. The announcement comes just two months after the movement brought an end to Aleksandar Vucic's 14-year political dominance. The 65-year-old former chemistry professor celebrated what he described as the first election in a long time to b…
-1. Straits Times (Singapore): Landslide win in Serbia's presidential vote underlines student movement's ascendancy
-   BELGRADE, Dec 28 - Radomir Saicic's landslide win in Serbia's presidential election on Sunday has underscored the ascendancy of the country's student-led movement following its October parliamentary triumph, boosting supporters' hopes for reform and progress on EU accession.
-2. Deutsche Welle (Germany): Serbia's student movement declares victory in presidential election
-   Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.
-3. BBC News (UK): Serbia's student-led movement declares victory in presidential election
-   Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
-4. Al Jazeera (Qatar): Who is Radomir Saicic, Serbia’s new president?
-   Chemistry professor's decisive first-round victory caps change of power in Serbia.
-5. AP News (US): Early official tally confirms Students List candidate Saicic won Serbia presidency
+## ee8c537b403e
+0. South China Morning Post (Hong Kong): Finnish president says Putin blames ‘technical malfunction’ for missile entering Finland
+   Finnish President Alexander Stubb said on Monday that Russian counterpart Vladimir Putin told him a Russian cruise missile downed over Finland last week had entered the Nordic country’s airspace due to a “technical malfunction”. Stubb said in a statement that the two leaders had spoken by phone at Putin’s initiative, and that key allies had been informed before the call. “President Putin acknowled…
+1. CBC News (Canada): Putin apologizes to Finland president for Russian missile incursion, blames technical fault
+   Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.
+2. Straits Times (Singapore): Russia’s Putin admits Finland missile incursion, blames technical fault
+   Putin confirmed that a Russian AN-124 military aircraft had entered Finnish airspace for about three minutes and apologised to Finland in a phone call.
+3. The Hindu (India): Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv
+   Russia's Defence Ministry said that air defences downed 198 Ukrainian drones overnight, as Kyiv's forces target military plants and oil refineries
+4. Al Jazeera (Qatar): Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland
+   Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.
+5. AP News (US): Putin confirms Russian missile crossed into Finland last week in ‘unintentional’ incident
 
-## d82cf3e116a4
-0. France 24 (France): Bangladesh: Who is Sheikh Hasina, the former PM barred from returning to her own country?
-   Ousted Bangladeshi Prime Minister Sheikh Hasina is unlikely to make another attempt ​to return home until the government changes, her son told Reuters on December 28, after she said she was turned back from a heavily fortified land border crossing by Bangladeshi authorities.
-1. The Hindu (India): Sheikh Hasina exile timeline: From 2024 ouster to December 28 return to Bangladesh
-   Bangladesh has called the deposed prime minister’s planned entry “illegal”; here’s a timeline detailing Sheikh Hasina’s exile in India and planned return to her home country.
-2. New York Times (US): Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says
-   Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town with great fanfare but could not cross into her homeland.
-3. Sky News (UK): Ousted PM vows to try again after failed attempt to return to Bangladesh
-   Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India.
-4. Al Jazeera (Qatar): Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile
-   Ousted leader facing a death sentence says she will 'try again next month' after she was refused entry to Bangladesh.
-5. BBC News (UK): Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh
-   Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.
+## 58b3202377ed
+0. South China Morning Post (Hong Kong): US strike on Cuba brings anxiety to Havana and jubilation to Miami
+   In Havana, residents heard explosions. In Miami, Cuban exiles took to the streets to dance. On opposite sides of the Florida Straits, Monday’s US military strike on Cuba unfolded against dramatically different backdrops. Residents of the Cuban capital reported hearing at least six explosions coming from the city’s port in the early hours of Monday, as American fighter jets struck a naval shipyard …
+1. Straits Times (Singapore): Miami's Little Havana erupts in celebration after US strikes on Cuba
+   MIAMI, Dec 28 - Waving Cuban and US flags, singing Cuba's national anthem and chanting \"long live free Cuba,\" crowds of people took to the streets of Miami's Little Havana neighborhood before dawn on Monday to celebrate US military strikes on the communist-run island.
+2. CBS News (US): How Cubans in Miami are reacting to U.S. military action
+   Cubans in Miami gathered in the city's Little Havana district following reports of U.S. military action at the Port of Havana in Cuba. Cristian Benavides reports.
+3. BBC News (UK): 'Freedom': People in Miami's Little Havana celebrate US strike on Cuba
+   Crowds gathered overnight in Miami's Little Havana neighbourhood.
+4. Al Jazeera (Qatar): Cubans in Miami celebrate US strikes on Cuba
+   Cubans in Miami celebrate US strikes on Cuba
+5. AP News (US): Hundreds celebrate US strikes on Cuba in Miami’s Little Havana neighborhood
 
-## 29a4c32f8517
-0. Straits Times (Singapore): Six people wounded in shooting at Sikh place of worship in California
-   Dec 28 - Six people were wounded in a shooting at a Sikh place of worship in California on Sunday, with the local sheriff's office saying the shooting appeared to be a targeted incident but its motives were being investigated.
-1. New York Times (US): 6 People Are Injured in Shooting at Sikh Temple in California
-   The authorities detained one person but have not established a connection to the shooting, in Northern California. The severity of the victims’ injuries was not immediately clear.
-2. The Hindu (India): Six injured in shooting at gurdwara in California; one arrested
-   The San Joaquin County Sheriff's Office said it was investigating a shooting at the Sikh temple on Manthey Road in French Camp
+## 8db2c2e42f2c
+0. South China Morning Post (Hong Kong): Shooting at California Sikh temple leaves 6 hospitalised
+   A shooting at a Sikh temple in Northern California left six people hospitalised on Sunday, authorities said on Monday. The shooting was reported at the Gurdwara Sri Guru Hargobind Sahib Ji in French Camp just after 5pm, the San Joaquin County Sheriff’s Office said. Six people were taken to an area hospital, according to police, but details of their injuries were not immediately available. Police h…
+1. Straits Times (Singapore): Six wounded in shooting at Sikh temple in California
+   Dec 28 - Six people were wounded in a shooting at a Sikh temple in Northern California on Sunday, authorities said, adding that they had detained a person for questioning but had yet to establish a motive for the attack.
+2. New York Post (US): Chaotic video shows aftermath of California Sikh temple mass shooting
+   The video, shared on TikTok, shows several members of the Sikh community lying on the ground, some appearing unresponsive, as others crouch beside them in an apparent attempt to help.
 3. Al Jazeera (Qatar): Sikh temple shooting in California leaves multiple injured
    Six people have been injured after a shooting occurred at a Sikh temple in California’s San Joaquin County.
-4. CBS News (US): Police investigate shooting at Sikh temple in California
+4. New York Times (US): 6 People Are Injured in Shooting at Sikh Temple in California
+   The authorities detained one person but have not established a connection to the shooting, in Northern California. The severity of the victims’ injuries was not immediately clear.
+5. CBS News (US): Police investigate shooting at Sikh temple in California
    Police are investigating an overnight shooting at a Sikh temple in San Joaquin County, California, that injured at least 6 people. Carter Evans reports.
-5. Fox News (US): Six injured in shooting at California Sikh temple, suspect arrested
-   Six people were injured Sunday in a shooting at a Sikh temple in California and one suspect has been arrested, authorities said.
 
-## 7e11dbc26642
-0. Straits Times (Singapore): Cameroon detains rap concert organizers after crowd crush kills 21
-   YAOUNDE, Dec 28 - Cameroon authorities have detained the organisers of a concert by French-Congolese rap artist Tiakola after a crowd crush at the event killed at least 21 people, the Central African country's communications ministry said.
-1. CBC News (Canada): At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities
+## f7824bd3ff11
+0. CBC News (Canada): At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities
    A stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead and 31 others injured, authorities said Sunday.
-2. Sky News (UK): At least 21 die in stampede before rapper's concert, say authorities
+1. Sky News (UK): At least 21 die in stampede before rapper's concert, say authorities
    At least 21 people have been killed in a stampede ahead of a concert in Cameroon’s capital, the country's prime minister's office has said.
-3. New York Times (US): At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon
+2. New York Times (US): At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon
    Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.
+3. BBC News (UK): Organisers detained after 21 die at Tiakola concert crush in Cameroon
+   Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.
 4. New York Post (US): At least 11 killed during stampede at French rapper’s concert
    The Minister of Territorial Administration Paul Atanga Nji has not shared an official death toll.
 5. Reuters (UK): At least 21 killed in Cameroon stadium crush ahead of concert
 
-## 722520482e58
-0. South China Morning Post (Hong Kong): The US attack on Cuba: what, where and why it was carried out
-   Smoke rising from a warehouse at a Cuban naval base gave a glimpse of a dramatic escalation in the Caribbean on Monday. Cuban President Miguel Diaz-Canel said one person was wounded in a US attack on the base in Havana but the full extent of the damage remained unclear. Nearly a year after the United States seized Venezuelan leader Nicolas Maduro in a military raid in Caracas, US President Donald …
-1. The Hill (US): Cuba orders US diplomats out of the country
-   Cuba’s foreign minister on Monday declared that U.S. diplomats will be ordered out of Havana, severing its remaining diplomatic ties with Washington in response to President Trump’s early-morning airstrike on the island. The U.S. military earlier had destroyed a military facility and naval shipyard in Havana after weeks of signaling intent to carry out an attack...
-2. Straits Times (Singapore): Cuba orders US diplomats out of Havana after early morning attack
-   Cuban Foreign Minister Bruno Rodriguez Parrilla announced the move at a press conference on Dec 28.
+## 52d9da575d6c
+0. NPR (US): Photos: See the aftermath and reaction to U.S. strikes on Cuba
+   President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.
+1. Al Jazeera (Qatar): Damage and destruction at Cuban site after US strikes
+   Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.
+2. Reuters (UK): Photos show aftermath of US strikes on Cuba
+3. New York Times (US): Cubans Report Strikes Targeted Industrial Site and Container Terminal
+   At least one person was injured, residents and workers at the industrial complex said.
+4. AP News (US): Havana falls silent after US strikes target a Cuban naval shipyard
 
-## 91deb51f93a6
-0. France 24 (France): US-Cuba: A history of tensions between two neighbours
-   Cuba-US diplomatic relations have been marked by tension and animosity for much of the past three-quarters of a century. The two neighbours are separated by just 90 miles (around 145 kilometres) at their closest point, but have never officially been at war with one another. Their relationship, however, has repeatedly brought them close to conflict. Solange Mougin looks back at decades of tensions …
-1. BBC News (UK): Why are tensions high between the US and Cuba right now?
-   A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
-2. AP News (US): A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate
+## b0d807c6eed3
+0. The Hindu (India): After failed attempt to return to Bangladesh, deposed PM Sheikh Hasina vows to try again
+   ‘It is only a matter of time; I will return to Bangladesh. Inshallah, I will come again,’ Ms. Hasina says, after a confrontation with a hostile mob gathered beyond the closed gates of the Bangladesh side of the border crossing
+1. New York Times (US): Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says
+   Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town with great fanfare but could not cross into her homeland.
+2. Sky News (UK): Ousted PM vows to try again after failed attempt to return to Bangladesh
+   Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India.
+3. BBC News (UK): Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh
+   Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.
+4. Reuters (UK): EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says
 
-## 1d7014d16b70
-0. New York Times (US): Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks
-   The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.
-1. The Hindu (India): Iran says it received ‘message’ from U.S. on direct talks
-   Tehran describes the communication as psychological warfare after reports that U.S. officials sought negotiations to avert further escalation
-2. Reuters (UK): US asked Iran for direct talks, says senior Iranian official
+## c4ed2789da88
+0. South China Morning Post (Hong Kong): Somalis ‘deeply concerned’ by Trump plan to ban money transfers from the US
+   Somalis said on Monday they were deeply concerned by the Trump administration’s plans to cut off money transfers from the United States. US President Donald Trump announced on Sunday that he would seek to ban international remittances to Somalia in his latest move against the country’s immigrant community. In a Truth Social post, Trump wrote: “Somali SCAMMERS... have looted BILLIONS in Welfare Dol…
+1. BBC News (UK): Trump says he plans to ban US cash transfers to Somalia
+   The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.
+2. Fox News (US): Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia
+   President Donald Trump says an executive order will ban remittances from the United States to Somalia, claiming the money transfers fund criminals and terrorists.
+3. Reuters (UK): Trump seeks to ban remittances from US to Somalia
+
+## 1a65d28cbdfd
+0. South China Morning Post (Hong Kong): Thai court suspends 25 senators in vote rigging case
+   Thailand’s Supreme Court accepted a petition from ⁠the Election Commission ⁠on Monday against 77 people ⁠accused of manipulating the Senate selection process in 2024, effectively suspending 25 sitting senators from their duties, a statement from the court said. The case stems from complaints by other ‌candidates about alleged irregularities during the June 2024 senate selection process, including …
+1. Al Jazeera (Qatar): Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case
+   The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.
+2. AP News (US): Thailand’s Supreme Court suspends 25 senators over alleged vote-rigging in 2024 Senate election
+
+## 91c545c23697
+0. Fox News (US): Cuba denies developing drone weapons to attack US, calls for emergency UN meeting
+   Cuban Ambassador Ernesto Soberon Guzman denies Cuba built weapons to strike the U.S., calls America the "only aggressor," and demands emergency U.N. talks.
+1. Straits Times (Singapore): Cuba calls for emergency meeting of UN Security Council after US strikes
+   Officials say the meeting of the 15-member Security Council may be scheduled for Dec 29 pending final confirmation.
+2. Reuters (UK): Cuba calls for emergency meeting of UN Security Council after US strikes
+
+## be8379d6dad1
+0. CBC News (Canada): Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say
+   The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.
+1. The Hindu (India): Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry
+   Israel's new Foreign Minister, Yair Lapid, has said that Gaza's humanitarian crisis “contributes nothing to Israel's security” and that children shouldn't have to die in war
+2. Straits Times (Singapore): Palestinian death toll from Gaza war reaches 75,000, Gaza’s health ministry says
+   The deaths were all directly linked to military operations carried out by Israel, and did not include those linked to cold, malnutrition and other factors.
+
+## aa6383fe2936
+0. South China Morning Post (Hong Kong): Gunmen in Mozambique kill at least 8 in Christmas Day attack on market
+   At least eight people, including four members of Mozambique’s security forces, were killed when gunmen opened fire at a market in the northern province of Cabo Delgado on Christmas Day, local police said on Monday. The shooting came days after an attack in neighbouring Niassa province, where police said 34 people were killed and 16 remained missing. Mozambique’s deputy police commander, Aquilasse …
+1. Straits Times (Singapore): Gunmen kill at least 18 in Nigeria village, lawmaker and residents say
+   MAIDUGURI, Nigeria, Dec 28 - Gunmen riding motorcycles killed at least 18 people in an attack on a village in Nigeria's northwestern Zamfara state, a lawmaker and residents said on Monday, the latest violence in a region plagued by armed gangs that have killed and abducted thousands.
+2. AP News (US): Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say
+
+## b7060b2c3c16
+0. ABC News (Australia) (Australia): Ousted Bangladesh PM says she was turned back from border crossing
+   Ousted former prime minister Sheikh Hasina says she has been turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years.
+1. The Hindu (India): Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official
+   Responding to Dhaka’s request for extradition, India says the former Bangladesh Prime Minister has expressed her intention to return to her country of her own free will
+2. AP News (US): Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts
 
 ## a9322accb923
 0. CBC News (Canada): Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters
@@ -112,53 +155,23 @@
 2. BBC News (UK): Scores injured as pro-Netanyahu protesters clash with Israeli police
    Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.
 
-## d0167b9d2eb2
-0. New York Times (US): Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War
-   Speaking on “The Charlie Kirk Show,” the president’s son echoed JD Vance’s criticism of the Iran war while defending much of his father’s broader agenda.
-1. The Hindu (India): Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia
-   The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation
-2. AP News (US): Donald Trump
+## 4419b47c56f5
+0. Deutsche Welle (Germany): Serbia's student movement declares victory in presidential election
+   Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.
+1. BBC News (UK): Serbia's student-led movement declares victory in presidential election
+   Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
+2. Reuters (UK): Serbia's Saicic set to win presidential vote-pollster
 
-## 808fd736818a
-0. BBC News (UK): Trump says he plans to ban US cash transfers to Somalia
-   The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.
-1. Fox News (US): Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia
-   President Donald Trump says an executive order will ban remittances from the United States to Somalia, claiming the money transfers fund criminals and terrorists.
-2. Reuters (UK): Trump seeks to ban remittances from US to Somalia
+## d81b58ca46fd
+0. NPR (US): Nor'easter could disrupt travel as millions head home after Christmas
+   A powerful nor'easter will "explosively intensify," bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service.
+1. CBS News (US): Powerful Nor'easter causes travel snags on East Coast as West Coast sees major floods
+   A powerful Nor'easter is causing travel cancellations and delays on the East Coast, while king tides caused major floods on the West Coast. Rob Marciano reports.
+2. New York Post (US): Powerful nor’easter slams East Coast, sparking travel disruptions after Christmas storm
+   A Super El Niño bomb cyclone is slamming the East Coast, threatening over 80 million people with heavy rain, snow, and 50 mph wind gusts.
+3. AP News (US): Powerful US storms bring heavy rain and snow to the East and West coasts
 
-## 5a91d6a9abc8
-0. CBC News (Canada): Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship
-   Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government that has fueled speculation about a possible U.S. military intervention.
-1. New York Post (US): Dominican Republic seizes 70K diesel gallons from Cuba-bound ship
-   The move follows the Trump administration's increased pressure on Cuba.
-2. AP News (US): Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba
-
-## deebc99ed17f
-0. BBC News (UK): Two women killed by intercepted Houthi missile debris in Riyadh, officials say
-   The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.
-1. Wall Street Journal (US): Houthi Attack Kills Two in Saudi Capital
-   The missile strike comes as the kingdom targets the Iranian-backed rebels’ energy infrastructure and the war escalates.
-2. AP News (US): Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed
-
-## a4ee97f119d7
-0. CBC News (Canada): Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say
-   The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.
-1. Al Jazeera (Qatar): Death toll in Israel’s genocidal war on Gaza rises to 75,000
-   Israel continues to attack the strip despite the 'ceasefire' as fuel shortages shut off generators at two hospitals.
-
-## bd8714276d00
-0. ABC News (Australia) (Australia): Tribeca Loyal takes out Sydney Hobart win, as it happened
-   The supermaxi pulled far ahead of its competition to power to a speedy finish in Hobart, taking out Line Honours for 2026.
-1. Al Jazeera (Qatar): Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia
-   Olympic champion Tom Slingsby helps Tribeca Loyal take line honours in one of the world's toughest ocean races.
-
-## 71aad5035fba
-0. New York Times (US): Appeals Court Temporarily Blocks Border Wall in Fight Over Tribal Rights
-   An appellate panel temporarily halted the building of the barrier, which was scheduled to begin on Sunday. A binational tribe has refused to allow access to its roads for the wall’s construction.
-1. Reuters (UK): US court temporarily blocks border wall opposed by Native Americans
-
-## 71cb2d6c0b3e
-0. France 24 (France): Bazar no more: Historic Paris department store BHV shuts for good
-   The landmark BHV department store in central Paris, long beloved for providing generations of Parisians with everything from high-end pens to unique doorknobs, was shutting its doors for good on Sunday after 170 years of business.
-1. BBC News (UK): Historic Paris BHV department store closes after 170 years
-   The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.
+## 629e709ee5fe
+0. The Hill (US): FAA bars commercial flights from Cuban airspace
+   The Federal Aviation Administration (FAA) on Monday barred American commercial flights from flying in Cuban airspace, after U.S. forces struck Cuban military targets. The FAA’s Notice to Air Missions (NOTAM) bars commercial pilots from flying at all altitudes in the Havana region because of safety risks “associated with ongoing military activity.” American Airlines typically offers...
+1. Reuters (UK): US strikes, Cuban airspace bans raise fears of regional flight delays

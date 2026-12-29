@@ -1,24 +1,16 @@
 {
- "generatedAt": "2026-12-29T02:09:34.862Z",
+ "generatedAt": "2026-12-29T05:13:00.579Z",
  "stories": [
   {
-   "id": "248cf2065251",
+   "id": "f8ef6fa031c9",
    "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/us/article/3379604/did-chinas-mineral-dominance-play-role-trumps-cuba-strikes",
-     "title": "Did China’s mineral dominance play a role in Trump’s Cuba strikes?",
-     "bias": "unrated",
-     "lead": "Washington justified its Monday attack on Cuba as an essential step to destroy Havana’s drone and missile programme, but incoming and former members of Congress suggested another motive was to extract Cuba’s mineral riches amid broader US efforts to ease China’s grip on metals supply chains. Hours after American warplanes struck a military facility and naval shipyard in Havana Harbour, US Presiden…"
-    },
     {
      "name": "The Hill",
      "country": "US",
-     "url": "https://thehill.com/policy/international/6305077-cuban-president-us-attacks-attempted-genocide/",
-     "title": "Cuban president says US attacks constitute attempted ‘genocide’",
+     "url": "https://thehill.com/newsletters/defense-national-security/6305071-trumps-surprise-strike-cuba-what-to-know/",
+     "title": "Trump's surprise strike on Cuba, what to know",
      "bias": "center",
-     "lead": "Cuban President Miguel Díaz-Canel said Monday that the recent U.S. strikes against his country constitute attempted “genocide.” “We have been enduring all these years the coercive measures, the tightening of the blockade, the current energy siege and intense media intoxication constantly lacerating all prospects of social justice, the will for sovereignty, our people's self-determination and..."
+     "lead": "{beacon} Defense &National Security Defense &National Security The Big Story Trump's surprise strike on Cuba, what to know President Trump announced early Monday morning that the U.S. military struck targets in Havana, Cuba, after weeks of signaling intent to carry out an attack against the communist regime. © AP Photo/Alex Brandon Speaking to reporters..."
     },
     {
      "name": "France 24",
@@ -29,6 +21,14 @@
      "lead": "While south Florida's Cuban diaspora appears to be celebrating amid hopes of imminent regime change in Havana, news of the US strikes on Cuba has divided Republicans and drawn widespread condemnation from Democrats, less than a week before control of Congress changes hands."
     },
     {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-groups/article71867499.ece",
+     "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+     "bias": "unrated",
+     "lead": "The President did not elaborate, but in the past has frequently targeted ‌Democratic-led Minnesota with rhetoric that critics have called racially inflammatory and has accused some domestic opponents of ‌being ⁠radicals and communists"
+    },
+    {
      "name": "CBC News",
      "country": "Canada",
      "url": "https://www.cbc.ca/player/play/9.7475864?cmp=rss",
@@ -37,73 +37,126 @@
      "lead": "The U.S. launched a military strike on Cuba early Monday morning, but that's not what this video shows. CBC's Fact Check team reviews the old video circulating online and verifies real videos filmed in Havana."
     },
     {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-29/donald-trumps-cuba-strikes-give-autocrats-a-playbook/107542446",
-     "title": "Trump's Cuba strikes give autocrats a playbook to act against neighbours",
-     "bias": "unrated",
-     "lead": "If anyone needed evidence that the rules-based order is over and that Australia's major ally now lives by the law of the jungle, Donald Trump has provided it."
-    },
-    {
      "name": "Sky News",
      "country": "UK",
      "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988",
      "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
      "bias": "unrated",
      "lead": "President Donald Trump has been warned \"a war of aggression is not the answer\" amid growing concerns he could launch military action in Cuba."
+    },
+    {
+     "name": "Buenos Aires Times",
+     "country": "Argentina",
+     "url": "https://www.batimes.com.ar/news/latin-america/trumps-attack-on-cuba-widens-rift-among-latin-american-leaders.phtml",
+     "title": "Trump’s attack on Cuba widens rift among Latin American leaders",
+     "bias": "unrated",
+     "lead": "The growing ranks of Donald Trump’s allies in Latin America are testing the region’s longstanding commitment to non-intervention. Leer más"
     }
    ]
   },
   {
-   "id": "711d64fb8a56",
+   "id": "caf49f3842a5",
    "sources": [
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland",
-     "title": "Finnish president says Putin blames ‘technical malfunction’ for missile entering Finland",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
+     "title": "Gaza war death toll hits 75,000, health ministry says",
      "bias": "unrated",
-     "lead": "Finnish President Alexander Stubb said on Monday that Russian counterpart Vladimir Putin told him a Russian cruise missile downed over Finland last week had entered the Nordic country’s airspace due to a “technical malfunction”. Stubb said in a statement that the two leaders had spoken by phone at Putin’s initiative, and that key allies had been informed before the call. “President Putin acknowled…"
+     "lead": "The Palestinian death toll from the war between Israel and Hamas has reached 75,000, Gaza’s health ministry said on Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire. Israel says that it is targeting Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional at…"
     },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-     "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+     "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+     "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
      "bias": "unrated",
-     "lead": "Russian President Vladimir Putin told his Finnish counterpart Alexander Stubb that a Russian cruise missile shot down last week over central Finland had entered the Nordic country's airspace due to a \"technical malfunction\", Finland's presidency said Monday. The incident triggered diplomatic outrage among NATO and European allies and led Finland to summon Russia's ambassador."
+     "lead": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began."
     },
     {
      "name": "CBC News",
      "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss",
-     "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
+     "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss",
+     "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
      "bias": "unrated",
-     "lead": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said."
+     "lead": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire."
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece",
-     "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
+     "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
+     "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
      "bias": "unrated",
-     "lead": "Finnish fighter jets shot down the missile over a forested area in an incident that deepened European fears about Moscow’s ambitions on the continent"
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
-     "title": "Putin admits Russian missile crossed into Finland",
-     "bias": "unrated",
-     "lead": "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week."
+     "lead": "Israel's new Foreign Minister, Yair Lapid, has said that Gaza's humanitarian crisis “contributes nothing to Israel's security” and that children shouldn't have to die in war"
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-     "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+     "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
      "bias": "lean-left",
-     "lead": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident."
+     "lead": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/palestinian-death-toll-from-gaza-war-reaches-75000",
+     "title": "Palestinian death toll from Gaza war reaches 75,000, Gaza’s health ministry says",
+     "bias": "unrated",
+     "lead": "The deaths were all directly linked to military operations carried out by Israel."
+    }
+   ]
+  },
+  {
+   "id": "41811278306b",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity",
+     "title": "China says it supports Cuba in ‘defending its national sovereignty and dignity’",
+     "bias": "unrated",
+     "lead": "Chinese Foreign Minister Wang Yi on Tuesday said Beijing opposed Washington’s arbitrary use of force against Cuba, condemning what he described as blatant violations of international law. Speaking in Beijing at an annual symposium on global affairs and Chinese diplomacy, Wang voiced firm support for Havana in safeguarding its national sovereignty and dignity. “We oppose the United States arbitrari…"
+    },
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/policy/technology/6304939-cuba-attack-polymarket-bets-us-strikes-havana/",
+     "title": "Dozens of new Polymarket accounts win bets on Cuba strikes: Analysis",
+     "bias": "center",
+     "lead": "Dozens of newly created Polymarket accounts placed winning bets on the U.S. striking Cuba in the days and hours leading up to Monday’s military action against the island nation, according to a report from Betting Intelligence (BetInt). The group flagged 61 accounts that wagered a combined $17,000 on a market over whether the U.S. would..."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
+     "title": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
+     "bias": "unrated",
+     "lead": "Brazil, Canada and Mexico called on the United States on Monday to avoid further military action against Cuba, urging Washington to respect the island's sovereignty and pursue diplomacy after President Donald Trump announced a strike on a Havana naval shipyard."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "bias": "center",
+     "lead": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/from-siege-to-open-attack-trumps-actions-against-cuba/article71865801.ece",
+     "title": "From siege to open attack: Trump’s actions against Cuba",
+     "bias": "unrated",
+     "lead": "The strike on Cuba rests on an unverified claim about drones, lacks Congressional sanction and goes against an assurance from 1962"
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/27/world-news/china-warns-us-against-attacking-cuba-despite-balking-at-backward-struggling-island/",
+     "title": "China warns US against attacking Cuba — despite balking at backward, struggling island",
+     "bias": "lean-right",
+     "lead": "China has warned the US against taking military action in Cuba — although Beijing has previously balked at how backward the communist regime is and about the hassle of helping the struggling island nation."
     }
    ]
   },
@@ -161,98 +214,90 @@
    ]
   },
   {
-   "id": "41c50db989d9",
+   "id": "364a8809aeda",
    "sources": [
     {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
-     "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-     "bias": "unrated",
-     "lead": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began."
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/policy/international/6305077-cuban-president-us-attacks-attempted-genocide/",
+     "title": "Cuban president says US attacks constitute attempted ‘genocide’",
+     "bias": "center",
+     "lead": "Cuban President Miguel Díaz-Canel said Monday that the recent U.S. strikes against his country constitute attempted “genocide.” “We have been enduring all these years the coercive measures, the tightening of the blockade, the current energy siege and intense media intoxication constantly lacerating all prospects of social justice, the will for sovereignty, our people's self-determination and..."
     },
     {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss",
-     "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
+     "name": "Buenos Aires Times",
+     "country": "Argentina",
+     "url": "https://www.batimes.com.ar/news/latin-america/cuban-president-says-us-attack-is-totally-unjustified.phtml",
+     "title": "Cuban president says US attack is 'totally unjustified'",
      "bias": "unrated",
-     "lead": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire."
+     "lead": "International leaders condemn attack on Cuba; Trump's strikes come after months of pressure on the island's Communist government to leave power. Leer más"
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
-     "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+     "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece",
+     "title": "U.S. strikes Cuba updates on December 28, 2026: Cuban President says island 'will never attack the U.S.'",
      "bias": "unrated",
-     "lead": "Israel's new Foreign Minister, Yair Lapid, has said that Gaza's humanitarian crisis “contributes nothing to Israel's security” and that children shouldn't have to die in war"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-     "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-     "bias": "lean-left",
-     "lead": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023."
+     "lead": "'We are prepared to go all the way; Cuba will be free,' says U.S. President Donald Trump"
     },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/palestinian-death-toll-from-gaza-war-reaches-75000",
-     "title": "Palestinian death toll from Gaza war reaches 75,000, Gaza’s health ministry says",
+     "url": "https://www.straitstimes.com/world/united-states/us-prepared-for-cuba-retaliation-that-never-came",
+     "title": "US prepared for Cuba retaliation that never came",
      "bias": "unrated",
-     "lead": "The deaths were all directly linked to military operations carried out by Israel."
+     "lead": "Top US military officer Dan Caine said no threats have materialised so far."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5",
+     "title": "US prepared for Cuba retaliation that never came",
+     "bias": "center",
+     "lead": ""
     }
    ]
   },
   {
-   "id": "9faea2d949de",
+   "id": "45c95125303d",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379597/shooting-california-sikh-temple-leaves-6-hospitalised",
-     "title": "1 dead, 5 wounded, after shooting at Sikh temple in California",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+     "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
      "bias": "unrated",
-     "lead": "One man ⁠has died and five ⁠others were wounded after a shooting at a Sikh temple in Northern California on Sunday that followed an altercation at the location, authorities said on ‌Monday. A preliminary investigation of the shooting at the temple in French Camp, near Lathrop, indicates it was an “isolated incident” and there is no evidence the Sikh community was targeted, the San Joaquin County S…"
+     "lead": "Russian President Vladimir Putin told his Finnish counterpart Alexander Stubb that a Russian cruise missile shot down last week over central Finland had entered the Nordic country's airspace due to a \"technical malfunction\", Finland's presidency said Monday. The incident triggered diplomatic outrage among NATO and European allies and led Finland to summon Russia's ambassador."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss",
+     "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
+     "bias": "unrated",
+     "lead": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said."
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/california-sikh-temple-shooting-death-police-updates/article71867279.ece",
-     "title": "Man dies after California Sikh temple shooting; no evidence of faith-based hate crime, say police",
+     "url": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece",
+     "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
      "bias": "unrated",
-     "lead": "There was an \"altercation\" at the temple earlier on December 27, 2026, before the shooting, but it was not reported to law enforcement; A person arrested after the shooting has been released, no one else in custody"
+     "lead": "Finnish fighter jets shot down the missile over a forested area in an incident that deepened European fears about Moscow’s ambitions on the continent"
     },
     {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
-     "title": "6 People Are Injured in Shooting at Sikh Temple in California",
-     "bias": "lean-left",
-     "lead": "The authorities detained one person but have not established a connection to the shooting, in Northern California. The severity of the victims’ injuries was not immediately clear."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
-     "title": "One dead, five injured in ‘targeted’ attack at a Sikh temple in California",
-     "bias": "lean-left",
-     "lead": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple",
-     "title": "1 killed, 5 injured in shooting at California Sikh temple, suspect released",
-     "bias": "right",
-     "lead": "One person has died after a Sunday shooting at a Sikh temple in California left five others injured. Authorities said one person was arrested but later released."
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+     "title": "Putin admits Russian missile crossed into Finland",
+     "bias": "unrated",
+     "lead": "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week."
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU9RQUlMMjJuQWMtV2l4Q3hDQmxwRTJaUlNlYVVDOER3YjlORnYxRkkybkJtc0R6Z0JnV3NsSjE4REtvcVVza3FWRDFjZDB1ekVJN2JMNnBIODA3aUJzUTlIY3Fzek5SRjRaWEI5OTFuYjIxYWZNQWlzRVhVWmtSQVFnTzdCY2hpdlIwRm8yX3NpazJXOXhlUzBrcXg3UzMxM0NXeHZBR0dUMXVadUxUaXh3?oc=5",
-     "title": "Man dies after California Sikh temple shooting. Police say no evidence of faith-based hate crime",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
+     "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
      "bias": "lean-left",
      "lead": ""
     }
@@ -312,7 +357,7 @@
    ]
   },
   {
-   "id": "0bf32d8a5265",
+   "id": "47f7b478ba3f",
    "sources": [
     {
      "name": "Straits Times",
@@ -341,89 +386,15 @@
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHRleHljZGxyb3JPMjY1UlU4aU53R3paTEtBNjk4QVZXQ0pyQmdSSkdaUWRBaVN3RHZ1NlU1UkRpaFhjdW9ReUxsOC1xbFRvdVU3U2xucjNkSFhLMUZUaXFMNVpBY2tMVzVwQXFKRWtuWkZYd3lJM2pUNHpyTGViTFNkUVhLWktTalRodjVJUW50QjI2aFI5NHB5M284bVVzcWw2bE9OdVBCenVoS1Y3YlJEMWNfTWM?oc=5",
-     "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQndteFd1Q2NfdmRSNHQ2d0Q1a3hMaEluOTJEZU0yMHBqTkVKbkZyWU81ZHlpVDZOTWxRZHlRMk1qQVJaVnFaMG1SYjM3ekNHVENSU2Q5VTkyUTBnN0I4b3FTSHNodUZ1dGhPdWJ5LUJEejhHT0NYaWdVRG10bnN5M3pvRERQcEM5QkJHVjE1RU9FajNWNWc?oc=5",
+     "title": "An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
      "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "c4ed2789da88",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/africa/article/3379598/somalis-deeply-concerned-trump-plan-ban-money-transfers-us",
-     "title": "Somalis ‘deeply concerned’ by Trump plan to ban money transfers from the US",
-     "bias": "unrated",
-     "lead": "Somalis said on Monday they were deeply concerned by the Trump administration’s plans to cut off money transfers from the United States. US President Donald Trump announced on Sunday that he would seek to ban international remittances to Somalia in his latest move against the country’s immigrant community. In a Truth Social post, Trump wrote: “Somali SCAMMERS... have looted BILLIONS in Welfare Dol…"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
-     "title": "Trump says he plans to ban US cash transfers to Somalia",
-     "bias": "center",
-     "lead": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
-     "title": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
-     "bias": "right",
-     "lead": "President Donald Trump says an executive order will ban remittances from the United States to Somalia, claiming the money transfers fund criminals and terrorists."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
-     "title": "Trump seeks to ban remittances from US to Somalia",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "2dad89ea6467",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
-     "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-     "bias": "unrated",
-     "lead": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Moscow was preparing \"a new massive strike\" later this week."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
-     "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
-     "bias": "unrated",
-     "lead": "Russia's Defence Ministry said that air defences downed 198 Ukrainian drones overnight, as Kyiv's forces target military plants and oil refineries"
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/28/world-news/russia-kills-4-in-ukraine-bombing-before-truce/",
-     "title": "Russia kills 4, cuts power in Kyiv during latest Ukraine bombing — days before second temporary truce",
-     "bias": "lean-right",
-     "lead": "Ukrainian president Volodymyr Zelensky called Russia's strikes “an outright mockery of diplomacy.\""
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
-     "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "9c6e9c1b9840",
+   "id": "77ee1a74b7b8",
    "sources": [
     {
      "name": "The Hindu",
@@ -456,56 +427,6 @@
      "title": "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says",
      "bias": "center",
      "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "23acade1bced",
-   "sources": [
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
-     "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-     "bias": "lean-left",
-     "lead": "The FAA banned U.S. airlines from Cuban airspace until Tuesday morning due to risks posed by the military operation."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
-     "title": "Major airlines halt flights to Cuba after US air strikes",
-     "bias": "lean-left",
-     "lead": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejFPVEhCYXBwYjRCeEFfTlBISE5UMl90YkxaSXQ1WEc1YXJHMkJKanpHTDNfYWkxR29yVy1Qa1RxRzA0ZE9KN0oyckR1bEVDR2FSc0FqTm9lUmd6cGJ1ZU5veG1IeFM3R0h3Q0RqdmhxUHBGZ3R0RjQ1NU5sSUhqeGRWRm9ZWHdJODZZSzhDS2tJb1pVTnZJVnFNUFdyczdOMndacG1R?oc=5",
-     "title": "American Air suspends Cuba flights through the New Year after US strikes",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "b7a2820f8e0e",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
-     "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
-     "bias": "unrated",
-     "lead": "Responding to Dhaka’s request for extradition, India says the former Bangladesh Prime Minister has expressed her intention to return to her country of her own free will"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
-     "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
-     "bias": "lean-left",
-     "lead": "Ousted prime minister seeks to return despite facing death sentence at home."
     },
     {
      "name": "AP News",
@@ -514,6 +435,64 @@
      "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
      "bias": "lean-left",
      "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "1923a43ca021",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/us-hits-cuban-military-plant-that-officials-said-in-april-made-fuel-saving-stoves-repaired-fishing-boats/article71867367.ece",
+     "title": "U.S. hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+     "bias": "unrated",
+     "lead": "U.S. President Donald Trump now says the plant was also secretly building and testing drones to attack the ‌United States. U.S. authorities have not provided evidence to support his assertion"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/us-hit-cuban-military-plant-that-officials-said-in-april-made-fuel-saving-stoves-docks",
+     "title": "US hit Cuban military plant that officials said in April made fuel-saving stoves and docks",
+     "bias": "unrated",
+     "lead": "The military-industrial facility was also secretly building drones, according to Trump."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
+     "title": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "4f848a9765e5",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261228-us-cuba-marco-rubio-s-relationship-with-the-island",
+     "title": "US-Cuba: Marco Rubio's relationship with the island",
+     "bias": "unrated",
+     "lead": "US Secretary of State Marco Rubio has said the Cuban people deserve \"freedom, prosperity and peace\" following the announcement that Donald Trump had ordered strikes on a military target in Havana. The Cuban-American has previously described the country as a \"failed state\" that \"has to change\". Ellen Gainsford looks at Rubio's long-standing relationship with the communist island and his views on it…"
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
+     "title": "Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes",
+     "bias": "lean-left",
+     "lead": "It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/top-us-diplomat-marco-rubio-a-central-figure-in-cuba-strikes",
+     "title": "Top US diplomat Marco Rubio a central figure in Cuba strikes",
+     "bias": "unrated",
+     "lead": "Trump has occasionally gone as far as to joke that the US Secretary of State could become the president of Cuba."
     }
    ]
   },
@@ -547,115 +526,144 @@
    ]
   },
   {
-   "id": "4ced134d9fa5",
+   "id": "759c22da32d3",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3379601/israels-netanyahu-calls-more-anti-government-protests",
-     "title": "Israel’s Netanyahu calls for more anti-government protests",
-     "bias": "unrated",
-     "lead": "Former Israeli premier Benjamin Netanyahu called on Monday for more protests against his successor Gadi Eisenkot, whose government has struggled to contain the violence that marred earlier rallies. Netanyahu, who lost office following October elections, has spent recent weeks denouncing his successor’s government as illegitimate because of its reliance on parties representing Israel’s Arab-Israeli…"
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple",
+     "title": "1 killed, 5 injured in shooting at California Sikh temple, suspect released",
+     "bias": "right",
+     "lead": "One person has died after a Sunday shooting at a Sikh temple in California left five others injured. Authorities said one person was arrested but later released."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+     "title": "One dead, five injured in ‘targeted’ attack at a Sikh temple in California",
+     "bias": "lean-left",
+     "lead": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety."
     },
     {
      "name": "New York Times",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-     "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+     "url": "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html",
+     "title": "One Dead in Sikh Temple Shooting as Detained Person Is Released",
      "bias": "lean-left",
-     "lead": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
-     "title": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news",
-     "bias": "lean-left",
-     "lead": ""
+     "lead": "The attack at the house of worship in Northern California, which also wounded five men, is not being investigated as a hate crime, the authorities said."
     }
    ]
   },
   {
-   "id": "30a45816b4be",
+   "id": "913678477c8d",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
-     "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
+     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+     "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
      "bias": "unrated",
-     "lead": "The UN expresses concern over reports that RSF fighters, who are battling the military in Sudan's war, crossed over from neighboring Ethiopia to launch attacks. Khartoum declares Addis Ababa an aggressor state and recalled its envoy from the country. Then, police in Nigeria issues new rules for anyone planning to hand out free gifts to the public, as concerns grow over the rise in fatal stampedes.…"
+     "lead": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Moscow was preparing \"a new massive strike\" later this week."
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
-     "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-     "bias": "lean-left",
-     "lead": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks."
-    }
-   ]
-  },
-  {
-   "id": "17ca48e2be6a",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/week-asia/politics/article/3379606/japans-takaichi-has-lost-second-minister-3-months-will-dent-her-popularity",
-     "title": "Japan’s Takaichi has lost a second minister in 3 months. Will this dent her popularity?",
-     "bias": "unrated",
-     "lead": "The resignation of Japanese Education Minister Yoshihiro Seki could raise serious questions among voters about Prime Minister Sanae Takaichi’s judgment in appointing flawed politicians to her cabinet, analysts have said. However, the departure – the second by a minister in three months – was timed neatly and is unlikely to dent her popularity with the public, they added. Seki announced his resigna…"
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/28/world-news/russia-kills-4-in-ukraine-bombing-before-truce/",
+     "title": "Russia kills 4, cuts power in Kyiv during latest Ukraine bombing — days before second temporary truce",
+     "bias": "lean-right",
+     "lead": "Ukrainian president Volodymyr Zelensky called Russia's strikes “an outright mockery of diplomacy.\""
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVNjSjhBUG9wVVItc3NMbTAxMk5KTUNtTDAzR2prRkNZYzdidjJ5WWdjZDM2YWNHcXI4RHRkblNZak13akdtdWRxVllRd1huU2VYV3hBTjl2WUwzZUZOWTh3Nkd2RnJHU1lRSlhoQjZfckpVb1NWaS1iM1BXZ3B5dkc2T0FNNHJrUTh1S1lMTWp3WmpCWElfLURBYmlQazNFUzIyVDhsLU52WU0?oc=5",
-     "title": "Japan’s education minister resigns over fundraising scandal in blow to Takaichi",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
+     "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
      "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "a25793d40bd9",
+   "id": "328d43016a50",
    "sources": [
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3379600/british-couple-jailed-iran-appeal-international-help-secure-their-release",
-     "title": "British couple jailed in Iran appeal for international help to secure their release",
+     "url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+     "title": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
      "bias": "unrated",
-     "lead": "A British couple on hunger strike in an Iranian prison after their arrest during a round-the-world motorcycle trip urged European governments, global bodies and the media to help secure their release. Craig and Lindsay Foreman made the plea in a letter released on Monday by their supporters. It was signed by two other foreign detainees: Turkish aid worker Serkan Eren and German documentary filmmak…"
+     "lead": "Robbyant, the embodied artificial intelligence firm spun out of Chinese fintech giant Ant Group, has closed a 6 billion yuan (US$896.2 million) maiden funding round, capitalising on strong investor appetite for the software powering China’s fast-growing robotics sector. The round drew backing from more than 20 strategic and financial investors, the Shanghai-based start-up said on Tuesday. It said …"
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
-     "title": "British couple imprisoned in Iran plead for international help",
-     "bias": "lean-left",
-     "lead": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them."
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5",
+     "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+     "bias": "center",
+     "lead": ""
     }
    ]
   },
   {
-   "id": "a12de52576f9",
+   "id": "172f75cbc54c",
    "sources": [
     {
-     "name": "New York Post",
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/week-asia/politics/article/3379630/malaysias-pm-offers-ousted-deputy-zahid-demoted-role-after-failed-revolt",
+     "title": "Malaysia’s PM offers ousted deputy Zahid a demoted role after failed revolt",
+     "bias": "unrated",
+     "lead": "Malaysian Prime Minister Anwar Ibrahim left the door open on Tuesday for his former deputy Ahmad Zahid Hamidi to return to the cabinet as a junior minister, which analysts interpret as an effort to extinguish the remaining embers of a rebellion that threatened his administration. Zahid, who is also Umno president, unleashed political turmoil in Malaysia last week when he announced his United Malay…"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role/article71867380.ece",
+     "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+     "bias": "unrated",
+     "lead": "Barisan Nasional announced on December 21 that it ​would withdraw support for ‌PM Anwar, prompting the intervention of Malaysia’s king, who urged the bloc’s ministers to remain in their posts to ensure political ‌stability"
+    }
+   ]
+  },
+  {
+   "id": "efb94af192f1",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece",
+     "title": "Several dead as powerful storm hits U.S. East Coast with rain and snow",
+     "bias": "unrated",
+     "lead": "Two people were killed by a falling tree in rural Virginia early Monday, while a man was killed in a New York City suburb later in the day when a tree fell on his car"
+    },
+    {
+     "name": "AP News",
      "country": "US",
-     "url": "https://nypost.com/2026/12/28/world-news/thai-court-suspends-25-senators-in-vote-manipulation-case/",
-     "title": "Thai court suspends 25 senators in vote manipulation case",
-     "bias": "lean-right",
-     "lead": "BANGKOK — Thailand’s Supreme Court accepted a petition from the Election Commission on Monday against 77 people accused of manipulating the ​Senate selection process in 2024, effectively suspending 25 sitting ‌senators from their duties, a statement from the court said. Thailand’s parliament is pictured before voting for a new prime minister begins in Bangkok, Thailand,..."
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHd3YlkzT0VkUHA2VVY3ZHk2WmhPMi1RVC1SY19SWF9Dd3ZZNDBpejRpbXRtUFY2eHdtUmQ3blpyM3ItZXhRcktxWUlZV0xRRXk5TjR6RHNoNXhnTDFsa0JoOWItZG9MeWNFcHBCNDR0T21MUlNJZkRxdkRLTklFUks3d1AyeFBLLUZTLQ?oc=5",
+     "title": "Several dead as powerful storm hits East Coast with rain and snow",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "496bfe4d9b2e",
+   "sources": [
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
+     "title": "Stock market sinks after U.S. airstrikes against Cuba",
+     "bias": "lean-left",
+     "lead": "Market reaction is muted compared with the start of the Iran war, with one analyst citing the \"absence of energy supply risk.\""
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
-     "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+     "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+     "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
      "bias": "lean-left",
-     "lead": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election."
+     "lead": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks."
     }
    ]
   }

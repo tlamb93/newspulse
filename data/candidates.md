@@ -1,32 +1,46 @@
-# Briefing candidates, collected 2026-12-29T02:09:34.862Z
+# Briefing candidates, collected 2026-12-29T05:13:00.579Z
 
-## 248cf2065251
-0. South China Morning Post (Hong Kong): Did China’s mineral dominance play a role in Trump’s Cuba strikes?
-   Washington justified its Monday attack on Cuba as an essential step to destroy Havana’s drone and missile programme, but incoming and former members of Congress suggested another motive was to extract Cuba’s mineral riches amid broader US efforts to ease China’s grip on metals supply chains. Hours after American warplanes struck a military facility and naval shipyard in Havana Harbour, US Presiden…
-1. The Hill (US): Cuban president says US attacks constitute attempted ‘genocide’
-   Cuban President Miguel Díaz-Canel said Monday that the recent U.S. strikes against his country constitute attempted “genocide.” “We have been enduring all these years the coercive measures, the tightening of the blockade, the current energy siege and intense media intoxication constantly lacerating all prospects of social justice, the will for sovereignty, our people's self-determination and...
-2. France 24 (France): ‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba
+## f8ef6fa031c9
+0. The Hill (US): Trump's surprise strike on Cuba, what to know
+   {beacon} Defense &National Security Defense &National Security The Big Story Trump's surprise strike on Cuba, what to know President Trump announced early Monday morning that the U.S. military struck targets in Havana, Cuba, after weeks of signaling intent to carry out an attack against the communist regime. © AP Photo/Alex Brandon Speaking to reporters...
+1. France 24 (France): ‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba
    While south Florida's Cuban diaspora appears to be celebrating amid hopes of imminent regime change in Havana, news of the US strikes on Cuba has divided Republicans and drawn widespread condemnation from Democrats, less than a week before control of Congress changes hands.
+2. The Hindu (India): Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups
+   The President did not elaborate, but in the past has frequently targeted ‌Democratic-led Minnesota with rhetoric that critics have called racially inflammatory and has accused some domestic opponents of ‌being ⁠radicals and communists
 3. CBC News (Canada): Fact check: Old video does not show U.S. strikes on Cuba
    The U.S. launched a military strike on Cuba early Monday morning, but that's not what this video shows. CBC's Fact Check team reviews the old video circulating online and verifies real videos filmed in Havana.
-4. ABC News (Australia) (Australia): Trump's Cuba strikes give autocrats a playbook to act against neighbours
-   If anyone needed evidence that the rules-based order is over and that Australia's major ally now lives by the law of the jungle, Donald Trump has provided it.
-5. Sky News (UK): 'A war is not the answer': Trump urged not to invade Cuba as opposition grows
+4. Sky News (UK): 'A war is not the answer': Trump urged not to invade Cuba as opposition grows
    President Donald Trump has been warned "a war of aggression is not the answer" amid growing concerns he could launch military action in Cuba.
+5. Buenos Aires Times (Argentina): Trump’s attack on Cuba widens rift among Latin American leaders
+   The growing ranks of Donald Trump’s allies in Latin America are testing the region’s longstanding commitment to non-intervention. Leer más
 
-## 711d64fb8a56
-0. South China Morning Post (Hong Kong): Finnish president says Putin blames ‘technical malfunction’ for missile entering Finland
-   Finnish President Alexander Stubb said on Monday that Russian counterpart Vladimir Putin told him a Russian cruise missile downed over Finland last week had entered the Nordic country’s airspace due to a “technical malfunction”. Stubb said in a statement that the two leaders had spoken by phone at Putin’s initiative, and that key allies had been informed before the call. “President Putin acknowled…
-1. France 24 (France): Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland
-   Russian President Vladimir Putin told his Finnish counterpart Alexander Stubb that a Russian cruise missile shot down last week over central Finland had entered the Nordic country's airspace due to a "technical malfunction", Finland's presidency said Monday. The incident triggered diplomatic outrage among NATO and European allies and led Finland to summon Russia's ambassador.
-2. CBC News (Canada): Putin apologizes to Finland president for Russian missile incursion, blames technical fault
-   Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.
-3. The Hindu (India): Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident
-   Finnish fighter jets shot down the missile over a forested area in an incident that deepened European fears about Moscow’s ambitions on the continent
-4. Sky News (UK): Putin admits Russian missile crossed into Finland
-   Russia’s President Vladimir Putin confirmed that a Russian cruise missile "unintentionally" crossed into Finnish airspace last week.
-5. Al Jazeera (Qatar): Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland
-   Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.
+## caf49f3842a5
+0. South China Morning Post (Hong Kong): Gaza war death toll hits 75,000, health ministry says
+   The Palestinian death toll from the war between Israel and Hamas has reached 75,000, Gaza’s health ministry said on Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire. Israel says that it is targeting Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional at…
+1. France 24 (France): Death toll in Gaza Strip reaches 75,000, health ministry says
+   Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began.
+2. CBC News (Canada): Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say
+   The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.
+3. The Hindu (India): Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry
+   Israel's new Foreign Minister, Yair Lapid, has said that Gaza's humanitarian crisis “contributes nothing to Israel's security” and that children shouldn't have to die in war
+4. Al Jazeera (Qatar): 75,000 Palestinians killed in Israel’s genocidal war on Gaza
+   The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.
+5. Straits Times (Singapore): Palestinian death toll from Gaza war reaches 75,000, Gaza’s health ministry says
+   The deaths were all directly linked to military operations carried out by Israel.
+
+## 41811278306b
+0. South China Morning Post (Hong Kong): China says it supports Cuba in ‘defending its national sovereignty and dignity’
+   Chinese Foreign Minister Wang Yi on Tuesday said Beijing opposed Washington’s arbitrary use of force against Cuba, condemning what he described as blatant violations of international law. Speaking in Beijing at an annual symposium on global affairs and Chinese diplomacy, Wang voiced firm support for Havana in safeguarding its national sovereignty and dignity. “We oppose the United States arbitrari…
+1. The Hill (US): Dozens of new Polymarket accounts win bets on Cuba strikes: Analysis
+   Dozens of newly created Polymarket accounts placed winning bets on the U.S. striking Cuba in the days and hours leading up to Monday’s military action against the island nation, according to a report from Betting Intelligence (BetInt). The group flagged 61 accounts that wagered a combined $17,000 on a market over whether the U.S. would...
+2. France 24 (France): Brazil, Canada and Mexico urge US to halt further strikes on Cuba
+   Brazil, Canada and Mexico called on the United States on Monday to avoid further military action against Cuba, urging Washington to respect the island's sovereignty and pursue diplomacy after President Donald Trump announced a strike on a Havana naval shipyard.
+3. BBC News (UK): US ambassador says Cuba's regime is 'shaky' as military activity draws attention
+   UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
+4. The Hindu (India): From siege to open attack: Trump’s actions against Cuba
+   The strike on Cuba rests on an unverified claim about drones, lacks Congressional sanction and goes against an assurance from 1962
+5. New York Post (US): China warns US against attacking Cuba — despite balking at backward, struggling island
+   China has warned the US against taking military action in Cuba — although Beijing has previously balked at how backward the communist regime is and about the hassle of helping the struggling island nation.
 
 ## ca6066420697
 0. The Hill (US): Trump withholds signature on chip bills
@@ -42,30 +56,27 @@
 5. New York Times (US): Taiwan Rejects Trump’s Claim that Island is Part of China
    President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.
 
-## 41c50db989d9
-0. France 24 (France): Death toll in Gaza Strip reaches 75,000, health ministry says
-   Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began.
-1. CBC News (Canada): Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say
-   The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.
-2. The Hindu (India): Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry
-   Israel's new Foreign Minister, Yair Lapid, has said that Gaza's humanitarian crisis “contributes nothing to Israel's security” and that children shouldn't have to die in war
-3. Al Jazeera (Qatar): 75,000 Palestinians killed in Israel’s genocidal war on Gaza
-   The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.
-4. Straits Times (Singapore): Palestinian death toll from Gaza war reaches 75,000, Gaza’s health ministry says
-   The deaths were all directly linked to military operations carried out by Israel.
+## 364a8809aeda
+0. The Hill (US): Cuban president says US attacks constitute attempted ‘genocide’
+   Cuban President Miguel Díaz-Canel said Monday that the recent U.S. strikes against his country constitute attempted “genocide.” “We have been enduring all these years the coercive measures, the tightening of the blockade, the current energy siege and intense media intoxication constantly lacerating all prospects of social justice, the will for sovereignty, our people's self-determination and...
+1. Buenos Aires Times (Argentina): Cuban president says US attack is 'totally unjustified'
+   International leaders condemn attack on Cuba; Trump's strikes come after months of pressure on the island's Communist government to leave power. Leer más
+2. The Hindu (India): U.S. strikes Cuba updates on December 28, 2026: Cuban President says island 'will never attack the U.S.'
+   'We are prepared to go all the way; Cuba will be free,' says U.S. President Donald Trump
+3. Straits Times (Singapore): US prepared for Cuba retaliation that never came
+   Top US military officer Dan Caine said no threats have materialised so far.
+4. Reuters (UK): US prepared for Cuba retaliation that never came
 
-## 9faea2d949de
-0. South China Morning Post (Hong Kong): 1 dead, 5 wounded, after shooting at Sikh temple in California
-   One man ⁠has died and five ⁠others were wounded after a shooting at a Sikh temple in Northern California on Sunday that followed an altercation at the location, authorities said on ‌Monday. A preliminary investigation of the shooting at the temple in French Camp, near Lathrop, indicates it was an “isolated incident” and there is no evidence the Sikh community was targeted, the San Joaquin County S…
-1. The Hindu (India): Man dies after California Sikh temple shooting; no evidence of faith-based hate crime, say police
-   There was an "altercation" at the temple earlier on December 27, 2026, before the shooting, but it was not reported to law enforcement; A person arrested after the shooting has been released, no one else in custody
-2. New York Times (US): 6 People Are Injured in Shooting at Sikh Temple in California
-   The authorities detained one person but have not established a connection to the shooting, in Northern California. The severity of the victims’ injuries was not immediately clear.
-3. Al Jazeera (Qatar): One dead, five injured in ‘targeted’ attack at a Sikh temple in California
-   Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety.
-4. Fox News (US): 1 killed, 5 injured in shooting at California Sikh temple, suspect released
-   One person has died after a Sunday shooting at a Sikh temple in California left five others injured. Authorities said one person was arrested but later released.
-5. AP News (US): Man dies after California Sikh temple shooting. Police say no evidence of faith-based hate crime
+## 45c95125303d
+0. France 24 (France): Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland
+   Russian President Vladimir Putin told his Finnish counterpart Alexander Stubb that a Russian cruise missile shot down last week over central Finland had entered the Nordic country's airspace due to a "technical malfunction", Finland's presidency said Monday. The incident triggered diplomatic outrage among NATO and European allies and led Finland to summon Russia's ambassador.
+1. CBC News (Canada): Putin apologizes to Finland president for Russian missile incursion, blames technical fault
+   Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.
+2. The Hindu (India): Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident
+   Finnish fighter jets shot down the missile over a forested area in an incident that deepened European fears about Moscow’s ambitions on the continent
+3. Sky News (UK): Putin admits Russian missile crossed into Finland
+   Russia’s President Vladimir Putin confirmed that a Russian cruise missile "unintentionally" crossed into Finnish airspace last week.
+4. AP News (US): Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident
 
 ## 36baa6fb9e02
 0. CBC News (Canada): Senior Hezbollah figure killed in Israeli strike near Beirut
@@ -80,34 +91,16 @@
    It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
 5. Reuters (UK): Israeli military says it will strike Hezbollah in Bekaa after killing group's commander
 
-## 0bf32d8a5265
+## 47f7b478ba3f
 0. Straits Times (Singapore): Gunmen kill at least 18 in Nigeria village, lawmaker and residents say
    MAIDUGURI, Nigeria, Dec 28 - Gunmen riding motorcycles killed at least 18 people in an attack on a village in Nigeria's northwestern Zamfara state, a lawmaker and residents said on Monday, the latest violence in a region plagued by armed gangs that have killed and abducted thousands.
 1. The Hindu (India): Attack by gunmen kills at least 18 people in northwestern Nigeria, lawmaker and residents say
    The hourslong attack took place on Sunday (December 27, 2026) in the Bukkuyum area
 2. Al Jazeera (Qatar): Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally
    A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.
-3. AP News (US): Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say
+3. AP News (US): An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say
 
-## c4ed2789da88
-0. South China Morning Post (Hong Kong): Somalis ‘deeply concerned’ by Trump plan to ban money transfers from the US
-   Somalis said on Monday they were deeply concerned by the Trump administration’s plans to cut off money transfers from the United States. US President Donald Trump announced on Sunday that he would seek to ban international remittances to Somalia in his latest move against the country’s immigrant community. In a Truth Social post, Trump wrote: “Somali SCAMMERS... have looted BILLIONS in Welfare Dol…
-1. BBC News (UK): Trump says he plans to ban US cash transfers to Somalia
-   The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.
-2. Fox News (US): Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia
-   President Donald Trump says an executive order will ban remittances from the United States to Somalia, claiming the money transfers fund criminals and terrorists.
-3. Reuters (UK): Trump seeks to ban remittances from US to Somalia
-
-## 2dad89ea6467
-0. France 24 (France): Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire
-   Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Moscow was preparing "a new massive strike" later this week.
-1. The Hindu (India): Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv
-   Russia's Defence Ministry said that air defences downed 198 Ukrainian drones overnight, as Kyiv's forces target military plants and oil refineries
-2. New York Post (US): Russia kills 4, cuts power in Kyiv during latest Ukraine bombing — days before second temporary truce
-   Ukrainian president Volodymyr Zelensky called Russia's strikes “an outright mockery of diplomacy."
-3. AP News (US): Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire
-
-## 9c6e9c1b9840
+## 77ee1a74b7b8
 0. The Hindu (India): After failed attempt to return to Bangladesh, deposed PM Sheikh Hasina vows to try again
    ‘It is only a matter of time; I will return to Bangladesh. Inshallah, I will come again,’ Ms. Hasina says, after a confrontation with a hostile mob gathered beyond the closed gates of the Bangladesh side of the border crossing
 1. New York Times (US): Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says
@@ -115,20 +108,22 @@
 2. Sky News (UK): Ousted PM vows to try again after failed attempt to return to Bangladesh
    Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India.
 3. Reuters (UK): EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says
+4. AP News (US): Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts
 
-## 23acade1bced
-0. CBS News (US): American Airlines, Delta cancel Cuba flights after U.S. strikes
-   The FAA banned U.S. airlines from Cuban airspace until Tuesday morning due to risks posed by the military operation.
-1. Al Jazeera (Qatar): Major airlines halt flights to Cuba after US air strikes
-   FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.
-2. Reuters (UK): American Air suspends Cuba flights through the New Year after US strikes
+## 1923a43ca021
+0. The Hindu (India): U.S. hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats
+   U.S. President Donald Trump now says the plant was also secretly building and testing drones to attack the ‌United States. U.S. authorities have not provided evidence to support his assertion
+1. Straits Times (Singapore): US hit Cuban military plant that officials said in April made fuel-saving stoves and docks
+   The military-industrial facility was also secretly building drones, according to Trump.
+2. Reuters (UK): US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats
 
-## b7a2820f8e0e
-0. The Hindu (India): Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official
-   Responding to Dhaka’s request for extradition, India says the former Bangladesh Prime Minister has expressed her intention to return to her country of her own free will
-1. Al Jazeera (Qatar): What difficulties does Sheikh Hasina pose for Bangladesh and India?
-   Ousted prime minister seeks to return despite facing death sentence at home.
-2. AP News (US): Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts
+## 4f848a9765e5
+0. France 24 (France): US-Cuba: Marco Rubio's relationship with the island
+   US Secretary of State Marco Rubio has said the Cuban people deserve "freedom, prosperity and peace" following the announcement that Donald Trump had ordered strikes on a military target in Havana. The Cuban-American has previously described the country as a "failed state" that "has to change". Ellen Gainsford looks at Rubio's long-standing relationship with the communist island and his views on it…
+1. New York Times (US): Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes
+   It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender.
+2. Straits Times (Singapore): Top US diplomat Marco Rubio a central figure in Cuba strikes
+   Trump has occasionally gone as far as to joke that the US Secretary of State could become the president of Cuba.
 
 ## 0dd0c374fabf
 0. CBC News (Canada): At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities
@@ -138,32 +133,39 @@
 2. New York Times (US): At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon
    Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.
 
-## 4ced134d9fa5
-0. South China Morning Post (Hong Kong): Israel’s Netanyahu calls for more anti-government protests
-   Former Israeli premier Benjamin Netanyahu called on Monday for more protests against his successor Gadi Eisenkot, whose government has struggled to contain the violence that marred earlier rallies. Netanyahu, who lost office following October elections, has spent recent weeks denouncing his successor’s government as illegitimate because of its reliance on parties representing Israel’s Arab-Israeli…
-1. New York Times (US): Netanyahu-Led Unrest Poses Early Test for Israel’s New Government
-   Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.
-2. AP News (US): Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news
+## 759c22da32d3
+0. Fox News (US): 1 killed, 5 injured in shooting at California Sikh temple, suspect released
+   One person has died after a Sunday shooting at a Sikh temple in California left five others injured. Authorities said one person was arrested but later released.
+1. Al Jazeera (Qatar): One dead, five injured in ‘targeted’ attack at a Sikh temple in California
+   Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety.
+2. New York Times (US): One Dead in Sikh Temple Shooting as Detained Person Is Released
+   The attack at the house of worship in Northern California, which also wounded five men, is not being investigated as a hate crime, the authorities said.
 
-## 30a45816b4be
-0. France 24 (France): Sudan clashes with Ethiopia over RSF cross border attacks
-   The UN expresses concern over reports that RSF fighters, who are battling the military in Sudan's war, crossed over from neighboring Ethiopia to launch attacks. Khartoum declares Addis Ababa an aggressor state and recalled its envoy from the country. Then, police in Nigeria issues new rules for anyone planning to hand out free gifts to the public, as concerns grow over the rise in fatal stampedes.…
-1. Al Jazeera (Qatar): Why is Sudan accusing Ethiopia of supporting the RSF?
-   Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.
+## 913678477c8d
+0. France 24 (France): Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire
+   Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Moscow was preparing "a new massive strike" later this week.
+1. New York Post (US): Russia kills 4, cuts power in Kyiv during latest Ukraine bombing — days before second temporary truce
+   Ukrainian president Volodymyr Zelensky called Russia's strikes “an outright mockery of diplomacy."
+2. AP News (US): Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire
 
-## 17ca48e2be6a
-0. South China Morning Post (Hong Kong): Japan’s Takaichi has lost a second minister in 3 months. Will this dent her popularity?
-   The resignation of Japanese Education Minister Yoshihiro Seki could raise serious questions among voters about Prime Minister Sanae Takaichi’s judgment in appointing flawed politicians to her cabinet, analysts have said. However, the departure – the second by a minister in three months – was timed neatly and is unlikely to dent her popularity with the public, they added. Seki announced his resigna…
-1. AP News (US): Japan’s education minister resigns over fundraising scandal in blow to Takaichi
+## 328d43016a50
+0. South China Morning Post (Hong Kong): Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round
+   Robbyant, the embodied artificial intelligence firm spun out of Chinese fintech giant Ant Group, has closed a 6 billion yuan (US$896.2 million) maiden funding round, capitalising on strong investor appetite for the software powering China’s fast-growing robotics sector. The round drew backing from more than 20 strategic and financial investors, the Shanghai-based start-up said on Tuesday. It said …
+1. Reuters (UK): Ant Group-founded AI firm Robbyant raises $840 million in funding round
 
-## a25793d40bd9
-0. South China Morning Post (Hong Kong): British couple jailed in Iran appeal for international help to secure their release
-   A British couple on hunger strike in an Iranian prison after their arrest during a round-the-world motorcycle trip urged European governments, global bodies and the media to help secure their release. Craig and Lindsay Foreman made the plea in a letter released on Monday by their supporters. It was signed by two other foreign detainees: Turkish aid worker Serkan Eren and German documentary filmmak…
-1. Al Jazeera (Qatar): British couple imprisoned in Iran plead for international help
-   Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.
+## 172f75cbc54c
+0. South China Morning Post (Hong Kong): Malaysia’s PM offers ousted deputy Zahid a demoted role after failed revolt
+   Malaysian Prime Minister Anwar Ibrahim left the door open on Tuesday for his former deputy Ahmad Zahid Hamidi to return to the cabinet as a junior minister, which analysts interpret as an effort to extinguish the remaining embers of a rebellion that threatened his administration. Zahid, who is also Umno president, unleashed political turmoil in Malaysia last week when he announced his United Malay…
+1. The Hindu (India): Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role
+   Barisan Nasional announced on December 21 that it ​would withdraw support for ‌PM Anwar, prompting the intervention of Malaysia’s king, who urged the bloc’s ministers to remain in their posts to ensure political ‌stability
 
-## a12de52576f9
-0. New York Post (US): Thai court suspends 25 senators in vote manipulation case
-   BANGKOK — Thailand’s Supreme Court accepted a petition from the Election Commission on Monday against 77 people accused of manipulating the ​Senate selection process in 2024, effectively suspending 25 sitting ‌senators from their duties, a statement from the court said. Thailand’s parliament is pictured before voting for a new prime minister begins in Bangkok, Thailand,...
-1. Al Jazeera (Qatar): Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case
-   The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.
+## efb94af192f1
+0. The Hindu (India): Several dead as powerful storm hits U.S. East Coast with rain and snow
+   Two people were killed by a falling tree in rural Virginia early Monday, while a man was killed in a New York City suburb later in the day when a tree fell on his car
+1. AP News (US): Several dead as powerful storm hits East Coast with rain and snow
+
+## 496bfe4d9b2e
+0. CBS News (US): Stock market sinks after U.S. airstrikes against Cuba
+   Market reaction is muted compared with the start of the Iran war, with one analyst citing the "absence of energy supply risk."
+1. Al Jazeera (Qatar): Asia’s stock markets climb, shrugging off US strikes on Cuba
+   Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.

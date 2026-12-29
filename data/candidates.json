@@ -1,32 +1,24 @@
 {
- "generatedAt": "2026-12-29T07:43:26.888Z",
+ "generatedAt": "2026-12-29T10:12:04.287Z",
  "stories": [
   {
-   "id": "dcd70f64e373",
+   "id": "ceed85f88aa0",
    "sources": [
     {
-     "name": "The Hill",
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/opinion/world-opinion/article/3379624/cuba-strikes-show-gloves-are-us-imperial-ambitions",
+     "title": "Cuba strikes show gloves are off in US imperial ambitions",
+     "bias": "unrated",
+     "lead": "US forces carried out aerial strikes on Cuba in the early hours of Monday, targeting what US President Donald Trump called Cuba’s “offensive drone and missile” programme. The attack hit four warehouses in the port of Havana that, according to US officials, were housing aerial and underwater drones that Trump said “could directly threaten the United States”. The strikes come at the end of a year of…"
+    },
+    {
+     "name": "CBS News",
      "country": "US",
-     "url": "https://thehill.com/newsletters/defense-national-security/6305071-trumps-surprise-strike-cuba-what-to-know/",
-     "title": "Trump's surprise strike on Cuba, what to know",
-     "bias": "center",
-     "lead": "{beacon} Defense &National Security Defense &National Security The Big Story Trump's surprise strike on Cuba, what to know President Trump announced early Monday morning that the U.S. military struck targets in Havana, Cuba, after weeks of signaling intent to carry out an attack against the communist regime. © AP Photo/Alex Brandon Speaking to reporters..."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
-     "title": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
-     "bias": "unrated",
-     "lead": "While south Florida's Cuban diaspora appears to be celebrating amid hopes of imminent regime change in Havana, news of the US strikes on Cuba has divided Republicans and drawn widespread condemnation from Democrats, less than a week before control of Congress changes hands."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
-     "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
-     "bias": "unrated",
-     "lead": "The strikes in Cuba are accelerating an already contentious fight between Trump and the incoming Democratic majority over the President's use of military force. Democrats have pledged to end Trump's war in Iran"
+     "url": "https://www.cbsnews.com/video/us-strikes-cuba-trump-military-operation-cuban-reaction/",
+     "title": "U.S. strikes on Cuba: Trump's justification, the military operation and Cuban reaction",
+     "bias": "lean-left",
+     "lead": "The U.S. conducted its first-ever direct strike on Cuba's communist government, just 90 miles off the coast of Florida. It was the most significant confrontation there since the U.S.-backed Bay of Pigs invasion in 1961. President Trump called it \"phase one\" in an effort to force change. Ed O'Keefe has more on the president's reasoning, Charlie D'Agata has details on the military operation and Cris…"
     },
     {
      "name": "CBC News",
@@ -37,12 +29,12 @@
      "lead": "The U.S. launched a military strike on Cuba early Monday morning, but that's not what this video shows. CBC's Fact Check team reviews the old video circulating online and verifies real videos filmed in Havana."
     },
     {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988",
-     "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+     "title": "Thousands rally in Europe against US strikes on Cuba",
      "bias": "unrated",
-     "lead": "President Donald Trump has been warned \"a war of aggression is not the answer\" amid growing concerns he could launch military action in Cuba."
+     "lead": "Thousands of people rallied Monday in European capitals against US strikes on Havana with banners proclaiming \"Hands off Cuba!\" and \"Yankee go home\"."
     },
     {
      "name": "Buenos Aires Times",
@@ -51,104 +43,14 @@
      "title": "Trump’s attack on Cuba widens rift among Latin American leaders",
      "bias": "unrated",
      "lead": "The growing ranks of Donald Trump’s allies in Latin America are testing the region’s longstanding commitment to non-intervention. Leer más"
-    }
-   ]
-  },
-  {
-   "id": "ca6066420697",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/newsletters/technology/6305060-trump-withholds-signature-on-chip-bills/",
-     "title": "Trump withholds signature on chip bills",
-     "bias": "center",
-     "lead": "{beacon} Technology Technology The Big Story Trump won't sign chip bills, but will allow to become law President Trump said he would not sign an export control package that was passed by Congress to combat chip smuggling but he would let it become law. © Jacquelyn Martin, Associated Press “I am not going to..."
     },
     {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394?cmp=rss",
-     "title": "Trump says chips export control bill can become law, but he won't sign it",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/from-siege-to-open-attack-trumps-actions-against-cuba/article71865801.ece",
+     "title": "From siege to open attack: Trump’s actions against Cuba",
      "bias": "unrated",
-     "lead": "A package of new export controls, including tougher requirements for highly advanced computer chips leaving the U.S., will become law on Jan. 1 after President Donald Trump said Sunday he would refuse to sign the legislation but would allow it to move forward."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "bias": "center",
-     "lead": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/27/us-news/trump-wont-veto-china-chip-ban-despite-warning-of-harms-including-to-taiwan/",
-     "title": "Trump says he won’t veto China chip ban — despite warning of ‘dangerous harms,’ including to Taiwan",
-     "bias": "lean-right",
-     "lead": "President Trump on Sunday said he won’t sign a bill cutting China off from America’s top AI chips — but added that he won't veto it, either, leaving the measure on track to become law without him."
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f?mod=rss_worldnews",
-     "title": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
-     "bias": "center",
-     "lead": "Trump’s protest against legislation intended to keep China from getting advanced semiconductors raised the prospect that U.S. relationships with Beijing and Taiwan are in trouble."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
-     "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
-     "bias": "lean-left",
-     "lead": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous."
-    }
-   ]
-  },
-  {
-   "id": "2fe9ec8e0f0f",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
-     "title": "Gaza war death toll hits 75,000, health ministry says",
-     "bias": "unrated",
-     "lead": "The Palestinian death toll from the war between Israel and Hamas has reached 75,000, Gaza’s health ministry said on Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire. Israel says that it is targeting Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional at…"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
-     "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-     "bias": "unrated",
-     "lead": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss",
-     "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
-     "bias": "unrated",
-     "lead": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-     "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-     "bias": "lean-left",
-     "lead": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-     "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-     "bias": "lean-left",
-     "lead": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023."
+     "lead": "The strike on Cuba rests on an unverified claim about drones, lacks Congressional sanction and goes against an assurance from 1962"
     }
    ]
   },
@@ -206,6 +108,51 @@
    ]
   },
   {
+   "id": "31a176947f6f",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+     "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+     "bias": "unrated",
+     "lead": "The United States launched pre-dawn airstrikes on a naval shipyard in Cuba's capital on Monday. President Donald Trump said the strikes targeted a missile and drone programme that posed a \"direct threat\" to the US homeland, but provided no evidence to support the claim. The strikes marked a dramatic escalation following months of threats, triggering the most serious rupture in decades between the …"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/us-cuba-relations-timeline-from-1950s-revolution-to-2026-strikes/article71864685.ece",
+     "title": "U.S.-Cuba tensions escalate: Timeline of key events from 1950s revolution to 2026 strikes",
+     "bias": "unrated",
+     "lead": "Before the December 28 strikes, U.S-Cuba relations were already at their lowest point. Here is a look at U.S.-Cuba relations since the 1950s"
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/video/timeline-leading-us-strikes-on-cuba/",
+     "title": "Timeline leading to U.S. strikes on Cuba",
+     "bias": "lean-left",
+     "lead": "For nearly 70 years, Cuba has been at the center of a political tug-of-war between countries around the world. Mark Strassmann has more."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTTdYM3hPbThqV242eENrRENZVGNFRHMydldrMU5YaGFCQWlRRmt0bU1VV2h3QzBXRXlFN3lwSUYtOFlQcFRoLVh6b25LM2d3LUdsaERqMHdVazVkX3NtQTdQa2VlY1BjbExaMDltaEtydEJIM2ZVSENzdm1pOXl1bVBlcGxMamM?oc=5",
+     "title": "Key mineral exports from Cuba",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+     "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
    "id": "7d4a64223f9b",
    "sources": [
     {
@@ -251,52 +198,60 @@
    ]
   },
   {
-   "id": "0e96dc8769dd",
+   "id": "e38428b0a3f9",
    "sources": [
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/bangladesh-slams-sheikh-hasinas-attempt-to-return-renews-extradition-demand/article71867526.ece",
-     "title": "Bangladesh slams Sheikh Hasina’s attempt to return, renews extradition demand",
-     "bias": "unrated",
-     "lead": "Bangladesh Ministry of Foreign Affairs flags ‘extent of facilitation by the authorities on the Indian side’; says incident was preceded and accompanied by “widespread acts of violence and terror” by supporters of the Awami League"
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/newsletters/technology/6305060-trump-withholds-signature-on-chip-bills/",
+     "title": "Trump withholds signature on chip bills",
+     "bias": "center",
+     "lead": "{beacon} Technology Technology The Big Story Trump won't sign chip bills, but will allow to become law President Trump said he would not sign an export control package that was passed by Congress to combat chip smuggling but he would let it become law. © Jacquelyn Martin, Associated Press “I am not going to..."
     },
     {
-     "name": "New York Times",
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394?cmp=rss",
+     "title": "Trump says chips export control bill can become law, but he won't sign it",
+     "bias": "unrated",
+     "lead": "A package of new export controls, including tougher requirements for highly advanced computer chips leaving the U.S., will become law on Jan. 1 after President Donald Trump said Sunday he would refuse to sign the legislation but would allow it to move forward."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "bias": "center",
+     "lead": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
+    },
+    {
+     "name": "New York Post",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
-     "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-     "bias": "lean-left",
-     "lead": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town with great fanfare but could not cross into her homeland."
+     "url": "https://nypost.com/2026/12/27/us-news/trump-wont-veto-china-chip-ban-despite-warning-of-harms-including-to-taiwan/",
+     "title": "Trump says he won’t veto China chip ban — despite warning of ‘dangerous harms,’ including to Taiwan",
+     "bias": "lean-right",
+     "lead": "President Trump on Sunday said he won’t sign a bill cutting China off from America’s top AI chips — but added that he won't veto it, either, leaving the measure on track to become law without him."
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f?mod=rss_worldnews",
+     "title": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
+     "bias": "center",
+     "lead": "Trump’s protest against legislation intended to keep China from getting advanced semiconductors raised the prospect that U.S. relationships with Beijing and Taiwan are in trouble."
     },
     {
      "name": "Sky News",
      "country": "UK",
-     "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
-     "title": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
+     "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
+     "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
      "bias": "unrated",
-     "lead": "Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTNpbWpWZVdOQkUxTEtrRjNvR3d5VkN5bHBXempLUGozYkZMYUJhM1FScHJFeDEyNGxHaWxhZTVLVHI0Z1FtWWRyWWlsb1dpSGl0TURsZ20xSXhNS0V3V2NJbXdZeWQ1TEpycTNvM1J6Vnp0Q3pOZ1AzVTlhNFlfWTl6TjE4d1hDa0JpeFJ0RWVsbnhOU05Bd2syUnh6T2V2RlpCNk01djlRckNodm82WjdNX2l5WnIxZTNOeWVwbkFrRG82TFJB?oc=5",
-     "title": "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
-     "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
-     "bias": "lean-left",
-     "lead": ""
+     "lead": "Donald Trump has said he won't sign a \"ridiculous\" law introducing tougher controls on exports of advanced computer chips."
     }
    ]
   },
   {
-   "id": "12daff1df9bc",
+   "id": "d26950af53fa",
    "sources": [
     {
      "name": "NPR",
@@ -323,6 +278,14 @@
      "lead": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York."
     },
     {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/29/us-news/east-coast-storm-leaves-several-dead/",
+     "title": "Several dead as powerful storm hits East Coast with rain and snow",
+     "bias": "lean-right",
+     "lead": "A powerful East Coast storm killed at least 3 people, knocked out power, canceled over 1,750 flights, and dumped up to 20 inches of snow."
+    },
+    {
      "name": "AP News",
      "country": "US",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHd3YlkzT0VkUHA2VVY3ZHk2WmhPMi1RVC1SY19SWF9Dd3ZZNDBpejRpbXRtUFY2eHdtUmQ3blpyM3ItZXhRcktxWUlZV0xRRXk5TjR6RHNoNXhnTDFsa0JoOWItZG9MeWNFcHBCNDR0T21MUlNJZkRxdkRLTklFUks3d1AyeFBLLUZTLQ?oc=5",
@@ -333,7 +296,44 @@
    ]
   },
   {
-   "id": "938aa5353e1a",
+   "id": "504313cea9c1",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/bangladesh-slams-sheikh-hasinas-attempt-to-return-renews-extradition-demand/article71867526.ece",
+     "title": "Bangladesh slams Sheikh Hasina’s attempt to return, renews extradition demand",
+     "bias": "unrated",
+     "lead": "Bangladesh Ministry of Foreign Affairs flags ‘extent of facilitation by the authorities on the Indian side’; says incident was preceded and accompanied by “widespread acts of violence and terror” by supporters of the Awami League"
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+     "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+     "bias": "lean-left",
+     "lead": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town with great fanfare but could not cross into her homeland."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
+     "title": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
+     "bias": "unrated",
+     "lead": "Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
+     "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "95fc780a89be",
    "sources": [
     {
      "name": "Straits Times",
@@ -344,12 +344,12 @@
      "lead": "MAIDUGURI, Nigeria, Dec 29 - At least 41 people were killed and more than 70 others injured when a truck crashed in Nigeria's north-central Niger state, the Federal Road Safety Corps said on Tuesday."
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
-     "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-     "bias": "lean-left",
-     "lead": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people."
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/truck-crash-kills-at-least-41-in-nigeria/article71868066.ece",
+     "title": "Truck crash kills at least 41 in Nigeria",
+     "bias": "unrated",
+     "lead": "‘Preliminary findings indicated ‌that the driver ​was speeding and lost control of ⁠the truck, which was carrying ‌more than 100 people,’ FRSC commander said"
     },
     {
      "name": "AP News",
@@ -357,35 +357,6 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQndteFd1Q2NfdmRSNHQ2d0Q1a3hMaEluOTJEZU0yMHBqTkVKbkZyWU81ZHlpVDZOTWxRZHlRMk1qQVJaVnFaMG1SYjM3ekNHVENSU2Q5VTkyUTBnN0I4b3FTSHNodUZ1dGhPdWJ5LUJEejhHT0NYaWdVRG10bnN5M3pvRERQcEM5QkJHVjE1RU9FajNWNWc?oc=5",
      "title": "An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
      "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "3ecdef41b9fe",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece",
-     "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
-     "bias": "unrated",
-     "lead": "The world's two largest economies have, for over a year, navigated a shaky truce to a trade war started by U.S. President Donald Trump after the beginning of his second term in January 2025"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
-     "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-     "bias": "lean-left",
-     "lead": "Foreign minister's yearend speech on US-China relations includes criticism of 'arbitrary' US attack on Cuba."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
-     "title": "China condemns US strike on Cuba but hails steady ties with Washington",
-     "bias": "center",
      "lead": ""
     }
    ]
@@ -420,31 +391,31 @@
    ]
   },
   {
-   "id": "4f848a9765e5",
+   "id": "b2a6bf7d15ff",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/video/20261228-us-cuba-marco-rubio-s-relationship-with-the-island",
-     "title": "US-Cuba: Marco Rubio's relationship with the island",
+     "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+     "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
      "bias": "unrated",
-     "lead": "US Secretary of State Marco Rubio has said the Cuban people deserve \"freedom, prosperity and peace\" following the announcement that Donald Trump had ordered strikes on a military target in Havana. The Cuban-American has previously described the country as a \"failed state\" that \"has to change\". Ellen Gainsford looks at Rubio's long-standing relationship with the communist island and his views on it…"
+     "lead": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began."
     },
     {
-     "name": "New York Times",
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss",
+     "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
+     "bias": "unrated",
+     "lead": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire."
+    },
+    {
+     "name": "NPR",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
-     "title": "Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+     "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
      "bias": "lean-left",
-     "lead": "It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/top-us-diplomat-marco-rubio-a-central-figure-in-cuba-strikes",
-     "title": "Top US diplomat Marco Rubio a central figure in Cuba strikes",
-     "bias": "unrated",
-     "lead": "Trump has occasionally gone as far as to joke that the US Secretary of State could become the president of Cuba."
+     "lead": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations."
     }
    ]
   },
@@ -478,6 +449,64 @@
    ]
   },
   {
+   "id": "4f1e0a010337",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/week-asia/politics/article/3379690/megaspeed-charges-spotlight-singapores-powers-police-ai-chip-trade",
+     "title": "Megaspeed charges spotlight Singapore’s powers to police AI chip trade",
+     "bias": "unrated",
+     "lead": "Singapore has extensive legal powers to tackle fraud in the trade of advanced artificial intelligence chips despite not enforcing US export restrictions on the technology, legal experts have said. The city state’s approach to regulating the chip trade has come into focus after Singapore-based cloud computing firm Megaspeed International was charged on Monday with conspiring to illegally transfer 5…"
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/28/world-news/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
+     "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "bias": "lean-right",
+     "lead": "Megaspeed International, which is at the center of a US investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips. Singapore police said the cloud-computing firm faces two charges alleging the transfer of 576 servers containing Nvidia’s advanced chips to another Singapore fir…"
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews",
+     "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+     "bias": "center",
+     "lead": "Authorities said the company whose executive had an affair with Jensen Huang conspired to illegally transfer nearly $162 million worth of servers."
+    }
+   ]
+  },
+  {
+   "id": "3533bf10efb7",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379657/how-did-chinese-social-media-users-respond-us-air-strike-cuba",
+     "title": "How did Chinese social media users respond to the US air strike on Cuba?",
+     "bias": "unrated",
+     "lead": "Chinese social media has been flooded with condemnation of Washington and expressions of solidarity with Havana after the US military strikes on Cuba. At the same time, some commenters have suggested that Beijing should go beyond diplomatic condemnation to support partner countries facing military pressure from the United States. The air strikes on Cuba on Monday marked the third major surprise US…"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+     "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+     "bias": "center",
+     "lead": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
+     "title": "China condemns US strike on Cuba but hails steady ties with Washington",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
    "id": "913678477c8d",
    "sources": [
     {
@@ -507,79 +536,50 @@
    ]
   },
   {
-   "id": "c16104c00f32",
+   "id": "6438a98e0219",
    "sources": [
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/german-rescuers-race-to-find-six-in-rubble-of-collapsed-building",
-     "title": "German rescuers race to find six in rubble of collapsed building",
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379689/k-pop-star-rain-faces-calls-cancel-myanmar-show-avoid-being-propaganda-tool",
+     "title": "K-pop star Rain faces calls to cancel Myanmar show, avoid being a ‘propaganda tool’",
      "bias": "unrated",
-     "lead": "FRANKFURT, Dec 29 - Rescue workers sifted rubble on Tuesday in hopes of finding six people missing after an apartment building in western Germany collapsed following an explosion, a number smaller than initially feared."
+     "lead": "South Korean pop star Rain faces calls to cancel a planned New Year’s Eve performance in war-torn Myanmar, with critics saying it would whitewash the military-backed government’s crimes. The Southeast Asian nation has been embroiled in civil war since a 2021 military coup that deposed Aung San Suu Kyi’s democratically elected government. Myanmar became the first state found guilty of genocide when…"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show",
+     "title": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
+     "bias": "unrated",
+     "lead": "Pop star Rain, one of the biggest names in K-pop, is under pressure to cancel a New Year's Eve show in Yangon as critics say the performance risks serving as a \"propaganda tool\" for the Myanmar authorities. The International Court of Justice this year found Myanmar guilty of genocide against the Rohingya minority."
+    }
+   ]
+  },
+  {
+   "id": "fd1ad34f47d3",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/economy/policy/article/3379663/air-chinas-cuba-flight-remains-track-despite-us-strikes-will-it-take",
+     "title": "Air China’s Cuba flight remains on track despite US strikes. Will it take off?",
+     "bias": "unrated",
+     "lead": "As international airlines began cancelling or suspending flights to Cuba following US air strikes on the Caribbean nation, attention turned to a Chinese carrier that had yet to alter its schedule. Air China, the only Chinese airline operating regular services to Cuba, had not announced any changes as of Tuesday afternoon, with its next departure scheduled for Wednesday. The carrier’s website still…"
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc?oc=5",
-     "title": "Rescuers race to find survivors after German building collapse kills at least two",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejFPVEhCYXBwYjRCeEFfTlBISE5UMl90YkxaSXQ1WEc1YXJHMkJKanpHTDNfYWkxR29yVy1Qa1RxRzA0ZE9KN0oyckR1bEVDR2FSc0FqTm9lUmd6cGJ1ZU5veG1IeFM3R0h3Q0RqdmhxUHBGZ3R0RjQ1NU5sSUhqeGRWRm9ZWHdJODZZSzhDS2tJb1pVTnZJVnFNUFdyczdOMndacG1R?oc=5",
+     "title": "American Air suspends Cuba flights through the New Year after US strikes",
      "bias": "center",
      "lead": ""
     }
    ]
   },
   {
-   "id": "24702844250b",
+   "id": "874d979453f9",
    "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-groups/article71867499.ece",
-     "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
-     "bias": "unrated",
-     "lead": "The President did not elaborate, but in the past has frequently targeted ‌Democratic-led Minnesota with rhetoric that critics have called racially inflammatory and has accused some domestic opponents of ‌being ⁠radicals and communists"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-groups",
-     "title": "Donald Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
-     "bias": "unrated",
-     "lead": "Leaders of US civil rights groups say Trump’s allegations were unsubstantiated."
-    }
-   ]
-  },
-  {
-   "id": "328d43016a50",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
-     "title": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
-     "bias": "unrated",
-     "lead": "Robbyant, the embodied artificial intelligence firm spun out of Chinese fintech giant Ant Group, has closed a 6 billion yuan (US$896.2 million) maiden funding round, capitalising on strong investor appetite for the software powering China’s fast-growing robotics sector. The round drew backing from more than 20 strategic and financial investors, the Shanghai-based start-up said on Tuesday. It said …"
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5",
-     "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "172f75cbc54c",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/week-asia/politics/article/3379630/malaysias-pm-offers-ousted-deputy-zahid-demoted-role-after-failed-revolt",
-     "title": "Malaysia’s PM offers ousted deputy Zahid a demoted role after failed revolt",
-     "bias": "unrated",
-     "lead": "Malaysian Prime Minister Anwar Ibrahim left the door open on Tuesday for his former deputy Ahmad Zahid Hamidi to return to the cabinet as a junior minister, which analysts interpret as an effort to extinguish the remaining embers of a rebellion that threatened his administration. Zahid, who is also Umno president, unleashed political turmoil in Malaysia last week when he announced his United Malay…"
-    },
     {
      "name": "The Hindu",
      "country": "India",
@@ -587,27 +587,35 @@
      "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
      "bias": "unrated",
      "lead": "Barisan Nasional announced on December 21 that it ​would withdraw support for ‌PM Anwar, prompting the intervention of Malaysia’s king, who urged the bloc’s ministers to remain in their posts to ensure political ‌stability"
-    }
-   ]
-  },
-  {
-   "id": "496bfe4d9b2e",
-   "sources": [
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
-     "title": "Stock market sinks after U.S. airstrikes against Cuba",
-     "bias": "lean-left",
-     "lead": "Market reaction is muted compared with the start of the Iran war, with one analyst citing the \"absence of energy supply risk.\""
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-     "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+     "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
+     "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
      "bias": "lean-left",
-     "lead": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks."
+     "lead": "Leader of the Barisan Nasional coalition offered role as minister in the Prime Minister's Department, Anwar says."
+    }
+   ]
+  },
+  {
+   "id": "2d0a53b14ee3",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece",
+     "title": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
+     "bias": "unrated",
+     "lead": "President Miguel Diaz-Canel, writing on X, sought to downplay the impact of the strike, calling it \"limited,\" and urged Cubans to go about their business as usual"
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5",
+     "title": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba",
+     "bias": "center",
+     "lead": ""
     }
    ]
   }

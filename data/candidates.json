@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29T05:13:00.579Z",
+ "generatedAt": "2026-12-29T07:43:26.888Z",
  "stories": [
   {
-   "id": "f8ef6fa031c9",
+   "id": "dcd70f64e373",
    "sources": [
     {
      "name": "The Hill",
@@ -23,10 +23,10 @@
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-groups/article71867499.ece",
-     "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+     "url": "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
+     "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
      "bias": "unrated",
-     "lead": "The President did not elaborate, but in the past has frequently targeted ‌Democratic-led Minnesota with rhetoric that critics have called racially inflammatory and has accused some domestic opponents of ‌being ⁠radicals and communists"
+     "lead": "The strikes in Cuba are accelerating an already contentious fight between Trump and the incoming Democratic majority over the President's use of military force. Democrats have pledged to end Trump's war in Iran"
     },
     {
      "name": "CBC News",
@@ -51,112 +51,6 @@
      "title": "Trump’s attack on Cuba widens rift among Latin American leaders",
      "bias": "unrated",
      "lead": "The growing ranks of Donald Trump’s allies in Latin America are testing the region’s longstanding commitment to non-intervention. Leer más"
-    }
-   ]
-  },
-  {
-   "id": "caf49f3842a5",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
-     "title": "Gaza war death toll hits 75,000, health ministry says",
-     "bias": "unrated",
-     "lead": "The Palestinian death toll from the war between Israel and Hamas has reached 75,000, Gaza’s health ministry said on Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire. Israel says that it is targeting Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional at…"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
-     "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-     "bias": "unrated",
-     "lead": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss",
-     "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
-     "bias": "unrated",
-     "lead": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
-     "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
-     "bias": "unrated",
-     "lead": "Israel's new Foreign Minister, Yair Lapid, has said that Gaza's humanitarian crisis “contributes nothing to Israel's security” and that children shouldn't have to die in war"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-     "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-     "bias": "lean-left",
-     "lead": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/palestinian-death-toll-from-gaza-war-reaches-75000",
-     "title": "Palestinian death toll from Gaza war reaches 75,000, Gaza’s health ministry says",
-     "bias": "unrated",
-     "lead": "The deaths were all directly linked to military operations carried out by Israel."
-    }
-   ]
-  },
-  {
-   "id": "41811278306b",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity",
-     "title": "China says it supports Cuba in ‘defending its national sovereignty and dignity’",
-     "bias": "unrated",
-     "lead": "Chinese Foreign Minister Wang Yi on Tuesday said Beijing opposed Washington’s arbitrary use of force against Cuba, condemning what he described as blatant violations of international law. Speaking in Beijing at an annual symposium on global affairs and Chinese diplomacy, Wang voiced firm support for Havana in safeguarding its national sovereignty and dignity. “We oppose the United States arbitrari…"
-    },
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/policy/technology/6304939-cuba-attack-polymarket-bets-us-strikes-havana/",
-     "title": "Dozens of new Polymarket accounts win bets on Cuba strikes: Analysis",
-     "bias": "center",
-     "lead": "Dozens of newly created Polymarket accounts placed winning bets on the U.S. striking Cuba in the days and hours leading up to Monday’s military action against the island nation, according to a report from Betting Intelligence (BetInt). The group flagged 61 accounts that wagered a combined $17,000 on a market over whether the U.S. would..."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
-     "title": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
-     "bias": "unrated",
-     "lead": "Brazil, Canada and Mexico called on the United States on Monday to avoid further military action against Cuba, urging Washington to respect the island's sovereignty and pursue diplomacy after President Donald Trump announced a strike on a Havana naval shipyard."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-     "bias": "center",
-     "lead": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/from-siege-to-open-attack-trumps-actions-against-cuba/article71865801.ece",
-     "title": "From siege to open attack: Trump’s actions against Cuba",
-     "bias": "unrated",
-     "lead": "The strike on Cuba rests on an unverified claim about drones, lacks Congressional sanction and goes against an assurance from 1962"
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/27/world-news/china-warns-us-against-attacking-cuba-despite-balking-at-backward-struggling-island/",
-     "title": "China warns US against attacking Cuba — despite balking at backward, struggling island",
-     "bias": "lean-right",
-     "lead": "China has warned the US against taking military action in Cuba — although Beijing has previously balked at how backward the communist regime is and about the hassle of helping the struggling island nation."
     }
    ]
   },
@@ -214,52 +108,52 @@
    ]
   },
   {
-   "id": "364a8809aeda",
+   "id": "2fe9ec8e0f0f",
    "sources": [
     {
-     "name": "The Hill",
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
+     "title": "Gaza war death toll hits 75,000, health ministry says",
+     "bias": "unrated",
+     "lead": "The Palestinian death toll from the war between Israel and Hamas has reached 75,000, Gaza’s health ministry said on Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire. Israel says that it is targeting Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional at…"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+     "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+     "bias": "unrated",
+     "lead": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss",
+     "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
+     "bias": "unrated",
+     "lead": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire."
+    },
+    {
+     "name": "NPR",
      "country": "US",
-     "url": "https://thehill.com/policy/international/6305077-cuban-president-us-attacks-attempted-genocide/",
-     "title": "Cuban president says US attacks constitute attempted ‘genocide’",
-     "bias": "center",
-     "lead": "Cuban President Miguel Díaz-Canel said Monday that the recent U.S. strikes against his country constitute attempted “genocide.” “We have been enduring all these years the coercive measures, the tightening of the blockade, the current energy siege and intense media intoxication constantly lacerating all prospects of social justice, the will for sovereignty, our people's self-determination and..."
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+     "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+     "bias": "lean-left",
+     "lead": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations."
     },
     {
-     "name": "Buenos Aires Times",
-     "country": "Argentina",
-     "url": "https://www.batimes.com.ar/news/latin-america/cuban-president-says-us-attack-is-totally-unjustified.phtml",
-     "title": "Cuban president says US attack is 'totally unjustified'",
-     "bias": "unrated",
-     "lead": "International leaders condemn attack on Cuba; Trump's strikes come after months of pressure on the island's Communist government to leave power. Leer más"
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece",
-     "title": "U.S. strikes Cuba updates on December 28, 2026: Cuban President says island 'will never attack the U.S.'",
-     "bias": "unrated",
-     "lead": "'We are prepared to go all the way; Cuba will be free,' says U.S. President Donald Trump"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/us-prepared-for-cuba-retaliation-that-never-came",
-     "title": "US prepared for Cuba retaliation that never came",
-     "bias": "unrated",
-     "lead": "Top US military officer Dan Caine said no threats have materialised so far."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5",
-     "title": "US prepared for Cuba retaliation that never came",
-     "bias": "center",
-     "lead": ""
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+     "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+     "bias": "lean-left",
+     "lead": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023."
     }
    ]
   },
   {
-   "id": "45c95125303d",
+   "id": "a344bad9372f",
    "sources": [
     {
      "name": "France 24",
@@ -278,12 +172,20 @@
      "lead": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said."
     },
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece",
-     "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
-     "bias": "unrated",
-     "lead": "Finnish fighter jets shot down the missile over a forested area in an incident that deepened European fears about Moscow’s ambitions on the continent"
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+     "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+     "bias": "lean-left",
+     "lead": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+     "title": "Putin admits Russian cruise missile entered Finnish airspace",
+     "bias": "center",
+     "lead": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
     },
     {
      "name": "Sky News",
@@ -304,7 +206,7 @@
    ]
   },
   {
-   "id": "36baa6fb9e02",
+   "id": "7d4a64223f9b",
    "sources": [
     {
      "name": "CBC News",
@@ -345,64 +247,19 @@
      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
      "bias": "center",
      "lead": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-     "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
-     "bias": "center",
-     "lead": ""
     }
    ]
   },
   {
-   "id": "47f7b478ba3f",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/gunmen-kill-at-least-18-in-nigeria-village-lawmaker-and-residents-say",
-     "title": "Gunmen kill at least 18 in Nigeria village, lawmaker and residents say",
-     "bias": "unrated",
-     "lead": "MAIDUGURI, Nigeria, Dec 28 - Gunmen riding motorcycles killed at least 18 people in an attack on a village in Nigeria's northwestern Zamfara state, a lawmaker and residents said on Monday, the latest violence in a region plagued by armed gangs that have killed and abducted thousands."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/nigeria-gunman-attack-death-toll-updates-december-29-2026/article71866559.ece",
-     "title": "Attack by gunmen kills at least 18 people in northwestern Nigeria, lawmaker and residents say",
-     "bias": "unrated",
-     "lead": "The hourslong attack took place on Sunday (December 27, 2026) in the Bukkuyum area"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
-     "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-     "bias": "lean-left",
-     "lead": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQndteFd1Q2NfdmRSNHQ2d0Q1a3hMaEluOTJEZU0yMHBqTkVKbkZyWU81ZHlpVDZOTWxRZHlRMk1qQVJaVnFaMG1SYjM3ekNHVENSU2Q5VTkyUTBnN0I4b3FTSHNodUZ1dGhPdWJ5LUJEejhHT0NYaWdVRG10bnN5M3pvRERQcEM5QkJHVjE1RU9FajNWNWc?oc=5",
-     "title": "An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "77ee1a74b7b8",
+   "id": "0e96dc8769dd",
    "sources": [
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
-     "title": "After failed attempt to return to Bangladesh, deposed PM Sheikh Hasina vows to try again",
+     "url": "https://www.thehindu.com/news/international/bangladesh-slams-sheikh-hasinas-attempt-to-return-renews-extradition-demand/article71867526.ece",
+     "title": "Bangladesh slams Sheikh Hasina’s attempt to return, renews extradition demand",
      "bias": "unrated",
-     "lead": "‘It is only a matter of time; I will return to Bangladesh. Inshallah, I will come again,’ Ms. Hasina says, after a confrontation with a hostile mob gathered beyond the closed gates of the Bangladesh side of the border crossing"
+     "lead": "Bangladesh Ministry of Foreign Affairs flags ‘extent of facilitation by the authorities on the Indian side’; says incident was preceded and accompanied by “widespread acts of violence and terror” by supporters of the Awami League"
     },
     {
      "name": "New York Times",
@@ -434,6 +291,101 @@
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
      "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
      "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "12daff1df9bc",
+   "sources": [
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
+     "title": "Several dead as powerful storm hits East Coast with rain and snow",
+     "bias": "lean-left",
+     "lead": "At least three people were killed Monday in a powerful storm that barreled through the East Coast, knocking down trees and power lines. Meanwhile, the next potent storm system was forecast to arrive Tuesday in Northern California."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece",
+     "title": "Several dead as powerful storm hits U.S. East Coast with rain and snow",
+     "bias": "unrated",
+     "lead": "Two people were killed by a falling tree in rural Virginia early Monday, while a man was killed in a New York City suburb later in the day when a tree fell on his car"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+     "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+     "bias": "lean-left",
+     "lead": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHd3YlkzT0VkUHA2VVY3ZHk2WmhPMi1RVC1SY19SWF9Dd3ZZNDBpejRpbXRtUFY2eHdtUmQ3blpyM3ItZXhRcktxWUlZV0xRRXk5TjR6RHNoNXhnTDFsa0JoOWItZG9MeWNFcHBCNDR0T21MUlNJZkRxdkRLTklFUks3d1AyeFBLLUZTLQ?oc=5",
+     "title": "Several dead as powerful storm hits East Coast with rain and snow",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "938aa5353e1a",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/truck-crash-kills-at-least-41-in-nigeria",
+     "title": "Truck crash kills at least 41 in Nigeria",
+     "bias": "unrated",
+     "lead": "MAIDUGURI, Nigeria, Dec 29 - At least 41 people were killed and more than 70 others injured when a truck crashed in Nigeria's north-central Niger state, the Federal Road Safety Corps said on Tuesday."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+     "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+     "bias": "lean-left",
+     "lead": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQndteFd1Q2NfdmRSNHQ2d0Q1a3hMaEluOTJEZU0yMHBqTkVKbkZyWU81ZHlpVDZOTWxRZHlRMk1qQVJaVnFaMG1SYjM3ekNHVENSU2Q5VTkyUTBnN0I4b3FTSHNodUZ1dGhPdWJ5LUJEejhHT0NYaWdVRG10bnN5M3pvRERQcEM5QkJHVjE1RU9FajNWNWc?oc=5",
+     "title": "An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "3ecdef41b9fe",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece",
+     "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+     "bias": "unrated",
+     "lead": "The world's two largest economies have, for over a year, navigated a shaky truce to a trade war started by U.S. President Donald Trump after the beginning of his second term in January 2025"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+     "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+     "bias": "lean-left",
+     "lead": "Foreign minister's yearend speech on US-China relations includes criticism of 'arbitrary' US attack on Cuba."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
+     "title": "China condemns US strike on Cuba but hails steady ties with Washington",
+     "bias": "center",
      "lead": ""
     }
    ]
@@ -526,35 +478,6 @@
    ]
   },
   {
-   "id": "759c22da32d3",
-   "sources": [
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple",
-     "title": "1 killed, 5 injured in shooting at California Sikh temple, suspect released",
-     "bias": "right",
-     "lead": "One person has died after a Sunday shooting at a Sikh temple in California left five others injured. Authorities said one person was arrested but later released."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
-     "title": "One dead, five injured in ‘targeted’ attack at a Sikh temple in California",
-     "bias": "lean-left",
-     "lead": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html",
-     "title": "One Dead in Sikh Temple Shooting as Detained Person Is Released",
-     "bias": "lean-left",
-     "lead": "The attack at the house of worship in Northern California, which also wounded five men, is not being investigated as a hate crime, the authorities said."
-    }
-   ]
-  },
-  {
    "id": "913678477c8d",
    "sources": [
     {
@@ -580,6 +503,48 @@
      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
      "bias": "lean-left",
      "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "c16104c00f32",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/german-rescuers-race-to-find-six-in-rubble-of-collapsed-building",
+     "title": "German rescuers race to find six in rubble of collapsed building",
+     "bias": "unrated",
+     "lead": "FRANKFURT, Dec 29 - Rescue workers sifted rubble on Tuesday in hopes of finding six people missing after an apartment building in western Germany collapsed following an explosion, a number smaller than initially feared."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc?oc=5",
+     "title": "Rescuers race to find survivors after German building collapse kills at least two",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "24702844250b",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-groups/article71867499.ece",
+     "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+     "bias": "unrated",
+     "lead": "The President did not elaborate, but in the past has frequently targeted ‌Democratic-led Minnesota with rhetoric that critics have called racially inflammatory and has accused some domestic opponents of ‌being ⁠radicals and communists"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-groups",
+     "title": "Donald Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+     "bias": "unrated",
+     "lead": "Leaders of US civil rights groups say Trump’s allegations were unsubstantiated."
     }
    ]
   },
@@ -622,27 +587,6 @@
      "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
      "bias": "unrated",
      "lead": "Barisan Nasional announced on December 21 that it ​would withdraw support for ‌PM Anwar, prompting the intervention of Malaysia’s king, who urged the bloc’s ministers to remain in their posts to ensure political ‌stability"
-    }
-   ]
-  },
-  {
-   "id": "efb94af192f1",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece",
-     "title": "Several dead as powerful storm hits U.S. East Coast with rain and snow",
-     "bias": "unrated",
-     "lead": "Two people were killed by a falling tree in rural Virginia early Monday, while a man was killed in a New York City suburb later in the day when a tree fell on his car"
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHd3YlkzT0VkUHA2VVY3ZHk2WmhPMi1RVC1SY19SWF9Dd3ZZNDBpejRpbXRtUFY2eHdtUmQ3blpyM3ItZXhRcktxWUlZV0xRRXk5TjR6RHNoNXhnTDFsa0JoOWItZG9MeWNFcHBCNDR0T21MUlNJZkRxdkRLTklFUks3d1AyeFBLLUZTLQ?oc=5",
-     "title": "Several dead as powerful storm hits East Coast with rain and snow",
-     "bias": "lean-left",
-     "lead": ""
     }
    ]
   },

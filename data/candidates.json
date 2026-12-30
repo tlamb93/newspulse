@@ -1,9 +1,17 @@
 {
- "generatedAt": "2026-12-30T13:23:08.101Z",
+ "generatedAt": "2026-12-30T16:08:31.224Z",
  "stories": [
   {
-   "id": "6fedee79729a",
+   "id": "a2936e6483c8",
    "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379799/stranded-and-stockpiling-how-chinese-cuba-are-coping-after-us-strikes",
+     "title": "Stranded and stockpiling: how Chinese in Cuba are coping after the US strikes",
+     "bias": "unrated",
+     "lead": "US strikes on Cuba have left Chinese nationals on the island uncertain about their next steps, with some stockpiling fuel and supplies, others stranded by cancelled flights and a few already opting to leave. A Chinese language teacher who has lived in Cuba for 1½ years said shortages of electricity were worsening and supplies of daily necessities were limited. “There has not been any obvious rush …"
+    },
     {
      "name": "France 24",
      "country": "France",
@@ -15,26 +23,18 @@
     {
      "name": "The Hill",
      "country": "US",
-     "url": "https://thehill.com/policy/energy-environment/6306869-cuba-attack-oil-shipping-gulf-trump-strikes/",
-     "title": "Trump's shipping justification for Cuba strikes draws skepticism from energy experts",
+     "url": "https://thehill.com/media/6308004-campos-duffy-urges-trump-caution/",
+     "title": "Campos-Duffy on Cuba strike criticism: Americans 'rightfully war weary & skeptical'",
      "bias": "center",
-     "lead": "The Trump administration has pointed to Cuba’s position in a key shipping lane for U.S. oil and gas as part of the reasoning for its recent attack on the island nation, but it has not offered up significant details to show that Cuba was threatening Gulf of Mexico transportation. In a press conference Monday explaining..."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/player/play/9.7476902?cmp=rss",
-     "title": "Trump meets Shield of the Americas leaders day after Cuba strikes | Hanomansing Live",
-     "bias": "unrated",
-     "lead": "U.S. President Donald Trump is bringing together members of his Shield of the Americas coalition, a day after U.S. military strikes on the communist island exposed deep divisions across the Western Hemisphere."
+     "lead": "Fox News’ Rachel Campos-Duffy said Tuesday President Trump should “choose engagements wisely” after launching military strikes on Cuba, cautioning that Americans are weary from yet another foreign entanglement under his administration. “Trump is right to neutralize threats to our hemisphere, but Americans are also rightfully war weary & skeptical of yet another foreign intervention,” Campos-Duffy.…"
     },
     {
      "name": "Deutsche Welle",
      "country": "Germany",
-     "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "By attacking Cuba, what is Trump trying to achieve?",
+     "url": "https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "US strikes on Cuba draw African criticism",
      "bias": "unrated",
-     "lead": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution."
+     "lead": "African governments are calling for de-escalation following US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent."
     },
     {
      "name": "Buenos Aires Times",
@@ -55,7 +55,60 @@
    ]
   },
   {
-   "id": "05620d837c40",
+   "id": "fa3fa135209d",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
+     "title": "Russia and Ukraine swap 350 prisoners from each side despite mutual attacks",
+     "bias": "unrated",
+     "lead": "Russia and Ukraine exchanged 350 prisoners of war from each side on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range bombardments and ahead of another holiday ceasefire. The United States and the United Arab Emirates helped broker the exchange, the Defence Ministry in Moscow said. Ukrainian President Volodymyr Zelensky confir…"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+     "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+     "bias": "unrated",
+     "lead": "Russia and Ukraine exchanged 350 prisoners of war each on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range bombardments and ahead of a 48-hour New Year ceasefire. Further prisoner swaps were expected on Thursday."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964?cmp=rss",
+     "title": "Russia, Ukraine start swap of prisoners after exchanging deadly strikes ahead of 48-hour truce",
+     "bias": "unrated",
+     "lead": "Russia and Ukraine ‌each exchanged 350 of ​their military personnel ​in a prisoner swap, the Russian Ministry of Defence said, after the two countries carried out deadly strikes just hours before a U.S.-backed new year ceasefire is due to take effect."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-final-stage-prisoner-of-war-swap/article71873195.ece",
+     "title": "Russia, Ukraine swap 350 prisoners of war each in U.S.-brokered exchange: Moscow",
+     "bias": "unrated",
+     "lead": "The swap would exchange 3,404 fighters in total and would be the “largest” of its kind, according to the United States, which helped broker it at talks in Abu Dhabi in November"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466",
+     "title": "Russian strikes Ukraine ahead of New Year truce as prisoner swap held",
+     "bias": "unrated",
+     "lead": "The attacks mainly targeted energy infrastructure, part of what Kyiv says is a deliberate Russian campaign to harm civilians in the depth of winter."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire",
+     "title": "Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire",
+     "bias": "right",
+     "lead": "Russia and Ukraine will swap 700 POWs each this week, Davyd Arakhamia says, a day before the New Year's holiday ceasefire set for Dec. 31 to Jan. 2."
+    }
+   ]
+  },
+  {
+   "id": "5217ebeb7bb4",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -74,12 +127,12 @@
      "lead": "In a major step to mend diplomatic relations with the US, Turkey on Wednesday confirmed it had removed the Russian-made S-400 missile defence system from the country. Ankara has long sought to offload the Russian-made weapons, whose 2017 purchase infuriated Washington."
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-     "title": "Turkiye says Russian-made S-400 missile systems have left the country",
-     "bias": "lean-left",
-     "lead": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to buy F-35 fighter jets from the US."
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/turkey-says-offloaded-russian-air-defence-systems-easing-us-tensions/article71873539.ece",
+     "title": "Turkey says offloaded Russian air defence systems, easing U.S. tensions",
+     "bias": "unrated",
+     "lead": "The move will also clear the way for Turkey to receive six US F-35 combat aircraft it purchased years ago but never obtained, while also potentially unblocking its readmission to the fighter jet programme"
     },
     {
      "name": "Wall Street Journal",
@@ -108,16 +161,143 @@
    ]
   },
   {
-   "id": "7309f08e3086",
+   "id": "ca51050107f7",
    "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
+     "title": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
+     "bias": "unrated",
+     "lead": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+     "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
+     "bias": "lean-left",
+     "lead": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/california-winter-storm-rainfall-flood-updates-december-30-2026/article71871458.ece",
+     "title": "Massive storm moves into California with blizzard conditions and heavy rain likely",
+     "bias": "unrated",
+     "lead": "A massive winter storm is expected to bring several days of soaking rains and extraordinary amounts of snow to California"
+    },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/german-police-suspect-deliberate-blast-after-building-collapse-kills-seven",
-     "title": "German police suspect blast that killed eight was deliberate",
+     "url": "https://www.straitstimes.com/world/united-states/massive-storm-lands-in-california-as-state-braces-for-flooding-and-blizzard-conditions",
+     "title": "Massive storm lands in California as US state braces for flooding and blizzard conditions",
      "bias": "unrated",
-     "lead": "LEVERKUSEN, Germany, Dec 30 - A resident may have deliberately caused an explosion that brought down a residential building in the western German city of Leverkusen and killed at least eight people, authorities have said."
+     "lead": "Rain, wind, high surf and snow in mountainous areas are expected."
     },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTk96S1FSWEFpSUdIOG9OZUNTaUpaNUQwUl9MX0U0UC1FQnhJeWxKQkdfOTJfOHpSRjdaLTFpaXlia2dpMzQ4eUJrdjBUcGxtZHhQNWVCbEZVdW5BVEV6X1VxTHo4WEdiZFhLNmY4bjN0N09XNjFHZ19DSnFBUjUtVXdlSHJsX2NwVV83d2F2bFJRclNhMzEycmZkWkNVVDZRVWxfUlVwal80SFZoV25F?oc=5",
+     "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "bafb95a53df6",
+   "sources": [
+    {
+     "name": "Buenos Aires Times",
+     "country": "Argentina",
+     "url": "https://www.batimes.com.ar/news/world/cuba-vows-never-to-kneel-before-united-states-in-wake-of-airstrike.phtml",
+     "title": "Cuba vows never to 'kneel' before United States in wake of airstrike",
+     "bias": "unrated",
+     "lead": "Cuban leader says his country will never \"kneel\" before the US \"empire\"; Trump's strike on naval shipyard sparked criticism at UN from China and Russia, but also some US allies including Britain. Leer más"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/business/cuba-strike-sherritt-stock-9.7476306?cmp=rss",
+     "title": "Canadian mine company tied to Cuba sees stock jump 90% after U.S. airstrikes in Havana",
+     "bias": "unrated",
+     "lead": "Sherritt International shares jumped as much as 90 per cent Tuesday after U.S. airstrikes in Havana, even with its Cuban mines shut down and the company fighting to stay in business."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6094093/cuban-americans-react-to-u-s-airstrikes-on-cuba",
+     "title": "Cuban-Americans react to U.S. airstrikes on Cuba",
+     "bias": "lean-left",
+     "lead": "NPR's Elissa Nadworny talks with Michael Bustamante of the University of Miami about how Cuban-Americans are reacting to U.S. military airstrikes on Cuba."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/video/122926-cbs-evening-news/",
+     "title": "12/29: CBS Evening News",
+     "bias": "lean-left",
+     "lead": "U.S. and Cuban diplomats clash at a U.N. emergency meeting; the daughter of late Cuban leader Fidel Castro celebrates U.S. airstrikes."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/29/us-news/most-americans-oppose-us-airstrikes-on-cuba-polls/",
+     "title": "Most Americans oppose US airstrikes on Cuba: polls",
+     "bias": "lean-right",
+     "lead": "Both polls spotlighted a wide partisan divide."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbV9SdkxaZlBfeG5yZEdpRUgxVjNtMTBfa3BMZ0JsSDdLd2V3V2hYbzl3SkZpUUg4dkwtM1hYVmpmX0gwQUV4UFdkUkEwY2h4Y2hCSFNNRUV3V0tXOEIyd2lBSVVLZXRORC1BWGZsYkxOcXRSTmNKc2FfV0xUMVREVUlJRm1taE00RFBlNQ?oc=5",
+     "title": "Catch up on the AP’s coverage of the US airstrikes on Cuba",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "ef27af2f8450",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
+     "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
+     "bias": "unrated",
+     "lead": "Urgent talks between the United States and Cuba are needed following U.S. airstrikes on the island, ‌Pope Leo said during a weekly general audience at the Vatican in Rome on Wednesday, urging both sides to avoid steps that could ​further aggravate the situation."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/pope-leo-calls-for-sincere-and-constructive-us-cuba-talks-after-airstrikes",
+     "title": "Pope Leo calls for ‘sincere and constructive’ US-Cuba talks after air strikes",
+     "bias": "unrated",
+     "lead": "The pontiff has repeatedly condemned the Trump administration’s hardline immigration policies and military interventions abroad."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU1l3ZXl5UHdQNWlVLS1nZEFSUjFnUkMtcklDOVhIdzRrMFppTVA4YTRZbVNwazBBRTZmLU5TdVd3ZkZNaHpIanR2WUI1YmVXM045Wk9jakhRZ1JKbElMTnJNYnVWS1c5NFpHUU5aSm5VTDNBWG56M1Z4Z0d6Mk4yNHY2SXNYak0?oc=5",
+     "title": "Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+     "bias": "lean-left",
+     "lead": ""
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLUVCWFNfVlV5bDJOX1lyQ3ZpU2dTX0J3ZFZ0Z2I5cVc0SFFROHdfYUxuNWp2RFB5RFJ3R1I0VkJ2UmU2aWZrV1liRWhBNnlpb2JnNEhNcTlhNlJzRHpKQjZ1bGI4VC1lVFYwc2RCdHZ2MkhCQTZ2VzU3bFh1UU9qR2drVW1GWFVZZW5lNVRQeGw0Z0FmU3NpQjhXcTQ1RFNLcUVHYnJSS1l5V0dKQ0JYMHQ0NVpPZ05C?oc=5",
+     "title": "Pope Leo calls for 'sincere and constructive' US-Cuba talks after airstrikes",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "0995cde0e7f5",
+   "sources": [
     {
      "name": "The Hindu",
      "country": "India",
@@ -153,286 +333,37 @@
    ]
   },
   {
-   "id": "7959c8afa78a",
+   "id": "354c4c1b8a7b",
    "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
-     "title": "Russian barrage hits Ukraine hours before New Year truce",
-     "bias": "unrated",
-     "lead": "A Russian barrage has knocked out electricity supplies across multiple regions of Ukraine this Wednesday, while strikes on the capital, Kyiv, have killed at least one person and injured several others, including a 14-year-old girl. Ukrainian President Volodymyr Zelensky says Moscow launched more than 50 missiles and around 350 drones at the country, just hours before a planned New Year’s truce was…"
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/30/world-news/russian-strikes-trap-223-miners-in-zelenskys-hometown-hours-before-holiday-ceasefire/",
-     "title": "Russian strikes trap 223 miners in Zelensky’s hometown hours before holiday cease-fire",
-     "bias": "lean-right",
-     "lead": "A barrage of Russian missile and drone attacks across Ukraine trapped 223 miners underground and knocked out power in the capital and nine other regions on Wednesday, just hours before a US-backed New Year ceasefire was due to take effect."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466",
-     "title": "Russian strikes plunge parts of Ukraine into darkness before New Year truce",
-     "bias": "unrated",
-     "lead": "The attacks mainly targeted energy infrastructure, part of what Kyiv says is a deliberate Russian campaign to harm civilians in the depth of winter."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-     "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
-     "bias": "lean-left",
-     "lead": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire",
-     "title": "Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire",
-     "bias": "right",
-     "lead": "Russia and Ukraine will swap 700 POWs each this week, Davyd Arakhamia says, a day before the New Year's holiday ceasefire set for Dec. 31 to Jan. 2."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-     "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-     "bias": "lean-left",
-     "lead": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity."
-    }
-   ]
-  },
-  {
-   "id": "049f530111a9",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
-     "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
-     "bias": "unrated",
-     "lead": "Urgent talks between the United States and Cuba are needed following U.S. airstrikes on the island, ‌Pope Leo said during a weekly general audience at the Vatican in Rome on Wednesday, urging both sides to avoid steps that could ​further aggravate the situation."
-    },
     {
      "name": "NPR",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6094093/cuban-americans-react-to-u-s-airstrikes-on-cuba",
-     "title": "Cuban-Americans react to U.S. airstrikes on Cuba",
+     "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+     "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
      "bias": "lean-left",
-     "lead": "NPR's Elissa Nadworny talks with Michael Bustamante of the University of Miami about how Cuban-Americans are reacting to U.S. military airstrikes on Cuba."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/pope-leo-calls-for-sincere-and-constructive-us-cuba-talks-after-airstrikes",
-     "title": "Pope Leo calls for ‘sincere and constructive’ US-Cuba talks after air strikes",
-     "bias": "unrated",
-     "lead": "The pontiff has repeatedly condemned the Trump administration’s hardline immigration policies and military interventions abroad."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLUVCWFNfVlV5bDJOX1lyQ3ZpU2dTX0J3ZFZ0Z2I5cVc0SFFROHdfYUxuNWp2RFB5RFJ3R1I0VkJ2UmU2aWZrV1liRWhBNnlpb2JnNEhNcTlhNlJzRHpKQjZ1bGI4VC1lVFYwc2RCdHZ2MkhCQTZ2VzU3bFh1UU9qR2drVW1GWFVZZW5lNVRQeGw0Z0FmU3NpQjhXcTQ1RFNLcUVHYnJSS1l5V0dKQ0JYMHQ0NVpPZ05C?oc=5",
-     "title": "Pope Leo calls for 'sincere and constructive' US-Cuba talks after airstrikes",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/29/us-news/most-americans-oppose-us-airstrikes-on-cuba-polls/",
-     "title": "Most Americans oppose US airstrikes on Cuba: polls",
-     "bias": "lean-right",
-     "lead": "Both polls spotlighted a wide partisan divide."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU1l3ZXl5UHdQNWlVLS1nZEFSUjFnUkMtcklDOVhIdzRrMFppTVA4YTRZbVNwazBBRTZmLU5TdVd3ZkZNaHpIanR2WUI1YmVXM045Wk9jakhRZ1JKbElMTnJNYnVWS1c5NFpHUU5aSm5VTDNBWG56M1Z4Z0d6Mk4yNHY2SXNYak0?oc=5",
-     "title": "Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "6817b16459d1",
-   "sources": [
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "What did Hasina achieve by trying to enter Bangladesh?",
-     "bias": "unrated",
-     "lead": "Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
-     "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-     "bias": "lean-left",
-     "lead": "Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence."
+     "lead": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C."
     },
     {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-     "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
      "bias": "center",
-     "lead": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
+     "lead": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece",
-     "title": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
+     "url": "https://www.thehindu.com/news/international/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threatsources-say/article71870412.ece",
+     "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
      "bias": "unrated",
-     "lead": "Army personnel have been deployed in Jashore, Gopalganj, Khulna, Bagerhat and Narail districts"
+     "lead": "U.S. intelligence reporting over the last year has not corroborated the original Israeli report"
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ1RSSWpfbUxwVHh3dUs0blFlZlNzT3hWdWpDLU5acVBfYVp3bzk4RmEtaVJ3SVBZcGNTRXhFQlFvMU4wNzdoQTFmS0V3czBZX2hwX19MQnVhZnpUMEJmS1NVdy13VHEydmNVVTdJMEZpWDhnOXFKVTZJN1FIbkd1UTFrRTA1UlJ6aks5NE5NN0N1eXk0VTBqM2ZXN2prbVpQUGxQUmJjUkM1OXlucVhuY1N0clRpRVdiUmg0cElQdTRhWFBWeFFTM21CQkxCLVE?oc=5",
-     "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "2908fb389596",
-   "sources": [
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/us/two-f-16s-catch-fire-after-ground-collision-airport-runway-in-arizona",
-     "title": "F-16 fighter jets collide at Tucson airport after air traffic controller tells lead plane to stop: FAA",
-     "bias": "right",
-     "lead": "Two F-16 fighter jets collided while taxiing at Tucson International Airport on Tuesday after an air traffic controller instructed the lead aircraft to stop, an FAA spokesperson said."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/two-military-jets-catch-fire-after-colliding-on-ground-at-tucson-international-airport/article71871099.ece",
-     "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
-     "bias": "unrated",
-     "lead": "Taiwan's air force said on December 30 that no personnel were injured and the two planes were undergoing standard training exercises when the incident occurred."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
-     "title": "Fire breaks out as fighter jets collide on US airport runway",
-     "bias": "lean-left",
-     "lead": "Two F-16 fighter jets belonging to Taiwan’s air force caught fire after colliding at Tucson Airport in Arizona."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/2-taiwanese-military-jets-catch-fire-after-colliding-on-the-ground-at-tucson-international-airport",
-     "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
-     "bias": "unrated",
-     "lead": "The two planes were undergoing training exercises when the incident occurred."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXNXNnExSTVLejA2NFNpaHFiTF84ZkZOdVY5b2Z3UktaRll1WHYxampHaGI2UVRhLUw4czFUTDlzRXZFUGFBa0RYYXV0OWRYZTdYblFzVmFtdkwyQ1lhRUpvWTlRQWExZ09fTXdTakVLS0NBcTJ6emthaFZPZ3A4UTlVZmlYdGJwTVRUU2xOcVl1TEFYZE5lOTl4Rlo?oc=5",
-     "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "19b791e38935",
-   "sources": [
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/29/world-news/mongolia-enthrones-boy-11-as-its-new-spiritual-leader-clashing-with-china/",
-     "title": "Mongolia names US-born 11-year-old as new spiritual leader — as rite could heighten Chinese tensions",
-     "bias": "lean-right",
-     "lead": "Wearing ornate golden and red robes and surrounded by senior monks, the boy participated in a ceremony at the Gandantegchenling Monastery in Ulaanbaatar that was viewed by a packed crowd."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-     "bias": "center",
-     "lead": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
-     "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
-     "bias": "lean-left",
-     "lead": "An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-     "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-     "bias": "lean-left",
-     "lead": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579",
-     "title": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
-     "bias": "unrated",
-     "lead": "An 11-year-old boy has become the highest-ranking Buddhist leader in Mongolia."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ21Nb1ZMakRjQUIxenNReDJiWmRmbkNBUVJaQm5FNm41SzdMZHNaOTJ4TldUMzU2d1JLd1hSNWlNdG10Wkh6XzJhVGxid3ZjTmhwbHdndTF6UTg4TGN5RkM4OUFBNUNDX291RVViOURxMVM2RjY2UFdNc3FsTzllMC0tS280OXpxeHRhbHBwcXdwU3RHMWNHMDhzWTlXbmIwWFZVYjFZcTluMVE?oc=5",
-     "title": "Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China’s criticism",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "a5ebb4c29cb8",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
-     "title": "Widespread power cuts as Russia strikes ahead of truce",
-     "bias": "unrated",
-     "lead": "Russian overnight attacks have disrupted water and electricity supplies across Ukraine, including in the capital, Kyiv, just ahead of a planned 48-hour New Year truce. The attacks come as Moscow and Kyiv prepare for a prisoner-of-war exchange. France 24's Emanuelle Chaze reports."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964?cmp=rss",
-     "title": "Russia, Ukraine exchange deadly strikes ahead of 48-hour truce, expected prisoner swap",
-     "bias": "unrated",
-     "lead": "Russian missile and drone ‌attacks across Ukraine have killed at least one person and knocked out power in the capital and several other regions on Wednesday, while Ukraine launched its own deadly strikes, just hours before a U.S.-backed new year ceasefire is due to take effect."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-     "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-     "bias": "center",
-     "lead": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnUzYkRneHduRm40RmFmbUNFazBqSjJUUUI5LVVBLUxqbEZNU0E2eU1tZHNlSmNmR2VZY2J0TU1KWTZTYkpFeFAxSDF6bU1OSmdoUmxHU3RDM2lYSVdtQzNOWndEai1vWU5ySXZjVjBNU3hfVHZUV042RWR6SVBDWDhDa0RONDVZa0U2T0VxdkVyT1FjR01uY291WkhHT0pfcGtndnRCUFZvdw?oc=5",
-     "title": "Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+     "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say",
      "bias": "center",
      "lead": ""
     }
@@ -472,43 +403,6 @@
      "title": "Philomena Lee, whose search for son inspired Oscar-nominated film, dies",
      "bias": "unrated",
      "lead": "Tributes have been paid to Irish Mother and Baby Homes survivor and campaigner Philomena Lee, who has died at age 93."
-    }
-   ]
-  },
-  {
-   "id": "72d498966a46",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/cuban-diaspora-reacts-to-strikes",
-     "title": "Cuban diaspora reacts to strikes",
-     "bias": "unrated",
-     "lead": "The US military strike on a naval shipyard in Havana early Monday was the first direct US intervention in Cuba in over sixty years… In the United States, Cuban-Americans who want to see regime change have celebrated the news… But there are also fears for their relatives who still live on the island. And although three quarters of Cuban-Americans supports military intervention, the community has di…"
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/30/us-news/cuban-american-slams-socialists-at-nyc-protest-over-havana-strikes-they-would-kill-you-over-there/",
-     "title": "Cuban American slams socialists at NYC protest over Trump’s strikes on Havana: ‘They would kill you’ over there",
-     "bias": "lean-right",
-     "lead": "“It's been 68 years of my family silenced, murdered, starving. People coming across the ocean for a better life legally, legally, and these people are supporting murderers,” Samantha Delarosa said."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-     "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-     "bias": "center",
-     "lead": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOei1VT1dENm93MkJfZUdqN3dQeGdMQ09sSW4wMzBpNmo1VWNuSGFhRWtycVFXTnpqYVhQNXhZSTh6TDF2aVpKVUtNaF8xYzZfWmZDM2xzNmwwMUNEZC14TmQ5aW1SalRhYk9YbDBuSDludWJXb18zRWxacHZWbVNfRmw2TEtiR1ktREFWd0JBWU1HM0JVRUFWb0VPR1N3UUJDbnFBa0xwaFdUeVgwT1RzUG9CYXE1QzMyUTd1d2xn?oc=5",
-     "title": "Putin phones Cuban president to express solidarity over 'illegal' US strike",
-     "bias": "center",
-     "lead": ""
     }
    ]
   },
@@ -632,60 +526,60 @@
    ]
   },
   {
-   "id": "02b3371546d5",
+   "id": "921edda528b5",
    "sources": [
     {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/santos-goalkeeper-diogenes-vinicius-da-silva-missing-after-fatal-boating-accident-13628615",
-     "title": "Goalkeeper missing after fatal boating accident",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
+     "title": "Hacker copied code for two Gemini AI models, Google says",
      "bias": "unrated",
-     "lead": "Santos goalkeeper Diogenes Vinicius da Silva is missing following a boating accident that killed three other people, with teammate Neymar making an emotional plea for him to be found."
+     "lead": "Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based \"testing environment\". Concerns about AI cybersecurity risks have grown over the past several months in the wake of high-profile security incidents involving models built by OpenAI and Anthropic."
     },
     {
-     "name": "New York Post",
+     "name": "The Hill",
      "country": "US",
-     "url": "https://nypost.com/2026/12/30/sports/brazilian-soccer-star-diogenes-vinicius-missing-after-boating-accident-that-killed-3/",
-     "title": "Brazilian soccer star Diógenes Vinicius missing after boating accident that killed 3",
-     "bias": "lean-right",
-     "lead": "Santos, the club of Brazilian star Neymar, said it was closely monitoring developments after the accident on Tuesday."
+     "url": "https://thehill.com/policy/technology/6307914-google-gemini-ai-code-stolen/",
+     "title": "Google: Gemini 4 AI code stolen in Christmas intrusion",
+     "bias": "center",
+     "lead": "Google said Tuesday that copies of code from two of its Gemini 4 AI models were stolen in a \"cyber intrusion\" over the Christmas holiday. A hacker exploited a vulnerability using an employee credential and was able to gain access to a testing environment hosting the models on Dec. 24 and 25, according to the..."
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
-     "title": "Santos goalkeeper Diogenes missing after speedboat accident in Brazil",
-     "bias": "lean-left",
-     "lead": "Diogenes, 25, is unaccounted for, while authorities confirmed three deaths from the speedboat accident on Tuesday."
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "title": "Google says cutting-edge AI code stolen in Christmas hack",
+     "bias": "center",
+     "lead": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
     }
    ]
   },
   {
-   "id": "456b3dd2b5bf",
+   "id": "6fe9a2409d74",
    "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379854/israels-eisenkot-staying-hotel-netanyahu-refuses-leave-pms-residence",
+     "title": "Israel’s Eisenkot staying in hotel as Netanyahu refuses to leave PM’s residence",
+     "bias": "unrated",
+     "lead": "Gadi Eisenkot may have ousted Benjamin Netanyahu from office, but he has yet to physically replace his predecessor at the official prime minister’s residence, according to Israeli media. Instead, Eisenkot has been forced to live in a hotel as Netanyahu refuses to leave the state property, weeks after he was removed as the head of government. Israel’s longest-serving prime minister had initially sa…"
+    },
     {
      "name": "New York Post",
      "country": "US",
-     "url": "https://nypost.com/2026/12/29/us-news/israelis-told-trump-that-iran-sent-drones-to-cuba-and-they-could-be-used-to-target-mar-a-lago/",
-     "title": "Israelis told Trump that Iran sent drones to Cuba — and they could be used to target Mar-a-Lago",
+     "url": "https://nypost.com/2026/12/29/world-news/netanyahu-refuses-to-leave-state-owned-apartment-as-new-israel-prime-minister-waits-to-move-in-report/",
+     "title": "Netanyahu refuses to leave state-owned apartment as new Israel PM waits to move in: report",
      "bias": "lean-right",
-     "lead": "President Trump revealed Tuesday that Iran may be the source of some of Cuba’s offensive arsenal, hours after a report surfaced that Israeli intelligence had pointed him to Tehran last year..."
+     "lead": "Former Israeli Prime Minister Benjamin Netanyahu is allegedly refusing to leave his official state-owned residence until safety renovations are completed at his private home."
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threat-sources-say1",
-     "title": "Trump saw Israeli intelligence suggesting Cuba threat, sources say",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/former-israeli-pm-netanyahu-refuses-to-vacate-official-residence/article71871515.ece",
+     "title": "Former Israeli PM Netanyahu refuses to vacate official residence",
      "bias": "unrated",
-     "lead": "The US President was told in 2025 that Iran had delivered drones to Cuba."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
-     "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say",
-     "bias": "center",
-     "lead": ""
+     "lead": "Netanyahu was supposed to vacate the residence by January 10 under an agreement to allow the new Prime Minister Eisenkot to move into the house, i24NEWS reported"
     }
    ]
   },
@@ -719,31 +613,97 @@
    ]
   },
   {
-   "id": "ab0907511c11",
+   "id": "5ff8a0a3f783",
+   "sources": [
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "What did Hasina achieve by trying to enter Bangladesh?",
+     "bias": "unrated",
+     "lead": "Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+     "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+     "bias": "lean-left",
+     "lead": "Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ1RSSWpfbUxwVHh3dUs0blFlZlNzT3hWdWpDLU5acVBfYVp3bzk4RmEtaVJ3SVBZcGNTRXhFQlFvMU4wNzdoQTFmS0V3czBZX2hwX19MQnVhZnpUMEJmS1NVdy13VHEydmNVVTdJMEZpWDhnOXFKVTZJN1FIbkd1UTFrRTA1UlJ6aks5NE5NN0N1eXk0VTBqM2ZXN2prbVpQUGxQUmJjUkM1OXlucVhuY1N0clRpRVdiUmg0cElQdTRhWFBWeFFTM21CQkxCLVE?oc=5",
+     "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "7640f94e3a84",
+   "sources": [
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/29/world-news/mongolia-enthrones-boy-11-as-its-new-spiritual-leader-clashing-with-china/",
+     "title": "Mongolia names US-born 11-year-old as new spiritual leader — as rite could heighten Chinese tensions",
+     "bias": "lean-right",
+     "lead": "Wearing ornate golden and red robes and surrounded by senior monks, the boy participated in a ceremony at the Gandantegchenling Monastery in Ulaanbaatar that was viewed by a packed crowd."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "bias": "center",
+     "lead": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+     "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+     "bias": "lean-left",
+     "lead": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579",
+     "title": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
+     "bias": "unrated",
+     "lead": "An 11-year-old boy has become the highest-ranking Buddhist leader in Mongolia."
+    }
+   ]
+  },
+  {
+   "id": "a91db11863c7",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
-     "title": "Tanker hit at Saudi Arabian port",
+     "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+     "title": "Russian barrage hits Ukraine hours before New Year truce",
      "bias": "unrated",
-     "lead": "Yemen’s Houthi rebels say they have attacked energy facilities in Saudi Arabia, while calling for the evacuation of Red Sea ports. The group claims to have targeted the southern regions of Najran and Jazan, as well as an Aramco pumping station east of Yanbu. The announcement follows a report by a British maritime agency that an unidentified projectile struck a tanker at the Aramco Jazan refinery o…"
+     "lead": "A Russian barrage has knocked out electricity supplies across multiple regions of Ukraine this Wednesday, while strikes on the capital, Kyiv, have killed at least one person and injured several others, including a 14-year-old girl. Ukrainian President Volodymyr Zelensky says Moscow launched more than 50 missiles and around 350 drones at the country, just hours before a planned New Year’s truce was…"
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/saudi-civil-defence-lifts-danger-warning-in-jazan-after-houthi-threats",
-     "title": "Tanker hit by projectile at Saudi Aramco refinery, UKMTO says",
-     "bias": "unrated",
-     "lead": "Dec 30 - An unidentified projectile struck a tanker vessel at the Saudi Aramco refinery in Jazan on Wednesday, the United Kingdom Maritime Trade Operations agency said, as Yemen's Houthis threatened Saudi energy facilities and Red Sea ports."
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/30/world-news/russian-strikes-trap-223-miners-in-zelenskys-hometown-hours-before-holiday-ceasefire/",
+     "title": "Russian strikes trap 223 miners in Zelensky’s hometown hours before holiday cease-fire",
+     "bias": "lean-right",
+     "lead": "A barrage of Russian missile and drone attacks across Ukraine trapped 223 miners underground and knocked out power in the capital and nine other regions on Wednesday, just hours before a US-backed New Year ceasefire was due to take effect."
     },
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency/article71871453.ece",
-     "title": "Tanker at Saudi refinery hit by projectile: maritime agency",
-     "bias": "unrated",
-     "lead": "Saudi Civil Defense issued an alert for Jazan province earlier, and the Houthis claimed four attacks against the kingdom including on three energy facilities and one on Abha International Airport"
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+     "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+     "bias": "lean-left",
+     "lead": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity."
     }
    ]
   }

@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30T16:08:31.224Z",
+ "generatedAt": "2026-12-30T19:17:06.795Z",
  "stories": [
   {
-   "id": "a2936e6483c8",
+   "id": "e20ccf056d0b",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -13,49 +13,49 @@
      "lead": "US strikes on Cuba have left Chinese nationals on the island uncertain about their next steps, with some stockpiling fuel and supplies, others stranded by cancelled flights and a few already opting to leave. A Chinese language teacher who has lived in Cuba for 1½ years said shortages of electricity were worsening and supplies of daily necessities were limited. “There has not been any obvious rush …"
     },
     {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html",
+     "title": "Why Trump Ordered Strikes on Cuba",
+     "bias": "lean-left",
+     "lead": "The U.S. government released images that may have been Cuban drones targeted in strikes ordered by President Trump. According to independent analysts, these drones did not pose an immediate security risk to the mainland United States. Our national security correspondent Eric Schmitt explains why the Trump administration carried out the strikes anyway."
+    },
+    {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
-     "title": "Trump’s Cuba strike: Growing doubts over weapons claims",
+     "url": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
+     "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
      "bias": "unrated",
-     "lead": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. His remarks come amid widespread international condemnation of the military strikes on Havana. The US president has again insisted that Cuba was producing “very powerful” weapons at the site, claiming some could have been destined for Iran. However, those claims are fac…"
+     "lead": "Trump defended his attack on Cuba from condemnation across the globe at a gathering of supportive Caribbean and Latin American allies on Tuesday evening where he vowed to eliminate communism from the region. The dinner came amid mounting global criticism of US air strikes on a naval shipyard in Havana the day before."
     },
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/media/6308004-campos-duffy-urges-trump-caution/",
-     "title": "Campos-Duffy on Cuba strike criticism: Americans 'rightfully war weary & skeptical'",
-     "bias": "center",
-     "lead": "Fox News’ Rachel Campos-Duffy said Tuesday President Trump should “choose engagements wisely” after launching military strikes on Cuba, cautioning that Americans are weary from yet another foreign entanglement under his administration. “Trump is right to neutralize threats to our hemisphere, but Americans are also rightfully war weary & skeptical of yet another foreign intervention,” Campos-Duffy.…"
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "US strikes on Cuba draw African criticism",
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/trumps-faces-mounting-questions-cuba-9.7476144?cmp=rss",
+     "title": "Trump faces pressure to provide evidence Cuba posed enough threat to justify strikes",
      "bias": "unrated",
-     "lead": "African governments are calling for de-escalation following US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent."
+     "lead": "The White House faces renewed pressure to provide evidence that Cuba posed a threat to the United States serious enough to justify Monday's airstrikes, as Democrats challenge U.S. President Donald Trump's rationale and American allies call for restraint."
     },
     {
      "name": "Buenos Aires Times",
      "country": "Argentina",
-     "url": "https://www.batimes.com.ar/news/world/us-aircraft-remain-near-cuba-after-trump-attack.phtml",
-     "title": "US aircraft remain near Cuba after Trump attack",
+     "url": "https://www.batimes.com.ar/news/world/cuba-vows-never-to-kneel-before-united-states-in-wake-of-airstrike.phtml",
+     "title": "Cuba vows never to 'kneel' before United States in wake of airstrike",
      "bias": "unrated",
-     "lead": "UN Security Council will hold an emergency meeting Tuesday at the request of Russia and China, after several countries condemned first direct military attack on Cuba since 1961. Leer más"
+     "lead": "Cuban leader says his country will never \"kneel\" before the US \"empire\"; Trump's strike on naval shipyard sparked criticism at UN from China and Russia, but also some US allies including Britain. Leer más"
     },
     {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-     "title": "What reasons are US leaders giving for Cuba strikes?",
-     "bias": "center",
-     "lead": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "By attacking Cuba, what is Trump trying to achieve?",
+     "bias": "unrated",
+     "lead": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution."
     }
    ]
   },
   {
-   "id": "fa3fa135209d",
+   "id": "8a20968b3eeb",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -93,7 +93,7 @@
      "name": "ABC News (Australia)",
      "country": "Australia",
      "url": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466",
-     "title": "Russian strikes Ukraine ahead of New Year truce as prisoner swap held",
+     "title": "Russia pummels Ukraine ahead of New Year truce as prisoner swap held",
      "bias": "unrated",
      "lead": "The attacks mainly targeted energy infrastructure, part of what Kyiv says is a deliberate Russian campaign to harm civilians in the depth of winter."
     },
@@ -108,196 +108,16 @@
    ]
   },
   {
-   "id": "5217ebeb7bb4",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s",
-     "title": "Turkey’s Russian S-400 defence systems have left the country, removing hurdle for F-35s",
-     "bias": "unrated",
-     "lead": "Turkey’s Russian S-400 air defence systems had left the country, the Turkish Defence Ministry said on Wednesday, adding that Turkish Defence Minister Yasar Guler had sent ‌a letter on the matter to his US counterpart Pete Hegseth. Turkey’s purchase of the S-400s prompted the US to remove its Nato ally from the F-35 stealth fighter jet joint programme in 2019 and to impose sanctions a year later, w…"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute",
-     "title": "Turkey removes Russian S-400s in major step towards ending US dispute",
-     "bias": "unrated",
-     "lead": "In a major step to mend diplomatic relations with the US, Turkey on Wednesday confirmed it had removed the Russian-made S-400 missile defence system from the country. Ankara has long sought to offload the Russian-made weapons, whose 2017 purchase infuriated Washington."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/turkey-says-offloaded-russian-air-defence-systems-easing-us-tensions/article71873539.ece",
-     "title": "Turkey says offloaded Russian air defence systems, easing U.S. tensions",
-     "bias": "unrated",
-     "lead": "The move will also clear the way for Turkey to receive six US F-35 combat aircraft it purchased years ago but never obtained, while also potentially unblocking its readmission to the fighter jet programme"
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews",
-     "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
-     "bias": "center",
-     "lead": "The decision follows years of tension between Washington and Ankara over Turkey’s possession of the S-400."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/turkey-removes-russian-s-400-air-defence-systems-from-country",
-     "title": "Turkey removes Russian S-400 air defence systems from country",
-     "bias": "unrated",
-     "lead": "Move eases a significant obstacle to Turkey accessing the US F-35 fighter jet programme."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
-     "title": "Turkey says its Russian S-400 defence systems have left the country",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "ca51050107f7",
+   "id": "da54833526e6",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
-     "title": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
+     "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
+     "title": "German police charge man with murder after fire triggers apartment collapse",
      "bias": "unrated",
-     "lead": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast."
+     "lead": "German authorities are investigating a 56-year-old resident on suspicion of deliberately causing an explosion that flattened a four-storey apartment building in the western city of Leverkusen, killing eight people. Police said the suspect was found injured near the site of the blast and is not fit for questioning."
     },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
-     "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
-     "bias": "lean-left",
-     "lead": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/california-winter-storm-rainfall-flood-updates-december-30-2026/article71871458.ece",
-     "title": "Massive storm moves into California with blizzard conditions and heavy rain likely",
-     "bias": "unrated",
-     "lead": "A massive winter storm is expected to bring several days of soaking rains and extraordinary amounts of snow to California"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/massive-storm-lands-in-california-as-state-braces-for-flooding-and-blizzard-conditions",
-     "title": "Massive storm lands in California as US state braces for flooding and blizzard conditions",
-     "bias": "unrated",
-     "lead": "Rain, wind, high surf and snow in mountainous areas are expected."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTk96S1FSWEFpSUdIOG9OZUNTaUpaNUQwUl9MX0U0UC1FQnhJeWxKQkdfOTJfOHpSRjdaLTFpaXlia2dpMzQ4eUJrdjBUcGxtZHhQNWVCbEZVdW5BVEV6X1VxTHo4WEdiZFhLNmY4bjN0N09XNjFHZ19DSnFBUjUtVXdlSHJsX2NwVV83d2F2bFJRclNhMzEycmZkWkNVVDZRVWxfUlVwal80SFZoV25F?oc=5",
-     "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "bafb95a53df6",
-   "sources": [
-    {
-     "name": "Buenos Aires Times",
-     "country": "Argentina",
-     "url": "https://www.batimes.com.ar/news/world/cuba-vows-never-to-kneel-before-united-states-in-wake-of-airstrike.phtml",
-     "title": "Cuba vows never to 'kneel' before United States in wake of airstrike",
-     "bias": "unrated",
-     "lead": "Cuban leader says his country will never \"kneel\" before the US \"empire\"; Trump's strike on naval shipyard sparked criticism at UN from China and Russia, but also some US allies including Britain. Leer más"
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/business/cuba-strike-sherritt-stock-9.7476306?cmp=rss",
-     "title": "Canadian mine company tied to Cuba sees stock jump 90% after U.S. airstrikes in Havana",
-     "bias": "unrated",
-     "lead": "Sherritt International shares jumped as much as 90 per cent Tuesday after U.S. airstrikes in Havana, even with its Cuban mines shut down and the company fighting to stay in business."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6094093/cuban-americans-react-to-u-s-airstrikes-on-cuba",
-     "title": "Cuban-Americans react to U.S. airstrikes on Cuba",
-     "bias": "lean-left",
-     "lead": "NPR's Elissa Nadworny talks with Michael Bustamante of the University of Miami about how Cuban-Americans are reacting to U.S. military airstrikes on Cuba."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/122926-cbs-evening-news/",
-     "title": "12/29: CBS Evening News",
-     "bias": "lean-left",
-     "lead": "U.S. and Cuban diplomats clash at a U.N. emergency meeting; the daughter of late Cuban leader Fidel Castro celebrates U.S. airstrikes."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/29/us-news/most-americans-oppose-us-airstrikes-on-cuba-polls/",
-     "title": "Most Americans oppose US airstrikes on Cuba: polls",
-     "bias": "lean-right",
-     "lead": "Both polls spotlighted a wide partisan divide."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbV9SdkxaZlBfeG5yZEdpRUgxVjNtMTBfa3BMZ0JsSDdLd2V3V2hYbzl3SkZpUUg4dkwtM1hYVmpmX0gwQUV4UFdkUkEwY2h4Y2hCSFNNRUV3V0tXOEIyd2lBSVVLZXRORC1BWGZsYkxOcXRSTmNKc2FfV0xUMVREVUlJRm1taE00RFBlNQ?oc=5",
-     "title": "Catch up on the AP’s coverage of the US airstrikes on Cuba",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "ef27af2f8450",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
-     "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
-     "bias": "unrated",
-     "lead": "Urgent talks between the United States and Cuba are needed following U.S. airstrikes on the island, ‌Pope Leo said during a weekly general audience at the Vatican in Rome on Wednesday, urging both sides to avoid steps that could ​further aggravate the situation."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/pope-leo-calls-for-sincere-and-constructive-us-cuba-talks-after-airstrikes",
-     "title": "Pope Leo calls for ‘sincere and constructive’ US-Cuba talks after air strikes",
-     "bias": "unrated",
-     "lead": "The pontiff has repeatedly condemned the Trump administration’s hardline immigration policies and military interventions abroad."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU1l3ZXl5UHdQNWlVLS1nZEFSUjFnUkMtcklDOVhIdzRrMFppTVA4YTRZbVNwazBBRTZmLU5TdVd3ZkZNaHpIanR2WUI1YmVXM045Wk9jakhRZ1JKbElMTnJNYnVWS1c5NFpHUU5aSm5VTDNBWG56M1Z4Z0d6Mk4yNHY2SXNYak0?oc=5",
-     "title": "Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty",
-     "bias": "lean-left",
-     "lead": ""
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLUVCWFNfVlV5bDJOX1lyQ3ZpU2dTX0J3ZFZ0Z2I5cVc0SFFROHdfYUxuNWp2RFB5RFJ3R1I0VkJ2UmU2aWZrV1liRWhBNnlpb2JnNEhNcTlhNlJzRHpKQjZ1bGI4VC1lVFYwc2RCdHZ2MkhCQTZ2VzU3bFh1UU9qR2drVW1GWFVZZW5lNVRQeGw0Z0FmU3NpQjhXcTQ1RFNLcUVHYnJSS1l5V0dKQ0JYMHQ0NVpPZ05C?oc=5",
-     "title": "Pope Leo calls for 'sincere and constructive' US-Cuba talks after airstrikes",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "0995cde0e7f5",
-   "sources": [
     {
      "name": "The Hindu",
      "country": "India",
@@ -329,12 +149,126 @@
      "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
      "bias": "lean-left",
      "lead": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/police-charge-man-with-murder-after-building-blast-kills-8-in-germany",
+     "title": "Police charge man with murder after 8 die in Germany building blast",
+     "bias": "unrated",
+     "lead": "The suspect is being treated in hospital and is not fit for questioning, police said."
     }
    ]
   },
   {
-   "id": "354c4c1b8a7b",
+   "id": "2f4882bd2625",
    "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s",
+     "title": "Turkey’s Russian S-400 defence systems have left the country, removing hurdle for F-35s",
+     "bias": "unrated",
+     "lead": "Turkey’s Russian S-400 air defence systems had left the country, the Turkish Defence Ministry said on Wednesday, adding that Turkish Defence Minister Yasar Guler had sent ‌a letter on the matter to his US counterpart Pete Hegseth. Turkey’s purchase of the S-400s prompted the US to remove its Nato ally from the F-35 stealth fighter jet joint programme in 2019 and to impose sanctions a year later, w…"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute",
+     "title": "Turkey removes Russian S-400s in major step towards ending US dispute",
+     "bias": "unrated",
+     "lead": "In a major step to mend diplomatic relations with the US, Turkey on Wednesday confirmed it had removed the Russian-made S-400 missile defence system from the country. Ankara has long sought to offload the Russian-made weapons, whose 2017 purchase infuriated Washington."
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews",
+     "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
+     "bias": "center",
+     "lead": "The decision follows years of tension between Washington and Ankara over Turkey’s possession of the S-400."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
+     "title": "Turkey says its Russian S-400 defence systems have left the country",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/30/world-news/turkey-says-russian-s-400-systems-have-left-country-paving-way-for-f-35-deal-with-us/",
+     "title": "Turkey says Russian S-400 systems have left country, paving way for F-35 deal with US",
+     "bias": "lean-right",
+     "lead": "US officials must still verify that Turkey no longer possesses the systems before a sale can proceed."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGN3RGdldU1CZnV6NG92eWdUZ29kNkpIa2lBeEhIbXlvVk1Ra05VZ2xtejdWR3pDV1ZtZDA4QkZseUliUG92MGJQUG5CbURxenZPZTc3RWNDNloyc3p3SHNRSjlKRFI1bWZpb2d5S2t6Q05lX05TbFlpTHJwcTkwcG44T0xEdDhZRy1oUXZGNVhzWWVXMWNzU1Zrcjk1NGxybTNaelJ4WGs?oc=5",
+     "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "ca51050107f7",
+   "sources": [
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+     "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
+     "bias": "lean-left",
+     "lead": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
+     "title": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
+     "bias": "unrated",
+     "lead": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/california-winter-storm-rainfall-flood-updates-december-30-2026/article71871458.ece",
+     "title": "Massive storm moves into California with blizzard conditions and heavy rain likely",
+     "bias": "unrated",
+     "lead": "A massive winter storm is expected to bring several days of soaking rains and extraordinary amounts of snow to California"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/massive-storm-lands-in-california-as-state-braces-for-flooding-and-blizzard-conditions",
+     "title": "Massive storm lands in California as US state braces for flooding and blizzard conditions",
+     "bias": "unrated",
+     "lead": "Rain, wind, high surf and snow in mountainous areas are expected."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTk96S1FSWEFpSUdIOG9OZUNTaUpaNUQwUl9MX0U0UC1FQnhJeWxKQkdfOTJfOHpSRjdaLTFpaXlia2dpMzQ4eUJrdjBUcGxtZHhQNWVCbEZVdW5BVEV6X1VxTHo4WEdiZFhLNmY4bjN0N09XNjFHZ19DSnFBUjUtVXdlSHJsX2NwVV83d2F2bFJRclNhMzEycmZkWkNVVDZRVWxfUlVwal80SFZoV25F?oc=5",
+     "title": "Massive storm inflicts flooding in Bay Area as Southern California braces for heavy rain",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "afe835b8668f",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us",
+     "title": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
+     "bias": "unrated",
+     "lead": "Meanwhile, a Reuters investigation has revealed that Donald Trump was briefed by Israeli intelligence in 2025 about an alleged Iranian drone supply to Cuba, which could potentially threaten US targets. The report raises questions about how the alleged threat factored into the US decision to strike Cuba. FRANCE 24’s Leela Jacinto explains what this reveals about Trump’s foreign policy priorities."
+    },
     {
      "name": "NPR",
      "country": "US",
@@ -342,14 +276,6 @@
      "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
      "bias": "lean-left",
      "lead": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-     "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-     "bias": "center",
-     "lead": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
     },
     {
      "name": "The Hindu",
@@ -370,8 +296,16 @@
    ]
   },
   {
-   "id": "03aeb54a3223",
+   "id": "cdd1cfa6bba7",
    "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3379861/philomena-lee-irish-mother-whose-search-son-inspired-oscar-nominated-film-dies-93",
+     "title": "Philomena Lee, Irish mother whose search for son inspired Oscar-nominated film, dies at 93",
+     "bias": "unrated",
+     "lead": "Philomena Lee, an Irish mother whose search for the son she was forced to give up for adoption became the inspiration for an Oscar-nominated film, has died. She was 93. Lee died on Tuesday at her home in St Albans, England, her family said in a statement, calling her “an inspirational woman whose extraordinary story touched the hearts of millions”. The Irish adoption rights advocate inspired the f…"
+    },
     {
      "name": "ABC News (Australia)",
      "country": "Australia",
@@ -389,14 +323,6 @@
      "lead": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/irish-adoption-rights-campaigner-philomena-lee-dies-aged-93",
-     "title": "Irish adoption rights campaigner Philomena Lee dies aged 93",
-     "bias": "unrated",
-     "lead": "Her son was taken from her when he was three and died in 1995 before they could be reunited."
-    },
-    {
      "name": "Sky News",
      "country": "UK",
      "url": "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620",
@@ -407,184 +333,168 @@
    ]
   },
   {
-   "id": "8a4e8b5a7469",
+   "id": "dc5cc3a283e1",
    "sources": [
     {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/pope-household-puppy-vatican-max-chow-chow-9.7476205?cmp=rss",
-     "title": "Pope Leo's household has a new member of the fold: Max the chow chow puppy",
-     "bias": "unrated",
-     "lead": "The Vatican confirmed Tuesday that Max, a fluffy, white chow chow puppy, was given to Pope Leo as a gift and is being cared for by members of the papal household."
-    },
-    {
-     "name": "Fox News",
+     "name": "New York Post",
      "country": "US",
-     "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
-     "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
-     "bias": "right",
-     "lead": "Pope Leo XIV's new Chow Chow puppy Max bounds through the Vatican Gardens in photos, but the Holy See insists he's not the pontiff's personal pet."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-     "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-     "bias": "center",
-     "lead": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
-     "title": "The Pope Got a Surprise Present: A Puppy",
-     "bias": "lean-left",
-     "lead": "An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household."
-    }
-   ]
-  },
-  {
-   "id": "0c4c2068d89b",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss",
-     "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
-     "bias": "unrated",
-     "lead": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
-     "title": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
-     "bias": "right",
-     "lead": "Russian President Vladimir Putin blamed a malfunction after a Kh-101 cruise missile breached Finland's airspace, but Alexander Stubb blames Moscow."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
-     "title": "Putin admits Russian missile crossed into Finland",
-     "bias": "unrated",
-     "lead": "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
-     "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
-     "bias": "lean-left",
-     "lead": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge."
-    }
-   ]
-  },
-  {
-   "id": "d7f37c2ee84e",
-   "sources": [
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
-     "title": "Paid early access to Trump posts likely unconstitutional, judge says",
-     "bias": "lean-left",
-     "lead": "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them."
+     "url": "https://nypost.com/2026/12/30/world-news/experts-sound-alarm-on-extensive-network-of-chinese-russian-spy-bases-in-cuba/",
+     "title": "Experts sound alarm on ‘extensive’ network of Chinese, Russian spy bases in Cuba",
+     "bias": "lean-right",
+     "lead": "An expansive network of Chinese and Russian spy bases and intelligence networks in Cuba poses a bigger threat to the US than any weapon Havana has on hand, experts said."
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-says-judge/article71870410.ece",
-     "title": "Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge",
+     "url": "https://www.thehindu.com/news/international/does-cuba-really-pose-a-military-threat-to-the-us/article71871544.ece",
+     "title": "Does Cuba really pose a military threat to the U.S.?",
      "bias": "unrated",
-     "lead": "Judge J. Paul Oetken cited a federal appeals court decision from 40 years ago that referenced the \"evils inherent in allowing government to create a monopoly over the dissemination of public information in any form\""
+     "lead": "The history of Cuba’s weapons programme also offers another basis on which to assess the plausibility of Trump et al.’s claims"
     },
     {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional",
-     "title": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
-     "bias": "right",
-     "lead": "Judge J. Paul Oetken ruled Truth API's paid early access to Donald Trump's Truth Social posts likely violates First Amendment rights of two press groups."
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+     "bias": "center",
+     "lead": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
     },
     {
-     "name": "New York Post",
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13d1U0M0R3REFLSnpaMU5tT1M3ZE04WTdnWHNETThWWGh6WGVMcFlXTjVrTGYyNEs1OGNTVllrNGdnM2dGNXl6MHlsWGFmdloySDFqMy1HaEZidDhvLWtXMkVJcWhYcmlNM1MxTzVKYi1ob3Ji?oc=5",
+     "title": "The US says Cuba's weapons are a ‘deadly’ threat. Here is what Cuba has.",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "73605acdb832",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows",
+     "title": "CEO of Gucci owner Kering calls clients 'crazies' to 'milk like cows'",
+     "bias": "unrated",
+     "lead": "Kering CEO Luca de Meo apologised Wednesday for telling Gucci employees that big-spending luxury consumers were milked “like cows” as the luxury group scrambles to contain a controversy that sent its shares tumbling and threatens to derail efforts to revive the struggling brand."
+    },
+    {
+     "name": "CBS News",
      "country": "US",
-     "url": "https://nypost.com/2026/12/30/us-news/new-york-judge-rules-charging-100k-a-month-for-early-access-to-trumps-truth-social-posts-is-likely-unconstitutional/",
-     "title": "Judge rules charging $100K a month for early access to Trump’s Truth Social posts is likely unconstitutional",
-     "bias": "lean-right",
-     "lead": "U.S. District Judge J. Paul Oetken in Manhattan revealed how a Truth Social subscription model is likely to violate the constitution."
+     "url": "https://www.cbsnews.com/news/kering-ceo-gucci-customers-leaked-video-backlash/",
+     "title": "\"You milk them like cows,\" Gucci parent CEO says of big spenders",
+     "bias": "lean-left",
+     "lead": "Shares of luxury-brand company Kering fell after a leaked video showed CEO Luca de Meo disparaging Gucci's top customers."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+     "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+     "bias": "center",
+     "lead": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5",
-     "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5",
+     "title": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’",
      "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "921edda528b5",
+   "id": "b9b17d3dee1b",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
-     "title": "Hacker copied code for two Gemini AI models, Google says",
+     "url": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
+     "title": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
      "bias": "unrated",
-     "lead": "Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based \"testing environment\". Concerns about AI cybersecurity risks have grown over the past several months in the wake of high-profile security incidents involving models built by OpenAI and Anthropic."
+     "lead": "Almost a year after removing Venezuelan president Nicolas Maduro, US President Donald Trump has hinted that a similar change in leadership could be in store for Cuba. But experts warn the regime founded by Fidel Castro has promoted loyalists and purged dissenters over several decades, making the prospect of finding a US-compliant replacement in Havana unlikely."
     },
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/policy/technology/6307914-google-gemini-ai-code-stolen/",
-     "title": "Google: Gemini 4 AI code stolen in Christmas intrusion",
-     "bias": "center",
-     "lead": "Google said Tuesday that copies of code from two of its Gemini 4 AI models were stolen in a \"cyber intrusion\" over the Christmas holiday. A hacker exploited a vulnerability using an employee credential and was able to gain access to a testing environment hosting the models on Dec. 24 and 25, according to the..."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-     "title": "Google says cutting-edge AI code stolen in Christmas hack",
-     "bias": "center",
-     "lead": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
-    }
-   ]
-  },
-  {
-   "id": "6fe9a2409d74",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3379854/israels-eisenkot-staying-hotel-netanyahu-refuses-leave-pms-residence",
-     "title": "Israel’s Eisenkot staying in hotel as Netanyahu refuses to leave PM’s residence",
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/post-castro-cuba-explainer-communism-liberal-democracy/107540578",
+     "title": "Trump wants regime change, but a post-Castro Cuba isn't a simple ask",
      "bias": "unrated",
-     "lead": "Gadi Eisenkot may have ousted Benjamin Netanyahu from office, but he has yet to physically replace his predecessor at the official prime minister’s residence, according to Israeli media. Instead, Eisenkot has been forced to live in a hotel as Netanyahu refuses to leave the state property, weeks after he was removed as the head of government. Israel’s longest-serving prime minister had initially sa…"
+     "lead": "With the Trump administration turning its eye towards Cuba, the question is once again being asked: Is regime change in Havana finally on the cards, and what would a Cuba without the Castros look like?"
     },
     {
      "name": "New York Post",
      "country": "US",
-     "url": "https://nypost.com/2026/12/29/world-news/netanyahu-refuses-to-leave-state-owned-apartment-as-new-israel-prime-minister-waits-to-move-in-report/",
-     "title": "Netanyahu refuses to leave state-owned apartment as new Israel PM waits to move in: report",
+     "url": "https://nypost.com/2026/12/29/world-news/cubas-army-boasts-hundreds-of-tanks-1-2-million-militiamen-as-trump-weighs-going-all-the-way-with-regime-change/",
+     "title": "Cuba’s army boasts hundreds of tanks, 1.2 million militiamen — as Trump weighs going ‘all the way’ with regime change",
      "bias": "lean-right",
-     "lead": "Former Israeli Prime Minister Benjamin Netanyahu is allegedly refusing to leave his official state-owned residence until safety renovations are completed at his private home."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/former-israeli-pm-netanyahu-refuses-to-vacate-official-residence/article71871515.ece",
-     "title": "Former Israeli PM Netanyahu refuses to vacate official residence",
-     "bias": "unrated",
-     "lead": "Netanyahu was supposed to vacate the residence by January 10 under an agreement to allow the new Prime Minister Eisenkot to move into the house, i24NEWS reported"
+     "lead": "Cuba's military force is held up less by a working air force and navy and more by a massive ground army trained to repel any ground operation inside the island nation."
     }
    ]
   },
   {
-   "id": "14d225beecf6",
+   "id": "9f6baaf77b12",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379863/judge-rejects-jury-sequestration-pink-clothing-ban-lindsay-clancys-us-murder-retrial",
+     "title": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy’s US murder retrial",
+     "bias": "unrated",
+     "lead": "A Massachusetts ⁠judge rejected prosecutors’ requests on Wednesday to sequester jurors in a hotel ⁠without access to the news or social media during Lindsay Clancy’s coming murder retrial and to bar spectators from wearing pink to support her, as some did during her first trial. Prosecutors had urged Judge William Sullivan in Plymouth to take those steps to shield jurors from outside influence and…"
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html",
+     "title": "Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says",
+     "bias": "lean-left",
+     "lead": "Lawyers argued over whether to set more courtroom limits — including whether to allow pink clothing — in the case of the Massachusetts woman who killed her three young children."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZklHQWw5bTFjbGxoZ2k2bFlLeXNJRl9oR1BCSW5PSUlUdU1yWGs2QnE4dFV6clBlenFoTTN2a3BSbk9mX2VORWhWUEVRaU9Xb3BxZHZfaXY2ZEpVMWZrel82U0tzR3JnMmIzejgtOU1QQUljcEpacXZnZFRudm40YTZUNVhpbm9WcVlFa3E5M3NNQTRNVkpTVHRRV3oyaXI2VVhTb3ZCRTlWbFdXR1d3NWZGNjlmUzhvUnBoMTZoTTFmUm5UR3c4MWJn?oc=5",
+     "title": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy's US murder retrial",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "22b147852710",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/american-commercial-jets-fly-over-cuba-en-route-to-jamaica-first-since-military-strikes",
+     "title": "Cargo, charter flights return to Havana after US military strikes",
+     "bias": "unrated",
+     "lead": "Dec 30 - Air traffic began returning to Havana after US military strikes on the city's port, with a Bahamasair Boeing 737 landing on Tuesday afternoon and a handful of cargo and charter flights arriving on Wednesday, flight-tracking data showed."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/after-u-s-strikes-havana-florida-official-warns-drone-danger-far-from-over",
+     "title": "After US strikes on Havana, Florida official warns drone danger is far from over",
+     "bias": "right",
+     "lead": "Florida Lt. Gov. Jay Collins warns cheap drone warfare threatens the U.S. homeland, saying Havana's possible hidden stockpiles could have survived the Port of Havana strikes."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+     "title": "US strike on Havana in maps and images",
+     "bias": "center",
+     "lead": "Satellite images showed at least one building had been almost entirely destroyed."
+    }
+   ]
+  },
+  {
+   "id": "5fbf2990db9d",
    "sources": [
     {
      "name": "New York Post",
@@ -595,86 +505,20 @@
      "lead": "The aborted plan to crash a flight from Dubai to Tel Aviv was inspired by the September 11, 2001, attacks ​on the US, UAE prosecutors believe."
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel",
-     "title": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/flydubai-pilot-uae-israel-to-go-on-trial/107546628",
+     "title": "Flydubai co-pilot to stand trial over alleged plot to attack Israel",
      "bias": "unrated",
-     "lead": "The man is to face charges including hijacking an aircraft, attempted murder and promoting terrorism."
+     "lead": "The UAE's attorney general says the co-pilot will face charges of hijacking an aircraft, attempted murder and promoting terrorism."
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
-     "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
-     "bias": "lean-left",
-     "lead": "Prosecutors say they discovered video material produced by the man intended to promote al-Qaeda."
-    }
-   ]
-  },
-  {
-   "id": "5ff8a0a3f783",
-   "sources": [
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "What did Hasina achieve by trying to enter Bangladesh?",
-     "bias": "unrated",
-     "lead": "Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
-     "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-     "bias": "lean-left",
-     "lead": "Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ1RSSWpfbUxwVHh3dUs0blFlZlNzT3hWdWpDLU5acVBfYVp3bzk4RmEtaVJ3SVBZcGNTRXhFQlFvMU4wNzdoQTFmS0V3czBZX2hwX19MQnVhZnpUMEJmS1NVdy13VHEydmNVVTdJMEZpWDhnOXFKVTZJN1FIbkd1UTFrRTA1UlJ6aks5NE5NN0N1eXk0VTBqM2ZXN2prbVpQUGxQUmJjUkM1OXlucVhuY1N0clRpRVdiUmg0cElQdTRhWFBWeFFTM21CQkxCLVE?oc=5",
-     "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "7640f94e3a84",
-   "sources": [
-    {
-     "name": "New York Post",
+     "name": "Wall Street Journal",
      "country": "US",
-     "url": "https://nypost.com/2026/12/29/world-news/mongolia-enthrones-boy-11-as-its-new-spiritual-leader-clashing-with-china/",
-     "title": "Mongolia names US-born 11-year-old as new spiritual leader — as rite could heighten Chinese tensions",
-     "bias": "lean-right",
-     "lead": "Wearing ornate golden and red robes and surrounded by senior monks, the boy participated in a ceremony at the Gandantegchenling Monastery in Ulaanbaatar that was viewed by a packed crowd."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "url": "https://www.wsj.com/world/middle-east/u-a-e-says-co-pilot-in-flydubai-attack-made-video-praising-al-qaeda-9cab3df1?mod=rss_worldnews",
+     "title": "U.A.E. Says Co-Pilot in FlyDubai Attack Made Video Praising Al Qaeda",
      "bias": "center",
-     "lead": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-     "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-     "bias": "lean-left",
-     "lead": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579",
-     "title": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
-     "bias": "unrated",
-     "lead": "An 11-year-old boy has become the highest-ranking Buddhist leader in Mongolia."
+     "lead": "Prosecutors describe the airman as having claimed responsibility for the attack in footage filmed before the attempted hijack."
     }
    ]
   },
@@ -704,6 +548,122 @@
      "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
      "bias": "lean-left",
      "lead": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity."
+    }
+   ]
+  },
+  {
+   "id": "da20f2643db7",
+   "sources": [
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service",
+     "title": "Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service",
+     "bias": "right",
+     "lead": "Church leaders say at least 34 Christian men abducted during a pre-Christmas service in Manlia, Mozambique, were found beheaded as operations continue."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+     "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+     "bias": "center",
+     "lead": "The latest attacks have drawn condemnation from countries around the world."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/29/world-news/inside-the-bloody-isis-terror-campaign-beheading-mozambiques-christians/",
+     "title": "ISIS attack where 34 Christians were beheaded came after Islamists told population: ‘Convert, pay or die’",
+     "bias": "lean-right",
+     "lead": "The brutal attacks on churches before Christmas came amid years of chaos and bloodshed by ISIS-sponsored jihadists."
+    }
+   ]
+  },
+  {
+   "id": "c7b54f4ee5f6",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html",
+     "title": "Kona Brush Fire Prompts Evacuations on Hawaii’s Big Island",
+     "bias": "lean-left",
+     "lead": "The fire prompted mandatory evacuation orders for about 950 homes and apartments, the authorities said. The cause of the fire was under investigation."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/homes-evacuated-on-hawaiis-big-island-as-fast-moving-brush-fire-threatens-neighbourhoods-13628563",
+     "title": "Homes evacuated on Hawaii as fast-moving fire threatens neighbourhoods",
+     "bias": "unrated",
+     "lead": "Evacuation orders were given on Hawaii after a fast-moving brush fire burned more than 1,000 acres."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzJDRDFxczNHWDljQ0lvWFo0WG5EQjFIWkNCRDRPbmp1R2g1RUxXbHQ0NmIxRDVWTldjMkRCU0tiSzdPSzl6SkwtQVhaRTlrdE1sQWtXTlNka1BvX0x3NEZtdTFsXzNkOXFDd2lJN1VTU0N0R3oyQTNqSUR6YXgycTJBdXMwTW5reVhnaDBxMFF3UQ?oc=5",
+     "title": "Evacuation orders lifted for brush fire on Hawaii’s Big Island",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "f53867f48468",
+   "sources": [
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
+     "title": "Fidel Castro's daughter says Cuba's government needs to be \"pushed out\"",
+     "bias": "lean-left",
+     "lead": "In a broadcast exclusive, Alina Fernandez told CBS News she thinks this is the closest Cuba has been to freedom in 67 years, when her father rose to power."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+     "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+     "bias": "center",
+     "lead": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/fidel-castros-daughter-living-us-reacts-cuba-strike-message-family-members-power",
+     "title": "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power",
+     "bias": "right",
+     "lead": "Alina Fernandez, Fidel Castro's daughter, says her family in Havana must \"realize you have lost\" after the Trump administration launched strikes on Cuba."
+    }
+   ]
+  },
+  {
+   "id": "1f7efc0c006e",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/pope-household-puppy-vatican-max-chow-chow-9.7476205?cmp=rss",
+     "title": "Pope Leo's household has a new member of the fold: Max the chow chow puppy",
+     "bias": "unrated",
+     "lead": "The Vatican confirmed Tuesday that Max, a fluffy, white chow chow puppy, was given to Pope Leo as a gift and is being cared for by members of the papal household."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+     "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+     "bias": "right",
+     "lead": "Pope Leo XIV's new Chow Chow puppy Max bounds through the Vatican Gardens in photos, but the Holy See insists he's not the pontiff's personal pet."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+     "title": "The Pope Got a Surprise Present: A Puppy",
+     "bias": "lean-left",
+     "lead": "An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household."
     }
    ]
   }

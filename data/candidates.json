@@ -1,9 +1,17 @@
 {
- "generatedAt": "2026-12-30T04:16:58.227Z",
+ "generatedAt": "2026-12-30T07:34:58.153Z",
  "stories": [
   {
-   "id": "fc4a679d6263",
+   "id": "e7f96c3aac4c",
    "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/week-asia/politics/article/3379788/trumps-cuba-strike-tests-tariff-wary-southeast-asia-after-venezuela-and-iran",
+     "title": "Trump’s Cuba strike tests tariff-wary Southeast Asia after Venezuela and Iran",
+     "bias": "unrated",
+     "lead": "Condemnation and protests over the US strikes on Cuba are rippling across Southeast Asia, with a rally planned outside the US embassy in Bangkok on Wednesday evening and foreign ministries from Malaysia to Vietnam decrying Washington’s attack on the Caribbean island nation. International backlash is growing against the US after it launched strikes on a Havana shipyard on Monday, saying the facilit…"
+    },
     {
      "name": "The Hill",
      "country": "US",
@@ -15,26 +23,18 @@
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
-     "title": "Cuba warns UN Security Council that US strikes threaten regional security",
+     "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+     "title": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
      "bias": "unrated",
-     "lead": "Cuba warned the UN Security Council on Tuesday that US military action against the island threatens regional and international security, as Washington defended its strikes and accused Havana of building up an offensive military threat."
+     "lead": "US President Donald Trump on Tuesday hailed \"extremely good talks\" with Cuba following US airstrikes on the island, and said that Secretary of State Marco Rubio was speaking on an “hourly basis” with Cuban officials. Follow our liveblog for the latest updates."
     },
     {
      "name": "CBC News",
      "country": "Canada",
-     "url": "https://www.cbc.ca/news/politics/canada-defence-military-ties-us-cuba-strikes-9.7476622?cmp=rss",
-     "title": "Canada's ties with U.S. Southern Command called into question after Cuba strikes",
+     "url": "https://www.cbc.ca/player/play/9.7476902?cmp=rss",
+     "title": "Trump meets Shield of the Americas leaders day after Cuba strikes | Hanomansing Live",
      "bias": "unrated",
-     "lead": "A former top foreign policy adviser to Justin Trudeau says Prime Minister Mark Carney's government should review its military co-operation with U.S. Southern Command in the wake of President Donald Trump's airstrikes on Cuba."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330",
-     "title": "US allies criticise Cuba strike as America points finger at Iran",
-     "bias": "unrated",
-     "lead": "The Trump administration is under pressure to produce evidence of the \"direct threat\" it claims Cuba posed to the US, as condemnation of Monday's bombing in Havana mounts within America and abroad."
+     "lead": "U.S. President Donald Trump is bringing together members of his Shield of the Americas coalition, a day after U.S. military strikes on the communist island exposed deep divisions across the Western Hemisphere."
     },
     {
      "name": "Deutsche Welle",
@@ -45,101 +45,64 @@
      "lead": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution."
     },
     {
-     "name": "Buenos Aires Times",
-     "country": "Argentina",
-     "url": "https://www.batimes.com.ar/news/world/us-aircraft-remain-near-cuba-after-trump-attack.phtml",
-     "title": "US aircraft remain near Cuba after Trump attack",
-     "bias": "unrated",
-     "lead": "UN Security Council will hold an emergency meeting Tuesday at the request of Russia and China, after several countries condemned first direct military attack on Cuba since 1961. Leer más"
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+     "bias": "center",
+     "lead": "Trump said his secretary of state, Marco Rubio, had been speaking to Cuban officials on a \"daily basis, an hourly basis\" since the strikes."
     }
    ]
   },
   {
-   "id": "18d6b4752538",
+   "id": "8c0efd73dd3c",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379742/f-16-fighter-jets-catch-fire-after-colliding-ground-us-airport",
-     "title": "F-16 fighter jets catch fire after colliding on ground at US airport",
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
+     "title": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
+     "bias": "center",
+     "lead": "A federal judge ruled Tuesday that President Trump’s paid service offering early access to market-moving posts on his social platform Truth Social likely violates First Amendment and Fifth Amendment rights. Judge J. Paul Oetken, in a written ruling, cited a 40-year-old federal appeals court decision about \"evils inherent in allowing government to create a monopoly..."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-says-judge/article71870410.ece",
+     "title": "Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge",
      "bias": "unrated",
-     "lead": "Two F-16 fighter ⁠jets collided on the taxiway at Tucson International Airport in Arizona on Tuesday, but both pilots escaped with no apparent injuries, a US ‌Air Force spokesperson said. Emergency crews extinguished fires following the collision, local news station KVOA reported. Unverified images on social media show two F-16s on the airport’s tarmac coated in what appears to be firefighting ⁠fo…"
+     "lead": "Judge J. Paul Oetken cited a federal appeals court decision from 40 years ago that referenced the \"evils inherent in allowing government to create a monopoly over the dissemination of public information in any form\""
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/judge-says-paid-access-to-trumps-social-media-posts-likely-unconstitutional",
+     "title": "Judge says paid access to Trump’s social media posts likely unconstitutional",
+     "bias": "unrated",
+     "lead": "The judge said it likely violated the constitutional rights of two media entities that had sued over the arrangement."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+     "title": "Paid early access to Trump posts likely unconstitutional, judge says",
+     "bias": "lean-left",
+     "lead": "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them."
     },
     {
      "name": "Fox News",
      "country": "US",
-     "url": "https://www.foxnews.com/us/two-f-16s-catch-fire-after-ground-collision-airport-runway-in-arizona",
-     "title": "F-16 fighter jets collide at Tucson airport after air traffic controller tells lead plane to stop: FAA",
+     "url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional",
+     "title": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
      "bias": "right",
-     "lead": "Two F-16 fighter jets collided while taxiing at Tucson International Airport on Tuesday after an air traffic controller instructed the lead aircraft to stop, an FAA spokesperson said."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
-     "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
-     "bias": "lean-left",
-     "lead": "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/two-military-jets-catch-fire-after-colliding-on-ground-at-tucson-international-airport/article71871099.ece",
-     "title": "Two military jets catch fire after colliding on ground at Tucson International Airport",
-     "bias": "unrated",
-     "lead": "Officials said crew members were undergoing medical evaluation but offered no details on their conditions"
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/29/us-news/arizona-fighter-jets-collide-at-tucson-international-airport/",
-     "title": "Two F-16 fighter jets explode in huge fireball after crashing at Arizona airport",
-     "bias": "lean-right",
-     "lead": "Two fighter jets crashed into each other at an Arizona airport and caused a massive explosion on Tuesday, video of the incident showed."
+     "lead": "Judge J. Paul Oetken ruled Truth API's paid early access to Donald Trump's Truth Social posts likely violates First Amendment rights of two press groups."
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXNXNnExSTVLejA2NFNpaHFiTF84ZkZOdVY5b2Z3UktaRll1WHYxampHaGI2UVRhLUw4czFUTDlzRXZFUGFBa0RYYXV0OWRYZTdYblFzVmFtdkwyQ1lhRUpvWTlRQWExZ09fTXdTakVLS0NBcTJ6emthaFZPZ3A4UTlVZmlYdGJwTVRUU2xOcVl1TEFYZE5lOTl4Rlo?oc=5",
-     "title": "Two military jets catch fire after colliding on the ground at Tucson International Airport",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5",
+     "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
      "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "ee023b056668",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia",
-     "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
-     "bias": "unrated",
-     "lead": "Dec 30 - Yemen's Houthis said late on Tuesday they had attacked energy facilities in the southern Saudi regions of Najran and Jazan and an Aramco pumping station east of Yanbu, the kingdom's key Red Sea oil export hub, warning that all Saudi ports should be evacuated."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
-     "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
-     "bias": "lean-left",
-     "lead": "Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/article71871095.ece",
-     "title": "Yemen’s Houthis say they attacked energy facilities across Saudi Arabia",
-     "bias": "unrated",
-     "lead": "Fighting between Saudi Arabia and the Houthis has intensified since the ‌Iran-aligned group captured strategic areas along Yemen’s Red ‌Sea ⁠coast in September"
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
-     "title": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha",
-     "bias": "center",
      "lead": ""
     }
    ]
@@ -235,82 +198,24 @@
    ]
   },
   {
-   "id": "5ce291ac7d86",
+   "id": "47fde98148a0",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3379736/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports",
-     "title": "North Korea’s Kim condemns US attack on Cuba as ‘gravest form of violation of sovereignty’",
-     "bias": "unrated",
-     "lead": "North Korean leader Kim Jong-un condemned the US attack on Cuba, calling it the most severe violation of its sovereignty, even as he reported having “excellent” personal relations with US President Donald Trump, state media said on Wednesday. “We condemn in the strongest terms the US military attack on Cuba … as the gravest form of violation of sovereignty,” Kim said in a speech on Tuesday, accord…"
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/29/us-news/israelis-told-trump-that-iran-sent-drones-to-cuba-and-they-could-be-used-to-target-mar-a-lago/",
+     "title": "Israelis told Trump that Iran sent drones to Cuba — and they could be used to target Mar-a-Lago",
+     "bias": "lean-right",
+     "lead": "President Trump revealed Tuesday that Iran may be the source of some of Cuba’s offensive arsenal, hours after a report surfaced that Israeli intelligence had pointed him to Tehran last year..."
     },
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike/article71871108.ece",
-     "title": "North Korean leader vows to expand nuclear arsenal and condemns U.S. over Cuba strike",
-     "bias": "unrated",
-     "lead": "The North Korean leader condemned U.S. airstrikes on Cuba as the Trump administration's latest “tyrannical and outrageous” use of force, following military actions in Venezuela and Iran"
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-     "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-     "bias": "lean-left",
-     "lead": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”"
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE?oc=5",
-     "title": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "32ffca8a78b8",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
-     "title": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
      "bias": "center",
-     "lead": "A federal judge ruled Tuesday that President Trump’s paid service offering early access to market-moving posts on his social platform Truth Social likely violates First Amendment and Fifth Amendment rights. Judge J. Paul Oetken, in a written ruling, cited a 40-year-old federal appeals court decision about \"evils inherent in allowing government to create a monopoly..."
+     "lead": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
     },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-says-judge/article71870410.ece",
-     "title": "Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge",
-     "bias": "unrated",
-     "lead": "Judge J. Paul Oetken cited a federal appeals court decision from 40 years ago that referenced the \"evils inherent in allowing government to create a monopoly over the dissemination of public information in any form\""
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/judge-says-paid-access-to-trumps-social-media-posts-likely-unconstitutional",
-     "title": "Judge says paid access to Trump’s social media posts likely unconstitutional",
-     "bias": "unrated",
-     "lead": "The judge said it likely violated the constitutional rights of two media entities that had sued over the arrangement."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
-     "title": "Paid early access to Trump posts likely unconstitutional, judge says",
-     "bias": "lean-left",
-     "lead": "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them."
-    }
-   ]
-  },
-  {
-   "id": "52ba0599cfcd",
-   "sources": [
     {
      "name": "The Hindu",
      "country": "India",
@@ -318,14 +223,6 @@
      "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
      "bias": "unrated",
      "lead": "U.S. intelligence reporting over the last year has not corroborated the original Israeli report"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threat-sources-say",
-     "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
-     "bias": "unrated",
-     "lead": "One of the targets could be Trump’s Mar-a-Lago residence in Florida, two sources said."
     },
     {
      "name": "Reuters",
@@ -338,31 +235,97 @@
    ]
   },
   {
-   "id": "18f596bb3b45",
+   "id": "8a4e8b5a7469",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379737/us-arrests-venezuelan-businessman-maduro-ties-money-laundering-charges-doj-says",
-     "title": "US arrests Venezuelan businessman with Maduro ties on money laundering charges, DoJ says",
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/pope-household-puppy-vatican-max-chow-chow-9.7476205?cmp=rss",
+     "title": "Pope Leo's household has a new member of the fold: Max the chow chow puppy",
      "bias": "unrated",
-     "lead": "The ⁠US Justice ⁠Department said on Tuesday that ⁠a Homeland Security task force arrested a Venezuelan businessman with ties to the government of ousted Venezuelan President Nicolas Maduro on money laundering charges involving Venezuelan food ‌contracts and oil. Walid Badih El Hage, 38, appeared in federal court in Miami to face charges that he “participated in a scheme to corruptly exploit a Vene…"
+     "lead": "The Vatican confirmed Tuesday that Max, a fluffy, white chow chow puppy, was given to Pope Leo as a gift and is being cared for by members of the papal household."
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/us-arrests-venezuelan-businessman-with-maduro-ties-on-money-laundering-charges",
-     "title": "US arrests Venezuelan businessman with Maduro ties on money laundering charges",
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+     "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+     "bias": "right",
+     "lead": "Pope Leo XIV's new Chow Chow puppy Max bounds through the Vatican Gardens in photos, but the Holy See insists he's not the pontiff's personal pet."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+     "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+     "bias": "center",
+     "lead": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+     "title": "The Pope Got a Surprise Present: A Puppy",
+     "bias": "lean-left",
+     "lead": "An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household."
+    }
+   ]
+  },
+  {
+   "id": "bee35f8e299d",
+   "sources": [
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856",
+     "title": "Google warned AI model, now raided by hackers, could cause 'harm at severe scale'",
      "bias": "unrated",
-     "lead": "Dec 29 - The US Justice Department said on Tuesday that a Homeland Security task force arrested a Venezuelan businessman with ties to the government of ousted Venezuelan President Nicolas Maduro on money laundering charges involving Venezuelan food contracts and oil."
+     "lead": "Google warned last month one of its AI models, which hackers have now stolen the code for, could help build a biological weapon or stage a major cyber attack if its safeguards were removed."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
+     "title": "Hacker stole code from 2 of Google's Gemini AI models",
+     "bias": "lean-left",
+     "lead": "A hacker used a Google employee's credentials to breach a company platform used to test its latest AI tools, according to parent company Alphabet."
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
-     "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+     "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+     "title": "Google says hackers stole code from Gemini AI models",
      "bias": "lean-left",
-     "lead": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure."
+     "lead": "Tech giant's announcement prompts calls for greater clarity about nature of the breach."
+    }
+   ]
+  },
+  {
+   "id": "4c33ad391a08",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/two-military-jets-catch-fire-after-colliding-on-ground-at-tucson-international-airport/article71871099.ece",
+     "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
+     "bias": "unrated",
+     "lead": "Taiwan's air force said on December 30 that no personnel were injured and the two planes were undergoing standard training exercises when the incident occurred."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/2-taiwanese-military-jets-catch-fire-after-colliding-on-the-ground-at-tucson-international-airport",
+     "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
+     "bias": "unrated",
+     "lead": "The two planes were undergoing training exercises when the incident occurred."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXNXNnExSTVLejA2NFNpaHFiTF84ZkZOdVY5b2Z3UktaRll1WHYxampHaGI2UVRhLUw4czFUTDlzRXZFUGFBa0RYYXV0OWRYZTdYblFzVmFtdkwyQ1lhRUpvWTlRQWExZ09fTXdTakVLS0NBcTJ6emthaFZPZ3A4UTlVZmlYdGJwTVRUU2xOcVl1TEFYZE5lOTl4Rlo?oc=5",
+     "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
@@ -396,7 +359,152 @@
    ]
   },
   {
-   "id": "2a37b941a4a8",
+   "id": "17eb2db1112e",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/cuba-arrests-dissident-hours-after-us-attack-activist-group-says",
+     "title": "Cuba arrests dissident hours after US attack, activist group says",
+     "bias": "unrated",
+     "lead": "HAVANA, Dec 29 - Cuban activist Manuel Cuesta Morúa was detained shortly after US military strikes early on Monday and his whereabouts were still unknown on Tuesday afternoon, according to two members of the Council for the Democratic Transition in Cuba, the dissident group that he leads."
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/world/cuba-targets-dissent-with-arrests-surveillance-and-snitching-b8461c9a?mod=rss_worldnews",
+     "title": "Cuba Targets Dissent With Arrests, Surveillance and Snitching",
+     "bias": "center",
+     "lead": "Activists said an expected wave of repression had already begun just hours after the U.S. attacked the country."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVhuRkVvc0tXT0dtY0pPT1ZhX21fbkd4cnp0ZzhnWG1nd0ZNMEpEcXJ3T1NhSFExODlVWHdIYjBvbTdvb010c2NWa0ZpM2VxbzQ0NEF6b1BOWjVsNnVOdjhIWGVYYmFiODN5R2xhdUZ1bnJuTV8xeTNCN0RXYmh0VjhlYWsxdFNjV0ptamotbV91UTdSWmpNRWJ4VDdGV2JpZ0JoYWFmUG5HZVFVMTRvc0FVXy1jdw?oc=5",
+     "title": "Cuba arrests dissident hours after US attack, activist group says",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "75b01ce9f0e6",
+   "sources": [
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+     "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+     "bias": "lean-left",
+     "lead": "A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California while the East Coast continued to dig out from a nor'easter."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/california-winter-storm-rainfall-flood-updates-december-30-2026/article71871458.ece",
+     "title": "Massive storm moves into California with blizzard conditions and heavy rain likely",
+     "bias": "unrated",
+     "lead": "A massive winter storm is expected to bring several days of soaking rains and extraordinary amounts of snow to California"
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGRTUWlzM3l5Uk9aYmxqMTdmdlZLLUs0aENtaFE1ZXV5ZzdWdjB0cU9sWnRkYVpXWTUzbF95eFFiZnpudHdYaHhFVUtmamsyeGNELWxGWWN0Q0pBTjBkdmdOSWVqRzZjdlNjcWRCWkdDT1E3TE55R3pSQjl1dng5RW9nYk9wUnN0MXhPdU9CSEFCNVk0N1VNQXBQWnY?oc=5",
+     "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "c7b54f4ee5f6",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html",
+     "title": "Kona Brush Fire Prompts Evacuations on Hawaii’s Big Island",
+     "bias": "lean-left",
+     "lead": "The fire prompted mandatory evacuation orders for about 950 homes and apartments, the authorities said. The cause of the fire was under investigation."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/homes-evacuated-on-hawaiis-big-island-as-fast-moving-brush-fire-threatens-neighbourhoods-13628563",
+     "title": "Homes evacuated on Hawaii as fast-moving fire threatens neighbourhoods",
+     "bias": "unrated",
+     "lead": "Evacuation orders were given on Hawaii after a fast-moving brush fire burned more than 1,000 acres."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzJDRDFxczNHWDljQ0lvWFo0WG5EQjFIWkNCRDRPbmp1R2g1RUxXbHQ0NmIxRDVWTldjMkRCU0tiSzdPSzl6SkwtQVhaRTlrdE1sQWtXTlNka1BvX0x3NEZtdTFsXzNkOXFDd2lJN1VTU0N0R3oyQTNqSUR6YXgycTJBdXMwTW5reVhnaDBxMFF3UQ?oc=5",
+     "title": "Evacuation orders lifted for brush fire on Hawaii’s Big Island",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "f53867f48468",
+   "sources": [
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
+     "title": "Fidel Castro's daughter says Cuba's government needs to be \"pushed out\"",
+     "bias": "lean-left",
+     "lead": "In a broadcast exclusive, Alina Fernandez told CBS News she thinks this is the closest Cuba has been to freedom in 67 years, when her father rose to power."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+     "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+     "bias": "center",
+     "lead": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/fidel-castros-daughter-living-us-reacts-cuba-strike-message-family-members-power",
+     "title": "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power",
+     "bias": "right",
+     "lead": "Alina Fernandez, Fidel Castro's daughter, says her family in Havana must \"realize you have lost\" after the Trump administration launched strikes on Cuba."
+    }
+   ]
+  },
+  {
+   "id": "4a1bfc57eb60",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/more-than-100-law-experts-say-in-letter-us-attack-on-cuba-was-manifestly-unlawful",
+     "title": "Over 100 international law experts say US attack on Cuba was ‘manifestly unlawful’ =",
+     "bias": "unrated",
+     "lead": "They called the US military action “an act of aggression in manifest violation of the United Nations Charter.”"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/videos/c6x22xm7ngzzo?at_medium=RSS&at_campaign=rss",
+     "title": "Do the US strikes on Cuba violate international law?",
+     "bias": "center",
+     "lead": "The BBC's Will Vernon looks at whether international law was broken."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5",
+     "title": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful'",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "ac8120b39f5f",
    "sources": [
     {
      "name": "Deutsche Welle",
@@ -405,14 +513,6 @@
      "title": "What did Hasina achieve by trying to enter Bangladesh?",
      "bias": "unrated",
      "lead": "Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
-     "title": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
-     "bias": "unrated",
-     "lead": "Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India."
     },
     {
      "name": "BBC News",
@@ -433,149 +533,65 @@
    ]
   },
   {
-   "id": "d18ab2dbc4f6",
+   "id": "8ef35b555f3f",
    "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak",
-     "title": "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak",
-     "bias": "unrated",
-     "lead": "Meta’s chief of artificial intelligence Alexandr Wang apologised on Tuesday for using an ableist slur and other “provocative” language after The New York Times published excerpts from a private meeting he attended last summer. “We’re such retards. Humans are so stupid. A.I. is definitely going to be better at building businesses than humans,” Wang said, using a derogatory word that demeans people …"
-    },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/meta-ai-chief-apologises-for-using-dehumanising-slur",
-     "title": "Meta AI chief apologises for using dehumanising slur",
+     "url": "https://www.straitstimes.com/world/europe/german-police-suspect-deliberate-blast-after-building-collapse-kills-seven",
+     "title": "German police suspect deliberate blast after building collapse kills seven",
      "bias": "unrated",
-     "lead": "Alexandr Wang apologised on Dec 29 for using an ableist slur and other “provocative” language."
-    }
-   ]
-  },
-  {
-   "id": "48d0673bea72",
-   "sources": [
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-     "title": "Life goes on in Havana the day after",
-     "bias": "lean-left",
-     "lead": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/inside-cubas-tiny-south-korean-community-after-us-airstrikes",
-     "title": "Life goes on for Cuba’s tiny South Korean community after US air strikes",
-     "bias": "unrated",
-     "lead": "Around 20 South Korean nationals live in Cuba, excluding diplomatic personnel and their families."
-    }
-   ]
-  },
-  {
-   "id": "7432a8a3508e",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/mexico-would-consider-refuge-for-cuban-officials-sources-say/article71871132.ece",
-     "title": "Mexico would consider refuge for Cuban officials, sources say",
-     "bias": "unrated",
-     "lead": "A Mexican ​government official pointed to the ‌country's longstanding diplomacy with Cuba and said Mexico \"has always offered asylum to anyone who requests it\""
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/mexico-would-consider-refuge-for-cuban-officials-sources-say",
-     "title": "Mexico would consider refuge for Cuban officials, sources say",
-     "bias": "unrated",
-     "lead": "Any such arrangement would depend on an understanding with Washington."
-    }
-   ]
-  },
-  {
-   "id": "58f01c681739",
-   "sources": [
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
-     "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
-     "bias": "lean-left",
-     "lead": "Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further military action if there was no progress."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/marco-rubio-spoke-on-phone-to-castro-grandson-after-us-attack-on-cuba",
-     "title": "Marco Rubio spoke on phone to Castro’s grandson after US attack on Cuba",
-     "bias": "unrated",
-     "lead": "Rubio conveyed to Raul Guillermo Rodriguez Castro that the US wanted to strike a deal."
-    }
-   ]
-  },
-  {
-   "id": "e496a50a28aa",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/",
-     "title": "Trump says Rubio and Cuban government having \"extremely good talks\"",
-     "bias": "center",
-     "lead": "President Trump said Tuesday that Secretary of State Marco Rubio is having “extremely good talks” with the Cuban government. “I think I can say that he's having extremely good talks. We want to see a free Cuba, and I think it's going to happen,” Trump said at the meeting of the Shield of the Americas..."
+     "lead": "Dec 30 - An explosion that brought down a residential building in the western German city of Leverkusen, killing at least seven people, may have been deliberately caused by a resident, authorities said."
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece",
-     "title": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
+     "url": "https://www.thehindu.com/news/international/germany-building-collapse-seven-killed-police-suspect-deliberate-explosion/article71871678.ece",
+     "title": "Germany building collapse: seven killed; police suspect deliberate explosion",
      "bias": "unrated",
-     "lead": "The U.S. President said at a dinner meeting of Latin American leaders who are part of the U.S.-led Shield of the Americas coalition"
+     "lead": "One person is still missing under the rubble; authorities said ‌they were investigating a 56-year-old resident of the building on suspicion of causing the blast that triggered the collapse"
     }
    ]
   },
   {
-   "id": "13df1b0a3133",
+   "id": "59e9e3803e95",
    "sources": [
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/iraqs-kataib-hezbollah-reaffirms-backing-for-arms-control-pact",
-     "title": "Iraq's Kataib Hezbollah reaffirms backing for arms control pact",
+     "url": "https://www.straitstimes.com/world/middle-east/saudi-civil-defence-lifts-danger-warning-in-jazan-after-houthi-threats",
+     "title": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
      "bias": "unrated",
-     "lead": "CAIRO, Dec 30 - Iraq's Iran-aligned Kataib Hezbollah said on Wednesday it remained committed to a September agreement with the government on regulating weapons held by armed factions, signalling a possible easing of tension after threats by the group put Baghdad's security forces on high alert."
+     "lead": "Dec 30 - Saudi civil defence authorities said on Wednesday a threat in the southern region of Jazan had passed, minutes after an alert against potential danger, amid threats by Yemen's Iran-aligned Houthis against Saudi energy facilities and Red Sea ports."
     },
     {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency/article71871453.ece",
+     "title": "Tanker at Saudi refinery hit by projectile: maritime agency",
      "bias": "unrated",
-     "lead": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?"
+     "lead": "Saudi Civil Defense issued an alert for Jazan province earlier, and the Houthis claimed four attacks against the kingdom including on three energy facilities and one on Abha International Airport"
     }
    ]
   },
   {
-   "id": "4877c8e97b4a",
+   "id": "bd21a886888d",
    "sources": [
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/us-eases-some-restrictions-on-flights-over-cuba-but-flight-disruptions-persist/article71871125.ece",
-     "title": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
-     "bias": "unrated",
-     "lead": "Flight cancellations and delays have piled up in Cuba and at major U.S. gateways to the island, including Miami, since the U.S. launched airstrikes on a Cuban naval shipyard on Dec. 28, 2026"
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/30/world-news/us-arrests-venezuelan-businessman-walid-badih-el-hage-with-maduro-ties/",
+     "title": "US arrests Venezuelan businessman with Maduro ties on money laundering charges",
+     "bias": "lean-right",
+     "lead": "US authorities arrested Walid Badih El Hage for allegedly siphoning hundreds of millions from a Venezuelan food aid program."
     },
     {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaDljWWJRSnp6SlFkWjRsNHFpWXRzSWVtdUZkekpXeGQ5QldSR1dfdDUyYmpNRUc0TG81VUxJWl9YSzRhLVE0V3lHN2gxbUMyalQ1QUNYOFhTTXhGOG5NeWJwRXFkRXk0TGZXQjJuaGNiREJaV2dtR3lLX2tCUl9pMFU4ZE5vS1FwQS1BNnFUQXNNYzdUdkFVN3JkX2tRMlB1M1pqNQ?oc=5",
-     "title": "US eases some restrictions on flights over Cuba but flight disruptions persist",
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+     "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
      "bias": "lean-left",
-     "lead": ""
+     "lead": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure."
     }
    ]
   }

@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30T21:59:51.077Z",
+ "generatedAt": "2026-12-31T01:26:20.649Z",
  "stories": [
   {
-   "id": "7a46dbba531e",
+   "id": "1406b394604e",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -21,12 +21,12 @@
      "lead": "The Trump administration’s strike on Cuba has sparked widespread criticism, both in the US and abroad, with American lawmakers and foreign leaders questioning its legality and accusing Washington of another potential violation of international law. But what legal frameworks are supposed to limit the US president’s power to use military force? And what role do Congress, the US Constitution and the …"
     },
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/house/6308851-mast-defends-war-powers-authority/",
-     "title": "House Foreign Affairs chair: Trump doesn’t need declaration of war to strike Cuba",
-     "bias": "center",
-     "lead": "Rep. Brian Mast (R-Fla.), outgoing House Foreign Affairs Committee chair, said he didn’t believe President Trump needed an approved declaration of war to strike Cuba if he believed the island nation posed a threat to national security. Democrats “will bring forward war powers resolutions. But that’s not something that the president actually needs in this..."
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
+     "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
+     "bias": "unrated",
+     "lead": "Urgent talks between the United States and Cuba are needed following U.S. airstrikes on the island, ‌Pope Leo said during a weekly general audience at the Vatican in Rome on Wednesday, urging both sides to avoid steps that could ​further aggravate the situation."
     },
     {
      "name": "Deutsche Welle",
@@ -37,41 +37,33 @@
      "lead": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent."
     },
     {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/player/play/9.7476902?cmp=rss",
-     "title": "Trump meets Shield of the Americas leaders day after Cuba strikes | Hanomansing Live",
-     "bias": "unrated",
-     "lead": "U.S. President Donald Trump is bringing together members of his Shield of the Americas coalition, a day after U.S. military strikes on the communist island exposed deep divisions across the Western Hemisphere."
-    },
-    {
      "name": "Buenos Aires Times",
      "country": "Argentina",
      "url": "https://www.batimes.com.ar/news/world/us-aircraft-remain-near-cuba-after-trump-attack.phtml",
      "title": "US aircraft remain near Cuba after Trump attack",
      "bias": "unrated",
      "lead": "UN Security Council will hold an emergency meeting Tuesday at the request of Russia and China, after several countries condemned first direct military attack on Cuba since 1961. Leer más"
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+     "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+     "bias": "lean-left",
+     "lead": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack but offered Cuba little beyond words."
     }
    ]
   },
   {
-   "id": "afa10ea71c65",
+   "id": "20f2f6033115",
    "sources": [
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
      "url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
-     "title": "Russia and Ukraine swap 350 prisoners from each side despite mutual attacks",
+     "title": "New Year ceasefire goes into effect after Ukraine and Russia swap POWs",
      "bias": "unrated",
-     "lead": "Russia and Ukraine exchanged 350 prisoners of war from each side on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range bombardments and ahead of another holiday ceasefire. The United States and the United Arab Emirates helped broker the exchange, the Defence Ministry in Moscow said. Ukrainian President Volodymyr Zelensky confir…"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
-     "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
-     "bias": "unrated",
-     "lead": "Russia and Ukraine exchanged 350 prisoners of war each on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range bombardments and ahead of a 48-hour New Year ceasefire. Further prisoner swaps were expected on Thursday."
+     "lead": "The second two-day holiday ceasefire between Russia ⁠and Ukraine went into effect early on Thursday, a day after the two sides exchanged prisoners and Russia pounded Ukrainian targets, triggering widespread blackouts while Ukraine also launched strikes. Russia’s Defence Ministry acknowledged that the ceasefire had gone into effect at 2100 GMT (5am Thursday Hong Kong time), said its forces would ob…"
     },
     {
      "name": "CBC News",
@@ -82,6 +74,22 @@
      "lead": "Russia and Ukraine ‌each exchanged 350 of ​their military personnel ​in a prisoner swap, the Russian Ministry of Defence said, after the two countries carried out deadly strikes just hours before a U.S.-backed new year ceasefire is due to take effect."
     },
     {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
+     "title": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
+     "bias": "lean-left",
+     "lead": "A New Year's holiday ceasefire between Russia and Ukraine took effect on Wednesday night. Also on Wednesday, another U.S.-brokered prisoner swap sent hundreds more soldiers from each side home. Leigh Kiniry reports."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage",
+     "title": "Largest Russia-Ukraine POW swap since start of war enters final stage",
+     "bias": "unrated",
+     "lead": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap. 700 prisoners from each side are due to return home, for a total of 3,404 prisoners exchanged in December."
+    },
+    {
      "name": "The Hindu",
      "country": "India",
      "url": "https://www.thehindu.com/news/international/russia-ukraine-final-stage-prisoner-of-war-swap/article71873195.ece",
@@ -90,171 +98,12 @@
      "lead": "The swap would exchange 3,404 fighters in total and would be the “largest” of its kind, according to the United States, which helped broker it at talks in Abu Dhabi in November"
     },
     {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire",
-     "title": "Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire",
-     "bias": "right",
-     "lead": "Russia and Ukraine will swap 700 POWs each this week, Davyd Arakhamia says, a day before the New Year's holiday ceasefire set for Dec. 31 to Jan. 2."
-    },
-    {
      "name": "Sky News",
      "country": "UK",
      "url": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635",
      "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
      "bias": "unrated",
      "lead": "Russia and Ukraine have each exchanged 350 prisoners of war ahead of a planned New Year ceasefire, according to the Russian defence ministry."
-    }
-   ]
-  },
-  {
-   "id": "24633016d58c",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/california-winter-storm-9.7477473?cmp=rss",
-     "title": "Massive winter storm brings flood, blizzard conditions to California",
-     "bias": "unrated",
-     "lead": "A massive winter storm slammed California with flash flooding for a second day Wednesday, threatening to disrupt New Year's plans across the state with several more days expected of soaking rains, powerful winds and blizzard conditions in mountain areas."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
-     "title": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
-     "bias": "unrated",
-     "lead": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
-     "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
-     "bias": "lean-left",
-     "lead": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/california-winter-storm-rainfall-flood-updates-december-30-2026/article71871458.ece",
-     "title": "Massive storm moves into California with blizzard conditions and heavy rain likely",
-     "bias": "unrated",
-     "lead": "A massive winter storm is expected to bring several days of soaking rains and extraordinary amounts of snow to California"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/massive-storm-lands-in-california-as-state-braces-for-flooding-and-blizzard-conditions",
-     "title": "Blizzard conditions and flooding hit California, while southern areas prepare for heavy rain",
-     "bias": "unrated",
-     "lead": "Rain, wind, high surf and snow in mountainous areas are expected."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTk96S1FSWEFpSUdIOG9OZUNTaUpaNUQwUl9MX0U0UC1FQnhJeWxKQkdfOTJfOHpSRjdaLTFpaXlia2dpMzQ4eUJrdjBUcGxtZHhQNWVCbEZVdW5BVEV6X1VxTHo4WEdiZFhLNmY4bjN0N09XNjFHZ19DSnFBUjUtVXdlSHJsX2NwVV83d2F2bFJRclNhMzEycmZkWkNVVDZRVWxfUlVwal80SFZoV25F?oc=5",
-     "title": "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "992b0182905a",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379863/judge-rejects-jury-sequestration-pink-clothing-ban-lindsay-clancys-us-murder-retrial",
-     "title": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy’s US murder retrial",
-     "bias": "unrated",
-     "lead": "A Massachusetts ⁠judge rejected prosecutors’ requests on Wednesday to sequester jurors in a hotel ⁠without access to the news or social media during Lindsay Clancy’s coming murder retrial and to bar spectators from wearing pink to support her, as some did during her first trial. Prosecutors had urged Judge William Sullivan in Plymouth to take those steps to shield jurors from outside influence and…"
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/psychiatric-exam-lindsay-clancy-murder-trial-9.7477397?cmp=rss",
-     "title": "Lindsay Clancy will not have to undergo another psychiatric exam before murder retrial: judge",
-     "bias": "unrated",
-     "lead": "For now, Lindsay Clancy won't have to undergo another psychiatric examination by prosecutors before her second trial in the killings of her three children begins next year, a Massachusetts judge ruled Wednesday."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html",
-     "title": "Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says",
-     "bias": "lean-left",
-     "lead": "Lawyers argued over whether to set more courtroom limits — including whether to allow pink clothing — in the case of the Massachusetts woman who killed her three young children."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/lindsey-clancy-jury-tv-pink-judge/107546666",
-     "title": "Judge rejects push to stop Lindsay Clancy jurors watching TV",
-     "bias": "unrated",
-     "lead": "A push to ban spectators in court from wearing pink clothing was also quashed as a judge hears the prosecution and defence's arguments ahead of the trial commencing."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
-     "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
-     "bias": "center",
-     "lead": "Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZklHQWw5bTFjbGxoZ2k2bFlLeXNJRl9oR1BCSW5PSUlUdU1yWGs2QnE4dFV6clBlenFoTTN2a3BSbk9mX2VORWhWUEVRaU9Xb3BxZHZfaXY2ZEpVMWZrel82U0tzR3JnMmIzejgtOU1QQUljcEpacXZnZFRudm40YTZUNVhpbm9WcVlFa3E5M3NNQTRNVkpTVHRRV3oyaXI2VVhTb3ZCRTlWbFdXR1d3NWZGNjlmUzhvUnBoMTZoTTFmUm5UR3c4MWJn?oc=5",
-     "title": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy's US murder retrial",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "3f14f7fa669d",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379866/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say",
-     "title": "Trump saw Israeli intelligence suggesting Cuba threat, sources say",
-     "bias": "unrated",
-     "lead": "US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United States, according to three people with direct knowledge of the matter. Two of the people said that the intelligence suggested that one of the targets could be Trump’s Mar-a-Lago home in Florida. Members of Trump’s national se…"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us",
-     "title": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
-     "bias": "unrated",
-     "lead": "Meanwhile, a Reuters investigation has revealed that Donald Trump was briefed by Israeli intelligence in 2025 about an alleged Iranian drone supply to Cuba, which could potentially threaten US targets. The report raises questions about how the alleged threat factored into the US decision to strike Cuba. FRANCE 24’s Leela Jacinto explains what this reveals about Trump’s foreign policy priorities."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-     "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-     "bias": "lean-left",
-     "lead": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threatsources-say/article71870412.ece",
-     "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
-     "bias": "unrated",
-     "lead": "U.S. intelligence reporting over the last year has not corroborated the original Israeli report"
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
-     "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say",
-     "bias": "center",
-     "lead": ""
     }
    ]
   },
@@ -297,14 +146,186 @@
      "name": "Straits Times",
      "country": "Singapore",
      "url": "https://www.straitstimes.com/world/europe/police-charge-man-with-murder-after-building-blast-kills-8-in-germany",
-     "title": "Police charge man with murder after 8 die in Germany building blast",
+     "title": "German police charge man with murder after 8 die in building blast",
      "bias": "unrated",
      "lead": "The suspect is being treated in hospital and is not fit for questioning, police said."
     }
    ]
   },
   {
-   "id": "31b077662d28",
+   "id": "9402672c8010",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
+     "title": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
+     "bias": "unrated",
+     "lead": "Almost a year after removing Venezuelan president Nicolas Maduro, US President Donald Trump has hinted that a similar change in leadership could be in store for Cuba. But experts warn the regime founded by Fidel Castro has promoted loyalists and purged dissenters over several decades, making the prospect of finding a US-compliant replacement in Havana unlikely."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+     "title": "Paid early access to Trump posts likely unconstitutional, judge says",
+     "bias": "lean-left",
+     "lead": "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+     "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+     "bias": "lean-left",
+     "lead": "Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/trump-aides-meet-on-iran-next-steps-possibly-cuba-sources-say",
+     "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say",
+     "bias": "unrated",
+     "lead": "Trump has warned repeatedly that he could renew military operations against Iran."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional",
+     "title": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
+     "bias": "right",
+     "lead": "Judge J. Paul Oetken ruled Truth API's paid early access to Donald Trump's Truth Social posts likely violates First Amendment rights of two press groups."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzEwbDZnUjlhN21GaTVGdW85U2FlY1poNjNsQUJHa1ZJYmRsLUl2LUlpSXdkTF9CNWJCdV84aHI5VEVJZERoYmdRR1YwZlJEUEhmRnYteEs5UXhTd19qc2szenlpWC01dlFydHMtSlpiMEVzT1FUbV9BY281TXNYRUFhbmxDSGlLZTBrUzJVN0RSX3lUV2Y2TnAwVkIyWU9vUmk0aXZhOA?oc=5",
+     "title": "Trump found a leader in Venezuela he could control. In Cuba, that’s unlikely",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "8e25bca40f3e",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379863/judge-rejects-jury-sequestration-pink-clothing-ban-lindsay-clancys-us-murder-retrial",
+     "title": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy’s US murder retrial",
+     "bias": "unrated",
+     "lead": "A Massachusetts ⁠judge rejected prosecutors’ requests on Wednesday to sequester jurors in a hotel ⁠without access to the news or social media during Lindsay Clancy’s coming murder retrial and to bar spectators from wearing pink to support her, as some did during her first trial. Prosecutors had urged Judge William Sullivan in Plymouth to take those steps to shield jurors from outside influence and…"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/psychiatric-exam-lindsay-clancy-murder-trial-9.7477397?cmp=rss",
+     "title": "Lindsay Clancy will not have to undergo another psychiatric exam before murder retrial: judge",
+     "bias": "unrated",
+     "lead": "For now, Lindsay Clancy won't have to undergo another psychiatric examination by prosecutors before her second trial in the killings of her three children begins next year, a Massachusetts judge ruled Wednesday."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html",
+     "title": "Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says",
+     "bias": "lean-left",
+     "lead": "Lawyers argued over whether to set more courtroom limits — including whether to allow pink clothing — in the case of the Massachusetts woman who killed her three young children."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
+     "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
+     "bias": "center",
+     "lead": "Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORDJPQ1ZtQW5tbUN5MExKUTZBXzVaNXlocEVQUzNjTmRmdzQ1cGJreDBUV0FTM3hMYS0tMzVlbFdZMEpzOUZNdjUtQVd4OXNtM2NQRHJEd3N2Z1d3RW1VM1VkbFphMEdWd24tVjNKWXNQZVFWbVBCak84OW4xc1I5cDVtRjlDZldUaHI5WURVMnh0NlFORjFoMXZ3VTMxX0lLbTJBUFZhRVZxX0RReEc0NmZn?oc=5",
+     "title": "No new psychiatric exam for Lindsay Clancy before murder retrial, judge says",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "cfeb823815ff",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379869/iranian-state-media-publishes-video-threatening-trump-shooting",
+     "title": "Iranian state media publishes video threatening assassination of Trump",
+     "bias": "unrated",
+     "lead": "Iranian state media published a video on ⁠Wednesday showing US ⁠President Donald Trump being assassinated ⁠by a figure resembling an Iranian military man, the latest Iranian video threatening Trump or his family. The video shows a masked figure resembling a member of the Iranian military stalking Trump ‌at a golf venue, inside his residence and at the White House. Trump can see the masked man but …"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/israel-behind-assassination-of-scientist-near-tehran-iran-state-media/article71872867.ece",
+     "title": "Israel behind assassination of scientist near Tehran: Iran state media",
+     "bias": "unrated",
+     "lead": "For the first time, Iranian state media accused Israel of assassinating the two men, including a scientist, and Israel has not confirmed carrying out such an operation"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/iranian-state-media-carry-video-threatening-trump-shooting",
+     "title": "Iranian state media carry video threatening Trump shooting",
+     "bias": "unrated",
+     "lead": "The video, which appeared to have been produced with AI, was carried by the websites of Iran’s state broadcaster and other news agencies."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaEV1RkM3YWN3bExZWHBacWJJdTdleThWaWc3dUlmYUQ2Q0dLaUd5ZVA1clhqeE1iRjF5SjRjb0NCUklZRG1Za0hvV0lrd3VwUjktRllucHFtOFl6dW9EWE12U0RkbGtEX0RoMXZFWEZzTlhpTUwzUmhoanBXTzR5SWQycGJkMzROSmdCVGlmXzF1TWh2cmE0Vi1mN2trS0t1LWVnZHJ2TUppZFlqdGt0dGtxWmpkaFpTRGUtWWtUaWg1Zms?oc=5",
+     "title": "Iranian scientist was assassinated by Israel, Tasnim news agency reports",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "aaa77de2640e",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/california-winter-storm-9.7477473?cmp=rss",
+     "title": "Massive winter storm brings flood, blizzard conditions to California",
+     "bias": "unrated",
+     "lead": "A massive winter storm slammed California with flash flooding for a second day Wednesday, threatening to disrupt New Year's plans across the state with several more days expected of soaking rains, powerful winds and blizzard conditions in mountain areas."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
+     "title": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
+     "bias": "unrated",
+     "lead": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+     "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
+     "bias": "lean-left",
+     "lead": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/california-winter-storm-rainfall-flood-updates-december-30-2026/article71871458.ece",
+     "title": "Massive storm moves into California with blizzard conditions and heavy rain likely",
+     "bias": "unrated",
+     "lead": "A massive winter storm is expected to bring several days of soaking rains and extraordinary amounts of snow to California"
+    }
+   ]
+  },
+  {
+   "id": "239f66a36419",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -337,88 +358,125 @@
      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
      "bias": "center",
      "lead": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5",
-     "title": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’",
-     "bias": "lean-left",
-     "lead": ""
     }
    ]
   },
   {
-   "id": "3db606c30541",
+   "id": "8f6546b35422",
    "sources": [
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379865/snap-pay-us500-million-overhaul-platform-settle-us-teenage-addiction-claims",
-     "title": "Snap to pay up to US$500 million, overhaul platform to settle US teenage addiction claims",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379866/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say",
+     "title": "Trump saw Israeli intelligence suggesting Cuba threat, sources say",
      "bias": "unrated",
-     "lead": "Snap will pay up to US$500 million and impose new restrictions on how teenagers use its social media platform, the company said on Wednesday, settling claims by most US states that it designed Snapchat to addict children and misled the public about its safety. Snap shares rose after the announcement, which came four months after Meta Platforms reached similar, larger settlements with most states o…"
+     "lead": "US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United States, according to three people with direct knowledge of the matter. Two of the people said that the intelligence suggested that one of the targets could be Trump’s Mar-a-Lago home in Florida. Members of Trump’s national se…"
     },
     {
-     "name": "CBS News",
+     "name": "NPR",
      "country": "US",
-     "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/",
-     "title": "Snap to pay up to $500 million, revamp Snapchat in major settlement",
+     "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+     "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
      "bias": "lean-left",
-     "lead": "Settlement with 38 states requires Snapchat's parent company to blur nudity for teen users, implement daily time limits and make other changes."
+     "lead": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C."
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/snapchat-parent-settles-with-us-states-over-claims-of-harm-to-teen-mental-health",
-     "title": "Snap to pay up to US$500 million, overhaul platform to settle US teen addiction claims",
-     "bias": "unrated",
-     "lead": "Snap’s settlement resolves claims by 33 states, four territories and Washington, DC."
-    },
-    {
-     "name": "Reuters",
+     "name": "BBC News",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajIxeTRsMDd2QkdGWG9nc09mbjNscTZNQ01XenZJNU15V3ZLMnowTW1kRzBPRTlaMC1MQjc1bmhEaGc5ZUNiMldtalRZOU01c3N5RkVIRWR1YnVCb01TZ2xzenFCbTVVMUhMMThlVXdYUGNpbmFra0FXQmNkOUFSQ0M3WXNjeWw3cEVpNUN3RllldTNJSjg2TWdDQU1mTVBaMDFaN2p2TzZrRUQ5R0Z6amctN0pRY2s?oc=5",
-     "title": "Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
      "bias": "center",
+     "lead": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threatsources-say/article71870412.ece",
+     "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+     "bias": "unrated",
+     "lead": "U.S. intelligence reporting over the last year has not corroborated the original Israeli report"
+    }
+   ]
+  },
+  {
+   "id": "9acf01c9e73d",
+   "sources": [
+    {
+     "name": "Buenos Aires Times",
+     "country": "Argentina",
+     "url": "https://www.batimes.com.ar/news/world/cuba-vows-never-to-kneel-before-united-states-in-wake-of-airstrike.phtml",
+     "title": "Cuba vows never to 'kneel' before United States in wake of airstrike",
+     "bias": "unrated",
+     "lead": "Cuban leader says his country will never \"kneel\" before the US \"empire\"; Trump's strike on naval shipyard sparked criticism at UN from China and Russia, but also some US allies including Britain. Leer más"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/article71874007.ece",
+     "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+     "bias": "unrated",
+     "lead": "Donald Trump has not publicly detailed his demands but warned that Cuba could face further U.S. attacks and has made clear he expects an end to the seven decades-old communist ruling authority"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+     "bias": "center",
+     "lead": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbV9SdkxaZlBfeG5yZEdpRUgxVjNtMTBfa3BMZ0JsSDdLd2V3V2hYbzl3SkZpUUg4dkwtM1hYVmpmX0gwQUV4UFdkUkEwY2h4Y2hCSFNNRUV3V0tXOEIyd2lBSVVLZXRORC1BWGZsYkxOcXRSTmNKc2FfV0xUMVREVUlJRm1taE00RFBlNQ?oc=5",
+     "title": "Catch up on the AP’s coverage of the US airstrikes on Cuba",
+     "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "8f95ec761f19",
+   "id": "dd246e2511d0",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
-     "title": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
+     "url": "https://www.france24.com/en/video/20261230-cubans-on-alert-as-fear-of-us-attacks-clouds-new-year-s-eve-preparations",
+     "title": "Cubans 'on alert' as fear of US attacks clouds New Year's Eve preparations",
      "bias": "unrated",
-     "lead": "Almost a year after removing Venezuelan president Nicolas Maduro, US President Donald Trump has hinted that a similar change in leadership could be in store for Cuba. But experts warn the regime founded by Fidel Castro has promoted loyalists and purged dissenters over several decades, making the prospect of finding a US-compliant replacement in Havana unlikely."
+     "lead": "In the Havana neighbourhood where the US bombed a military facility on December 28, residents are struggling to get back to their lives and prepare for upcoming New Year's Eve celebrations amid uncertainty over what comes next. Faced with the prospect of further assaults, local teacher Onelia Margarita Acosta says she is \"on alert for any situation\"."
     },
     {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/post-castro-cuba-explainer-communism-liberal-democracy/107540578",
-     "title": "Why Trump's attack on Cuba won't yield the same results as Venezuela",
-     "bias": "unrated",
-     "lead": "With the Trump administration turning its eye towards Cuba, the question is once again being asked: Is regime change in Havana finally on the cards, and what would a Cuba without the Castros look like?"
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/30/us-news/moderate-dems-torres-suozzi-blast-dsa-for-glorifying-cuban-regime-after-trump-attack/",
+     "title": "Moderate Dems Torres, Suozzi blast DSA for glorifying Cuban regime after Trump attack",
+     "bias": "lean-right",
+     "lead": "\"Cuba is an example for countries in the Global South that sovereign development is possible, and that society can be organized with economic justice instead of exploitation underpinning it,\" the DSA said."
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
-     "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+     "title": "How are Cubans reacting to the US attack on Havana?",
      "bias": "lean-left",
-     "lead": "Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment."
+     "lead": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital."
     },
     {
-     "name": "AP News",
+     "name": "Fox News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzEwbDZnUjlhN21GaTVGdW85U2FlY1poNjNsQUJHa1ZJYmRsLUl2LUlpSXdkTF9CNWJCdV84aHI5VEVJZERoYmdRR1YwZlJEUEhmRnYteEs5UXhTd19qc2szenlpWC01dlFydHMtSlpiMEVzT1FUbV9BY281TXNYRUFhbmxDSGlLZTBrUzJVN0RSX3lUV2Y2TnAwVkIyWU9vUmk0aXZhOA?oc=5",
-     "title": "Trump found a leader in Venezuela he could control. In Cuba, that’s unlikely",
+     "url": "https://www.foxnews.com/us/satellite-imagery-reveals-damage-us-airstrikes-cuban-military-targets-havana",
+     "title": "Satellite imagery reveals damage from US airstrikes on Cuban military targets in Havana",
+     "bias": "right",
+     "lead": "Newly released satellite images reveal the damage after U.S. F-35 jets dropped 32 precision-guided bombs on Cuban military targets in the Port of Havana."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+     "title": "Many Cubans Worry More About Daily Survival Than Further Attacks",
      "bias": "lean-left",
-     "lead": ""
+     "lead": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana."
     }
    ]
   },
@@ -460,38 +518,117 @@
    ]
   },
   {
-   "id": "877b58fee607",
+   "id": "b5bf22f7b7f1",
    "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/policy/international/6308473-pope-leo-peace-trump-cuba-strikes/",
-     "title": "Pope calls for US-Cuba peace talks, respect for Cuba sovereignty",
-     "bias": "center",
-     "lead": "Pope Leo XIV released a statement Wednesday calling for peace between the U.S. and Cuba, expressing his “deep concern” with the Trump administration's military strikes in Havana and asking both sides to find a diplomatic solution. “I am following with deep concern the news coming from #Cuba,” Leo wrote on the social platform X. “It..."
-    },
     {
      "name": "CBC News",
      "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
-     "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
+     "url": "https://www.cbc.ca/news/world/esptein-new-mexico-final-report-9.7477622?cmp=rss",
+     "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags: report",
      "bias": "unrated",
-     "lead": "Urgent talks between the United States and Cuba are needed following U.S. airstrikes on the island, ‌Pope Leo said during a weekly general audience at the Vatican in Rome on Wednesday, urging both sides to avoid steps that could ​further aggravate the situation."
+     "lead": "Workers at Jeffrey Epstein's ranch in New Mexico saw young women coming and going, but in depositions given as part of an investigation by the state's truth commission, they denied seeing any who appeared underage or in trouble. However, the findings outlined in a final report were clear that Epstein sexually abused and trafficked women and girls at Zorro Ranch."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/",
+     "title": "New Mexico report finds state authorities failed to investigate Epstein",
+     "bias": "lean-left",
+     "lead": "Workers at Jeffrey Epstein's sprawling ranch in New Mexico saw young women coming and going, but in depositions, they said they did not see anyone who appeared underage or in trouble."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/article71874348.ece",
+     "title": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
+     "bias": "unrated",
+     "lead": "A panel of New Mexico lawmakers has released a final report on whether local authorities turned a blind eye to trafficking and sexual abuse at Jeffrey Epstein’s sprawling Zorro Ranch"
+    }
+   ]
+  },
+  {
+   "id": "5d90e51156eb",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
+     "title": "Trump overturns Obama's openings to Iran and Cuba",
+     "bias": "unrated",
+     "lead": "The Trump administration has cited allegations of Tehran delivering drones to Havana as a justification for US strikes on Cuba. FRANCE 24’s Leela Jacinto explains the rationals and links between the conflicts in the Middle East and the Caribbean – and how President Trump has overturned the Obama administration’s openings to Iran and Cuba, sparking two new wars in a year with Washington's old foes."
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "By attacking Cuba, what is Trump trying to achieve?",
+     "bias": "unrated",
+     "lead": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/video/trump-meets-advisers-war-irans-future-days-after-attacking-cuba/",
+     "title": "Trump meets with advisers on war with Iran's future, days after attacking Cuba",
+     "bias": "lean-left",
+     "lead": "Just days after attacking Cuba, President Trump huddled with top advisers over the future of the conflict with Iran. Ed O'Keefe has more details on both situations."
+    }
+   ]
+  },
+  {
+   "id": "0e7c723a8694",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379868/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027",
+     "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+     "bias": "unrated",
+     "lead": "Microsoft’s AI chief Mustafa Suleyman predicted a serious loss-of-control incident ⁠involving AI next year, ⁠alongside a wave of medical ⁠breakthroughs, as he urged labs and governments to put safety above all else. His warnings come as Washington gears up for tougher artificial intelligence oversight, with leading technology executives set to testify before Congress in February, following Democra…"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027",
+     "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+     "bias": "unrated",
+     "lead": "Microsoft AI chief Mustafa Suleyman urged labs and governments to put safety above all else."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLUVCWFNfVlV5bDJOX1lyQ3ZpU2dTX0J3ZFZ0Z2I5cVc0SFFROHdfYUxuNWp2RFB5RFJ3R1I0VkJ2UmU2aWZrV1liRWhBNnlpb2JnNEhNcTlhNlJzRHpKQjZ1bGI4VC1lVFYwc2RCdHZ2MkhCQTZ2VzU3bFh1UU9qR2drVW1GWFVZZW5lNVRQeGw0Z0FmU3NpQjhXcTQ1RFNLcUVHYnJSS1l5V0dKQ0JYMHQ0NVpPZ05C?oc=5",
-     "title": "Pope Leo calls for 'sincere and constructive' US-Cuba talks after airstrikes",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5",
+     "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
      "bias": "center",
      "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "871100e74a8d",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/ukrainian-drone-attack-kills-15-in-russias-border-kursk-region-governor-says",
+     "title": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says",
+     "bias": "unrated",
+     "lead": "MOSCOW, Dec 30 - A Ukrainian drone attack on Russia's Kursk region on Wednesday killed at least 18 people and injured 40, with rescue crews pulling shoppers out from rubble at a packed grocery store ahead of the New Year holiday, regional governor Alexander Khinshtein said."
     },
     {
-     "name": "AP News",
+     "name": "New York Post",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU1l3ZXl5UHdQNWlVLS1nZEFSUjFnUkMtcklDOVhIdzRrMFppTVA4YTRZbVNwazBBRTZmLU5TdVd3ZkZNaHpIanR2WUI1YmVXM045Wk9jakhRZ1JKbElMTnJNYnVWS1c5NFpHUU5aSm5VTDNBWG56M1Z4Z0d6Mk4yNHY2SXNYak0?oc=5",
-     "title": "Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty",
-     "bias": "lean-left",
+     "url": "https://nypost.com/2026/12/30/world-news/russian-strikes-trap-223-miners-in-zelenskys-hometown-hours-before-holiday-ceasefire/",
+     "title": "Russian strikes trap 223 miners in Zelensky’s hometown hours before holiday cease-fire",
+     "bias": "lean-right",
+     "lead": "A barrage of Russian missile and drone attacks across Ukraine trapped 223 miners underground and knocked out power in the capital and nine other regions on Wednesday, just hours before a US-backed New Year ceasefire was due to take effect."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
+     "title": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says",
+     "bias": "center",
      "lead": ""
     }
    ]
@@ -526,93 +663,6 @@
    ]
   },
   {
-   "id": "871100e74a8d",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/ukrainian-drone-attack-kills-15-in-russias-border-kursk-region-governor-says",
-     "title": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says",
-     "bias": "unrated",
-     "lead": "MOSCOW, Dec 30 - A Ukrainian drone attack on Russia's Kursk region on Wednesday killed at least 18 people and injured 40, with rescue crews pulling shoppers out from rubble at a packed grocery store ahead of the New Year holiday, regional governor Alexander Khinshtein said."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/30/world-news/russian-strikes-trap-223-miners-in-zelenskys-hometown-hours-before-holiday-ceasefire/",
-     "title": "Russian strikes trap 223 miners in Zelensky’s hometown hours before holiday cease-fire",
-     "bias": "lean-right",
-     "lead": "A barrage of Russian missile and drone attacks across Ukraine trapped 223 miners underground and knocked out power in the capital and nine other regions on Wednesday, just hours before a US-backed New Year ceasefire was due to take effect."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
-     "title": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "fc9d1682e7a3",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6308623-somalia-objects-trump-remittance-ban/",
-     "title": "Somalia reacts with 'deep concern' to Trump's ban on money transfers",
-     "bias": "center",
-     "lead": "Somalia’s Ministry of Foreign Affairs objected Tuesday to President Trump’s plan to prohibit money transfers from the United States to Somalia, citing concerns over potential humanitarian and economic consequences. “A suspension of remittances would place an immediate burden on some of Somalia’s most vulnerable households and could undermine the country’s economic recovery at a time..."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
-     "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-     "bias": "lean-left",
-     "lead": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
-     "title": "Trump Threatens to Ban U.S. Remittances to Somalia",
-     "bias": "lean-left",
-     "lead": "President Trump announced plans to ban U.S. remittances to Somalia, arguing without evidence that the money benefited terrorists and threatening a vital source of cash for millions."
-    }
-   ]
-  },
-  {
-   "id": "294038968ca5",
-   "sources": [
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-     "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-     "bias": "lean-left",
-     "lead": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”"
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamFQQXh5dlRTNUtwR0F5ZUEwaGpWSU02VnpseGpvSzJyWUVNUmNFb3B3ci1iWmdENWRhU3dXc1pjQlZJVVVJSEg5dVdsQzM4bFczUlBaYnhjUWd4WmgzeVFXS0F0emRqbi1GcUdjbXRTdkxCTzQwZk56Z0ZOeXNGcFd4SlJyM3ZWMV9sR0lZY3MxcnNQREtmalg4WkVWNHk1YVJ6czNCNEVUbXZhaXlXMUNjeWk?oc=5",
-     "title": "Key points from North Korean leader Kim Jong Un's year-end policy speech",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE?oc=5",
-     "title": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
    "id": "da20f2643db7",
    "sources": [
     {
@@ -638,56 +688,6 @@
      "title": "ISIS attack where 34 Christians were beheaded came after Islamists told population: ‘Convert, pay or die’",
      "bias": "lean-right",
      "lead": "The brutal attacks on churches before Christmas came amid years of chaos and bloodshed by ISIS-sponsored jihadists."
-    }
-   ]
-  },
-  {
-   "id": "c7b54f4ee5f6",
-   "sources": [
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html",
-     "title": "Kona Brush Fire Prompts Evacuations on Hawaii’s Big Island",
-     "bias": "lean-left",
-     "lead": "The fire prompted mandatory evacuation orders for about 950 homes and apartments, the authorities said. The cause of the fire was under investigation."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/homes-evacuated-on-hawaiis-big-island-as-fast-moving-brush-fire-threatens-neighbourhoods-13628563",
-     "title": "Homes evacuated on Hawaii as fast-moving fire threatens neighbourhoods",
-     "bias": "unrated",
-     "lead": "Evacuation orders were given on Hawaii after a fast-moving brush fire burned more than 1,000 acres."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzJDRDFxczNHWDljQ0lvWFo0WG5EQjFIWkNCRDRPbmp1R2g1RUxXbHQ0NmIxRDVWTldjMkRCU0tiSzdPSzl6SkwtQVhaRTlrdE1sQWtXTlNka1BvX0x3NEZtdTFsXzNkOXFDd2lJN1VTU0N0R3oyQTNqSUR6YXgycTJBdXMwTW5reVhnaDBxMFF3UQ?oc=5",
-     "title": "Evacuation orders lifted for brush fire on Hawaii’s Big Island",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "dd18ae28a243",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/business/cuba-economy-collapse-tourism-sanctions-blockade-9.7477332?cmp=rss",
-     "title": "How U.S. sanctions and oil restrictions unraveled Cuba's economy long before dropping bombs",
-     "bias": "unrated",
-     "lead": "An oil blockade and U.S. sanctions left Cuba's towering hotels void of tourists, and the economy crumbling. Experts say there's little economic activity left to be disrupted by this week's strike on Havana, and recovery won't be possible without co-operation from Washington."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html",
-     "title": "Long Before Castro, Dictators Ruled Cuba",
-     "bias": "lean-left",
-     "lead": "The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans."
     }
    ]
   }

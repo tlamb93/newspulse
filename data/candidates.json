@@ -1,48 +1,40 @@
 {
- "generatedAt": "2026-12-31T13:21:56.597Z",
+ "generatedAt": "2026-12-31T16:06:47.166Z",
  "stories": [
   {
-   "id": "3f215c6e28b4",
+   "id": "3ef5660bbef2",
    "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
-     "title": "Trump slaps 15% tariff on copper imports",
-     "bias": "unrated",
-     "lead": "US President Donald Trump has imposed a 15 per cent tariff on refined copper imports starting January 1, 2027, a move that sent copper prices soaring. Copper is a key component in electronics as well as the data centres powering the artificial intelligence boom, making it vital in the race to dominate the technology. The new tariff, announced by the White House late on Wednesday, takes effect from…"
-    },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change",
-     "title": "US strikes on Cuba: Trump sets his sights on regime change",
+     "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
+     "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
      "bias": "unrated",
-     "lead": "Havana has severed diplomatic ties with Washington following Monday’s US military strikes. But Trump says his Secretary of State, Marco Rubio, is in talks with the Cuban government. The Trump administration is seeking a new leadership in Havana that would be more receptive to US demands, as it has done in Venezuela following the seizure of President Nicolás Maduro. But that may prove far harder in…"
+     "lead": "Iran's top diplomat on Thursday warned Tehran was \"loaded and locked\" after reports that US President Donald Trump was considering a fresh wave of attacks against the country. Foreign Minister Abbas Araghchi said Iran, which fired thousands of drones and missiles at America's Gulf allies in the early weeks of the war, would respond to any new strikes. FRANCE 24's International Affairs Editor Roche…"
     },
     {
      "name": "The Hill",
      "country": "US",
-     "url": "https://thehill.com/policy/international/6309429-us-cuba-strikes-americans-travel-advisory/",
-     "title": "Americans should consider leaving Cuba, US Embassy says",
+     "url": "https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/",
+     "title": "Iran warns US against renewed strikes as oil prices jump",
      "bias": "center",
-     "lead": "The U.S. Embassy in Havana issued a security alert Wednesday to Americans in Cuba, warning them to consider departing or sheltering in place after U.S. strikes briefly paused most flights in and out of the country. “The security environment in Cuba is complex and can change quickly. All Americans in Cuba should limit their visibility..."
+     "lead": "Iranian Foreign Minister Abbas Araghchi on Thursday warned the U.S. against renewing hostilities after The New York Times reported President Trump is considering fresh strikes, causing oil prices to jump. \"Our powerful armed forces are loaded and locked to confront any new aggression,\" Araghchi told reporters while at the site of the Shajareh Tayyebeh school in..."
     },
     {
      "name": "CBC News",
      "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/bay-of-pigs-cuba-9.7476236?cmp=rss",
-     "title": "U.S. strikes on Cuba recall the failed 1961 Bay of Pigs invasion",
+     "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752?cmp=rss",
+     "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
      "bias": "unrated",
-     "lead": "The U.S. airstrikes on Cuba have drawn comparisons to one of the biggest foreign policy failures in American history, the CIA-backed Bay of Pigs invasion of 1961. CBC News looks at the history of that invasion, its origin, plan and why it became such a debacle."
+     "lead": "U.S. President Donald Trump may not have noticed the international pile-on of criticism over his military action in Cuba, as he's increasingly surrounded by a devoted cabinet and allies from the Shield of the Americas. But even his wife worries there are too many \"yes people\" around him."
     },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/us-embassy-says-americans-in-cuba-should-consider-departing-the-island",
-     "title": "US embassy says Americans in Cuba should consider departing the island",
+     "url": "https://www.straitstimes.com/world/middle-east/iran-says-new-us-attack-would-threaten-the-whole-region",
+     "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
      "bias": "unrated",
-     "lead": "Dec 30 - The US Embassy in Cuba said on Wednesday that Americans in Cuba should consider departing, with Democrats saying Republican President Donald Trump's decision to attack Cuba on Monday left US citizens on the island stranded."
+     "lead": "DUBAI, Dec 31 - Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action."
     },
     {
      "name": "Deutsche Welle",
@@ -51,19 +43,133 @@
      "title": "African states condemn US strikes on Cuba",
      "bias": "unrated",
      "lead": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+     "bias": "center",
+     "lead": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
     }
    ]
   },
   {
-   "id": "fa830646f922",
+   "id": "abdf6765b443",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
-     "title": "Russia-Ukraine New Year's truce appears to hold",
+     "url": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes",
+     "title": "US intelligence contradicts Trump's justification for Cuba strikes",
      "bias": "unrated",
-     "lead": "A US-brokered, 48-hour New Year ceasefire between Russia and Ukraine began late Wednesday, after Moscow and Kyiv accused each other of deadly strikes that killed more than 20 people. The ceasefire began at 2101 GMT and will last until the same time on January 1, according to the Russian and Ukrainian militaries. Moscow and Kyiv traded accusations of deadly strikes in the run-up to the ceasefire. F…"
+     "lead": "US intelligence assessments appear to contradict President Donald Trump's justification for the strikes on Cuba. Speaking to reporters on Monday, following early-morning strikes on military sites in Havana, Trump said he had ordered the operation to destroy what he described as a covert programme developing missiles and unmanned underwater attack systems” that threatened the United States. However…"
+    },
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/administration/6309476-caroline-sunshine-jd-vance-cuba-strikes-silence/",
+     "title": "Former Trump staffer: Vance needs to weigh in on Cuba strikes or resign",
+     "bias": "center",
+     "lead": "Former Trump campaign staffer Caroline Sunshine blasted Vice President Vance for his notable silence about the U.S. strikes on Cuba, demanding that he should either come out in support of the operation or resign from the administration. “Alright, so President Trump struck Cuba, and where’s JD Vance? We haven’t heard from him,” Sunshine, who was..."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/trumps-cuba-strikes-open-new-chapter-with-no-clear-endgame",
+     "title": "Trump's Cuba strikes open new chapter with no clear endgame",
+     "bias": "unrated",
+     "lead": "WASHINGTON, Dec 31 - President Donald Trump declared this week that \\\"Phase One\\\" of the US military operation against Cuba was only the beginning. But what comes next is far less clear, with few attractive options for forcing political change in Havana."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-report/article71875622.ece",
+     "title": "U.S. intelligence has not found Cuba developing missiles cited by Trump: report",
+     "bias": "unrated",
+     "lead": "Democrats, who will take control of Congress in January, have promised to ‌examine the administration’s reasons for attacking a Latin American neighbour just one year after the U.S. raid on Venezuela that seized that country’s president"
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "After US airstrikes, an uneasy calm in Havana",
+     "bias": "unrated",
+     "lead": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+     "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+     "bias": "center",
+     "lead": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
+    }
+   ]
+  },
+  {
+   "id": "38325386b7dd",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
+     "title": "Avalanche in Indian Kashmir kills 28, 60 missing",
+     "bias": "unrated",
+     "lead": "A massive avalanche buried a village in Indian-administered Kashmir killing 28 people and leaving 60 others missing, the region’s deputy chief minister said on Thursday. The picturesque Himalayan region has been battling its worst winter storm in more than half a century, with heavy snowfall and rain reported since Friday. Jammu and Kashmir Deputy Chief Minister Surinder Kumar Choudhary said “28 b…"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
+     "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
+     "bias": "unrated",
+     "lead": "At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported on Thursday when survivors managed to reach a network signal and seek help, Indian authorities said."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+     "bias": "lean-left",
+     "lead": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572",
+     "title": "At least 65 missing after avalanche hits Indian Kashmir valley",
+     "bias": "unrated",
+     "lead": "Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+     "title": "Dozens killed after avalanche buries village in Kashmir",
+     "bias": "lean-left",
+     "lead": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+     "bias": "center",
+     "lead": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+    }
+   ]
+  },
+  {
+   "id": "75621fbfc60f",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261231-russia-ukraine-swap-350-pows-each-in-us-brokered-exchange",
+     "title": "Russia, Ukraine swap 350 POWs each in US-brokered exchange",
+     "bias": "unrated",
+     "lead": "Russia and Ukraine on Wednesday swapped 350 prisoners of war each under a US-mediated accord that saw hundreds return home earlier this month and will eventually involve 3,404 people. The swap would be the \"largest\" of its kind, according to the United States, which helped broker it at talks in Abu Dhabi in November."
     },
     {
      "name": "CBC News",
@@ -71,7 +177,7 @@
      "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss",
      "title": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
      "bias": "unrated",
-     "lead": "Russia and Ukraine began a 48-hour ceasefire Thursday to mark the new year and swapped 700 more prisoners of war as part of the largest exchange since Moscow began its all-out invasion of its neighbor almost five years ago."
+     "lead": "Russia and Ukraine began a 48-hour ceasefire Thursday to mark the new year and swapped 700 more prisoners of war as part of the largest exchange since Moscow began its all-out invasion of its neighbour almost five years ago."
     },
     {
      "name": "CBS News",
@@ -90,34 +196,26 @@
      "lead": "A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two warring countries exchanged prisoners of war (POWs) for the second time in two days."
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/russia-accuses-ukraine-of-violating-new-year-truce-as-700-pows-are-exchanged",
-     "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
-     "bias": "unrated",
-     "lead": "Dec 31 - Russia and Ukraine accused each other of violating a New Year ceasefire on Thursday as the warring sides completed the fourth stage of a large prisoner-of-war exchange."
-    },
-    {
      "name": "The Hindu",
      "country": "India",
      "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
      "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
      "bias": "unrated",
      "lead": "Russia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces"
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "bias": "lean-left",
+     "lead": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas."
     }
    ]
   },
   {
-   "id": "0c1f1994ec58",
+   "id": "21ea356b6510",
    "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/europe/article/3379923/tour-bus-plunges-icy-highway-turkey-killing-23",
-     "title": "Tour bus plunges off icy highway in Turkey, killing 23",
-     "bias": "unrated",
-     "lead": "A coach carrying tourists from northeastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and injuring 25 others, officials said. “Unfortunately, 23 people have lost their lives and 25 others have been injured,” Interior Minister Mustafa Ciftci wrote on X of the accident that occurred in wintry conditions. The deadly crash took place in th…"
-    },
     {
      "name": "CBC News",
      "country": "Canada",
@@ -133,6 +231,14 @@
      "title": "23 killed, 25 injured in bus crash in eastern Turkiye",
      "bias": "unrated",
      "lead": "The bus, part of a seven-vehicle tour convoy travelling from Diyarbakir to the Georgian cities of Batumi and Tbilisi, lost control due to ice on the road and plunged 164 feet down an embankment"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
+     "title": "Bus crash on highway in northeast Turkey kills 23 people",
+     "bias": "unrated",
+     "lead": "A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy mountainous highway early on Thursday, killing 23 people and injuring 25 others."
     },
     {
      "name": "New York Times",
@@ -151,70 +257,123 @@
      "lead": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope."
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
-     "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
-     "bias": "lean-left",
-     "lead": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned."
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/23-dead-as-new-year-tour-bus-plunges-off-road-in-north-east-turkey",
+     "title": "23 dead as New Year tour bus plunges off road in north-east Turkey",
+     "bias": "unrated",
+     "lead": "There were 45 passengers and three staff members on the coach."
     }
    ]
   },
   {
-   "id": "2d7d078d86e7",
+   "id": "975e99b2591f",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
-     "title": "Avalanche in Indian Kashmir kills 28, 60 missing",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities",
+     "title": "The world ushers in 2027 with fireworks and festivities",
      "bias": "unrated",
-     "lead": "A massive avalanche buried a village in Indian-administered Kashmir killing 28 people and leaving 60 others missing, the region’s deputy chief minister said on Thursday. The picturesque Himalayan region has been battling its worst winter storm in more than half a century, with heavy snowfall and rain reported since Friday. Jammu and Kashmir Deputy Chief Minister Surinder Kumar Choudhary said “28 b…"
+     "lead": "From the first countdowns in the Pacific to the last parties in the Americas, crowds around the world are bringing in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in the new year."
     },
     {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
-     "title": "At least 28 people killed, dozens feared dead after avalanche in Himalayan village in Kashmir",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+     "title": "New Year celebrations LIVE: World rings in 2027",
      "bias": "unrated",
-     "lead": "Around 60 people were likely killed in an avalanche in Indian Kashmir on Thursday, the Himalayan region's chief minister said, as the heaviest snowfall in decades battered the region."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-     "bias": "lean-left",
-     "lead": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+     "lead": "While much of the world is still preparing for New Year’s Eve, Sydney rings in the New Year with fireworks and celebrations"
     },
     {
      "name": "ABC News (Australia)",
      "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572",
-     "title": "At least 65 people feared buried under avalanche in Indian Kashmir valley",
+     "url": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
+     "title": "Australia welcomes 2027 with fireworks, foodie feasts and more",
      "bias": "unrated",
-     "lead": "Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations."
+     "lead": "New Year's Eve revellers swarmed to Sydney Harbour for the city's world-famous fireworks show and a concert from Icehouse."
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-     "title": "LIVE: At least 65 people dead as avalanche hits India-administered Kashmir",
+     "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+     "title": "Photos: New Year 2027 celebrations around the world",
      "bias": "lean-left",
-     "lead": "Around 60 people are buried under avalanche that hit Gund Gul Sheikh village in Gurez area of disputed Himalayan region."
+     "lead": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations."
     },
     {
-     "name": "BBC News",
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+     "title": "New Year’s 2027: Celebrations Around the World",
+     "bias": "lean-left",
+     "lead": "See how people across the globe ushered in the new year."
+    },
+    {
+     "name": "Reuters",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-     "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+     "title": "World to welcome 2027 with fireworks and hopes for peace",
      "bias": "center",
-     "lead": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley."
+     "lead": ""
     }
    ]
   },
   {
-   "id": "b6eeca5eb669",
+   "id": "12e7bbb3b484",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
+     "title": "Trump slaps 15% tariff on copper imports",
+     "bias": "unrated",
+     "lead": "US President Donald Trump has imposed a 15 per cent tariff on refined copper imports starting January 1, 2027, a move that sent copper prices soaring. Copper is a key component in electronics as well as the data centres powering the artificial intelligence boom, making it vital in the race to dominate the technology. The new tariff, announced by the White House late on Wednesday, takes effect from…"
+    },
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/",
+     "title": "Trump levels 15 percent tariffs on refined copper imports",
+     "bias": "center",
+     "lead": "The United States will impose a 15-percent tariff on refined copper imports in 2027, the White House announced Wednesday, adding that these tariffs will increase to 30 percent in 2028. Citing concerns about U.S. reliance on foreign copper refining industries, the White House release stated that offshoring refinement of domestic copper leaves the U.S. vulnerable..."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
+     "title": "Trump hits refined copper imports with 15% import tariff",
+     "bias": "unrated",
+     "lead": "Dec 31 - President Donald Trump imposed a 15% tariff on refined copper imports starting January 1, sending global prices of the metal surging as the White House tries to reduce dependence on overseas supply and expand the domestic refining industry."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
+     "title": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
+     "bias": "unrated",
+     "lead": "India’s copper exports to the U.S. are relatively small, and refined copper makes up less than 0.5% of that amount"
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
+     "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+     "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+     "bias": "lean-left",
+     "lead": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares."
+    }
+   ]
+  },
+  {
+   "id": "e497bbca9c3b",
    "sources": [
     {
      "name": "The Hindu",
@@ -225,12 +384,12 @@
      "lead": "The legislation is Washington's latest move to restrict Chinese technology and products on national security grounds, following the scandal involving chipmaker Nvidia and the diversion of semiconductor chips to China"
     },
     {
-     "name": "Washington Times",
+     "name": "CBS News",
      "country": "US",
-     "url": "https://www.washingtontimes.com/news/2026/dec/30/trump-signs-ban-prediction-market-bets-deadly-events/",
-     "title": "Trump signs ban on prediction market bets on deadly events",
-     "bias": "right",
-     "lead": "President Trump has signed the DEATH BETS Act, a bipartisan bill that prohibits prediction markets from offering bets on deaths, terrorism, war, assassinations and U.S. military operations."
+     "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+     "title": "What's in the chip bill that Trump says he won't sign?",
+     "bias": "lean-left",
+     "lead": "The Export Controls Modernization Act, which is set to become law on Friday, aims to stop top-end chips from reaching China and other U.S. rivals."
     },
     {
      "name": "BBC News",
@@ -249,33 +408,41 @@
      "lead": "The US president, Donald Trump, has signed legislation banning the import and sale of Chinese cars for 15 years."
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042",
-     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-     "bias": "unrated",
-     "lead": "It will also extend the prohibitions on Chinese heavy-duty trucks and buses to 2032."
-    },
-    {
      "name": "New York Times",
      "country": "US",
      "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
      "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
      "bias": "lean-left",
      "lead": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
+     "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
   {
-   "id": "bf75960bddc3",
+   "id": "1315a355dd2e",
    "sources": [
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/",
-     "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
-     "bias": "center",
-     "lead": "A special committee of New Mexico lawmakers that was launched to investigate deceased convicted sex offender Jeffrey Epstein’s Zorro Ranch released a final report that revealed failures where people connected to the disgraced financier “chose to not recognize his conduct as trafficking and abuse.” The New Mexico Survivors’ Truth Commission released a final report of..."
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/france/20261231-storm-eric-to-disrupt-new-year-day-rail-travel-across-swathes-of-france",
+     "title": "Storm Eric to disrupt New Year's Day rail travel across swathes of France",
+     "bias": "unrated",
+     "lead": "A powerful winter storm will begin lashing France with strong winds and heavy rains in the early hours of New Year's Day, halting rail traffic in Brittany and Normandy as well as disrupting travel in the Paris region and northern Hauts-de-France. The government has urged people to \"avoid non-essential travel\"."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/storm-eric-set-to-disrupt-new-year-rail-travel-in-france",
+     "title": "Storm Eric set to disrupt New Year rail travel in France",
+     "bias": "unrated",
+     "lead": "PARIS, Dec 31 - Winter storm Eric, which will hit France in the early hours of New Year's Day, bringing strong winds and heavy rain, will disrupt travel over the festive weekend, with no trains running from midday on January 1 in Normandy and Brittany, as well as service disruptions expected elsewhere."
     },
     {
      "name": "CBC News",
@@ -286,28 +453,12 @@
      "lead": "A massive winter storm slammed California with flash flooding for a second day Wednesday, threatening to disrupt New Year's plans across the state with several more days expected of soaking rains, powerful winds and blizzard conditions in mountain areas."
     },
     {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/jeffrey-epstein-report-shows-law-enforcement-failures-new-mexico/107547176",
-     "title": "Epstein report exposes 'societal failures' for not investigating abuse",
-     "bias": "unrated",
-     "lead": "New information about Jeffrey Epstein's abuse of young women at his ranch in New Mexico has been revealed in a report."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnVibmVBVmVBZnNXSGtHUGpKaEM1N24tWm5PejZFRm1mMzM2TUlMZ0hXaDZ4TV9OUjZFX0NsRDdlYnI4TVd1dmpydU8wb0V4eG5oWHVrdG9kQUpud2N5NlJOTEZKei1TaHpUT1d0WlFGUXVXMURfd1k4RXNuX0c4c3kxOFdnS3dRVTdPSWtVTFRkd0ozS3NoQWprVm9YanJkNzFqWXQydkpnUWxWRWNiNVVrZGR5OTY0R0tV?oc=5",
-     "title": "New Mexico Epstein report exposes missed chances to investigate abuse",
-     "bias": "center",
-     "lead": ""
-    },
-    {
      "name": "NPR",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-     "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+     "title": "There's more rain and snow for California as major winter storm peaks",
      "bias": "lean-left",
-     "lead": "A powerful storm is upending New Year's plans across California. And, Morning Edition hosts revisit the conversations that stayed with them in 2026."
+     "lead": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead."
     },
     {
      "name": "AP News",
@@ -320,81 +471,44 @@
    ]
   },
   {
-   "id": "5085dbec30e5",
+   "id": "32fabcf43320",
    "sources": [
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan",
-     "title": "Sudan says drone launched from Ethiopia killed Al Jazeera cameraman",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
+     "title": "Russia-Ukraine New Year's truce appears to hold",
      "bias": "unrated",
-     "lead": "Dec 31 - A drone launched from inside Ethiopian territory killed an Al Jazeera cameraman in a strike on a hotel in the eastern city of Gadarif, Sudan's Foreign Ministry said on Thursday."
+     "lead": "A US-brokered, 48-hour New Year ceasefire between Russia and Ukraine began late Wednesday, after Moscow and Kyiv accused each other of deadly strikes that killed more than 20 people. The ceasefire began at 2101 GMT and will last until the same time on January 1, according to the Russian and Ukrainian militaries. Moscow and Kyiv traded accusations of deadly strikes in the run-up to the ceasefire. F…"
     },
     {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
-     "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-     "bias": "lean-left",
-     "lead": "The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-     "bias": "center",
-     "lead": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
-     "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
-     "bias": "lean-left",
-     "lead": "Al Jazeera has lost 25 colleagues, killed in the line of duty since we started broadcasting in 1996."
-    }
-   ]
-  },
-  {
-   "id": "bb1a18612e39",
-   "sources": [
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/",
-     "title": "Trump bans U.S. money transfers to Somalia with executive order",
-     "bias": "lean-left",
-     "lead": "President Trump on Wednesday issued an executive order banning money transfers from the United States to Somalia, a move he signaled​ earlier this week."
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964?cmp=rss",
+     "title": "Russia, Ukraine start swap of prisoners after exchanging deadly strikes ahead of 48-hour truce",
+     "bias": "unrated",
+     "lead": "Russia and Ukraine ‌each exchanged 350 of ​their military personnel ​in a prisoner swap, the Russian Ministry of Defence said, after the two countries carried out deadly strikes just hours before a U.S.-backed new year ceasefire is due to take effect."
     },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/trump-signs-order-to-end-money-transfers-to-somalia-from-us",
-     "title": "Trump signs order to end money transfers to Somalia from US",
+     "url": "https://www.straitstimes.com/world/europe/russia-accuses-ukraine-of-violating-new-year-truce-as-700-pows-are-exchanged",
+     "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
      "bias": "unrated",
-     "lead": "Trump called Somali immigrants “garbage”, labelling them as perpetrators of fraud in Minnesota's welfare programmes."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
-     "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline",
-     "bias": "center",
-     "lead": ""
+     "lead": "Dec 31 - Russia and Ukraine accused each other of violating a New Year ceasefire on Thursday as the warring sides completed the fourth stage of a large prisoner-of-war exchange."
     },
     {
      "name": "New York Times",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
-     "title": "Trump Considers Blocking Somalis From Sending Money Home",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+     "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
      "bias": "lean-left",
-     "lead": "President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists."
+     "lead": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity."
     }
    ]
   },
   {
-   "id": "2be387871060",
+   "id": "093bb27a08f6",
    "sources": [
     {
      "name": "CBC News",
@@ -421,6 +535,14 @@
      "lead": "Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court."
     },
     {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/video/judge-rules-lindsay-clancy-wont-face-another-psychiatric-evaluation-ahead-of-retrial/",
+     "title": "Judge rules Lindsay Clancy won't face another psychiatric evaluation ahead of retrial",
+     "bias": "lean-left",
+     "lead": "A Massachusetts judge ruled Lindsay Clancy will not undergo another psychiatric evaluation ahead of her retrial. Meg Oliver reports."
+    },
+    {
      "name": "Reuters",
      "country": "UK",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZklHQWw5bTFjbGxoZ2k2bFlLeXNJRl9oR1BCSW5PSUlUdU1yWGs2QnE4dFV6clBlenFoTTN2a3BSbk9mX2VORWhWUEVRaU9Xb3BxZHZfaXY2ZEpVMWZrel82U0tzR3JnMmIzejgtOU1QQUljcEpacXZnZFRudm40YTZUNVhpbm9WcVlFa3E5M3NNQTRNVkpTVHRRV3oyaXI2VVhTb3ZCRTlWbFdXR1d3NWZGNjlmUzhvUnBoMTZoTTFmUm5UR3c4MWJn?oc=5",
@@ -431,239 +553,44 @@
    ]
   },
   {
-   "id": "7758f7d62c55",
+   "id": "fce8710a952b",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
-     "title": "Man shoots dead girl, 9, in Hungary, shocking nation",
-     "bias": "unrated",
-     "lead": "A man suspected of posting racist threats on social media shot dead a nine-year-old Roma girl in a village in western Hungary, Prime Minister Peter Magyar said on Thursday, describing the attack as “incomprehensible” and a tragedy for all Hungarians. Hungary’s largest ‌ethnic minority, the Roma have long suffered poverty and discrimination, with a court jailing four neo-Nazis for killing Roma fami…"
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+     "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+     "bias": "lean-left",
+     "lead": "The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries."
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/man-shoots-dead-a-nine-year-old-roma-girl-in-hungary",
-     "title": "Man shoots dead 9-year-old Roma girl in Hungary, shocking nation",
-     "bias": "unrated",
-     "lead": "BUDAPEST, Dec 31 - A man suspected of posting racist threats on social media shot dead a 9-year-old Roma girl in a village in western Hungary, Prime Minister Peter Magyar said on Thursday, describing the attack as \\\"incomprehensible\\\" and a tragedy for all Hungarians."
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "bias": "center",
+     "lead": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
-     "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+     "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
      "bias": "lean-left",
-     "lead": "Prime Minister Peter Magyar says man suspected of shooting dead a nine-year-old Roma girl posted racist threats online."
-    }
-   ]
-  },
-  {
-   "id": "4d1544e31b0e",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/newsletters/morning-report/6309406-2026-moments-politics-washington-trump-administration/",
-     "title": "6 political events that defined 2026",
-     "bias": "center",
-     "lead": "In today's issue: ▪ Looking back on a big year in politics ▪ Commission weighs Trump DC projects ▪ Tariffs against Canada to take effect ▪ California’s Rose Parade postponed Programming note: Thank you for keeping up with us in 2026! Morning Report will return Monday, Jan. 4. Happy New Year! 🍾 President Trump’s second..."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/americas/20261231-ten-events-that-defined-2026-war-in-iran-french-student-protests-and-the-us-midterms-blunami",
-     "title": "Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami'",
-     "bias": "unrated",
-     "lead": "From the capture of Venezuela's Nicolas Maduro to the war in Iran and from the French student protests to the \"blunami\" that positioned Democrats to rein in US President Donald Trump, FRANCE 24 looks back at 10 key events that shaped 2026."
-    },
-    {
-     "name": "Buenos Aires Times",
-     "country": "Argentina",
-     "url": "https://www.batimes.com.ar/news/world/ten-events-that-defined-2026.phtml",
-     "title": "Ten events that defined 2026",
-     "bias": "unrated",
-     "lead": "War in the Middle East, heatwaves and wildfires and the march of AI – here are 10 events that defined 2026. Leer más"
-    }
-   ]
-  },
-  {
-   "id": "1614457905ea",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-report/article71875622.ece",
-     "title": "U.S. intelligence has not found Cuba developing missiles cited by Trump: report",
-     "bias": "unrated",
-     "lead": "Democrats, who will take control of Congress in January, have promised to ‌examine the administration’s reasons for attacking a Latin American neighbour just one year after the U.S. raid on Venezuela that seized that country’s president"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say",
-     "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
-     "bias": "unrated",
-     "lead": "WASHINGTON, Dec 31 - US intelligence assessments do not support a claim by President Donald Trump this week that Cuba is developing missiles that can hit the United States, three people familiar with the findings told Reuters."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-     "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "2801d36bf711",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/kering-ceo-apologises-for-saying-guccis-biggest-spenders-were-milked-like-cows/article71875380.ece",
-     "title": "Kering CEO apologises for saying Gucci's biggest spenders were milked 'like cows'",
-     "bias": "unrated",
-     "lead": "Gucci and its French parent company, Kering, have been facing a backlash after a leaked video showed de Meo describing high-end luxury consumers who spend as much as 100,000 euros a year (more than $106,000) as “crazy people.”"
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/kering-ceo-gucci-customers-leaked-video-backlash/",
-     "title": "\"You milk them like cows,\" Gucci parent CEO says of big spenders",
-     "bias": "lean-left",
-     "lead": "Shares of luxury-brand company Kering fell after a leaked video showed CEO Luca de Meo disparaging Gucci's top customers."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-     "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-     "bias": "center",
-     "lead": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
-    }
-   ]
-  },
-  {
-   "id": "2c6493e6b1b2",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
-     "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
-     "bias": "unrated",
-     "lead": "Urgent talks between the United States and Cuba are needed following U.S. airstrikes on the island, ‌Pope Leo said during a weekly general audience at the Vatican in Rome on Wednesday, urging both sides to avoid steps that could ​further aggravate the situation."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/",
-     "title": "Pope calls for talks between Cuba and U.S.",
-     "bias": "lean-left",
-     "lead": "\"The welfare of the Cuban people must be at the center of all considerations and must guide every decision,\" Pope Leo XIV said."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-     "title": "How the rivalry between the US and Cuba began",
-     "bias": "center",
-     "lead": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades."
-    }
-   ]
-  },
-  {
-   "id": "bf3ff39c0e32",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
-     "title": "German police charge man with murder after fire triggers apartment collapse",
-     "bias": "unrated",
-     "lead": "German authorities are investigating a 56-year-old resident on suspicion of deliberately causing an explosion that flattened a four-storey apartment building in the western city of Leverkusen, killing eight people. Police said the suspect was found injured near the site of the blast and is not fit for questioning."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-     "title": "Resident investigated after eight killed in German building collapse",
-     "bias": "center",
-     "lead": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident."
+     "lead": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996"
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXFKZ1I3aEc0aUpzZFpIem9aXzIyQ19zOWVsWmFfZ1dNVmFwOWx4dXJYNjctQzdCTjJaRVg2MjNvNWVUWU05V1BIakNXeXk4ajV0ZTVyRWlhUUhlQ2NmdTc2bFV3QlNwaVNXNXY1WjlvRDh3eHZpaUxuandRVDVRUlR0Q0hDcXlyQkxvSDF3eTBod0pqckJtTlVTWlBicVJ2VEFIMi1leTB5Zw?oc=5",
-     "title": "German police seek to question hospitalized man over explosion at building collapse that killed 8",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3k3di14TkdvNXlzVF9WSThTMVA4eE81V0lGLVhqNkVLVGRCajFkaEdYRkhJb1QxZ1RJNEFROE5JZExTZ2VWVGFDSVlXbE1nU2tsZEd5VWd3Z05rRzlQZ1RpMGtjWVJEUDh6NnNiLWtQQVdRajlRQi1ucml2TW8wYm1tTDFrc241UmNueEloNjVBVjZHejlvZHlDYnIydzM1T3Zn?oc=5",
+     "title": "Al Jazeera cameraman killed in a drone strike, and other Mideast news",
      "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "d015b37427b7",
-   "sources": [
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-     "title": "California's Rose Parade postponed for first time ever over relentless storm",
-     "bias": "center",
-     "lead": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html",
-     "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
-     "bias": "lean-left",
-     "lead": "Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later."
-    },
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/",
-     "title": "Rose Parade postponed as powerful storm slams Southern California",
-     "bias": "center",
-     "lead": "\"We are grateful for your patience and support as we do everything possible to make a January 2 parade happen.\""
-    }
-   ]
-  },
-  {
-   "id": "5f4608d60855",
-   "sources": [
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/nyc-officials-high-alert-before-new-years-eve-times-square/",
-     "title": "NYC officials on high alert before New Year's Eve in Times Square",
-     "bias": "lean-left",
-     "lead": "One of the world's largest and most complex security operations is underway, underground, ahead of New Year's Eve in Times Square. Matt Gutman has the details on subway safety efforts."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
-     "title": "New York increases Times Square New Year's Eve security amid overseas conflicts",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/nypd-chief-iran-war-keeps-threat-environment-high-ahead-times-square-new-years-eve-celebration",
-     "title": "NYPD chief: Iran war keeps 'threat environment' high ahead of Times Square New Year’s Eve celebration",
-     "bias": "right",
-     "lead": "New York City officials say no credible threats loom over the Times Square New Year's Eve ball drop, citing a heightened environment from the Iran war."
-    }
-   ]
-  },
-  {
-   "id": "9a92f091805a",
+   "id": "0c0138227cfe",
    "sources": [
     {
      "name": "CBC News",
@@ -682,12 +609,181 @@
      "lead": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
     },
     {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbXNYRXI0TVRFQ1BSQ1ZWaEhsZ3liM0ItX2dIN2c2UUZfOU15Q1hMS1BoaXZrUDh2UWg2NDhESWlaQnBtLUtoWGRRNjdLRVpxZzNtSzUtSTFEZXp5MEpZd1lEcTVUbGhxNEZSYkNpYkdPWVp3VGFsZDd3d19YLXR5MmYydFFSd195aHRuVVY4ZmRNX3RoYllIZzhIM0dGWVJIWF9HNnBweFRhY3M?oc=5",
+     "title": "Philomena Lee, Irish mother who inspired Oscar-nominated film about the search for her son, has died",
+     "bias": "lean-left",
+     "lead": ""
+    },
+    {
      "name": "Sky News",
      "country": "UK",
      "url": "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620",
      "title": "Philomena Lee, whose search for son inspired Oscar-nominated film, dies",
      "bias": "unrated",
      "lead": "Tributes have been paid to Irish Mother and Baby Homes survivor and campaigner Philomena Lee, who has died at age 93."
+    }
+   ]
+  },
+  {
+   "id": "7758f7d62c55",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
+     "title": "Man shoots dead girl, 9, in Hungary, shocking nation",
+     "bias": "unrated",
+     "lead": "A man suspected of posting racist threats on social media shot dead a nine-year-old Roma girl in a village in western Hungary, Prime Minister Peter Magyar said on Thursday, describing the attack as “incomprehensible” and a tragedy for all Hungarians. Hungary’s largest ‌ethnic minority, the Roma have long suffered poverty and discrimination, with a court jailing four neo-Nazis for killing Roma fami…"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+     "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+     "bias": "lean-left",
+     "lead": "Prime Minister Peter Magyar says man suspected of shooting dead a nine-year-old Roma girl posted racist threats online."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/man-shoots-dead-a-nine-year-old-roma-girl-in-hungary",
+     "title": "Man shoots dead Roma girl aged 9 in Hungary, shocking nation",
+     "bias": "unrated",
+     "lead": "Hungary’s largest ethnic minority has long suffered poverty and discrimination."
+    }
+   ]
+  },
+  {
+   "id": "418b1b50be14",
+   "sources": [
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+     "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+     "bias": "lean-left",
+     "lead": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/jeffrey-epstein-report-shows-law-enforcement-failures-new-mexico/107547176",
+     "title": "Epstein report exposes 'societal failures' for not investigating abuse",
+     "bias": "unrated",
+     "lead": "New information about Jeffrey Epstein's abuse of young women at his ranch in New Mexico has been revealed in a report."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnVibmVBVmVBZnNXSGtHUGpKaEM1N24tWm5PejZFRm1mMzM2TUlMZ0hXaDZ4TV9OUjZFX0NsRDdlYnI4TVd1dmpydU8wb0V4eG5oWHVrdG9kQUpud2N5NlJOTEZKei1TaHpUT1d0WlFGUXVXMURfd1k4RXNuX0c4c3kxOFdnS3dRVTdPSWtVTFRkd0ozS3NoQWprVm9YanJkNzFqWXQydkpnUWxWRWNiNVVrZGR5OTY0R0tV?oc=5",
+     "title": "New Mexico Epstein report exposes missed chances to investigate abuse",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "64bb05ecdc38",
+   "sources": [
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/",
+     "title": "American Airlines resumes flights over most of Cuban airspace",
+     "bias": "lean-left",
+     "lead": "Although American Airlines is again flying over Cuba after U.S. military strikes in Havana, flights to and from the island nation remain suspended until Jan. 2, 2027."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXpEOU1CdW9XYUpYZkpSRE1JaHVyLXhHNjVCY1R3eFB2ME53elpqY3FTVUZSOFJmQUNOMWRRR21aLUVKTDRUZlUtVUJDX3ZHM0RuUW9Ya2s5d19nSlc2MGMtUnRnWjlZZnJwV2o3OTFZa3UwWVcydC1rTDZDSF92ZzNhMlg1NTlvbURZQy1rTlJBb1RRX09adUtIRjdrSG83eTFPYWVaRjRDRXM3?oc=5",
+     "title": "US embassy says Americans in Cuba should consider departing the island",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/30/world-news/up-to-12000-americans-feared-trapped-in-cuba-after-us-airstrikes-ground-flights/",
+     "title": "Up to 12,000 Americans feared trapped in Cuba after US airstrikes ground flights",
+     "bias": "lean-right",
+     "lead": "A handful of charter and cargo flights began trickling back into Havana on Wednesday, offering some hope to travelers desperate to get off the island."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbV9SdkxaZlBfeG5yZEdpRUgxVjNtMTBfa3BMZ0JsSDdLd2V3V2hYbzl3SkZpUUg4dkwtM1hYVmpmX0gwQUV4UFdkUkEwY2h4Y2hCSFNNRUV3V0tXOEIyd2lBSVVLZXRORC1BWGZsYkxOcXRSTmNKc2FfV0xUMVREVUlJRm1taE00RFBlNQ?oc=5",
+     "title": "Catch up on the AP’s coverage of the US airstrikes on Cuba",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "744ea7b6936a",
+   "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/administration/6309699-watch-live-national-capital-planning-commission-new-years-eve-meeting-donald-trump-dc-projects/",
+     "title": "Watch live: NCPC weighs Trump’s DC projects in final meeting of 2026",
+     "bias": "center",
+     "lead": "The National Capital Planning Commission (NCPC) will convene Thursday for a special New Year’s Eve meeting to consider several of President Trump’s plans to reshape the nation’s capital. On the agenda are proposals to overhaul East Potomac Park’s public golf courses, redevelop the Tidal Basin and build a promenade connecting the Lincoln Memorial to Arlington,..."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
+     "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/",
+     "title": "Trump bans U.S. money transfers to Somalia with executive order",
+     "bias": "lean-left",
+     "lead": "President Trump on Wednesday issued an executive order banning money transfers from the United States to Somalia, a move he signaled​ earlier this week."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+     "title": "Trump Considers Blocking Somalis From Sending Money Home",
+     "bias": "lean-left",
+     "lead": "President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists."
+    }
+   ]
+  },
+  {
+   "id": "40795f06eaf1",
+   "sources": [
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/nypd-chief-iran-war-keeps-threat-environment-high-ahead-times-square-new-years-eve-celebration",
+     "title": "NYPD chief: Iran war keeps 'threat environment' high ahead of Times Square New Year’s Eve celebration",
+     "bias": "right",
+     "lead": "New York City officials say no credible threats loom over the Times Square New Year's Eve ball drop, citing a heightened environment from the Iran war."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
+     "title": "New York increases Times Square New Year's Eve security amid overseas conflicts",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/video/nypd-steps-up-security-for-times-square-new-years-eve-ball-drop/",
+     "title": "NYPD steps up security for Times Square New Year's Eve ball drop",
+     "bias": "lean-left",
+     "lead": "The NYPD has bolstered its security measures ahead of New Year's Eve celebrations in Times Square. Sam Vinograd reports."
     }
    ]
   }

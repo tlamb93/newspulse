@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T07:38:07.006Z",
+ "generatedAt": "2026-12-31T10:08:22.917Z",
  "stories": [
   {
-   "id": "617af99dcab0",
+   "id": "f3984977578d",
    "sources": [
     {
      "name": "France 24",
@@ -15,10 +15,18 @@
     {
      "name": "The Hill",
      "country": "US",
-     "url": "https://thehill.com/newsletters/defense-national-security/6309047-trump-notified-congress-cuban-facilities/",
-     "title": "Days later, Trump formally informs Congress of Cuba strikes",
+     "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/",
+     "title": "Trump weighing resumption of major military strikes on Iran: Report",
      "bias": "center",
-     "lead": "{beacon} Defense &National Security Defense &National Security The Big Story Days later, Trump formally informs Congress of Cuba strikes Days after President Trump ordered a U.S. military strike of Cuban facilities he claimed were used to develop and store drones, the commander-in-chief has formally informed Congress. © AP Photo/Alex Brandon Trump in a letter..."
+     "lead": "President Trump is weighing on a new round of military strikes against Iran and administration officials have convened in the past week to discuss options, the New York Times reported. On Wednesday, Trump administration officials met at the president’s Mar-a-Lago residence in Florida to discuss options, the report said. Earlier this week, Vice President Vance and..."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752?cmp=rss",
+     "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+     "bias": "unrated",
+     "lead": "U.S. President Donald Trump may not have noticed the international pile-on of criticism over his military action in Cuba, as he's increasingly surrounded by a devoted cabinet and allies from the Shield of the Americas. But even his wife worries there are too many \"yes people\" around him."
     },
     {
      "name": "Deutsche Welle",
@@ -27,14 +35,6 @@
      "title": "African states condemn US strikes on Cuba",
      "bias": "unrated",
      "lead": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/player/play/9.7476902?cmp=rss",
-     "title": "Trump meets Shield of the Americas leaders day after Cuba strikes | Hanomansing Live",
-     "bias": "unrated",
-     "lead": "U.S. President Donald Trump is bringing together members of his Shield of the Americas coalition, a day after U.S. military strikes on the communist island exposed deep divisions across the Western Hemisphere."
     },
     {
      "name": "Buenos Aires Times",
@@ -55,7 +55,7 @@
    ]
   },
   {
-   "id": "ff25a0948397",
+   "id": "e160b7bcec39",
    "sources": [
     {
      "name": "France 24",
@@ -82,6 +82,14 @@
      "lead": "A New Year's holiday ceasefire between Russia and Ukraine took effect on Wednesday night. Also on Wednesday, another U.S.-brokered prisoner swap sent hundreds more soldiers from each side home. Leigh Kiniry reports."
     },
     {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+     "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "bias": "unrated",
+     "lead": "Russia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces"
+    },
+    {
      "name": "Sky News",
      "country": "UK",
      "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
@@ -90,33 +98,78 @@
      "lead": "A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two countries exchanged prisoners of war this week."
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
-     "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
      "bias": "lean-left",
-     "lead": "Russia-Ukraine brief ceasefire takes effect after prisoner swap"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/new-year-ceasefire-between-russia-and-ukraine-begins-after-deadly-strikes",
-     "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
-     "bias": "unrated",
-     "lead": "The ceasefire was due to last till the night of Jan 1 ."
+     "lead": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas."
     }
    ]
   },
   {
-   "id": "7b26023dbf11",
+   "id": "a66d91870785",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3379923/tour-bus-plunges-icy-highway-turkey-killing-23",
+     "title": "Tour bus plunges off icy highway in Turkey, killing 23",
+     "bias": "unrated",
+     "lead": "A coach carrying tourists from northeastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and injuring 25 others, officials said. “Unfortunately, 23 people have lost their lives and 25 others have been injured,” Interior Minister Mustafa Ciftci wrote on X of the accident that occurred in wintry conditions. The deadly crash took place in th…"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/bus-crash-in-eastern-turkiye-several-killed-scored-injured/article71875591.ece",
+     "title": "23 killed, 25 injured in bus crash in eastern Turkiye",
+     "bias": "unrated",
+     "lead": "The bus, part of a seven-vehicle tour convoy travelling from Diyarbakir to the Georgian cities of Batumi and Tbilisi, lost control due to ice on the road and plunged 164 feet down an embankment"
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+     "title": "Tour Bus Crash in Turkey Kills at Least 23",
+     "bias": "lean-left",
+     "lead": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+     "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+     "bias": "lean-left",
+     "lead": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/23-dead-as-new-year-tour-bus-plunges-off-road-in-north-east-turkey",
+     "title": "23 dead as New Year tour bus plunges off road in north-east Turkey",
+     "bias": "unrated",
+     "lead": "There were 45 passengers and three staff members on the coach."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/31/world-news/turkey-tour-bus-crash-leaves-23-dead-26-injured/",
+     "title": "Tour bus crash on Turkish highway kills 23 people, injures 26",
+     "bias": "lean-right",
+     "lead": "A tour bus crash near Erzurum in eastern Turkey has killed 23 people and injured 26 others after the vehicle plunged into a snowy ravine."
+    }
+   ]
+  },
+  {
+   "id": "88ddaf44cd3b",
    "sources": [
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece",
-     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+     "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
+     "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
      "bias": "unrated",
-     "lead": "Lawmakers argue Chinese automakers could win ⁠a significant share of the U.S. auto market, forcing plant closures and imperiling U.S. national security because the cars collect data from American drivers"
+     "lead": "The legislation is Washington's latest move to restrict Chinese technology and products on national security grounds, following the scandal involving chipmaker Nvidia and the diversion of semiconductor chips to China"
     },
     {
      "name": "BBC News",
@@ -149,104 +202,6 @@
      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
      "bias": "unrated",
      "lead": "It will also extend the prohibitions on Chinese heavy-duty trucks and buses to 2032."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
-     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "60737ec58104",
-   "sources": [
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/30/world-news/russian-strikes-trap-223-miners-in-zelenskys-hometown-hours-before-holiday-ceasefire/",
-     "title": "Russian strikes trap 223 miners in Zelensky’s hometown hours before holiday cease-fire",
-     "bias": "lean-right",
-     "lead": "A barrage of Russian missile and drone attacks across Ukraine trapped 223 miners underground and knocked out power in the capital and nine other regions on Wednesday, just hours before a US-backed New Year ceasefire was due to take effect."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan",
-     "title": "Al Jazeera says cameraman killed in drone attack on hotel in eastern Sudan",
-     "bias": "unrated",
-     "lead": "Dec 31 - Al Jazeera said on Thursday that its cameraman Eltayib Hassan was killed when drones struck a hotel in the eastern Sudanese city of Gadarif, near the Ethiopian border."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-     "bias": "center",
-     "lead": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/drone-attack-on-sudan-near-ethiopia-border-kills-cameraman/article71875127.ece",
-     "title": "Drone attack on Sudan near Ethiopia border kills cameraman",
-     "bias": "unrated",
-     "lead": "The RSF and Sudan's army have been at war since April 2023"
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
-     "title": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "3e422a2b5cca",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/us-embassy-says-americans-in-cuba-should-consider-departing-the-island",
-     "title": "US embassy says Americans in Cuba should consider departing the island",
-     "bias": "unrated",
-     "lead": "Dec 30 - The US Embassy in Cuba said on Wednesday that Americans in Cuba should consider departing, with Democrats saying Republican President Donald Trump's decision to attack Cuba on Monday left US citizens on the island stranded."
-    },
-    {
-     "name": "Buenos Aires Times",
-     "country": "Argentina",
-     "url": "https://www.batimes.com.ar/news/world/cuba-vows-never-to-kneel-before-united-states-in-wake-of-airstrike.phtml",
-     "title": "Cuba vows never to 'kneel' before United States in wake of airstrike",
-     "bias": "unrated",
-     "lead": "Cuban leader says his country will never \"kneel\" before the US \"empire\"; Trump's strike on naval shipyard sparked criticism at UN from China and Russia, but also some US allies including Britain. Leer más"
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/30/world-news/up-to-12000-americans-feared-trapped-in-cuba-after-us-airstrikes-ground-flights/",
-     "title": "Up to 12,000 Americans feared trapped in Cuba after US airstrikes ground flights",
-     "bias": "lean-right",
-     "lead": "A handful of charter and cargo flights began trickling back into Havana on Wednesday, offering some hope to travelers desperate to get off the island."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXpEOU1CdW9XYUpYZkpSRE1JaHVyLXhHNjVCY1R3eFB2ME53elpqY3FTVUZSOFJmQUNOMWRRR21aLUVKTDRUZlUtVUJDX3ZHM0RuUW9Ya2s5d19nSlc2MGMtUnRnWjlZZnJwV2o3OTFZa3UwWVcydC1rTDZDSF92ZzNhMlg1NTlvbURZQy1rTlJBb1RRX09adUtIRjdrSG83eTFPYWVaRjRDRXM3?oc=5",
-     "title": "US embassy says Americans in Cuba should consider departing the island",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbV9SdkxaZlBfeG5yZEdpRUgxVjNtMTBfa3BMZ0JsSDdLd2V3V2hYbzl3SkZpUUg4dkwtM1hYVmpmX0gwQUV4UFdkUkEwY2h4Y2hCSFNNRUV3V0tXOEIyd2lBSVVLZXRORC1BWGZsYkxOcXRSTmNKc2FfV0xUMVREVUlJRm1taE00RFBlNQ?oc=5",
-     "title": "Catch up on the AP’s coverage of the US airstrikes on Cuba",
-     "bias": "lean-left",
-     "lead": ""
     }
    ]
   },
@@ -370,7 +325,44 @@
    ]
   },
   {
-   "id": "9740f200d8d6",
+   "id": "4309c3e61657",
+   "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/",
+     "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
+     "bias": "center",
+     "lead": "A special committee of New Mexico lawmakers that was launched to investigate deceased convicted sex offender Jeffrey Epstein’s Zorro Ranch released a final report that revealed failures where people connected to the disgraced financier “chose to not recognize his conduct as trafficking and abuse.” The New Mexico Survivors’ Truth Commission released a final report of..."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/jeffrey-epstein-report-shows-law-enforcement-failures-new-mexico/107547176",
+     "title": "Epstein report exposes 'societal failures' for not investigating abuse",
+     "bias": "unrated",
+     "lead": "New information about Jeffrey Epstein's abuse of young women at his ranch in New Mexico has been revealed in a report."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnVibmVBVmVBZnNXSGtHUGpKaEM1N24tWm5PejZFRm1mMzM2TUlMZ0hXaDZ4TV9OUjZFX0NsRDdlYnI4TVd1dmpydU8wb0V4eG5oWHVrdG9kQUpud2N5NlJOTEZKei1TaHpUT1d0WlFGUXVXMURfd1k4RXNuX0c4c3kxOFdnS3dRVTdPSWtVTFRkd0ozS3NoQWprVm9YanJkNzFqWXQydkpnUWxWRWNiNVVrZGR5OTY0R0tV?oc=5",
+     "title": "New Mexico Epstein report exposes missed chances to investigate abuse",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+     "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+     "bias": "lean-left",
+     "lead": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why."
+    }
+   ]
+  },
+  {
+   "id": "2be387871060",
    "sources": [
     {
      "name": "CBC News",
@@ -397,14 +389,6 @@
      "lead": "Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court."
     },
     {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORDJPQ1ZtQW5tbUN5MExKUTZBXzVaNXlocEVQUzNjTmRmdzQ1cGJreDBUV0FTM3hMYS0tMzVlbFdZMEpzOUZNdjUtQVd4OXNtM2NQRHJEd3N2Z1d3RW1VM1VkbFphMEdWd24tVjNKWXNQZVFWbVBCak84OW4xc1I5cDVtRjlDZldUaHI5WURVMnh0NlFORjFoMXZ3VTMxX0lLbTJBUFZhRVZxX0RReEc0NmZn?oc=5",
-     "title": "No new psychiatric exam for Lindsay Clancy before murder retrial, judge says",
-     "bias": "lean-left",
-     "lead": ""
-    },
-    {
      "name": "Reuters",
      "country": "UK",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZklHQWw5bTFjbGxoZ2k2bFlLeXNJRl9oR1BCSW5PSUlUdU1yWGs2QnE4dFV6clBlenFoTTN2a3BSbk9mX2VORWhWUEVRaU9Xb3BxZHZfaXY2ZEpVMWZrel82U0tzR3JnMmIzejgtOU1QQUljcEpacXZnZFRudm40YTZUNVhpbm9WcVlFa3E5M3NNQTRNVkpTVHRRV3oyaXI2VVhTb3ZCRTlWbFdXR1d3NWZGNjlmUzhvUnBoMTZoTTFmUm5UR3c4MWJn?oc=5",
@@ -415,76 +399,39 @@
    ]
   },
   {
-   "id": "0d3c4efb14a4",
+   "id": "a9375d3727be",
    "sources": [
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/tournament-of-roses-parade-in-pasadena-california-canceled-for-new-years-day",
-     "title": "Tournament of Roses Parade in Pasadena, California, canceled for New Year's Day",
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/california-winter-storm-9.7477473?cmp=rss",
+     "title": "Massive winter storm brings flood, blizzard conditions to California",
      "bias": "unrated",
-     "lead": "LOS ANGELES, Dec 30 - The 2027 Tournament of Roses Parade in Pasadena, California, an annual New Year's Day tradition since 1891, has been called off for January 1 due to stormy weather, though it might be held instead on January 2, organizers said in a statement on Wednesday."
+     "lead": "A massive winter storm slammed California with flash flooding for a second day Wednesday, threatening to disrupt New Year's plans across the state with several more days expected of soaking rains, powerful winds and blizzard conditions in mountain areas."
     },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-     "title": "California's Rose Parade postponed for first time ever over relentless storm",
-     "bias": "center",
-     "lead": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html",
-     "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
-     "bias": "lean-left",
-     "lead": "Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQklnWTV2SlhqQTNsMDJYRm5SNWtkdHlYMEhiOWpHVlZMQzZabnJzUGZLb3AwZ01lZkh3dGFsazdVUHpTTm5YSHcxZ3RuUWp5QW5zcHAzd1B1OS1PYWpjR0Jqcm1wbUYzay1FRktrdld1M193NXRtRVFodmZlSDNDcnp3T2g3Y2RoWTBSMk9tV2M1MlY2UmoybFNQNUFwd1Q3RFRnMl9QWFRLUHlya3Bkdw?oc=5",
-     "title": "Tournament of Roses Parade in Pasadena, California, canceled for New Year's Day",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "156eed5ed3a0",
-   "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/new-york-gears-up-for-iconic-new-year-s-eve-countdown",
-     "title": "New York gears up for iconic New Year’s Eve countdown",
+     "url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
+     "title": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
      "bias": "unrated",
-     "lead": "Preparations are underway in New York’s Times Square ahead of the thousands of people expected to gather there to ring in the New Year. Millions more around the world will be watching from home as the iconic ball drops at midnight. France 24’s Monte Francis reports."
+     "lead": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast."
     },
     {
-     "name": "CBS News",
+     "name": "NPR",
      "country": "US",
-     "url": "https://www.cbsnews.com/video/nyc-officials-high-alert-before-new-years-eve-times-square/",
-     "title": "NYC officials on high alert before New Year's Eve in Times Square",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+     "title": "California will ring in the New Year with heavy rain and snow",
      "bias": "lean-left",
-     "lead": "One of the world's largest and most complex security operations is underway, underground, ahead of New Year's Eve in Times Square. Matt Gutman has the details on subway safety efforts."
+     "lead": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead."
     },
     {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
-     "title": "New York increases Times Square New Year's Eve security amid overseas conflicts",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "Fox News",
+     "name": "AP News",
      "country": "US",
-     "url": "https://www.foxnews.com/politics/nypd-chief-iran-war-keeps-threat-environment-high-ahead-times-square-new-years-eve-celebration",
-     "title": "NYPD chief: Iran war keeps 'threat environment' high ahead of Times Square New Year’s Eve celebration",
-     "bias": "right",
-     "lead": "New York City officials say no credible threats loom over the Times Square New Year's Eve ball drop, citing a heightened environment from the Iran war."
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGFVVjlvLUMtN1FaUU1ORkR5UGNvaWdaYTVkb3FXc1EwWnpfTm9HMVFLd3BvOW83a3Fid2pqcDE3V2cwamUyXzFVQjVjTVk5UnAtQ0lORHBWZnYyVXBJb0VoZ3FhcmdzN0szNFpHNVdhV2RWRkZaNG9MVHRmTDkzSi1vUnRBWW1TbHNtV2VtSHZHV0dOamVyVzEyRFlRbWpGVGY1aGx4OGYtVUQ4ZGlCVHhrMEZidDV2VEFGYXRMdVVwN2xxdV91LXhGa2hLdGs?oc=5",
+     "title": "Powerful winter storm sweeps across California ahead of the new year, in photos",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
@@ -518,6 +465,35 @@
    ]
   },
   {
+   "id": "10ef2b36c477",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan",
+     "title": "Al Jazeera says cameraman killed in drone attack on hotel in eastern Sudan",
+     "bias": "unrated",
+     "lead": "Dec 31 - Al Jazeera said on Thursday that its cameraman Eltayib Hassan was killed when drones struck a hotel in the eastern Sudanese city of Gadarif, near the Ethiopian border."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "bias": "center",
+     "lead": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+     "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+     "bias": "lean-left",
+     "lead": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike"
+    }
+   ]
+  },
+  {
    "id": "0013364ec947",
    "sources": [
     {
@@ -542,6 +518,64 @@
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzEwbDZnUjlhN21GaTVGdW85U2FlY1poNjNsQUJHa1ZJYmRsLUl2LUlpSXdkTF9CNWJCdV84aHI5VEVJZERoYmdRR1YwZlJEUEhmRnYteEs5UXhTd19qc2szenlpWC01dlFydHMtSlpiMEVzT1FUbV9BY281TXNYRUFhbmxDSGlLZTBrUzJVN0RSX3lUV2Y2TnAwVkIyWU9vUmk0aXZhOA?oc=5",
      "title": "Trump found a leader in Venezuela he could control. In Cuba, that’s unlikely",
      "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "b8e82859e6a8",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/tournament-of-roses-parade-in-pasadena-california-canceled-for-new-years-day",
+     "title": "Tournament of Roses Parade in Pasadena, California, canceled for New Year's Day",
+     "bias": "unrated",
+     "lead": "LOS ANGELES, Dec 30 - The 2027 Tournament of Roses Parade in Pasadena, California, an annual New Year's Day tradition since 1891, has been called off for January 1 due to stormy weather, though it might be held instead on January 2, organizers said in a statement on Wednesday."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+     "title": "California's Rose Parade postponed for first time ever over relentless storm",
+     "bias": "center",
+     "lead": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html",
+     "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
+     "bias": "lean-left",
+     "lead": "Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later."
+    }
+   ]
+  },
+  {
+   "id": "10b49b28d010",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/us-embassy-says-americans-in-cuba-should-consider-departing-the-island",
+     "title": "US embassy says Americans in Cuba should consider departing the island",
+     "bias": "unrated",
+     "lead": "Dec 30 - The US Embassy in Cuba said on Wednesday that Americans in Cuba should consider departing, with Democrats saying Republican President Donald Trump's decision to attack Cuba on Monday left US citizens on the island stranded."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/30/world-news/up-to-12000-americans-feared-trapped-in-cuba-after-us-airstrikes-ground-flights/",
+     "title": "Up to 12,000 Americans feared trapped in Cuba after US airstrikes ground flights",
+     "bias": "lean-right",
+     "lead": "A handful of charter and cargo flights began trickling back into Havana on Wednesday, offering some hope to travelers desperate to get off the island."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXpEOU1CdW9XYUpYZkpSRE1JaHVyLXhHNjVCY1R3eFB2ME53elpqY3FTVUZSOFJmQUNOMWRRR21aLUVKTDRUZlUtVUJDX3ZHM0RuUW9Ya2s5d19nSlc2MGMtUnRnWjlZZnJwV2o3OTFZa3UwWVcydC1rTDZDSF92ZzNhMlg1NTlvbURZQy1rTlJBb1RRX09adUtIRjdrSG83eTFPYWVaRjRDRXM3?oc=5",
+     "title": "US embassy says Americans in Cuba should consider departing the island",
+     "bias": "center",
      "lead": ""
     }
    ]
@@ -576,36 +610,7 @@
    ]
   },
   {
-   "id": "726b79109e50",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/california-winter-storm-9.7477473?cmp=rss",
-     "title": "Massive winter storm brings flood, blizzard conditions to California",
-     "bias": "unrated",
-     "lead": "A massive winter storm slammed California with flash flooding for a second day Wednesday, threatening to disrupt New Year's plans across the state with several more days expected of soaking rains, powerful winds and blizzard conditions in mountain areas."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
-     "title": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
-     "bias": "unrated",
-     "lead": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
-     "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
-     "bias": "lean-left",
-     "lead": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast."
-    }
-   ]
-  },
-  {
-   "id": "742c83bf62cd",
+   "id": "bf3ff39c0e32",
    "sources": [
     {
      "name": "France 24",
@@ -616,78 +621,49 @@
      "lead": "German authorities are investigating a 56-year-old resident on suspicion of deliberately causing an explosion that flattened a four-storey apartment building in the western city of Leverkusen, killing eight people. Police said the suspect was found injured near the site of the blast and is not fit for questioning."
     },
     {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576",
-     "title": "Resident suspected of causing deliberate blast in fatal building collapse",
-     "bias": "unrated",
-     "lead": "German police suspect a resident deliberately caused a blast that brought down an apartment building - killing at least eight people."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/30/world-news/german-police-suspect-explosion-that-killed-4-in-building-collapse-was-deliberate/",
-     "title": "German police suspect explosion that killed 4 in building collapse was deliberate",
-     "bias": "lean-right",
-     "lead": "Authorities said they were investigating a 56-year-old resident ​of the building on suspicion of causing a fatal ⁠explosion."
-    }
-   ]
-  },
-  {
-   "id": "157156e25185",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/6308992-vance-silent-cuba-strikes/",
-     "title": "Vance notably silent as Rubio takes center stage on Cuba strikes",
-     "bias": "center",
-     "lead": "Vice President Vance has stayed notably silent about the U.S. military's strikes on Cuba earlier this week, a sign he is seeking to underscore his anti-interventionist credentials amid President Trump’s expanding aggression overseas. Vance wasn’t in the room when Trump held a press conference from his Mar-a-Lago residence in Florida to explain the operation. Trump..."
-    },
-    {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-     "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+     "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+     "title": "Resident investigated after eight killed in German building collapse",
      "bias": "center",
-     "lead": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
+     "lead": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident."
     },
     {
-     "name": "Wall Street Journal",
+     "name": "AP News",
      "country": "US",
-     "url": "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews",
-     "title": "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba",
-     "bias": "center",
-     "lead": "Rubio has been in the spotlight over the strike. Vance has avoided it."
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXFKZ1I3aEc0aUpzZFpIem9aXzIyQ19zOWVsWmFfZ1dNVmFwOWx4dXJYNjctQzdCTjJaRVg2MjNvNWVUWU05V1BIakNXeXk4ajV0ZTVyRWlhUUhlQ2NmdTc2bFV3QlNwaVNXNXY1WjlvRDh3eHZpaUxuandRVDVRUlR0Q0hDcXlyQkxvSDF3eTBod0pqckJtTlVTWlBicVJ2VEFIMi1leTB5Zw?oc=5",
+     "title": "German police seek to question hospitalized man over explosion at building collapse that killed 8",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
   {
-   "id": "0481cd8e41a8",
+   "id": "70aa7e8b8098",
    "sources": [
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/",
-     "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
-     "bias": "center",
-     "lead": "A special committee of New Mexico lawmakers that was launched to investigate deceased convicted sex offender Jeffrey Epstein’s Zorro Ranch released a final report that revealed failures where people connected to the disgraced financier “chose to not recognize his conduct as trafficking and abuse.” The New Mexico Survivors’ Truth Commission released a final report of..."
+     "name": "Buenos Aires Times",
+     "country": "Argentina",
+     "url": "https://www.batimes.com.ar/news/world/cuba-vows-never-to-kneel-before-united-states-in-wake-of-airstrike.phtml",
+     "title": "Cuba vows never to 'kneel' before United States in wake of airstrike",
+     "bias": "unrated",
+     "lead": "Cuban leader says his country will never \"kneel\" before the US \"empire\"; Trump's strike on naval shipyard sparked criticism at UN from China and Russia, but also some US allies including Britain. Leer más"
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
-     "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
-     "bias": "lean-left",
-     "lead": "The New Mexico Survivors Truth Commission denounces law enforcement failures that helped Epstein evade scrutiny."
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/cuba-residents-describe-life-communist-rule-see-hope-trumps-airstrikes",
+     "title": "Inside Cuba: Residents describe life under communist rule, see hope after Trump’s airstrikes",
+     "bias": "right",
+     "lead": "Cubans weigh in following Trump administration's strikes on Havana, under the pretext of destroying offensive drone capabilities."
     },
     {
-     "name": "NPR",
+     "name": "AP News",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-     "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbV9SdkxaZlBfeG5yZEdpRUgxVjNtMTBfa3BMZ0JsSDdLd2V3V2hYbzl3SkZpUUg4dkwtM1hYVmpmX0gwQUV4UFdkUkEwY2h4Y2hCSFNNRUV3V0tXOEIyd2lBSVVLZXRORC1BWGZsYkxOcXRSTmNKc2FfV0xUMVREVUlJRm1taE00RFBlNQ?oc=5",
+     "title": "Catch up on the AP’s coverage of the US airstrikes on Cuba",
      "bias": "lean-left",
-     "lead": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why."
+     "lead": ""
     }
    ]
   }

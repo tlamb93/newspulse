@@ -1,36 +1,50 @@
-# Briefing candidates, collected 2026-12-31T07:38:07.006Z
+# Briefing candidates, collected 2026-12-31T10:08:22.917Z
 
-## 617af99dcab0
+## f3984977578d
 0. France 24 (France): Legal experts say US strikes on Cuba may be unconstitutional
    The Trump administration’s strike on Cuba has sparked widespread criticism, both in the US and abroad, with American lawmakers and foreign leaders questioning its legality and accusing Washington of another potential violation of international law. But what legal frameworks are supposed to limit the US president’s power to use military force? And what role do Congress, the US Constitution and the …
-1. The Hill (US): Days later, Trump formally informs Congress of Cuba strikes
-   {beacon} Defense &National Security Defense &National Security The Big Story Days later, Trump formally informs Congress of Cuba strikes Days after President Trump ordered a U.S. military strike of Cuban facilities he claimed were used to develop and store drones, the commander-in-chief has formally informed Congress. © AP Photo/Alex Brandon Trump in a letter...
-2. Deutsche Welle (Germany): African states condemn US strikes on Cuba
+1. The Hill (US): Trump weighing resumption of major military strikes on Iran: Report
+   President Trump is weighing on a new round of military strikes against Iran and administration officials have convened in the past week to discuss options, the New York Times reported. On Wednesday, Trump administration officials met at the president’s Mar-a-Lago residence in Florida to discuss options, the report said. Earlier this week, Vice President Vance and...
+2. CBC News (Canada): As criticism swirls over Cuba strike, Trump surrounds himself with praise
+   U.S. President Donald Trump may not have noticed the international pile-on of criticism over his military action in Cuba, as he's increasingly surrounded by a devoted cabinet and allies from the Shield of the Americas. But even his wife worries there are too many "yes people" around him.
+3. Deutsche Welle (Germany): African states condemn US strikes on Cuba
    African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.
-3. CBC News (Canada): Trump meets Shield of the Americas leaders day after Cuba strikes | Hanomansing Live
-   U.S. President Donald Trump is bringing together members of his Shield of the Americas coalition, a day after U.S. military strikes on the communist island exposed deep divisions across the Western Hemisphere.
 4. Buenos Aires Times (Argentina): US aircraft remain near Cuba after Trump attack
    UN Security Council will hold an emergency meeting Tuesday at the request of Russia and China, after several countries condemned first direct military attack on Cuba since 1961. Leer más
 5. BBC News (UK): Watch: On the ground in Cuba after US strikes
    The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an "attack drone" facility.
 
-## ff25a0948397
+## e160b7bcec39
 0. France 24 (France): Live: Ceasefire in effect between Ukraine and Russia as US monitors
    The second two-day holiday ceasefire between Russia and Ukraine ​went into effect early on Thursday, a day after the two sides exchanged prisoners and Russia pounded Ukrainian targets, triggering widespread blackouts while Ukraine also launched strikes. The US European Command (EUCOM) said it will continue to monitor the temporary truce. Follow our liveblog for the latest updates.
 1. CBC News (Canada): Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace
    The attacks appear to follow a pattern of Moscow and Kyiv intensifying missile and drone activity before and after short ceasefires brokered by U.S. peace efforts, prompting some observers to question whether the truces really are leading the two countries any closer to lasting peace.
 2. CBS News (US): Ukrainian and Russian prisoners of war freed in U.S.-brokered swap
    A New Year's holiday ceasefire between Russia and Ukraine took effect on Wednesday night. Also on Wednesday, another U.S.-brokered prisoner swap sent hundreds more soldiers from each side home. Leigh Kiniry reports.
-3. Sky News (UK): New Year ceasefire between Russia and Ukraine takes effect
+3. The Hindu (India): Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners
+   Russia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces
+4. Sky News (UK): New Year ceasefire between Russia and Ukraine takes effect
    A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two countries exchanged prisoners of war this week.
-4. Al Jazeera (Qatar): Russia-Ukraine brief ceasefire takes effect after prisoner swap
-   Russia-Ukraine brief ceasefire takes effect after prisoner swap
-5. Straits Times (Singapore): New Year ceasefire between Russia and Ukraine begins after deadly strikes
-   The ceasefire was due to last till the night of Jan 1 .
+5. NPR (US): Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners
+   Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.
 
-## 7b26023dbf11
-0. The Hindu (India): Trump signs legislation to ban Chinese cars through at least 2042
-   Lawmakers argue Chinese automakers could win ⁠a significant share of the U.S. auto market, forcing plant closures and imperiling U.S. national security because the cars collect data from American drivers
+## a66d91870785
+0. South China Morning Post (Hong Kong): Tour bus plunges off icy highway in Turkey, killing 23
+   A coach carrying tourists from northeastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and injuring 25 others, officials said. “Unfortunately, 23 people have lost their lives and 25 others have been injured,” Interior Minister Mustafa Ciftci wrote on X of the accident that occurred in wintry conditions. The deadly crash took place in th…
+1. The Hindu (India): 23 killed, 25 injured in bus crash in eastern Turkiye
+   The bus, part of a seven-vehicle tour convoy travelling from Diyarbakir to the Georgian cities of Batumi and Tbilisi, lost control due to ice on the road and plunged 164 feet down an embankment
+2. New York Times (US): Tour Bus Crash in Turkey Kills at Least 23
+   In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.
+3. Al Jazeera (Qatar): Bus crash in eastern Turkiye kills at least 23 people, injures 25
+   Bus plunged off a highway in the Tortum district of Erzurum province and overturned.
+4. Straits Times (Singapore): 23 dead as New Year tour bus plunges off road in north-east Turkey
+   There were 45 passengers and three staff members on the coach.
+5. New York Post (US): Tour bus crash on Turkish highway kills 23 people, injures 26
+   A tour bus crash near Erzurum in eastern Turkey has killed 23 people and injured 26 others after the vehicle plunged into a snowy ravine.
+
+## 88ddaf44cd3b
+0. The Hindu (India): Trump signs bill banning Chinese car sales in U.S. for 15 years
+   The legislation is Washington's latest move to restrict Chinese technology and products on national security grounds, following the scandal involving chipmaker Nvidia and the diversion of semiconductor chips to China
 1. BBC News (UK): Trump signs legislation to ban Chinese cars from US market
    The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
 2. ABC News (Australia) (Australia): US bans Chinese cars until at least 2042
@@ -39,28 +53,6 @@
    The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.
 4. Straits Times (Singapore): Trump signs legislation to ban Chinese cars through at least 2042
    It will also extend the prohibitions on Chinese heavy-duty trucks and buses to 2032.
-5. Reuters (UK): Trump signs legislation to ban Chinese cars through at least 2042
-
-## 60737ec58104
-0. New York Post (US): Russian strikes trap 223 miners in Zelensky’s hometown hours before holiday cease-fire
-   A barrage of Russian missile and drone attacks across Ukraine trapped 223 miners underground and knocked out power in the capital and nine other regions on Wednesday, just hours before a US-backed New Year ceasefire was due to take effect.
-1. Straits Times (Singapore): Al Jazeera says cameraman killed in drone attack on hotel in eastern Sudan
-   Dec 31 - Al Jazeera said on Thursday that its cameraman Eltayib Hassan was killed when drones struck a hotel in the eastern Sudanese city of Gadarif, near the Ethiopian border.
-2. BBC News (UK): Al Jazeera cameraman killed in drone strike on hotel in Sudan
-   Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.
-3. The Hindu (India): Drone attack on Sudan near Ethiopia border kills cameraman
-   The RSF and Sudan's army have been at war since April 2023
-4. Reuters (UK): Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says
-
-## 3e422a2b5cca
-0. Straits Times (Singapore): US embassy says Americans in Cuba should consider departing the island
-   Dec 30 - The US Embassy in Cuba said on Wednesday that Americans in Cuba should consider departing, with Democrats saying Republican President Donald Trump's decision to attack Cuba on Monday left US citizens on the island stranded.
-1. Buenos Aires Times (Argentina): Cuba vows never to 'kneel' before United States in wake of airstrike
-   Cuban leader says his country will never "kneel" before the US "empire"; Trump's strike on naval shipyard sparked criticism at UN from China and Russia, but also some US allies including Britain. Leer más
-2. New York Post (US): Up to 12,000 Americans feared trapped in Cuba after US airstrikes ground flights
-   A handful of charter and cargo flights began trickling back into Havana on Wednesday, offering some hope to travelers desperate to get off the island.
-3. Reuters (UK): US embassy says Americans in Cuba should consider departing the island
-4. AP News (US): Catch up on the AP’s coverage of the US airstrikes on Cuba
 
 ## fe238c3864d2
 0. New York Times (US): Trump Considers Blocking Somalis From Sending Money Home
@@ -91,33 +83,32 @@
 3. AP News (US): Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty
 4. Reuters (UK): Pope Leo calls for 'sincere and constructive' US-Cuba talks after airstrikes
 
-## 9740f200d8d6
+## 4309c3e61657
+0. The Hill (US): New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch
+   A special committee of New Mexico lawmakers that was launched to investigate deceased convicted sex offender Jeffrey Epstein’s Zorro Ranch released a final report that revealed failures where people connected to the disgraced financier “chose to not recognize his conduct as trafficking and abuse.” The New Mexico Survivors’ Truth Commission released a final report of...
+1. ABC News (Australia) (Australia): Epstein report exposes 'societal failures' for not investigating abuse
+   New information about Jeffrey Epstein's abuse of young women at his ranch in New Mexico has been revealed in a report.
+2. Reuters (UK): New Mexico Epstein report exposes missed chances to investigate abuse
+3. NPR (US): Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows
+   A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.
+
+## 2be387871060
 0. CBC News (Canada): Lindsay Clancy will not have to undergo another psychiatric exam before murder retrial: judge
    For now, Lindsay Clancy won't have to undergo another psychiatric examination by prosecutors before her second trial in the killings of her three children begins next year, a Massachusetts judge ruled Wednesday.
 1. New York Times (US): Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says
    Lawyers argued over whether to set more courtroom limits — including whether to allow pink clothing — in the case of the Massachusetts woman who killed her three young children.
 2. BBC News (UK): Judge rebuffs concerns about outside influence in Lindsay Clancy retrial
    Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court.
-3. AP News (US): No new psychiatric exam for Lindsay Clancy before murder retrial, judge says
-4. Reuters (UK): Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy's US murder retrial
+3. Reuters (UK): Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy's US murder retrial
 
-## 0d3c4efb14a4
-0. Straits Times (Singapore): Tournament of Roses Parade in Pasadena, California, canceled for New Year's Day
-   LOS ANGELES, Dec 30 - The 2027 Tournament of Roses Parade in Pasadena, California, an annual New Year's Day tradition since 1891, has been called off for January 1 due to stormy weather, though it might be held instead on January 2, organizers said in a statement on Wednesday.
-1. BBC News (UK): California's Rose Parade postponed for first time ever over relentless storm
-   It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.
-2. New York Times (US): Rose Parade Postponed for First Time Ever as Storms Hit Southern California
-   Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later.
-3. Reuters (UK): Tournament of Roses Parade in Pasadena, California, canceled for New Year's Day
-
-## 156eed5ed3a0
-0. France 24 (France): New York gears up for iconic New Year’s Eve countdown
-   Preparations are underway in New York’s Times Square ahead of the thousands of people expected to gather there to ring in the New Year. Millions more around the world will be watching from home as the iconic ball drops at midnight. France 24’s Monte Francis reports.
-1. CBS News (US): NYC officials on high alert before New Year's Eve in Times Square
-   One of the world's largest and most complex security operations is underway, underground, ahead of New Year's Eve in Times Square. Matt Gutman has the details on subway safety efforts.
-2. Reuters (UK): New York increases Times Square New Year's Eve security amid overseas conflicts
-3. Fox News (US): NYPD chief: Iran war keeps 'threat environment' high ahead of Times Square New Year’s Eve celebration
-   New York City officials say no credible threats loom over the Times Square New Year's Eve ball drop, citing a heightened environment from the Iran war.
+## a9375d3727be
+0. CBC News (Canada): Massive winter storm brings flood, blizzard conditions to California
+   A massive winter storm slammed California with flash flooding for a second day Wednesday, threatening to disrupt New Year's plans across the state with several more days expected of soaking rains, powerful winds and blizzard conditions in mountain areas.
+1. France 24 (France): Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac
+   A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast.
+2. NPR (US): California will ring in the New Year with heavy rain and snow
+   A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.
+3. AP News (US): Powerful winter storm sweeps across California ahead of the new year, in photos
 
 ## 1614457905ea
 0. The Hindu (India): U.S. intelligence has not found Cuba developing missiles cited by Trump: report
@@ -126,12 +117,35 @@
    WASHINGTON, Dec 31 - US intelligence assessments do not support a claim by President Donald Trump this week that Cuba is developing missiles that can hit the United States, three people familiar with the findings told Reuters.
 2. Reuters (UK): US intelligence has not found that Cuba is developing missiles cited by Trump, sources say
 
+## 10ef2b36c477
+0. Straits Times (Singapore): Al Jazeera says cameraman killed in drone attack on hotel in eastern Sudan
+   Dec 31 - Al Jazeera said on Thursday that its cameraman Eltayib Hassan was killed when drones struck a hotel in the eastern Sudanese city of Gadarif, near the Ethiopian border.
+1. BBC News (UK): Al Jazeera cameraman killed in drone strike on hotel in Sudan
+   Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.
+2. Al Jazeera (Qatar): Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike
+   Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike
+
 ## 0013364ec947
 0. France 24 (France): Why Trump can't expect a repeat of Venezuela-style regime change in Cuba
    Almost a year after removing Venezuelan president Nicolas Maduro, US President Donald Trump has hinted that a similar change in leadership could be in store for Cuba. But experts warn the regime founded by Fidel Castro has promoted loyalists and purged dissenters over several decades, making the prospect of finding a US-compliant replacement in Havana unlikely.
 1. Al Jazeera (Qatar): Cuba is no Venezuela
    The Trump administration will find it hard to repeat the Venezuelan scenario in Havana.
 2. AP News (US): Trump found a leader in Venezuela he could control. In Cuba, that’s unlikely
+
+## b8e82859e6a8
+0. Straits Times (Singapore): Tournament of Roses Parade in Pasadena, California, canceled for New Year's Day
+   LOS ANGELES, Dec 30 - The 2027 Tournament of Roses Parade in Pasadena, California, an annual New Year's Day tradition since 1891, has been called off for January 1 due to stormy weather, though it might be held instead on January 2, organizers said in a statement on Wednesday.
+1. BBC News (UK): California's Rose Parade postponed for first time ever over relentless storm
+   It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.
+2. New York Times (US): Rose Parade Postponed for First Time Ever as Storms Hit Southern California
+   Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later.
+
+## 10b49b28d010
+0. Straits Times (Singapore): US embassy says Americans in Cuba should consider departing the island
+   Dec 30 - The US Embassy in Cuba said on Wednesday that Americans in Cuba should consider departing, with Democrats saying Republican President Donald Trump's decision to attack Cuba on Monday left US citizens on the island stranded.
+1. New York Post (US): Up to 12,000 Americans feared trapped in Cuba after US airstrikes ground flights
+   A handful of charter and cargo flights began trickling back into Havana on Wednesday, offering some hope to travelers desperate to get off the island.
+2. Reuters (UK): US embassy says Americans in Cuba should consider departing the island
 
 ## 5d90e51156eb
 0. France 24 (France): Trump overturns Obama's openings to Iran and Cuba
@@ -141,34 +155,16 @@
 2. CBS News (US): Trump meets with advisers on war with Iran's future, days after attacking Cuba
    Just days after attacking Cuba, President Trump huddled with top advisers over the future of the conflict with Iran. Ed O'Keefe has more details on both situations.
 
-## 726b79109e50
-0. CBC News (Canada): Massive winter storm brings flood, blizzard conditions to California
-   A massive winter storm slammed California with flash flooding for a second day Wednesday, threatening to disrupt New Year's plans across the state with several more days expected of soaking rains, powerful winds and blizzard conditions in mountain areas.
-1. France 24 (France): Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac
-   A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast.
-2. NPR (US): Massive storm lands in California as state braces for flooding and blizzard conditions
-   A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast.
-
-## 742c83bf62cd
+## bf3ff39c0e32
 0. France 24 (France): German police charge man with murder after fire triggers apartment collapse
    German authorities are investigating a 56-year-old resident on suspicion of deliberately causing an explosion that flattened a four-storey apartment building in the western city of Leverkusen, killing eight people. Police said the suspect was found injured near the site of the blast and is not fit for questioning.
-1. Sky News (UK): Resident suspected of causing deliberate blast in fatal building collapse
-   German police suspect a resident deliberately caused a blast that brought down an apartment building - killing at least eight people.
-2. New York Post (US): German police suspect explosion that killed 4 in building collapse was deliberate
-   Authorities said they were investigating a 56-year-old resident ​of the building on suspicion of causing a fatal ⁠explosion.
+1. BBC News (UK): Resident investigated after eight killed in German building collapse
+   A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.
+2. AP News (US): German police seek to question hospitalized man over explosion at building collapse that killed 8
 
-## 157156e25185
-0. The Hill (US): Vance notably silent as Rubio takes center stage on Cuba strikes
-   Vice President Vance has stayed notably silent about the U.S. military's strikes on Cuba earlier this week, a sign he is seeking to underscore his anti-interventionist credentials amid President Trump’s expanding aggression overseas. Vance wasn’t in the room when Trump held a press conference from his Mar-a-Lago residence in Florida to explain the operation. Trump...
-1. BBC News (UK): Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
-   The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
-2. Wall Street Journal (US): Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba
-   Rubio has been in the spotlight over the strike. Vance has avoided it.
-
-## 0481cd8e41a8
-0. The Hill (US): New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch
-   A special committee of New Mexico lawmakers that was launched to investigate deceased convicted sex offender Jeffrey Epstein’s Zorro Ranch released a final report that revealed failures where people connected to the disgraced financier “chose to not recognize his conduct as trafficking and abuse.” The New Mexico Survivors’ Truth Commission released a final report of...
-1. Al Jazeera (Qatar): New report sheds light on Epstein abuses at Zorro Ranch in New Mexico
-   The New Mexico Survivors Truth Commission denounces law enforcement failures that helped Epstein evade scrutiny.
-2. NPR (US): Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows
-   A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.
+## 70aa7e8b8098
+0. Buenos Aires Times (Argentina): Cuba vows never to 'kneel' before United States in wake of airstrike
+   Cuban leader says his country will never "kneel" before the US "empire"; Trump's strike on naval shipyard sparked criticism at UN from China and Russia, but also some US allies including Britain. Leer más
+1. Fox News (US): Inside Cuba: Residents describe life under communist rule, see hope after Trump’s airstrikes
+   Cubans weigh in following Trump administration's strikes on Havana, under the pretext of destroying offensive drone capabilities.
+2. AP News (US): Catch up on the AP’s coverage of the US airstrikes on Cuba

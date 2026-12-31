@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T19:09:15.755Z",
+ "generatedAt": "2026-12-31T21:56:08.293Z",
  "stories": [
   {
-   "id": "8527781563d5",
+   "id": "db56b52c6fb0",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -15,18 +15,10 @@
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/video/20261231-cuba-strikes-trump-s-military-action-faces-backlash-at-home",
-     "title": "Cuba strikes: Trump's military action faces backlash at home",
+     "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
+     "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
      "bias": "unrated",
-     "lead": "Donald Trump has formally notified Congress of the strikes on Cuba, describing them as limited, measured and planned. But Monday's attacks remain highly controversial and unpopular, both in Cuba and in the United States. Holding signs reading “Hands off Cuba” and “No war on Cuba”, protesters took to the streets across the US to voice their anger and concern over Trump's strikes on the island."
-    },
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/",
-     "title": "Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes",
-     "bias": "center",
-     "lead": "Conservative commentator Tucker Carlson bashed Defense Secretary Pete Hegseth over new reports indicating President Trump is weighing a renewed round of military strikes against Iran. “The United States is once again on the brink of carrying out another wave of attacks on Iran,” Carlson wrote in a lengthy Wednesday afternoon post on the social platform..."
+     "lead": "Iran's top diplomat on Thursday warned Tehran was \"loaded and locked\" after reports that US President Donald Trump was considering a fresh wave of attacks against the country. Foreign Minister Abbas Araghchi said Iran, which fired thousands of drones and missiles at America's Gulf allies in the early weeks of the war, would respond to any new strikes. FRANCE 24's International Affairs Editor Roche…"
     },
     {
      "name": "CBC News",
@@ -51,19 +43,80 @@
      "title": "Watch: On the ground in Cuba after US strikes",
      "bias": "center",
      "lead": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike",
+     "title": "Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
+     "bias": "right",
+     "lead": "Cuban President Miguel Díaz-Canel activated Havana's territorial defense system after U.S. strikes hit the Port of Havana, vowing to resist aggression."
     }
    ]
   },
   {
-   "id": "5ae8c93c3848",
+   "id": "fee4354efbd7",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
+     "title": "Fireworks in Australia and New Zealand, as the world welcomes 2027",
+     "bias": "unrated",
+     "lead": "Auckland in New Zealand and Sydney in Australia welcomed 2027 with spectacular fireworks on Thursday, kicking off New Year’s celebrations around the globe amid heightened security and hopes for a more peaceful year. Auckland rang in the New Year with fireworks around its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbour fireworks display amid heightened security following Aus…"
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/31/world-news/auckland-sydney-first-major-cities-to-welcome-2027-as-fireworks-light-up-the-sky/",
+     "title": "Auckland, Sydney first major cities to welcome 2027 as fireworks light up the sky",
+     "bias": "lean-right",
+     "lead": "Auckland rang in the New Year with spectacular fireworks around its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display amid heightened security following Australia’s worst mass shooting in decades last year."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities",
+     "title": "The world ushers in 2027 with fireworks and festivities",
+     "bias": "unrated",
+     "lead": "From the first countdowns in the Pacific to the last parties in the Americas, crowds around the world brought in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in 2027."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846",
+     "title": "The world welcomes in 2027 with fireworks and celebrations",
+     "bias": "unrated",
+     "lead": "From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+     "title": "Cities across the world are welcoming 2027",
+     "bias": "lean-left",
+     "lead": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/world-sees-in-2027-with-hopes-and-reflection",
+     "title": "World sees in 2027 with hopes and reflection",
+     "bias": "unrated",
+     "lead": "2026 was a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters."
+    }
+   ]
+  },
+  {
+   "id": "e97e4316cb69",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
-     "title": "Russia-Ukraine New Year's truce appears to hold",
+     "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+     "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
      "bias": "unrated",
-     "lead": "A US-brokered, 48-hour New Year ceasefire between Russia and Ukraine began late Wednesday, after Moscow and Kyiv accused each other of deadly strikes that killed more than 20 people. The ceasefire began at 2101 GMT and will last until the same time on January 1, according to the Russian and Ukrainian militaries. Moscow and Kyiv traded accusations of deadly strikes in the run-up to the ceasefire. F…"
+     "lead": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding despite reports of a deadly drone strike in Ukraine's Kharkiv."
     },
     {
      "name": "CBC News",
@@ -85,7 +138,7 @@
      "name": "Sky News",
      "country": "UK",
      "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
-     "title": "New Year ceasefire between Russia and Ukraine takes effect",
+     "title": "New Year ceasefire between Russia and Ukraine takes effect - but violations reported",
      "bias": "unrated",
      "lead": "A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two warring countries exchanged prisoners of war (POWs) for the second time in two days."
     },
@@ -98,17 +151,70 @@
      "lead": "Russia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces"
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/russia-accuses-ukraine-of-violating-new-year-truce-as-700-pows-are-exchanged",
-     "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
-     "bias": "unrated",
-     "lead": "Ukraine said a Russian drone attack hit a civilian vehicle in the eastern city of Kharkiv, killing the driver."
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+     "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+     "bias": "lean-left",
+     "lead": "Ukraine's military says three people killed while Russia reports a reduction in fighting along the front line."
     }
    ]
   },
   {
-   "id": "8a52a83740be",
+   "id": "c08c086f7818",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
+     "title": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
+     "bias": "unrated",
+     "lead": "In a flurry of year-end moves this week, US President Donald Trump signed two key bills targeting China and imposed a fresh tariff on refined copper imports, as he seeks to protect America’s domestic industries. Marking one of the biggest shake-ups to American automotive policy in ‌decades, Trump signed a bill into law on Wednesday that bans Chinese carmakers from the United States until at least …"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
+     "title": "Trump signs bill banning Chinese car sales in US for 15 years",
+     "bias": "unrated",
+     "lead": "US President Donald Trump has signed legislation banning the sale of Chinese automobiles in the United States until at least 2042, the White House said Thursday, drawing strong criticism from Beijing."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+     "title": "What's in the chip bill that Trump says he won't sign?",
+     "bias": "lean-left",
+     "lead": "The Export Controls Modernization Act, which is set to become law on Friday, aims to stop top-end chips from reaching China and other U.S. rivals."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
+     "title": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
+     "bias": "unrated",
+     "lead": "India’s copper exports to the U.S. are relatively small, and refined copper makes up less than 0.5% of that amount"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+     "title": "Why has the US banned Chinese cars?",
+     "bias": "center",
+     "lead": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+     "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+     "bias": "lean-left",
+     "lead": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042."
+    }
+   ]
+  },
+  {
+   "id": "9dfcb76be4de",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -132,7 +238,7 @@
      "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
      "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
      "bias": "unrated",
-     "lead": "At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported on Thursday when survivors managed to reach a network signal and seek help, Indian authorities said."
+     "lead": "At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported on Thursday, when survivors managed to reach a network signal and seek help, Indian authorities said."
     },
     {
      "name": "NPR",
@@ -143,131 +249,25 @@
      "lead": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
     },
     {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572",
-     "title": "At least 65 feared dead after avalanche hits Indian Kashmir valley",
-     "bias": "unrated",
-     "lead": "Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-     "title": "Dozens killed after avalanche buries village in Kashmir",
-     "bias": "lean-left",
-     "lead": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley."
-    }
-   ]
-  },
-  {
-   "id": "64d5be22dc29",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
-     "title": "Fireworks in Australia and New Zealand, as the world welcomes 2027",
-     "bias": "unrated",
-     "lead": "Auckland in New Zealand and Sydney in Australia welcomed 2027 with spectacular fireworks on Thursday, kicking off New Year’s celebrations around the globe amid heightened security and hopes for a more peaceful year. Auckland rang in the New Year with fireworks around its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbour fireworks display amid heightened security following Aus…"
-    },
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6310089-donald-trump-mar-a-lago-club-new-years-eve-ticket-prices/",
-     "title": "How much are Mar-a-Lago members paying to ring in 2027 with Trump?",
-     "bias": "center",
-     "lead": "Spending New Year’s Eve with President Trump comes with a four-figure price tag — even for members of his exclusive Mar-a-Lago club in Palm Beach, Fla. Tickets to Thursday’s annual gala cost $1,450 for club members and $2,500 for their guests, according to the New York Post. Bringing two guests? That’s $6,450 before the 20..."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities",
-     "title": "The world ushers in 2027 with fireworks and festivities",
-     "bias": "unrated",
-     "lead": "From the first countdowns in the Pacific to the last parties in the Americas, crowds around the world are bringing in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in the new year."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-     "title": "New Year celebrations LIVE: World rings in 2027",
-     "bias": "unrated",
-     "lead": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
-     "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-     "bias": "lean-left",
-     "lead": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
-     "title": "World welcomes 2027 with fireworks and hopes for peace",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "16ed5cab42c7",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
-     "title": "Trump signs legislation banning Chinese cars through 2042",
-     "bias": "center",
-     "lead": "President Trump signed a bill Wednesday that would ban Chinese cars through at least 2042, after receiving bipartisan support in Congress to help the U.S. auto industry and protect national security. The Connected Vehicle Security Act of 2026 passed Congress with bipartisan support earlier this month. It bans the import, manufacture and sale of vehicles..."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
-     "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
-     "bias": "unrated",
-     "lead": "The legislation is Washington's latest move to restrict Chinese technology and products on national security grounds, following the scandal involving chipmaker Nvidia and the diversion of semiconductor chips to China"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
-     "title": "Trump signs bill banning Chinese car sales in US for 15 years",
-     "bias": "unrated",
-     "lead": "US President Donald Trump has signed legislation banning the sale of Chinese automobiles in the United States until at least 2042, the White House said Thursday, drawing strong criticism from Beijing."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260",
-     "title": "US bans Chinese cars until at least 2042",
-     "bias": "unrated",
-     "lead": "The US president, Donald Trump, has signed legislation banning the import and sale of Chinese cars for 15 years."
-    },
-    {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-     "title": "Why has the US banned Chinese cars?",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
      "bias": "center",
-     "lead": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+     "lead": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
     },
     {
-     "name": "CBS News",
+     "name": "New York Times",
      "country": "US",
-     "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
-     "title": "What's in the chip bill that Trump says he won't sign?",
+     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+     "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
      "bias": "lean-left",
-     "lead": "The Export Controls Modernization Act, which is set to become law on Friday, aims to stop top-end chips from reaching China and other U.S. rivals."
+     "lead": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community."
     }
    ]
   },
   {
-   "id": "21ea356b6510",
+   "id": "848cd231b845",
    "sources": [
     {
      "name": "CBC News",
@@ -310,70 +310,17 @@
      "lead": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope."
     },
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/23-dead-as-new-year-tour-bus-plunges-off-road-in-north-east-turkey",
-     "title": "23 dead as New Year tour bus plunges off road in north-east Turkey",
-     "bias": "unrated",
-     "lead": "There were 45 passengers and three staff members on the coach."
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/31/world-news/turkey-tour-bus-crash-leaves-23-dead-26-injured/",
+     "title": "Tour bus crash on Turkish highway kills 23 people, injures 26",
+     "bias": "lean-right",
+     "lead": "A tour bus crash near Erzurum in eastern Turkey has killed 23 people and injured 26 others after the vehicle plunged into a snowy ravine."
     }
    ]
   },
   {
-   "id": "f0af03df772f",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
-     "title": "Trump slaps 15% tariff on copper imports",
-     "bias": "unrated",
-     "lead": "US President Donald Trump has imposed a 15 per cent tariff on refined copper imports starting January 1, 2027, a move that sent copper prices soaring. Copper is a key component in electronics as well as the data centres powering the artificial intelligence boom, making it vital in the race to dominate the technology. The new tariff, announced by the White House late on Wednesday, takes effect from…"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
-     "title": "Trump hits refined copper imports with 15% import tariff",
-     "bias": "unrated",
-     "lead": "Dec 31 - President Donald Trump imposed a 15% tariff on refined copper imports starting January 1, sending global prices of the metal surging as the White House tries to reduce dependence on overseas supply and expand the domestic refining industry."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-     "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-     "bias": "lean-left",
-     "lead": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
-     "title": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
-     "bias": "unrated",
-     "lead": "India’s copper exports to the U.S. are relatively small, and refined copper makes up less than 0.5% of that amount"
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-     "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA?oc=5",
-     "title": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "093bb27a08f6",
+   "id": "a2458c5f5a20",
    "sources": [
     {
      "name": "CBC News",
@@ -406,19 +353,40 @@
      "title": "Judge rules Lindsay Clancy won't face another psychiatric evaluation ahead of retrial",
      "bias": "lean-left",
      "lead": "A Massachusetts judge ruled Lindsay Clancy will not undergo another psychiatric evaluation ahead of her retrial. Meg Oliver reports."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZklHQWw5bTFjbGxoZ2k2bFlLeXNJRl9oR1BCSW5PSUlUdU1yWGs2QnE4dFV6clBlenFoTTN2a3BSbk9mX2VORWhWUEVRaU9Xb3BxZHZfaXY2ZEpVMWZrel82U0tzR3JnMmIzejgtOU1QQUljcEpacXZnZFRudm40YTZUNVhpbm9WcVlFa3E5M3NNQTRNVkpTVHRRV3oyaXI2VVhTb3ZCRTlWbFdXR1d3NWZGNjlmUzhvUnBoMTZoTTFmUm5UR3c4MWJn?oc=5",
-     "title": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy's US murder retrial",
-     "bias": "center",
-     "lead": ""
     }
    ]
   },
   {
-   "id": "526964fe8a76",
+   "id": "53c0e1525eb6",
+   "sources": [
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/31/us-news/new-jersey-drivers-ring-in-2027-with-brutal-toll-hikes-at-bridges-and-tunnels-into-nyc-starting-jan-3/",
+     "title": "New Jersey drivers ring in 2027 with brutal toll hikes at bridges and tunnels into NYC starting Jan. 3",
+     "bias": "lean-right",
+     "lead": "New Jersey commuters driving into New York City will kick off the new year with lighter wallets as tolls at all six major crossings are set to jump over 9% this weekend."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+     "title": "New Year celebrations LIVE: India rings in 2027",
+     "bias": "unrated",
+     "lead": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2027-01-01/new-year-new-ai-social-media-wage-laws-in-force/107371486",
+     "title": "UK's 'generational' smoking ban amid a raft of new rules to ring in 2027",
+     "bias": "unrated",
+     "lead": "Countries around the world are introducing a range of new laws from today, from restrictions on social media to a ban on hidden car doorhandles."
+    }
+   ]
+  },
+  {
+   "id": "2864d276a4fe",
    "sources": [
     {
      "name": "New York Times",
@@ -426,15 +394,7 @@
      "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
      "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
      "bias": "lean-left",
-     "lead": "The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-     "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-     "bias": "lean-left",
-     "lead": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,"
+     "lead": "Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries."
     },
     {
      "name": "BBC News",
@@ -443,6 +403,101 @@
      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
      "bias": "center",
      "lead": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+     "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+     "bias": "lean-left",
+     "lead": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman"
+    }
+   ]
+  },
+  {
+   "id": "59c8f39665d2",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3380001/frances-macron-defends-his-record-last-new-year-speech-history-shall-judge",
+     "title": "France’s Macron defends his record in last New Year speech: ‘history shall judge’",
+     "bias": "unrated",
+     "lead": "French President Emmanuel Macron said on Thursday history would judge his ⁠presidency, using his final New Year’s ⁠speech to analyse 10 years marked ⁠by some wins and even more setbacks. “Time shall pass, history shall judge,” Macron told French citizens in his 10th and final new year speech. “Each day, I have tried to keep the commitments I made to you.” Macron was elected in 2017 as a fresh-face…"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/history-shall-judge-macron-defends-his-record-in-last-new-year-speech",
+     "title": "'History shall judge': Macron defends his record in last New Year speech",
+     "bias": "unrated",
+     "lead": "PARIS, Dec 31 - French President Emmanuel Macron said on Thursday history would judge his presidency, using his final New Year’s speech to analyse 10 years marked by some wins and even more setbacks."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
+     "title": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
+     "bias": "unrated",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "301580e1ea41",
+   "sources": [
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+     "bias": "unrated",
+     "lead": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece",
+     "title": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
+     "bias": "unrated",
+     "lead": "A total of 23 terrorists were neutralised by the forces in the retaliatory action during the fierce clash, it said"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+     "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+     "bias": "lean-left",
+     "lead": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says."
+    }
+   ]
+  },
+  {
+   "id": "2d8b1ee4be44",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/california-storm-snow-flood-9.7477861?cmp=rss",
+     "title": "Flood, avalanche warnings posted as California braces for year-end storms",
+     "bias": "unrated",
+     "lead": "Los Angeles cancelled its main New Year's Eve celebration, and northern California ski resorts closed their lifts and slopes as a powerful, multi-day El Nino-fuelled storm system drenched the state and unleashed blizzards in the Sierra Nevada mountains."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/video/californians-brace-for-severe-flooding-heading-into-the-new-year/",
+     "title": "Californians brace for severe flooding heading into the new year",
+     "bias": "lean-left",
+     "lead": "Severe storms on the West Coast have triggered flash flood warnings across California and led to a postponement of the state's annual Rose Parade. Carter Evans reports."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdGTjJ5R1pTLUpISFFLUGIydy12dlpGSktfT3VLUWt2VERIU25UWGVPTm1hMGN5QXp0M2p1dmRhRWt0R1lQYjhMdFBBYnVDVC1fNlh2dXlZVVFKTERGVGVfMmRQSWJRVURnemwwemZ5VkkyMXdlQXJjc0l4a3hycDd5VkhTYU9Sb3drRWswck9udXY4bHE3NjBGdWFoOUlDZ1Qyb1JWQmdjV08td3NzNDM5cnpPMmpONjJmai0wSUs3TUc1Zmc2THVR?oc=5",
+     "title": "Flood, avalanche warnings posted as California braces for year-end storms",
+     "bias": "center",
+     "lead": ""
     }
    ]
   },
@@ -476,142 +531,68 @@
    ]
   },
   {
-   "id": "805e8e516bef",
+   "id": "7fa3046858c5",
    "sources": [
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/trumps-cuba-strikes-open-new-chapter-with-no-clear-endgame",
-     "title": "Trump's Cuba strikes open new chapter with no clear endgame",
-     "bias": "unrated",
-     "lead": "WASHINGTON, Dec 31 - President Donald Trump declared this week that \\\"Phase One\\\" of the US military operation against Cuba was only the beginning. But what comes next is far less clear, with few attractive options for forcing political change in Havana."
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "After US airstrikes, an uneasy calm in Havana",
-     "bias": "unrated",
-     "lead": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?"
-    },
-    {
-     "name": "Reuters",
+     "name": "BBC News",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5",
-     "title": "Trump's Cuba strikes open new chapter with no clear endgame",
+     "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+     "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
      "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "39d7d9974277",
-   "sources": [
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
-     "title": "A Trump-friendly planning panel is voting on his D.C. projects. It could take days",
-     "bias": "lean-left",
-     "lead": "D.C. officials sued to try to stop the unusual special meeting, which the commission says could last until Sunday morning. That's the day Democrats take over Congress and gain seats on the commission."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/key-panel-set-to-approve-trumps-washington-projects-days-before-democrats-take-over-congress",
-     "title": "Key panel set to approve Trump’s Washington projects days before Democrats take over Congress",
-     "bias": "unrated",
-     "lead": "The Democratic majority could change the board’s make-up and obstruct a number of the projects."
+     "lead": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history."
     },
     {
      "name": "New York Times",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-     "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
+     "url": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html",
+     "title": "Rose Parade Will Proceed Saturday, One Day Late",
      "bias": "lean-left",
-     "lead": "The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress."
+     "lead": "The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses/",
+     "title": "Postponed Rose Parade will take place Saturday, officials say",
+     "bias": "lean-left",
+     "lead": "\"On Saturday, January 2nd at 8 a.m., we will welcome the world to Pasadena and welcome Pasadena to the world,\" Terry Madigan, Tournament of Roses President, said."
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWVXRlZpdmlpUi1waFpwd3ZQTWYwdjBFTFpEVjJyTlpvVXR4WExBakt3cWNyZzdtN2tONllQOE9aWUlCb3A5WFVQaUo3TFdaRU9hODlnbER1bVpHdmhzRlBLbmM3ZXlmLUtUSTRjSjVpTHkyVUJlSmxpZ1I2MzQ1N25yZzVicmNXN21zVW1tTVZud1VKS0hncVlXZFE?oc=5",
-     "title": "Key panel set to approve Trump's Washington projects days before Democrats take over Congress",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUTRvTmtZU2dZbVRTV3dwQllDX29yemZwczZYZG5rN2FOZnZVXzdMMWxQcVBEMnBWZDhGY2ZNSGxQTzh3clpRQ2tqaF9XY2lQbDd1TlBvVnBVdGtGRTlGeFJiMlV0UXR3QkMxaGZDVmhveU00U1l1akk5OUdrc25iTlFUTHJ5Q2pKczlEWklfdHhzR215UVFlNF9Oaw?oc=5",
+     "title": "Rose Parade will go ahead Saturday after historic delay, officials say",
      "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "45b7d64b0e23",
+   "id": "6a6bbcd64b27",
    "sources": [
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/policy/international/6309840-trump-signs-somalia-remittance-ban/",
-     "title": "Trump bans money transfers to Somalia in latest crackdown",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/trump-says-he-was-briefed-on-israeli-intelligence-that-cuban-drones-could-target-florida-estate-nbc",
+     "title": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
+     "bias": "unrated",
+     "lead": "Dec 31 - US President Donald Trump told NBC News on Thursday that he was briefed on Israeli intelligence that drones from Cuba could target his estate in southern Florida, but downplayed potential danger."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump says US working to get stranded Americans out of Cuba",
      "bias": "center",
-     "lead": "President Trump on Wednesday signed an executive order banning money transfers from the U.S. to Somalia, citing national security concerns despite warnings that the move could threaten a financial lifeline for families in the East African nation. The directive, which builds on a national emergency first declared by former President Obama in 2010, bars direct..."
+     "lead": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
-     "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdFlfMjV1MWFzS09CbUFtQnZWT2FxTm1LcW8zN3pBalg2NmpiOVpMOHExNDdYUHZFWHhjbXN2dWZXY2M5TXFjRXdnZlVUSnptdUQtUGZtZEo4NlprNklBUU1tdzdRMkZLU0M2N3FvSGlRSzM0N1I5MVptY2laWEZNVnU2QlVidUU?oc=5",
+     "title": "PODCAST: Cuba, Israeli intelligence and a holy Chow",
      "bias": "center",
      "lead": ""
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/",
-     "title": "Trump bans U.S. money transfers to Somalia with executive order",
-     "bias": "lean-left",
-     "lead": "President Trump on Wednesday issued an executive order banning money transfers from the United States to Somalia, a move he signaled​ earlier this week."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
-     "title": "Trump Considers Blocking Somalis From Sending Money Home",
-     "bias": "lean-left",
-     "lead": "President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists."
-    }
-   ]
-  },
-  {
-   "id": "c8f914e75a9a",
-   "sources": [
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/nypd-chief-iran-war-keeps-threat-environment-high-ahead-times-square-new-years-eve-celebration",
-     "title": "NYPD chief: Iran war keeps 'threat environment' high ahead of Times Square New Year’s Eve celebration",
-     "bias": "right",
-     "lead": "New York City officials say no credible threats loom over the Times Square New Year's Eve ball drop, citing a heightened environment from the Iran war."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
-     "title": "New York increases Times Square New Year's Eve security amid overseas conflicts",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/nypd-steps-up-security-for-times-square-new-years-eve-ball-drop/",
-     "title": "NYPD steps up security for Times Square New Year's Eve ball drop",
-     "bias": "lean-left",
-     "lead": "The NYPD has bolstered its security measures ahead of New Year's Eve celebrations in Times Square. Sam Vinograd reports."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/31/us-news/bundled-up-nye-revelers-go-to-extreme-lengths-for-ball-drop/",
-     "title": "Electric gloves, thermal layers, diapers — oh my! The extremes NYE revelers go to for Times Square ball drop",
-     "bias": "lean-right",
-     "lead": "For cold lang syne."
     }
    ]
   },
@@ -645,89 +626,60 @@
    ]
   },
   {
-   "id": "307d47edf573",
+   "id": "40795f06eaf1",
    "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261231-un-mandate-in-lebanon-ends-peacekeeing-forces-to-withdraw-after-nearly-50-years",
-     "title": "UN mandate in Lebanon ends: Peacekeeping forces to withdraw after nearly 50 years",
-     "bias": "unrated",
-     "lead": "UN Secretary-General Antonio Guterres praised the work of the United Nations Interim Force in Lebanon (UNIFIL) on Wednesday, saying the peacekeeping mission had \"saved countless lives\" ahead of its mandate expiration Thursday. UNIFIL has around 7,500 personnel and a total of 72 countries have contributed to the force which was deployed in 1978 to act as a buffer with Israel."
-    },
     {
      "name": "Fox News",
      "country": "US",
-     "url": "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later",
-     "title": "Peacekeeping mission ends on New Year’s Eve with terrorists still armed half a century later",
+     "url": "https://www.foxnews.com/politics/nypd-chief-iran-war-keeps-threat-environment-high-ahead-times-square-new-years-eve-celebration",
+     "title": "NYPD chief: Iran war keeps 'threat environment' high ahead of Times Square New Year’s Eve celebration",
      "bias": "right",
-     "lead": "Israel's military opposes any United Nations successor force in southern Lebanon, saying decades of international intervention failed to disarm Hezbollah."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3k3di14TkdvNXlzVF9WSThTMVA4eE81V0lGLVhqNkVLVGRCajFkaEdYRkhJb1QxZ1RJNEFROE5JZExTZ2VWVGFDSVlXbE1nU2tsZEd5VWd3Z05rRzlQZ1RpMGtjWVJEUDh6NnNiLWtQQVdRajlRQi1ucml2TW8wYm1tTDFrc241UmNueEloNjVBVjZHejlvZHlDYnIydzM1T3Zn?oc=5",
-     "title": "UN peacekeeping mandate in Lebanon ends, and other Mideast news",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "012c73c2155b",
-   "sources": [
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/",
-     "title": "American Airlines resumes flights over most of Cuban airspace",
-     "bias": "lean-left",
-     "lead": "Although American Airlines is again flying over Cuba after U.S. military strikes in Havana, flights to and from the island nation remain suspended until Jan. 2, 2027."
+     "lead": "New York City officials say no credible threats loom over the Times Square New Year's Eve ball drop, citing a heightened environment from the Iran war."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXpEOU1CdW9XYUpYZkpSRE1JaHVyLXhHNjVCY1R3eFB2ME53elpqY3FTVUZSOFJmQUNOMWRRR21aLUVKTDRUZlUtVUJDX3ZHM0RuUW9Ya2s5d19nSlc2MGMtUnRnWjlZZnJwV2o3OTFZa3UwWVcydC1rTDZDSF92ZzNhMlg1NTlvbURZQy1rTlJBb1RRX09adUtIRjdrSG83eTFPYWVaRjRDRXM3?oc=5",
-     "title": "US embassy says Americans in Cuba should consider departing the island",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
+     "title": "New York increases Times Square New Year's Eve security amid overseas conflicts",
      "bias": "center",
      "lead": ""
     },
     {
-     "name": "New York Post",
+     "name": "CBS News",
      "country": "US",
-     "url": "https://nypost.com/2026/12/30/world-news/up-to-12000-americans-feared-trapped-in-cuba-after-us-airstrikes-ground-flights/",
-     "title": "Up to 12,000 Americans feared trapped in Cuba after US airstrikes ground flights",
-     "bias": "lean-right",
-     "lead": "A handful of charter and cargo flights began trickling back into Havana on Wednesday, offering some hope to travelers desperate to get off the island."
+     "url": "https://www.cbsnews.com/video/nypd-steps-up-security-for-times-square-new-years-eve-ball-drop/",
+     "title": "NYPD steps up security for Times Square New Year's Eve ball drop",
+     "bias": "lean-left",
+     "lead": "The NYPD has bolstered its security measures ahead of New Year's Eve celebrations in Times Square. Sam Vinograd reports."
     }
    ]
   },
   {
-   "id": "cecc3389f328",
+   "id": "f589752c6231",
    "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
-     "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
-     "bias": "unrated",
-     "lead": "Urgent talks between the United States and Cuba are needed following U.S. airstrikes on the island, ‌Pope Leo said during a weekly general audience at the Vatican in Rome on Wednesday, urging both sides to avoid steps that could ​further aggravate the situation."
-    },
     {
      "name": "CBS News",
      "country": "US",
-     "url": "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/",
-     "title": "Pope calls for talks between Cuba and U.S.",
+     "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/",
+     "title": "Trump bans U.S. money transfers to Somalia with executive order",
      "bias": "lean-left",
-     "lead": "\"The welfare of the Cuban people must be at the center of all considerations and must guide every decision,\" Pope Leo XIV said."
+     "lead": "President Trump on Wednesday issued an executive order banning money transfers from the United States to Somalia, a move he signaled​ earlier this week."
     },
     {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU1l3ZXl5UHdQNWlVLS1nZEFSUjFnUkMtcklDOVhIdzRrMFppTVA4YTRZbVNwazBBRTZmLU5TdVd3ZkZNaHpIanR2WUI1YmVXM045Wk9jakhRZ1JKbElMTnJNYnVWS1c5NFpHUU5aSm5VTDNBWG56M1Z4Z0d6Mk4yNHY2SXNYak0?oc=5",
-     "title": "Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty",
-     "bias": "lean-left",
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
+     "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline",
+     "bias": "center",
      "lead": ""
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+     "title": "Trump Considers Blocking Somalis From Sending Money Home",
+     "bias": "lean-left",
+     "lead": "President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists."
     }
    ]
   }

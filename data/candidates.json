@@ -1,61 +1,8 @@
 {
- "generatedAt": "2027-01-01T07:39:53.375Z",
+ "generatedAt": "2027-01-01T10:08:30.771Z",
  "stories": [
   {
-   "id": "ff6349fb6fcc",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
-     "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
-     "bias": "unrated",
-     "lead": "Iran's top diplomat on Thursday warned Tehran was \"loaded and locked\" after reports that US President Donald Trump was considering a fresh wave of attacks against the country. Foreign Minister Abbas Araghchi said Iran, which fired thousands of drones and missiles at America's Gulf allies in the early weeks of the war, would respond to any new strikes. FRANCE 24's International Affairs Editor Roche…"
-    },
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
-     "title": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
-     "bias": "center",
-     "lead": "President Trump said Thursday night there was “nothing imminent” planned for renewed military strikes against Iran but warned the country was \"misbehaving.\" “They’re misbehaving. They’re really misbehaving. Nothing imminent, but Iran is misbehaving,” Trump told NewsNation's Hannah Brandt, who asked if the Islamic Republic should expect more strikes. “Well, I wouldn’t tell you I was..."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890?cmp=rss",
-     "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes",
-     "bias": "unrated",
-     "lead": "Iran said on Thursday it was prepared for a return to all-out warfare as U.S. President Donald Trump's top security officials weighed their next steps in ‌a conflict that has engulfed the region, while Tehran also signaled a diplomatic effort involving regional powers."
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "African states condemn US strikes on Cuba",
-     "bias": "unrated",
-     "lead": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-     "bias": "center",
-     "lead": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece",
-     "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-     "bias": "unrated",
-     "lead": "Trump’s remarks followed combative statements from Tehran after media reports that Trump was considering fresh strikes"
-    }
-   ]
-  },
-  {
-   "id": "ac5d1b3b8beb",
+   "id": "c272139c7f62",
    "sources": [
     {
      "name": "CBC News",
@@ -74,41 +21,200 @@
      "lead": "Auckland rang in the New Year with spectacular fireworks around its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display amid heightened security following Australia’s worst mass shooting in decades last year."
     },
     {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+     "title": "New Year celebrations LIVE: World welcomes 2027 with hopes and reflection",
+     "bias": "unrated",
+     "lead": "The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters that brought misery for millions"
+    },
+    {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities",
+     "url": "https://www.france24.com/en/video/20270101-the-world-ushers-in-2027-with-fireworks-and-festivities",
      "title": "The world ushers in 2027 with fireworks and festivities",
      "bias": "unrated",
      "lead": "From the first countdowns in the Pacific to the last parties in the Americas, crowds around the world brought in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in 2027."
     },
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-     "title": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
-     "bias": "unrated",
-     "lead": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials"
-    },
-    {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
-     "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+     "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
      "bias": "lean-left",
-     "lead": "From the FIFA Women's World Cup to the World Athletics Championships, Al Jazeera picks the key tournaments to watch."
+     "lead": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show."
     },
     {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5",
-     "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
-     "bias": "center",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/questions-facing-5-world-leaders-in-2027",
+     "title": "Questions facing 5 world leaders in 2027",
+     "bias": "unrated",
      "lead": ""
     }
    ]
   },
   {
-   "id": "c9dc4815a370",
+   "id": "bafd794ddf26",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+     "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+     "bias": "unrated",
+     "lead": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding despite reports of a deadly drone strike in Ukraine's Kharkiv."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss",
+     "title": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
+     "bias": "unrated",
+     "lead": "Russia and Ukraine began a 48-hour ceasefire Thursday to mark the new year and swapped 700 more prisoners of war as part of the largest exchange since Moscow began its all-out invasion of its neighbour almost five years ago."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "bias": "lean-left",
+     "lead": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+     "title": "New Year ceasefire between Russia and Ukraine takes effect - but violations reported",
+     "bias": "unrated",
+     "lead": "A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two warring countries exchanged prisoners of war (POWs) for the second time in two days."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says",
+     "title": "Russia kills six in violation of ceasefire, Ukraine says",
+     "bias": "unrated",
+     "lead": "At least 4,681 drone attacks, 990 cases of shelling and 55 assault actions by Russia were registered over the truce period."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "bias": "center",
+     "lead": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
+    }
+   ]
+  },
+  {
+   "id": "4b59b0e7cc79",
+   "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
+     "title": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
+     "bias": "center",
+     "lead": "President Trump said Thursday night there was “nothing imminent” planned for renewed military strikes against Iran but warned the country was \"misbehaving.\" “They’re misbehaving. They’re really misbehaving. Nothing imminent, but Iran is misbehaving,” Trump told NewsNation's Hannah Brandt, who asked if the Islamic Republic should expect more strikes. “Well, I wouldn’t tell you I was..."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890?cmp=rss",
+     "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes",
+     "bias": "unrated",
+     "lead": "Iran said on Thursday it was prepared for a return to all-out warfare as U.S. President Donald Trump's top security officials weighed their next steps in ‌a conflict that has engulfed the region, while Tehran also signaled a diplomatic effort involving regional powers."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "bias": "center",
+     "lead": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece",
+     "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+     "bias": "unrated",
+     "lead": "Trump’s remarks followed combative statements from Tehran after media reports that Trump was considering fresh strikes"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/trump-says-no-attacks-imminent-but-iran-is-misbehaving",
+     "title": "Trump says no attacks imminent but Iran is ‘misbehaving’",
+     "bias": "unrated",
+     "lead": "Several media outlets have reported that Trump is considering a new wave of major air strikes against Iran."
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews",
+     "title": "Trump Is Considering New Strikes on Iran",
+     "bias": "center",
+     "lead": "The president and his advisers discussed the move after weeks of frustration over lack of diplomatic progress and continued Iranian attacks in the Strait of Hormuz."
+    }
+   ]
+  },
+  {
+   "id": "6c25b2fdce14",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
+     "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
+     "bias": "unrated",
+     "lead": "Rescuers were searching through thick layers of snow Friday for survivors and bodies, a day after authorities in Indian-controlled Kashmir said at least 65 people were feared dead in an avalanche that buried a remote Himalayan village. Indian Army teams were working alongside residents of neighbouring villages to search for survivors and assist in rescue operations, officials said. The figures rel…"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
+     "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
+     "bias": "unrated",
+     "lead": "At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported on Thursday, when survivors managed to reach a network signal and seek help, Indian authorities said."
+    },
+    {
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254",
+     "title": "India's heaviest snowfall in decades claims 65 lives in Kashmir",
+     "bias": "unrated",
+     "lead": "At least 65 people have been killed by a massive avalanche in a remote village in Indian-administered Kashmir, after \"too much snow\" fell."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+     "bias": "lean-left",
+     "lead": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+     "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+     "bias": "center",
+     "lead": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+     "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+     "bias": "lean-left",
+     "lead": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community."
+    }
+   ]
+  },
+  {
+   "id": "b8d406f9c9e8",
    "sources": [
     {
      "name": "The Hill",
@@ -119,14 +225,6 @@
      "lead": "The White House announced a 35 percent tariff on Canadian cars and auto parts Thursday, stopping short of the originally threatened 50 percent tariffs that were to take effect in the new year. A White House fact sheet said the new tariff percentage would take effect “within one week of publication of a Federal Register..."
     },
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
-     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-     "bias": "unrated",
-     "lead": "Duties on passenger cars and car parts from Canada will increase to 35% from 25%, the White House said in a fact sheet"
-    },
-    {
      "name": "BBC News",
      "country": "UK",
      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
@@ -135,12 +233,12 @@
      "lead": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-     "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-     "bias": "lean-left",
-     "lead": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour."
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
+     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+     "bias": "unrated",
+     "lead": "Duties on passenger cars and car parts from Canada will increase to 35% from 25%, the White House said in a fact sheet"
     },
     {
      "name": "Straits Times",
@@ -157,112 +255,14 @@
      "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
      "bias": "lean-left",
      "lead": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border."
-    }
-   ]
-  },
-  {
-   "id": "30a9fbb17110",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law",
-     "title": "Trump urges US probes under Cold War-era anti-communist law",
-     "bias": "unrated",
-     "lead": "US President Donald Trump issued a memorandum on Thursday urging federal probes and enforcement actions under a rarely used Cold War-era law that had outlawed the Communist Party in the United States, sparking free speech concerns. Trump’s memo released by the White House was addressed ‌to the heads of the Justice Department, State Department, US intelligence and the CIA. In it, Trump urged “inves…"
     },
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party/article71878018.ece",
-     "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-     "bias": "unrated",
-     "lead": "Mr. Trump urges “investigation ‌and ⁠enforcement of the Communist Control Act ⁠against persons and organizations involved with the Communist Cuban Regime”"
-    },
-    {
-     "name": "Fox News",
+     "name": "Wall Street Journal",
      "country": "US",
-     "url": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
-     "title": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
-     "bias": "right",
-     "lead": "President Donald Trump directed the Justice Department to investigate suspected allies of Havana under the Cold War-era Communist Control Act of 1954."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-     "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-     "bias": "lean-left",
-     "lead": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party",
-     "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-     "bias": "unrated",
-     "lead": "US President Donald Trump's memorandum follows the Dec 28 US attack on Cuba."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
-     "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+     "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews",
+     "title": "Trump Raises Tariffs on Canadian Autos to 35%",
      "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "5a4db6b62c41",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
-     "title": "Trump signs bill banning Chinese car sales in US for 15 years",
-     "bias": "unrated",
-     "lead": "US President Donald Trump has signed legislation banning the sale of Chinese automobiles in the United States until at least 2042, the White House said Thursday, drawing strong criticism from Beijing."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
-     "title": "China vows countermeasures over U.S. law banning Chinese cars",
-     "bias": "unrated",
-     "lead": "U.S. automakers have strongly backed ‌the legislation, saying Chinese competitors could capture significant market share and threaten American manufacturing jobs"
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
-     "title": "What's in the chip bill that Trump says he won't sign?",
-     "bias": "lean-left",
-     "lead": "The Export Controls Modernization Act, which is set to become law on Friday, aims to stop top-end chips from reaching China and other U.S. rivals."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-     "title": "Why has the US banned Chinese cars?",
-     "bias": "center",
-     "lead": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
-     "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
-     "bias": "lean-left",
-     "lead": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042."
-    },
-    {
-     "name": "Washington Times",
-     "country": "US",
-     "url": "https://www.washingtontimes.com/news/2026/dec/31/trump-signs-law-banning-sale-chinese-cars-us/",
-     "title": "Trump signs law banning sale of Chinese cars in U.S.",
-     "bias": "right",
-     "lead": "President Trump has signed into law a ban of at least 15 years on the sale of Chinese cars in the U.S."
+     "lead": "The move, while a step back from earlier threats, nevertheless risks major disruption for the sector and price increases for consumers."
     }
    ]
   },
@@ -320,129 +320,195 @@
    ]
   },
   {
-   "id": "465877720598",
+   "id": "19e0cd1c5e91",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
-     "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "African states condemn US strikes on Cuba",
      "bias": "unrated",
-     "lead": "Rescuers were searching through thick layers of snow Friday for survivors and bodies, a day after authorities in Indian-controlled Kashmir said at least 65 people were feared dead in an avalanche that buried a remote Himalayan village. Indian Army teams were working alongside residents of neighbouring villages to search for survivors and assist in rescue operations, officials said. The figures rel…"
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
-     "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
-     "bias": "unrated",
-     "lead": "At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported on Thursday, when survivors managed to reach a network signal and seek help, Indian authorities said."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-     "bias": "lean-left",
-     "lead": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+     "lead": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent."
     },
     {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-     "title": "At least 60 dead after avalanche buries Kashmir village",
+     "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+     "title": "Watch: On the ground in Cuba after US strikes",
      "bias": "center",
-     "lead": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-     "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-     "bias": "lean-left",
-     "lead": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/31/world-news/himalayan-avalanche-traps-at-least-60-people-in-kashmir-village/",
-     "title": "At least 65 killed by avalanche in Himalayan village in Kashmir: report",
-     "bias": "lean-right",
-     "lead": "Authorities are still trying to establish contact with the village in a remote area."
-    }
-   ]
-  },
-  {
-   "id": "d85f21096fcd",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
-     "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-     "bias": "unrated",
-     "lead": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding despite reports of a deadly drone strike in Ukraine's Kharkiv."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss",
-     "title": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
-     "bias": "unrated",
-     "lead": "Russia and Ukraine began a 48-hour ceasefire Thursday to mark the new year and swapped 700 more prisoners of war as part of the largest exchange since Moscow began its all-out invasion of its neighbour almost five years ago."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-     "bias": "lean-left",
-     "lead": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
-     "title": "New Year ceasefire between Russia and Ukraine takes effect - but violations reported",
-     "bias": "unrated",
-     "lead": "A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two warring countries exchanged prisoners of war (POWs) for the second time in two days."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-     "bias": "center",
-     "lead": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
+     "lead": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility."
     },
     {
      "name": "Fox News",
      "country": "US",
-     "url": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
-     "title": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
+     "url": "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
+     "title": "Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal",
      "bias": "right",
-     "lead": "Donald Trump says Vladimir Putin wants peace as Russia and Ukraine begin a 1,404-prisoner exchange timed to the 48-hour New Year's ceasefire."
+     "lead": "Kim Jong Un vowed to expand North Korea's nuclear arsenal, citing U.S. strikes on Cuba as proof that only nuclear weapons states can deter Washington."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+     "title": "Castro says Cuba can ‘overcome all obstacles’ in first message since US strike",
+     "bias": "unrated",
+     "lead": "Raul Castro, who stepped down as president in 2018, remains influential on the island his family ruled for nearly six decades."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+     "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+     "bias": "lean-left",
+     "lead": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
+     "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
+     "bias": "lean-left",
+     "lead": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies."
     }
    ]
   },
   {
-   "id": "499e1448b4d1",
+   "id": "9b719298fe8a",
    "sources": [
     {
-     "name": "Washington Times",
+     "name": "The Hill",
      "country": "US",
-     "url": "https://www.washingtontimes.com/news/2026/dec/31/lee-zeldin-become-acting-us-ambassador-un-top-leading-epa/",
-     "title": "Lee Zeldin to become acting U.S. ambassador to the U.N. on top of leading the EPA",
-     "bias": "right",
-     "lead": "Lee Zeldin, the administrator of the Environmental Protection Agency, has also been named by President Trump as the acting U.S. ambassador to the United Nations."
+     "url": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/",
+     "title": "DC planning commission advances Trump's plans for East Potomac Park golf course, Lincoln Memorial",
+     "bias": "center",
+     "lead": "The National Capital Planning Commission (NCPC) advanced President Trump’s plans to remake the East Potomac Park’s golf course at a special meeting called before the panel's membership changes. It later advanced the president's vision for Lincoln Memorial by waiving its authority to govern the plan going forward. The golf course plan was approved by a..."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+     "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
+     "bias": "center",
+     "lead": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting."
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece",
-     "title": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
+     "url": "https://www.thehindu.com/news/international/planning-commission-approves-trumps-dc-golf-course-project-despite-overwhelming-public-opposition/article71878875.ece",
+     "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
      "bias": "unrated",
-     "lead": "Mr. Zeldin replaces ‌Michael ⁠Waltz, whom Mr. Trump earlier ⁠this month chose as the third White House Press Secretary of his second term"
+     "lead": "Multiple lawsuits to block the project remain active in court"
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+     "title": "Federal planning panel approves Trump's D.C. golf course plans",
+     "bias": "lean-left",
+     "lead": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+     "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
+     "bias": "lean-left",
+     "lead": "A commission controlled by the president’s allies met on New Year’s Eve in a rush to advance several D.C. projects before Democrats take control of Congress on Sunday."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/31/us-news/board-backs-trumps-dc-golf-course-plan-in-rushed-meeting-before-dems-take-control-of-congress/",
+     "title": "Board backs Trump’s DC golf course plan in rushed meeting before Dems take control of Congress",
+     "bias": "lean-right",
+     "lead": "The chief goal of the Thursday meeting was to push through the four projects approved before Trump's loyalists lose control of the panel."
+    }
+   ]
+  },
+  {
+   "id": "5187fba48dd0",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+     "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+     "bias": "lean-left",
+     "lead": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/law-creating-smoke-free-generation-enters-force-in-britain",
+     "title": "Law creating ‘smoke-free generation’ enters force in Britain",
+     "bias": "unrated",
+     "lead": "The law also bars the sale of herbal smoking products, rolling tobacco and cigarette papers."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation/article71878935.ece",
+     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+     "bias": "unrated",
+     "lead": "Britain has enacted a groundbreaking law to eliminate smoking for future generations"
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5",
+     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "6d8adea65716",
+   "sources": [
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
+     "title": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
+     "bias": "right",
+     "lead": "President Donald Trump directed the Justice Department to investigate suspected allies of Havana under the Cold War-era Communist Control Act of 1954."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+     "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+     "bias": "lean-left",
+     "lead": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party",
+     "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+     "bias": "unrated",
+     "lead": "US President Donald Trump's memorandum follows the Dec 28 US attack on Cuba."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
+     "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "1a0b02f9a215",
+   "sources": [
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+     "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
+     "bias": "lean-left",
+     "lead": "President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats."
     },
     {
      "name": "Reuters",
@@ -475,11 +541,56 @@
      "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
      "bias": "lean-left",
      "lead": "Lee Zeldin, like Mike Waltz, is an Army veteran, lawyer and former congressman who is known for his snappy defenses of President Trump."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5",
+     "title": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
   {
-   "id": "8db8328a4186",
+   "id": "377a87e2bd25",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
+     "title": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
+     "bias": "unrated",
+     "lead": "China on Friday vowed to implement countermeasures after US President Donald Trump announded a 15-year ban on the sale of Chinese vehicles in the US domestic market. Beijing said the new US legislation was \"extremely vile in nature\" and violated the principles of the World Trade Organization."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
+     "title": "China vows countermeasures over U.S. law banning Chinese cars",
+     "bias": "unrated",
+     "lead": "U.S. automakers have strongly backed ‌the legislation, saying Chinese competitors could capture significant market share and threaten American manufacturing jobs"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+     "title": "Why has the US banned Chinese cars?",
+     "bias": "center",
+     "lead": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
+     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "890b06dc2ca0",
    "sources": [
     {
      "name": "CBC News",
@@ -488,14 +599,6 @@
      "title": "Bus crash in eastern Turkey kills 23, state media reports",
      "bias": "unrated",
      "lead": "Turkish state media reported 23 people were killed and 26 injured after a tour bus fell off the shoulder of the Tortum highway near the city of Erzurum in northeastern Turkey early Thursday morning."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
-     "title": "Bus crash on highway in northeast Turkey kills 23 people",
-     "bias": "unrated",
-     "lead": "A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy mountainous highway early on Thursday, killing 23 people and injuring 25 others."
     },
     {
      "name": "New York Times",
@@ -524,69 +627,37 @@
    ]
   },
   {
-   "id": "e9107c29b308",
+   "id": "feaf8f96f625",
    "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/",
-     "title": "DC planning commission advances Trump's plans for East Potomac Park golf course, Lincoln Memorial",
-     "bias": "center",
-     "lead": "The National Capital Planning Commission (NCPC) advanced President Trump’s plans to remake the East Potomac Park’s golf course at a special meeting called before the panel's membership changes. It later advanced the president's vision for Lincoln Memorial by waiving its authority to govern the plan going forward. The golf course plan was approved by a..."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-     "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
-     "bias": "center",
-     "lead": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting."
-    },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/planning-commission-approves-trumps-dc-golf-course-project-despite-overwhelming-public-opposition/article71878875.ece",
-     "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece",
+     "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
      "bias": "unrated",
-     "lead": "Multiple lawsuits to block the project remain active in court"
+     "lead": "With the second of three holiday ceasefires in effect and with ⁠the hours ticking down to the New Year, many Ukrainians were preparing to celebrate amid recurring power cuts linked to recent Russian attacks on infrastructure"
     },
     {
-     "name": "Washington Times",
-     "country": "US",
-     "url": "https://www.washingtontimes.com/news/2026/dec/30/planning-commission-meeting-allowed-judge-move-forward-approve-trump/",
-     "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
-     "bias": "right",
-     "lead": "A federal judge on Wednesday allowed the meeting of a key federal panel to go forward. The panel will meet Thursday and is set to push through approval for several of President Donald Trump's projects in the nation's capital."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-     "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-     "bias": "lean-left",
-     "lead": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge."
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+     "title": "Live: Russia and Ukraine mark New Year as truce appears to hold",
+     "bias": "unrated",
+     "lead": "A 48-hour truce between Russia and Ukraine largely appeared to hold overnight on Thursday as both countries marked the New Year, despite some reports of violations on both sides. Follow our liveblog for the latest updates."
     },
     {
      "name": "New York Times",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-     "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+     "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
      "bias": "lean-left",
-     "lead": "A commission controlled by the president’s allies met on New Year’s Eve in a rush to advance several D.C. projects before Democrats take control of Congress on Sunday."
+     "lead": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity."
     }
    ]
   },
   {
-   "id": "6d6e45b9c0d5",
+   "id": "45ed5968a836",
    "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/",
-     "title": "Cuban drones could reach Mar-a-Lago, Trump says",
-     "bias": "center",
-     "lead": "{beacon} {beacon} Defense &National Security Defense &National Security The Big Story Trump says Israeli intelligence warned Cuban drones could reach Mar-a-Lago President Trump said Thursday he was briefed on Israeli intelligence that Cuba’s drones could target his Mar-a-Lago home in Florida. © Jacquelyn Martin, Associated Press “It’s not dangerous as long as we know..."
-    },
     {
      "name": "Straits Times",
      "country": "Singapore",
@@ -622,147 +693,31 @@
    ]
   },
   {
-   "id": "feaf8f96f625",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece",
-     "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
-     "bias": "unrated",
-     "lead": "With the second of three holiday ceasefires in effect and with ⁠the hours ticking down to the New Year, many Ukrainians were preparing to celebrate amid recurring power cuts linked to recent Russian attacks on infrastructure"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
-     "title": "Live: Russia and Ukraine mark New Year as truce appears to hold",
-     "bias": "unrated",
-     "lead": "A 48-hour truce between Russia and Ukraine largely appeared to hold overnight on Thursday as both countries marked the New Year, despite some reports of violations on both sides. Follow our liveblog for the latest updates."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-     "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-     "bias": "lean-left",
-     "lead": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity."
-    }
-   ]
-  },
-  {
-   "id": "a8d439e409f7",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/law-creating-smoke-free-generation-enters-force-in-britain",
-     "title": "Law creating ‘smoke-free generation’ enters force in Britain",
-     "bias": "unrated",
-     "lead": "The law also bars the sale of herbal smoking products, rolling tobacco and cigarette papers."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation/article71878935.ece",
-     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
-     "bias": "unrated",
-     "lead": "Britain has enacted a groundbreaking law to eliminate smoking for future generations"
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5",
-     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "344ae4aaaece",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province",
-     "title": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
-     "bias": "unrated",
-     "lead": "Eighteen Pakistani soldiers and 23 militants were killed in fighting in the country’s southwestern Balochistan province near the border with Afghanistan, the military said in a statement Thursday. Following operations in Noshki and surrounding areas, “twenty-three terrorists were neutralised, and a large cache of ammo recovered”, the military’s media wing said in a statement, adding that “eighteen…"
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Pakistan: Dozens killed as Baloch rebels target army post",
-     "bias": "unrated",
-     "lead": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzdTQ1Yxa054M3lJZHpuMmhCZzhheHNKcXhjZ1pMWEtKYXpYdWc3Rzk5U2Ryem5feDNhWjZjNHFUMWRITE9pN1FGUjBleHpCa0l4R0xSeWtHTjNhalJqcXkwVVo5Tk00TmktbUFuaTNYTWNYY0RxN0hBSnNRVExwSTVaZXlRLVZZbVM4QVZEVVRRYVNWQXFjU29DYlFHZ0t0d0FJMXhyRVNlR2tlWTd2aEFqZ3daOExHX2JRUU1R?oc=5",
-     "title": "Militants target Pakistani troops in flashpoint southwest province and leave 18 soldiers dead",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "764bff9ef550",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/congo-and-rwanda-backed-rebels-announce-one-month-pause-in-fighting-in-east",
-     "title": "Congo and Rwanda-backed rebels announce one-month pause in fighting in east",
-     "bias": "unrated",
-     "lead": "KINSHASA, Dec 31 - The Democratic Republic of Congo and Rwanda-backed rebels have agreed to a month-long humanitarian pause, a joint statement said on Thursday, after intensifying clashes in the country's mineral-rich east displaced hundreds of thousands of people in recent weeks."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/article71878012.ece",
-     "title": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
-     "bias": "unrated",
-     "lead": "The conflict in the region has severely limited efforts to combat the spread of the deadly virus, as well as other humanitarian efforts"
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDRlbHB5cDhoTVdtMTBQU3lYbXpCdWNnekFoMWRLYzBRV3pmbXVSRFNKbm1KRGV5aUZZSkp4QTVjS0QyRHVESGtMX2xyMHZjVExMRWJTV0ZxZzZhUzkxeDkxazdTc1ZTbTVMY2V0bzJ2cjBETWk2YjFOZzAtRUxuNWZsR3ZhaWpKTWNCcDlab3p6ejFGWVUyMS16bFIwajhPYm1xZmx4SFhURi1xMVVR?oc=5",
-     "title": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "d2bc4f09d33f",
+   "id": "ac969387cff0",
    "sources": [
     {
      "name": "CBC News",
      "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/psychiatric-exam-lindsay-clancy-murder-trial-9.7477397?cmp=rss",
-     "title": "Lindsay Clancy will not have to undergo another psychiatric exam before murder retrial: judge",
+     "url": "https://www.cbc.ca/news/world/storms-california-tornado-9.7478860?cmp=rss",
+     "title": "New Year starts in California with more drenching rains and blizzard conditions in mountains",
      "bias": "unrated",
-     "lead": "For now, Lindsay Clancy won't have to undergo another psychiatric examination by prosecutors before her second trial in the killings of her three children begins next year, a Massachusetts judge ruled Wednesday."
+     "lead": "Another powerful winter storm battered California on New Year's Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains."
     },
     {
-     "name": "CBS News",
+     "name": "New York Post",
      "country": "US",
-     "url": "https://www.cbsnews.com/video/judge-rules-lindsay-clancy-wont-face-another-psychiatric-evaluation-ahead-of-retrial/",
-     "title": "Judge rules Lindsay Clancy won't face another psychiatric evaluation ahead of retrial",
-     "bias": "lean-left",
-     "lead": "A Massachusetts judge ruled Lindsay Clancy will not undergo another psychiatric evaluation ahead of her retrial. Meg Oliver reports."
+     "url": "https://nypost.com/2026/12/31/us-news/californias-bodie-ghost-town-hit-by-heavy-blizzard-conditions/",
+     "title": "California ghost town buried in snow as blizzard conditions sweep through",
+     "bias": "lean-right",
+     "lead": "While a heavy rain storm is pummeling Southern California, areas of Northern California are being bombarded with snow, including a blizzard in a historic \"ghost town.\""
     },
     {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
-     "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
-     "bias": "center",
-     "lead": "Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court."
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckZYanM5R3A1MjZsRzdUQm5oZUJLa05LOEEwVTRLQU5hNTJ3eG5yMUFWSzhpNHM4eWJ4RjZnc2FDdnpOaGRlMlFRcWNoX2dtUTQ4c3o1NFl3VXZQdlJZRFJid2ZwTEJrTnRjNVVIeGcwVDhiZExPdTVIdm51d1pFRTJyNG1yZ1hsbXg0NTd3?oc=5",
+     "title": "Massive winter storm drenches Southern California, and blizzard conditions hit the mountains",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
@@ -792,6 +747,35 @@
      "title": "Trump’s warning shot: Will Cuba’s military turn against the reigning communist regime?",
      "bias": "right",
      "lead": "President Donald Trump warned Cuba against retaliation as U.S. strikes raise questions over whether the military will stay loyal to the communist regime."
+    }
+   ]
+  },
+  {
+   "id": "018e9153fca8",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks/article71877863.ece",
+     "title": "Virginia Governor declares state of emergency in response to escalating cyber threats and attacks",
+     "bias": "unrated",
+     "lead": "The declaration makes Virginia the fifth state to ‌declare a state of emergency this month in response to cyberattacks and ongoing threats, joining Maryland, Missouri, Kansas ‌and Wyoming"
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies",
+     "title": "Virginia governor declares state of emergency as cyberattacks plague government agencies",
+     "bias": "right",
+     "lead": "Gov. Abigail Spanberger activated the Virginia National Guard and authorized $12 million in emergency funding after Christmas cyberattacks hit agencies."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+     "title": "Virginia is 5th state to declare emergency over cyberattacks",
+     "bias": "lean-left",
+     "lead": "Virginia, Maryland, Kansas, Wyoming and Missouri previously declared states of emergency following cyberattacks."
     }
    ]
   }

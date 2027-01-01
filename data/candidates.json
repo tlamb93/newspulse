@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01T04:18:54.883Z",
+ "generatedAt": "2027-01-01T07:39:53.375Z",
  "stories": [
   {
-   "id": "917d61720c28",
+   "id": "ff6349fb6fcc",
    "sources": [
     {
      "name": "France 24",
@@ -18,7 +18,7 @@
      "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
      "title": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
      "bias": "center",
-     "lead": "President Trump said Thursday that there was “nothing imminent” planned regarding renewing strikes and military action against Iran but warned that the country was \"misbehaving.\" “They’re misbehaving. They’re really misbehaving. Nothing imminent, but Iran is misbehaving,” Trump told a reporter who asked if renewed strikes on Iran should be expected before heading into his New..."
+     "lead": "President Trump said Thursday night there was “nothing imminent” planned for renewed military strikes against Iran but warned the country was \"misbehaving.\" “They’re misbehaving. They’re really misbehaving. Nothing imminent, but Iran is misbehaving,” Trump told NewsNation's Hannah Brandt, who asked if the Islamic Republic should expect more strikes. “Well, I wouldn’t tell you I was..."
     },
     {
      "name": "CBC News",
@@ -47,24 +47,16 @@
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/iran-loaded-locked-as-trump-reportedly-mulls-new-strikes/article71876710.ece",
-     "title": "Iran ‘loaded, locked’ as Trump reportedly mulls new strikes",
+     "url": "https://www.thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece",
+     "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
      "bias": "unrated",
-     "lead": "Abbas Araghchi said Iran is ‘ready for war, more prepared than ever before’ while warning the U.S. not to ‘threaten’ Tehran"
+     "lead": "Trump’s remarks followed combative statements from Tehran after media reports that Trump was considering fresh strikes"
     }
    ]
   },
   {
-   "id": "389c96fecc9b",
+   "id": "ac5d1b3b8beb",
    "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
-     "title": "World welcomes 2027 with fireworks and fanfare",
-     "bias": "unrated",
-     "lead": "From Australia to South Korea and beyond, crowds rang in 2027 with spectacular fireworks, the pealing of bells, plenty of merriment and hopes for a more peaceful year. New Zealand and Australia were among the first to kick off global New Year’s celebrations with fireworks that included Sydney’s biggest-ever harbour display amid heightened security following the country’s worst mass shooting in dec…"
-    },
     {
      "name": "CBC News",
      "country": "Canada",
@@ -93,31 +85,31 @@
      "name": "The Hindu",
      "country": "India",
      "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-     "title": "New Year celebrations LIVE: India rings in 2027",
+     "title": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
      "bias": "unrated",
      "lead": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials"
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-     "title": "Cities across the world are welcoming 2027",
+     "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+     "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
      "bias": "lean-left",
-     "lead": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027."
+     "lead": "From the FIFA Women's World Cup to the World Athletics Championships, Al Jazeera picks the key tournaments to watch."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5",
+     "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
+     "bias": "center",
+     "lead": ""
     }
    ]
   },
   {
-   "id": "f742e7e303b8",
+   "id": "c9dc4815a370",
    "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions",
-     "title": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
-     "bias": "unrated",
-     "lead": "US President Donald Trump on Thursday raised ⁠tariffs on Canadian passenger vehicles and automotive parts to 35 per cent from 25 per cent, the White House said, reigniting a simmering trade war with Canada, but stopping short of the doubling of tariffs he had previously threatened. Canadian core automobile parts will face a 35 per cent ad valorem tariff, and for Canadian passenger vehicles and cor…"
-    },
     {
      "name": "The Hill",
      "country": "US",
@@ -127,20 +119,20 @@
      "lead": "The White House announced a 35 percent tariff on Canadian cars and auto parts Thursday, stopping short of the originally threatened 50 percent tariffs that were to take effect in the new year. A White House fact sheet said the new tariff percentage would take effect “within one week of publication of a Federal Register..."
     },
     {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "bias": "center",
-     "lead": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
-    },
-    {
      "name": "The Hindu",
      "country": "India",
      "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
      "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
      "bias": "unrated",
      "lead": "Duties on passenger cars and car parts from Canada will increase to 35% from 25%, the White House said in a fact sheet"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "bias": "center",
+     "lead": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
     },
     {
      "name": "Al Jazeera",
@@ -157,117 +149,19 @@
      "title": "US raises tariff on Canadian autos to 35% from 25%, intensifying trade war",
      "bias": "unrated",
      "lead": "The increase may erode the competitiveness of one of the world’s most integrated supply chains."
-    }
-   ]
-  },
-  {
-   "id": "db283115f794",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3380004/trump-taps-epa-chief-zeldin-acting-us-envoy-un-replacing-mike-waltz",
-     "title": "Trump taps EPA chief Zeldin as acting US ambassador to UN, replacing Waltz",
-     "bias": "unrated",
-     "lead": "US President Donald Trump announced on Thursday that Environmental Protection Agency Administrator Lee Zeldin will also serve as acting US ambassador to the United Nations, filling a post left vacant after Trump picked Mike Waltz to become White House press secretary. The Republican president’s announcement of a replacement for Waltz follows a number of departures and dismissals that left the high…"
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary",
-     "title": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
-     "bias": "right",
-     "lead": "EPA Administrator Lee Zeldin adds acting U.S. ambassador to the United Nations duties while keeping his agency role, President Donald Trump announced."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece",
-     "title": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
-     "bias": "unrated",
-     "lead": "Mr. Zeldin replaces ‌Michael ⁠Waltz, whom Mr. Trump earlier ⁠this month chose as the third White House Press Secretary of his second term"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-     "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-     "bias": "lean-left",
-     "lead": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw?oc=5",
-     "title": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN",
-     "bias": "center",
-     "lead": ""
     },
     {
      "name": "New York Times",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
-     "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+     "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+     "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
      "bias": "lean-left",
-     "lead": "In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A."
+     "lead": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border."
     }
    ]
   },
   {
-   "id": "ad27e03c73d1",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
-     "title": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
-     "bias": "unrated",
-     "lead": "In a flurry of year-end moves this week, US President Donald Trump signed two key bills targeting China and imposed a fresh tariff on refined copper imports, as he seeks to protect America’s domestic industries. Marking one of the biggest shake-ups to American automotive policy in ‌decades, Trump signed a bill into law on Wednesday that bans Chinese carmakers from the United States until at least …"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
-     "title": "Trump signs bill banning Chinese car sales in US for 15 years",
-     "bias": "unrated",
-     "lead": "US President Donald Trump has signed legislation banning the sale of Chinese automobiles in the United States until at least 2042, the White House said Thursday, drawing strong criticism from Beijing."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
-     "title": "What's in the chip bill that Trump says he won't sign?",
-     "bias": "lean-left",
-     "lead": "The Export Controls Modernization Act, which is set to become law on Friday, aims to stop top-end chips from reaching China and other U.S. rivals."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-     "title": "Why has the US banned Chinese cars?",
-     "bias": "center",
-     "lead": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-     "title": "Trump announces 15 percent tariff on copper imports to US",
-     "bias": "lean-left",
-     "lead": "White House says tariff will take effect from Friday and double to 30 percent in January 2028."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
-     "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
-     "bias": "lean-left",
-     "lead": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042."
-    }
-   ]
-  },
-  {
-   "id": "93ba24a41f81",
+   "id": "30a9fbb17110",
    "sources": [
     {
      "name": "South China Morning Post",
@@ -316,6 +210,165 @@
      "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
      "bias": "center",
      "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "5a4db6b62c41",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
+     "title": "Trump signs bill banning Chinese car sales in US for 15 years",
+     "bias": "unrated",
+     "lead": "US President Donald Trump has signed legislation banning the sale of Chinese automobiles in the United States until at least 2042, the White House said Thursday, drawing strong criticism from Beijing."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
+     "title": "China vows countermeasures over U.S. law banning Chinese cars",
+     "bias": "unrated",
+     "lead": "U.S. automakers have strongly backed ‌the legislation, saying Chinese competitors could capture significant market share and threaten American manufacturing jobs"
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+     "title": "What's in the chip bill that Trump says he won't sign?",
+     "bias": "lean-left",
+     "lead": "The Export Controls Modernization Act, which is set to become law on Friday, aims to stop top-end chips from reaching China and other U.S. rivals."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+     "title": "Why has the US banned Chinese cars?",
+     "bias": "center",
+     "lead": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+     "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+     "bias": "lean-left",
+     "lead": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042."
+    },
+    {
+     "name": "Washington Times",
+     "country": "US",
+     "url": "https://www.washingtontimes.com/news/2026/dec/31/trump-signs-law-banning-sale-chinese-cars-us/",
+     "title": "Trump signs law banning sale of Chinese cars in U.S.",
+     "bias": "right",
+     "lead": "President Trump has signed into law a ban of at least 15 years on the sale of Chinese cars in the U.S."
+    }
+   ]
+  },
+  {
+   "id": "9aa8f695149e",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3380021/california-top-court-rejects-newsom-bid-commute-hundreds-death-sentences",
+     "title": "California top court rejects Newsom bid to commute hundreds of death sentences",
+     "bias": "unrated",
+     "lead": "The California Supreme Court on Thursday denied Governor Gavin Newsom’s request to commute hundreds of death sentences in the state, according to a letter to the governor from its top judge. Newsom said in November he was commuting all death sentences across California to life imprisonment, renewing the spotlight on the death penalty in the United States, one of the few wealthy countries to retain…"
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+     "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+     "bias": "lean-left",
+     "lead": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834?cmp=rss",
+     "title": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
+     "bias": "unrated",
+     "lead": "The California Supreme Court on Thursday rejected Gov. Gavin Newsom's request to commute hundreds of prisoners' death sentences to life in prison without the possibility of parole."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+     "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+     "bias": "lean-left",
+     "lead": "Outgoing governor sought to commute the sentences of all 548 prisoners."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
+     "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+     "bias": "lean-left",
+     "lead": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
+     "title": "California Supreme Court blocks Newsom's death row clemency push",
+     "bias": "right",
+     "lead": "The California Supreme Court declined to recommend commutations for roughly 380 death row inmates, blocking Gov. Gavin Newsom from clearing out the state's death row."
+    }
+   ]
+  },
+  {
+   "id": "465877720598",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
+     "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
+     "bias": "unrated",
+     "lead": "Rescuers were searching through thick layers of snow Friday for survivors and bodies, a day after authorities in Indian-controlled Kashmir said at least 65 people were feared dead in an avalanche that buried a remote Himalayan village. Indian Army teams were working alongside residents of neighbouring villages to search for survivors and assist in rescue operations, officials said. The figures rel…"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
+     "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
+     "bias": "unrated",
+     "lead": "At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported on Thursday, when survivors managed to reach a network signal and seek help, Indian authorities said."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+     "bias": "lean-left",
+     "lead": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+     "title": "At least 60 dead after avalanche buries Kashmir village",
+     "bias": "center",
+     "lead": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+     "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+     "bias": "lean-left",
+     "lead": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2026/12/31/world-news/himalayan-avalanche-traps-at-least-60-people-in-kashmir-village/",
+     "title": "At least 65 killed by avalanche in Himalayan village in Kashmir: report",
+     "bias": "lean-right",
+     "lead": "Authorities are still trying to establish contact with the village in a remote area."
     }
    ]
   },
@@ -373,100 +426,55 @@
    ]
   },
   {
-   "id": "47bbbcf59121",
+   "id": "499e1448b4d1",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province",
-     "title": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
-     "bias": "unrated",
-     "lead": "Eighteen Pakistani soldiers and 23 militants were killed in fighting in the country’s southwestern Balochistan province near the border with Afghanistan, the military said in a statement Thursday. Following operations in Noshki and surrounding areas, “twenty-three terrorists were neutralised, and a large cache of ammo recovered”, the military’s media wing said in a statement, adding that “eighteen…"
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "Pakistan: Dozens killed as Baloch rebels target army post",
-     "bias": "unrated",
-     "lead": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan."
+     "name": "Washington Times",
+     "country": "US",
+     "url": "https://www.washingtontimes.com/news/2026/dec/31/lee-zeldin-become-acting-us-ambassador-un-top-leading-epa/",
+     "title": "Lee Zeldin to become acting U.S. ambassador to the U.N. on top of leading the EPA",
+     "bias": "right",
+     "lead": "Lee Zeldin, the administrator of the Environmental Protection Agency, has also been named by President Trump as the acting U.S. ambassador to the United Nations."
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece",
-     "title": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
+     "url": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece",
+     "title": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
      "bias": "unrated",
-     "lead": "A total of 23 terrorists were neutralised by the forces in the retaliatory action during the fierce clash, it said"
+     "lead": "Mr. Zeldin replaces ‌Michael ⁠Waltz, whom Mr. Trump earlier ⁠this month chose as the third White House Press Secretary of his second term"
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-     "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-     "bias": "lean-left",
-     "lead": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzdTQ1Yxa054M3lJZHpuMmhCZzhheHNKcXhjZ1pMWEtKYXpYdWc3Rzk5U2Ryem5feDNhWjZjNHFUMWRITE9pN1FGUjBleHpCa0l4R0xSeWtHTjNhalJqcXkwVVo5Tk00TmktbUFuaTNYTWNYY0RxN0hBSnNRVExwSTVaZXlRLVZZbVM4QVZEVVRRYVNWQXFjU29DYlFHZ0t0d0FJMXhyRVNlR2tlWTd2aEFqZ3daOExHX2JRUU1R?oc=5",
-     "title": "Militants target Pakistani troops in flashpoint southwest province and leave 18 soldiers dead",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "78fe01ed0914",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
-     "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
-     "bias": "unrated",
-     "lead": "At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported on Thursday, when survivors managed to reach a network signal and seek help, Indian authorities said."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-     "bias": "lean-left",
-     "lead": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
-    },
-    {
-     "name": "BBC News",
+     "name": "Reuters",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-     "title": "At least 60 dead after avalanche buries Kashmir village",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw?oc=5",
+     "title": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN",
      "bias": "center",
-     "lead": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
+     "lead": ""
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary",
+     "title": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
+     "bias": "right",
+     "lead": "EPA Administrator Lee Zeldin adds acting U.S. ambassador to the United Nations duties while keeping his agency role, President Donald Trump announced."
     },
     {
      "name": "New York Times",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-     "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+     "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
      "bias": "lean-left",
-     "lead": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community."
+     "lead": "In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A."
     },
     {
-     "name": "New York Post",
+     "name": "CBS News",
      "country": "US",
-     "url": "https://nypost.com/2026/12/31/world-news/himalayan-avalanche-traps-at-least-60-people-in-kashmir-village/",
-     "title": "At least 65 killed by avalanche in Himalayan village in Kashmir: report",
-     "bias": "lean-right",
-     "lead": "Authorities are still trying to establish contact with the village in a remote area."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbl9IRWtudU9LQk9zeWVlT2d6VkU3YllqNkdYMWFwYWdJQ19wZFhrOVprb3ozZWFZMVB1bU9odU9uTEJlWlFtNXBXMHBMN3VSb3VIMnBzc3ZiQVpJWVl4ak92Tk1tN3NRTXI1VnBUZ3BrLWdMdmJkb3dUaXJjR1g2SUdYbzNwMWl1d1R5a05jcW5RdEVyYm9RTXY2V0Zndw?oc=5",
-     "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
+     "url": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
+     "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
      "bias": "lean-left",
-     "lead": ""
+     "lead": "Lee Zeldin, like Mike Waltz, is an Army veteran, lawyer and former congressman who is known for his snappy defenses of President Trump."
     }
    ]
   },
@@ -516,44 +524,7 @@
    ]
   },
   {
-   "id": "fa3a70f14cf3",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/congo-and-rwanda-backed-rebels-announce-one-month-pause-in-fighting-in-east",
-     "title": "Congo and Rwanda-backed rebels announce one-month pause in fighting in east",
-     "bias": "unrated",
-     "lead": "KINSHASA, Dec 31 - The Democratic Republic of Congo and Rwanda-backed rebels have agreed to a month-long humanitarian pause, a joint statement said on Thursday, after intensifying clashes in the country's mineral-rich east displaced hundreds of thousands of people in recent weeks."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/article71878012.ece",
-     "title": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
-     "bias": "unrated",
-     "lead": "The conflict in the region has severely limited efforts to combat the spread of the deadly virus, as well as other humanitarian efforts"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
-     "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-     "bias": "lean-left",
-     "lead": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDRlbHB5cDhoTVdtMTBQU3lYbXpCdWNnekFoMWRLYzBRV3pmbXVSRFNKbm1KRGV5aUZZSkp4QTVjS0QyRHVESGtMX2xyMHZjVExMRWJTV0ZxZzZhUzkxeDkxazdTc1ZTbTVMY2V0bzJ2cjBETWk2YjFOZzAtRUxuNWZsR3ZhaWpKTWNCcDlab3p6ejFGWVUyMS16bFIwajhPYm1xZmx4SFhURi1xMVVR?oc=5",
-     "title": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "10d012ca025c",
+   "id": "e9107c29b308",
    "sources": [
     {
      "name": "The Hill",
@@ -578,6 +549,14 @@
      "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
      "bias": "unrated",
      "lead": "Multiple lawsuits to block the project remain active in court"
+    },
+    {
+     "name": "Washington Times",
+     "country": "US",
+     "url": "https://www.washingtontimes.com/news/2026/dec/30/planning-commission-meeting-allowed-judge-move-forward-approve-trump/",
+     "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+     "bias": "right",
+     "lead": "A federal judge on Wednesday allowed the meeting of a key federal panel to go forward. The panel will meet Thursday and is set to push through approval for several of President Donald Trump's projects in the nation's capital."
     },
     {
      "name": "NPR",
@@ -643,104 +622,117 @@
    ]
   },
   {
-   "id": "8e9d9de4b9e9",
+   "id": "feaf8f96f625",
    "sources": [
     {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834?cmp=rss",
-     "title": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece",
+     "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
      "bias": "unrated",
-     "lead": "The California Supreme Court on Thursday rejected Gov. Gavin Newsom's request to commute hundreds of prisoners' death sentences to life in prison without the possibility of parole."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
-     "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
-     "bias": "lean-left",
-     "lead": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
-     "title": "California Supreme Court blocks Newsom's death row clemency push",
-     "bias": "right",
-     "lead": "The California Supreme Court declined to recommend commutations for 382 death row inmates, blocking Gov. Gavin Newsom from clearing out the state's death row."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
-     "title": "California high court rejects Newsom's request on death row commutations",
-     "bias": "lean-left",
-     "lead": "The decision deals a blow to Gov. Gavin Newsom, who wants to grant clemency to all 548 people on California's death row before he leaves office in January."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/31/us-news/california-supreme-court-denies-gavin-newsoms-commutation-bid/",
-     "title": "California Supreme Court rejects Gavin Newsom’s bid to spare death row inmates",
-     "bias": "lean-right",
-     "lead": "The decision was welcomed by victims’ families who fought against Newsom’s plan."
-    }
-   ]
-  },
-  {
-   "id": "2864d276a4fe",
-   "sources": [
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
-     "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-     "bias": "lean-left",
-     "lead": "Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-     "bias": "center",
-     "lead": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-     "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
-     "bias": "lean-left",
-     "lead": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman"
-    }
-   ]
-  },
-  {
-   "id": "59c8f39665d2",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/europe/article/3380001/frances-macron-defends-his-record-last-new-year-speech-history-shall-judge",
-     "title": "France’s Macron defends his record in last New Year speech: ‘history shall judge’",
-     "bias": "unrated",
-     "lead": "French President Emmanuel Macron said on Thursday history would judge his ⁠presidency, using his final New Year’s ⁠speech to analyse 10 years marked ⁠by some wins and even more setbacks. “Time shall pass, history shall judge,” Macron told French citizens in his 10th and final new year speech. “Each day, I have tried to keep the commitments I made to you.” Macron was elected in 2017 as a fresh-face…"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/history-shall-judge-macron-defends-his-record-in-last-new-year-speech",
-     "title": "'History shall judge': Macron defends his record in last New Year speech",
-     "bias": "unrated",
-     "lead": "PARIS, Dec 31 - French President Emmanuel Macron said on Thursday history would judge his presidency, using his final New Year’s speech to analyse 10 years marked by some wins and even more setbacks."
+     "lead": "With the second of three holiday ceasefires in effect and with ⁠the hours ticking down to the New Year, many Ukrainians were preparing to celebrate amid recurring power cuts linked to recent Russian attacks on infrastructure"
     },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
-     "title": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
+     "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+     "title": "Live: Russia and Ukraine mark New Year as truce appears to hold",
      "bias": "unrated",
+     "lead": "A 48-hour truce between Russia and Ukraine largely appeared to hold overnight on Thursday as both countries marked the New Year, despite some reports of violations on both sides. Follow our liveblog for the latest updates."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+     "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+     "bias": "lean-left",
+     "lead": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity."
+    }
+   ]
+  },
+  {
+   "id": "a8d439e409f7",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/law-creating-smoke-free-generation-enters-force-in-britain",
+     "title": "Law creating ‘smoke-free generation’ enters force in Britain",
+     "bias": "unrated",
+     "lead": "The law also bars the sale of herbal smoking products, rolling tobacco and cigarette papers."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation/article71878935.ece",
+     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+     "bias": "unrated",
+     "lead": "Britain has enacted a groundbreaking law to eliminate smoking for future generations"
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5",
+     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "344ae4aaaece",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province",
+     "title": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
+     "bias": "unrated",
+     "lead": "Eighteen Pakistani soldiers and 23 militants were killed in fighting in the country’s southwestern Balochistan province near the border with Afghanistan, the military said in a statement Thursday. Following operations in Noshki and surrounding areas, “twenty-three terrorists were neutralised, and a large cache of ammo recovered”, the military’s media wing said in a statement, adding that “eighteen…"
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+     "bias": "unrated",
+     "lead": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzdTQ1Yxa054M3lJZHpuMmhCZzhheHNKcXhjZ1pMWEtKYXpYdWc3Rzk5U2Ryem5feDNhWjZjNHFUMWRITE9pN1FGUjBleHpCa0l4R0xSeWtHTjNhalJqcXkwVVo5Tk00TmktbUFuaTNYTWNYY0RxN0hBSnNRVExwSTVaZXlRLVZZbVM4QVZEVVRRYVNWQXFjU29DYlFHZ0t0d0FJMXhyRVNlR2tlWTd2aEFqZ3daOExHX2JRUU1R?oc=5",
+     "title": "Militants target Pakistani troops in flashpoint southwest province and leave 18 soldiers dead",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "764bff9ef550",
+   "sources": [
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/congo-and-rwanda-backed-rebels-announce-one-month-pause-in-fighting-in-east",
+     "title": "Congo and Rwanda-backed rebels announce one-month pause in fighting in east",
+     "bias": "unrated",
+     "lead": "KINSHASA, Dec 31 - The Democratic Republic of Congo and Rwanda-backed rebels have agreed to a month-long humanitarian pause, a joint statement said on Thursday, after intensifying clashes in the country's mineral-rich east displaced hundreds of thousands of people in recent weeks."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/article71878012.ece",
+     "title": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
+     "bias": "unrated",
+     "lead": "The conflict in the region has severely limited efforts to combat the spread of the deadly virus, as well as other humanitarian efforts"
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDRlbHB5cDhoTVdtMTBQU3lYbXpCdWNnekFoMWRLYzBRV3pmbXVSRFNKbm1KRGV5aUZZSkp4QTVjS0QyRHVESGtMX2xyMHZjVExMRWJTV0ZxZzZhUzkxeDkxazdTc1ZTbTVMY2V0bzJ2cjBETWk2YjFOZzAtRUxuNWZsR3ZhaWpKTWNCcDlab3p6ejFGWVUyMS16bFIwajhPYm1xZmx4SFhURi1xMVVR?oc=5",
+     "title": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
+     "bias": "lean-left",
      "lead": ""
     }
    ]
@@ -775,31 +767,31 @@
    ]
   },
   {
-   "id": "018e9153fca8",
+   "id": "272af00509f8",
    "sources": [
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks/article71877863.ece",
-     "title": "Virginia Governor declares state of emergency in response to escalating cyber threats and attacks",
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/",
+     "title": "Trump directs officials to use anti-communist law against those 'involved' with Cuban regime",
+     "bias": "center",
+     "lead": "President Trump is directing officials to use the Communist Control Act of 1954, an anti-communist law, against those believed to be “involved” with the current regime in Cuba following his administration’s strike this week on the island nation. The memo, released Thursday, ordered Attorney General Todd Blanche to determine potential “persons and organizations involved with..."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/cubans-celebrate-new-year-against-backdrop-of-trump-warning",
+     "title": "Cubans celebrate New Year against backdrop of Trump warning",
      "bias": "unrated",
-     "lead": "The declaration makes Virginia the fifth state to ‌declare a state of emergency this month in response to cyberattacks and ongoing threats, joining Maryland, Missouri, Kansas ‌and Wyoming"
+     "lead": "US President Donald Trump predicted that the ruling Castro family will have to leave."
     },
     {
      "name": "Fox News",
      "country": "US",
-     "url": "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies",
-     "title": "Virginia governor declares state of emergency as cyberattacks plague government agencies",
+     "url": "https://www.foxnews.com/world/trumps-warning-shot-will-cubas-military-turn-against-communist-regime",
+     "title": "Trump’s warning shot: Will Cuba’s military turn against the reigning communist regime?",
      "bias": "right",
-     "lead": "Gov. Abigail Spanberger activated the Virginia National Guard and authorized $12 million in emergency funding after Christmas cyberattacks hit agencies."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
-     "title": "Virginia is 5th state to declare emergency over cyberattacks",
-     "bias": "lean-left",
-     "lead": "Virginia, Maryland, Kansas, Wyoming and Missouri previously declared states of emergency following cyberattacks."
+     "lead": "President Donald Trump warned Cuba against retaliation as U.S. strikes raise questions over whether the military will stay loyal to the communist regime."
     }
    ]
   }

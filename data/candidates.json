@@ -1,24 +1,24 @@
 {
- "generatedAt": "2027-01-01T16:04:52.786Z",
+ "generatedAt": "2027-01-01T19:12:35.262Z",
  "stories": [
   {
-   "id": "59cab4beee05",
+   "id": "d7fccd1585a1",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
      "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
-     "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+     "title": "Israeli strikes in Gaza kill 20, including two children, in grisly start to 2027",
      "bias": "unrated",
-     "lead": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month."
+     "lead": "Health officials in Gaza said Israeli forces killed at least 20 people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month."
     },
     {
      "name": "CBC News",
      "country": "Canada",
      "url": "https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss",
-     "title": "7 members of same family among 18 killed in Israeli strikes across Gaza: health officials",
+     "title": "7 members of same family among 20 killed in Israeli strikes across Gaza: health officials",
      "bias": "unrated",
-     "lead": "Israeli strikes in Gaza killed at least 18 people on New Year's Day, Palestinian officials said, the highest single-day death toll since Israeli Prime Minister Gadi Eisenkot took office more than three weeks ago."
+     "lead": "Israeli strikes in Gaza killed at least 20 people on Friday, Palestinian officials said, the highest single-day death toll in the devastated territory since Gadi Eisenkot replaced Benjamin Netanyahu as Israeli prime minister more than three weeks ago."
     },
     {
      "name": "The Hindu",
@@ -32,9 +32,9 @@
      "name": "New York Times",
      "country": "US",
      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-     "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+     "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
      "bias": "lean-left",
-     "lead": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants."
+     "lead": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants."
     },
     {
      "name": "ABC News (Australia)",
@@ -55,7 +55,7 @@
    ]
   },
   {
-   "id": "a693b8f695cb",
+   "id": "42e058174704",
    "sources": [
     {
      "name": "CBC News",
@@ -77,7 +77,7 @@
      "name": "The Hindu",
      "country": "India",
      "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-     "title": "New Year celebrations LIVE: World welcomes 2027 with hopes and reflection",
+     "title": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
      "bias": "unrated",
      "lead": "The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters that brought misery for millions"
     },
@@ -90,131 +90,25 @@
      "lead": "From the first countdowns in the Pacific to the last parties in the Americas, crowds around the world brought in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in 2027."
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
-     "title": "Who did New Year best? The world welcomes 2027",
-     "bias": "lean-left",
-     "lead": "From spectacular fireworks and drone shows to dancing in the streets, here’s how the world welcomed 2027."
-    },
-    {
      "name": "BBC News",
      "country": "UK",
      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
      "title": "In pictures: World rings in new year with spectacular celebrations",
      "bias": "center",
      "lead": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
+     "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
+     "bias": "right",
+     "lead": "Global traditions took center stage as crowds rang in 2027, marking the start of a year featuring the Women's World Cup and the 50th anniversary of \"Star Wars.\""
     }
    ]
   },
   {
-   "id": "440c2a9326f2",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
-     "title": "Live updates: Trump warns Iran is 'misbehaving'; panel advances East Potomac Park, Lincoln Memorial plans",
-     "bias": "center",
-     "lead": "President Trump hosted a New Year's Eve event at Mar-a-Lago, with several administration officials in attendance. When asked about whether his administration plans to renew strikes against Iran, he told NewsNation on Thursday night there was \"nothing imminent\" but played coy on future plans. \"Well, I wouldn't tell you if we were going to be..."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890?cmp=rss",
-     "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes",
-     "bias": "unrated",
-     "lead": "Iran said on Thursday it was prepared for a return to all-out warfare as U.S. President Donald Trump's top security officials weighed their next steps in ‌a conflict that has engulfed the region, while Tehran also signaled a diplomatic effort involving regional powers."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece",
-     "title": "Iran to host regional summit as U.S. weighs new attacks",
-     "bias": "unrated",
-     "lead": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-     "bias": "center",
-     "lead": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trump-says-no-attacks-imminent-but-iran-is-misbehaving",
-     "title": "Trump says no attacks imminent, but Iran is ‘misbehaving’",
-     "bias": "unrated",
-     "lead": "Media outlets have reported that the US leader is considering a new wave of major air strikes against Iran."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-     "bias": "lean-left",
-     "lead": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate."
-    }
-   ]
-  },
-  {
-   "id": "7f6ce6abbad8",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
-     "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-     "bias": "unrated",
-     "lead": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding despite reports of a deadly drone strike in Ukraine's Kharkiv."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-     "bias": "lean-left",
-     "lead": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss",
-     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-     "bias": "unrated",
-     "lead": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
-     "title": "New Year ceasefire between Russia and Ukraine takes effect - but violations reported",
-     "bias": "unrated",
-     "lead": "A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two warring countries exchanged prisoners of war (POWs) for the second time in two days."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece",
-     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-     "bias": "unrated",
-     "lead": "In his New Year's address to the nation, Ukrainian President Volodymyr Zelenskyy spoke of “treachery and injustice,” saying Ukraine had been “blinded during attacks” in 2026"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
-     "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
-     "bias": "lean-left",
-     "lead": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say."
-    }
-   ]
-  },
-  {
-   "id": "0bdb39792a3c",
+   "id": "410a977c93bf",
    "sources": [
     {
      "name": "France 24",
@@ -267,7 +161,113 @@
    ]
   },
   {
-   "id": "0738ae5b3379",
+   "id": "b26cc78bdf5a",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+     "title": "Russia, Ukraine accuse each other of ceasefire violations",
+     "bias": "unrated",
+     "lead": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect, while Moscow claims Ukraine has committed more than 4,000 violations. The temporary truce is due to expire later this Friday evening. France 24 correspondent Emmanuel…"
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss",
+     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+     "bias": "unrated",
+     "lead": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece",
+     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+     "bias": "unrated",
+     "lead": "In his New Year's address to the nation, Ukrainian President Volodymyr Zelenskyy spoke of “treachery and injustice,” saying Ukraine had been “blinded during attacks” in 2026"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "bias": "center",
+     "lead": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says",
+     "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
+     "bias": "unrated",
+     "lead": "Both said they were strictly observing the two-day ceasefire, which is due to expire later on Jan 1."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
+     "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "1763c29d76eb",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890?cmp=rss",
+     "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes",
+     "bias": "unrated",
+     "lead": "Iran said on Thursday it was prepared for a return to all-out warfare as U.S. President Donald Trump's top security officials weighed their next steps in ‌a conflict that has engulfed the region, while Tehran also signaled a diplomatic effort involving regional powers."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece",
+     "title": "Iran to host regional summit as U.S. weighs new attacks",
+     "bias": "unrated",
+     "lead": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified"
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+     "bias": "lean-left",
+     "lead": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "bias": "center",
+     "lead": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/iran-to-host-regional-summit-as-us-weighs-new-attacks",
+     "title": "Iran to host regional summit as US weighs new attacks",
+     "bias": "unrated",
+     "lead": "The exact date of the meeting was not specified."
+    },
+    {
+     "name": "Wall Street Journal",
+     "country": "US",
+     "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews",
+     "title": "Trump Is Considering New Strikes on Iran",
+     "bias": "center",
+     "lead": "The president and his advisers discussed the move after weeks of frustration over lack of diplomatic progress and continued Iranian attacks in the Strait of Hormuz."
+    }
+   ]
+  },
+  {
+   "id": "a64a8c68c1d1",
    "sources": [
     {
      "name": "France 24",
@@ -288,85 +288,130 @@
     {
      "name": "NPR",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-     "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+     "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
      "bias": "lean-left",
-     "lead": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years."
+     "lead": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches."
     },
     {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-     "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+     "title": "California's Rose Parade postponed for first time ever over relentless storm",
      "bias": "center",
-     "lead": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
+     "lead": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
     },
     {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/california-storms-bring-record-rain-heavy-snow-new-years-eve/",
-     "title": "California storms bring record rain and heavy snow on New Year's Eve",
-     "bias": "lean-left",
-     "lead": "In parts of the West, including nearly all of California, New Year's Eve will either be a washout or a whiteout. Carter Evans reports from Los Angeles."
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/new-year-storm-batters-california-unleashing-floods-mudslides-and-a-mountain-blizzard",
+     "title": "New Year storm batters California, unleashing floods, mudslides and a mountain blizzard",
+     "bias": "unrated",
+     "lead": "Experts say an especially strong El Nino is contributing to stormy weather across the US."
     },
     {
      "name": "New York Times",
      "country": "US",
-     "url": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
-     "title": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+     "url": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html",
+     "title": "Rose Parade, Postponed by California Storms, Will Proceed on Saturday",
      "bias": "lean-left",
-     "lead": "The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away."
+     "lead": "The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday."
     }
    ]
   },
   {
-   "id": "554e16e32825",
+   "id": "80d5134cc75a",
    "sources": [
     {
      "name": "The Hill",
      "country": "US",
-     "url": "https://thehill.com/policy/international/6311517-cuba-dialogue-possible-trump-strikes/",
-     "title": "Cuba says 'responsible dialogue' possible after Trump strikes",
+     "url": "https://thehill.com/homenews/state-watch/6311735-newsom-commutes-death-sentences/",
+     "title": "Newsom to commute 167 death sentences after California Supreme Court rejects clemency request",
      "bias": "center",
-     "lead": "Cuban Deputy Foreign Minister Carlos Fernández de Cossío on Thursday said there is potential for his country and the U.S. to hold \"responsible\" talks after the Trump administration launched strikes on a shipyard in Havana earlier this week. Cossío told The Associated Press that \"there’s the possibility of a structured, serious and responsible dialogue,\" but..."
+     "lead": "Outgoing California Gov. Gavin Newsom (D) on Thursday announced he will commute the sentences of all 167 prison inmates facing execution after the state's Supreme Court rejected his request to commute the inmates' sentences to life in prison without parole. Newsom's office accused the high court of having a \"two-vote majority\" controlling the vote. \"With..."
     },
     {
      "name": "CBC News",
      "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752?cmp=rss",
-     "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+     "url": "https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834?cmp=rss",
+     "title": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
      "bias": "unrated",
-     "lead": "U.S. President Donald Trump may not have noticed the international pile-on of criticism over his military action in Cuba, as he's increasingly surrounded by a devoted cabinet and allies from the Shield of the Americas. But even his wife worries there are too many \"yes people\" around him."
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "After US airstrikes, an uneasy calm in Havana",
-     "bias": "unrated",
-     "lead": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?"
+     "lead": "The California Supreme Court on Thursday rejected Gov. Gavin Newsom's request to commute hundreds of prisoners' death sentences to life in prison without the possibility of parole."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdjlFdWVRTVlieEZvZXZ2bEwxUm55ZVN6S2lJZ0MwR0VXWXA3b2pVMmhKNHl2VnZLMW1DMk1YWWVhWElpV1BxbDcxckU5dTZTdkRuVzVSYnQ1WklVakI5SGpDSUNWR3N3eEo2WFo2UGV5TEEwa1pkaUN6dFM0bHNiaXJ0Y0gxSDdjUVE5eUJmNDNBZk5sYkptaUczN2FTYzEyUW56WkZ3aW83MHdiWTBmeUctYw?oc=5",
-     "title": "From solar power to alleged spying: Trump strikes threaten China-Cuba ties",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdkF1Zi14b3FBTk5BdGtTRjVEd1hpTnY1dUZWbmxOTkFEdUhWdThDM2k0X0NFOFdVYk5DUFc0UlZ5NVlwVnMtaVlfSHdGWm55cXRpWU9zRlZ1US1MSXNvcm5Bb3h3ZjhnYlo1Z0cyWW40UW1WQlBsN2dFU05kYkpOa1FQc0lNRU9jb1oyYUxQOHZ5Q0x5a2ZGVzdrTnJZcmYtZF95YnhKTTVtV0o1VGduR0NoN0RTYjY4ampLMlZNcWQ0dw?oc=5",
+     "title": "Chief Justice Roberts urges 'mutual respect' among branches of US government",
      "bias": "center",
      "lead": ""
     },
     {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+     "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+     "bias": "lean-left",
+     "lead": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
+     "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+     "bias": "lean-left",
+     "lead": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama."
+    },
+    {
      "name": "Fox News",
      "country": "US",
-     "url": "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
-     "title": "Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes",
+     "url": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
+     "title": "California Supreme Court blocks Newsom's death row clemency push",
      "bias": "right",
-     "lead": "Janez Janša, who says he lived under communist rule firsthand, refuses to condemn Donald Trump's military strikes against Cuba as the EU urges restraint."
+     "lead": "The California Supreme Court declined to recommend commutations for roughly 380 death row inmates, blocking Gov. Gavin Newsom from clearing out the state's death row."
+    }
+   ]
+  },
+  {
+   "id": "5e561139dd8f",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+     "title": "Uk enforces \"smoke-free generation\" law",
+     "bias": "unrated",
+     "lead": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to buy cigarettes under government plans to create a smoke-free generation. The Tobacco and Vapes Act, approved last April, effectively raises the legal age for purchasing tobacco by one year every year,…"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
+     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+     "bias": "unrated",
+     "lead": "LONDON, Jan 1 - A British ban on tobacco sales to anyone born on or after January 1, 2009, took effect on Friday, making the country the first in Europe to enforce restrictions designed to prevent successive generations from legally buying cigarettes."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation/article71878935.ece",
+     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+     "bias": "unrated",
+     "lead": "Britain has enacted a groundbreaking law to eliminate smoking for future generations"
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
+     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+     "bias": "center",
+     "lead": ""
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY084bEZ4R3hsTnpLOHVBZ0RKVV91WHZkYXdkQnVTMjRVZ0lmajFESVJGVlo4SS1ZWTQySmU1LUlxYzdCZ19YMGhJalpEU1d2ZEMyME1XRlNWMFRnRF9lc0xoTWNjQlliYjhQYmxCUEFjRWFlMVdqVUIyR29hUFlEaThBOXNIQ08wNHllbDZ0ZmhpTHhONVE?oc=5",
-     "title": "Cuba signals potential for dialogue after US strikes as Havana sees increased military presence",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5",
+     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
      "bias": "lean-left",
      "lead": ""
     }
@@ -426,8 +471,16 @@
    ]
   },
   {
-   "id": "423bec49e962",
+   "id": "9decd713f2fc",
    "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+     "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+     "bias": "unrated",
+     "lead": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing. The massive avalanche snapped the villages' outside connections, meaning news of the disaster took days to reach authorities."
+    },
     {
      "name": "CBC News",
      "country": "Canada",
@@ -451,22 +504,43 @@
      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
      "bias": "lean-left",
      "lead": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+    }
+   ]
+  },
+  {
+   "id": "d6f81334485f",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
+     "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
+     "bias": "unrated",
+     "lead": "Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on Friday as the White House sought to counter Democratic criticism of President Donald Trump’s attack on Cuba this week. Cuba and Nicaragua are relying on other partners such as Russia for ‌specialised…"
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-     "title": "Kashmiri man mourns 28 family members killed in avalanche",
-     "bias": "lean-left",
-     "lead": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley."
-    },
-    {
-     "name": "New York Post",
+     "name": "Fox News",
      "country": "US",
-     "url": "https://nypost.com/2026/12/31/world-news/himalayan-avalanche-traps-at-least-60-people-in-kashmir-village/",
-     "title": "At least 65 killed by avalanche in Himalayan village in Kashmir: report",
-     "bias": "lean-right",
-     "lead": "Authorities are still trying to establish contact with the village in a remote area."
+     "url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+     "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
+     "bias": "right",
+     "lead": "Cuba is building aerial and underwater drones with Chinese tech, declassified intelligence says, as Havana expands military cooperation with Nicaragua."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/united-states/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says",
+     "title": "Cuba, Nicaragua depending on China for drone systems, says US intelligence",
+     "bias": "unrated",
+     "lead": "Countries like Russia are being relied upon for specialised components, training and technical support."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+     "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+     "bias": "center",
+     "lead": ""
     }
    ]
   },
@@ -561,6 +635,43 @@
    ]
   },
   {
+   "id": "ebc2c5327c13",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+     "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+     "bias": "unrated",
+     "lead": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year. Switzerland's president said victims and their families \"have a right to truth\" about the incident as a criminal investigation drags on."
+    },
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2027/01/01/world-news/mourners-mark-anniversary-of-deadly-swiss-new-years-fire-at-crans-montana-ski-resort/",
+     "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of nightclub fire that left 41 dead",
+     "bias": "lean-right",
+     "lead": "Families, friends, strangers and authorities are marking the somber anniversary of a deadly nightclub inferno that broke out as young revelers rang in 2026 in a Swiss Alpine resort."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+     "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+     "bias": "center",
+     "lead": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXNHa3pzcEswY0lEVUEwVG1fLWFEdDdRNUdZckNQU3g5aTE1cUZGT0ZoYzVZNXRmVFo0c3MzWjZmREUyS084Q2Fvd2tBbkZKczNONm9RcDFicGVBSm83aEVxcE16aGZwVGkwS3Q5Si01ZHY1emEwTDE0NjlyXzhSVkNDYlpmWmlfbGNtN29oY3ZtS093Y01UVktVbmltck9IZVJyZHdDTVF5UQ?oc=5",
+     "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
    "id": "66ddceb35f4d",
    "sources": [
     {
@@ -598,192 +709,89 @@
    ]
   },
   {
-   "id": "11f172fb466c",
+   "id": "a86868a1d8ba",
    "sources": [
     {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
-     "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-     "bias": "lean-left",
-     "lead": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834?cmp=rss",
-     "title": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/flash-floods-hit-indonesias-sulawesi-island-leaving-at-least-4-people-dead-and-13-missing/article71879636.ece",
+     "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
      "bias": "unrated",
-     "lead": "The California Supreme Court on Thursday rejected Gov. Gavin Newsom's request to commute hundreds of prisoners' death sentences to life in prison without the possibility of parole."
+     "lead": "The floods affected the villages of Pebounang, Bobalo and Ogoansam, leaving dozens of families displaced and cutting off access to some communities"
     },
     {
-     "name": "New York Times",
+     "name": "New York Post",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
-     "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
-     "bias": "lean-left",
-     "lead": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
-     "title": "California Supreme Court blocks Newsom's death row clemency push",
-     "bias": "right",
-     "lead": "The California Supreme Court declined to recommend commutations for roughly 380 death row inmates, blocking Gov. Gavin Newsom from clearing out the state's death row."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
-     "title": "California high court rejects Newsom's request on death row commutations",
-     "bias": "lean-left",
-     "lead": "The decision deals a blow to Gov. Gavin Newsom, who wants to grant clemency to all 548 people on California's death row before he leaves office in January."
-    }
-   ]
-  },
-  {
-   "id": "966503d4e2ab",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/hong-kong/politics/article/3379996/2027-shaping-pivotal-year-hong-kong-politics-5-things-watch",
-     "title": "2027 is shaping up as a pivotal year for Hong Kong politics: 5 things to watch",
-     "bias": "unrated",
-     "lead": "The year 2027 is shaping up to be consequential for Hong Kong’s politics, as the city not only commemorates the 30th anniversary of its return to Chinese rule but also holds both its next top leadership race and the municipal-level district council polls. Here are five things to watch in Hong Kong politics in 2027. 1. Chief executive election Hong Kong’s powerful 1,500-member Election Committee is…"
-    },
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/newsletters/whole-hog-politics/6310831-trump-democratic-congress-2027/",
-     "title": "5 predictions for politics in 2027",
-     "bias": "center",
-     "lead": "Happy New Year, gentle readers! Since before royal diviners in the Shang Dynasty 3,000 years ago read the cracks in the roasted undershells of turtles for auguries about the future, there have probably been pundits making predictions at the start of a new year. Somewhere, a scribe, brush in hand, stared down at a blank..."
+     "url": "https://nypost.com/2027/01/01/us-news/moment-california-home-falls-into-raging-river-as-flash-flooding-hits/",
+     "title": "Terrifying moment home falls into raging torrent as life-threatening flash floods hit California",
+     "bias": "lean-right",
+     "lead": "A Southern California home collapsed into a raging river early Friday morning as a ferocious New Year’s Day storm unleashed torrential downpours."
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
-     "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+     "title": "New Year floods and landslides hit Indonesia",
      "bias": "lean-left",
-     "lead": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028."
+     "lead": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed"
     }
    ]
   },
   {
-   "id": "529c055eb5b1",
+   "id": "da1d25bb3c29",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
-     "title": "Live: Russia and Ukraine mark New Year as truce appears to hold",
+     "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
+     "title": "Unifil begins final year in Lebanon",
      "bias": "unrated",
-     "lead": "A 48-hour truce between Russia and Ukraine largely appeared to hold overnight on Thursday as both countries marked the New Year, despite some reports of violations on both sides. Follow our liveblog for the latest updates."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says",
-     "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
-     "bias": "unrated",
-     "lead": "Both said they were strictly observing the two-day ceasefire, which is due to expire later on Jan 1."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
-     "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "a8d439e409f7",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/law-creating-smoke-free-generation-enters-force-in-britain",
-     "title": "Law creating ‘smoke-free generation’ enters force in Britain",
-     "bias": "unrated",
-     "lead": "The law also bars the sale of herbal smoking products, rolling tobacco and cigarette papers."
+     "lead": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL. The force, made up of around 7,500 peacekeepers from 45 countries, now has 12 months to gradually draw down and withdraw from the area, where it has been deployed since 1978, following Israel's invasion. Its departure comes as southern Lebanon remains under Israeli occupation…"
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation/article71878935.ece",
-     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+     "url": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
+     "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
      "bias": "unrated",
-     "lead": "Britain has enacted a groundbreaking law to eliminate smoking for future generations"
+     "lead": "Its withdrawal was sought by Israel and the United States, but France campaigned for an extension of some of its missions until 2027, which was approved in December by the UN Security Council"
     },
     {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5",
-     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
-     "bias": "lean-left",
-     "lead": ""
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/un-force-says-begins-orderly-withdrawal-from-lebanon",
+     "title": "UN force says begins ‘orderly’ withdrawal from Lebanon",
+     "bias": "unrated",
+     "lead": "Its withdrawal was sought by Israel and the US, but France campaigned for an extension of some of its missions until 2027."
     }
    ]
   },
   {
-   "id": "784688f6a153",
+   "id": "8a88bd71b847",
    "sources": [
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/taiwan-made-and-china-made-are-different-must-not-be-confused-president-lai-ching-te-after-trumps-remark/article71879005.ece",
-     "title": "Taiwan-made and China-made are different, must not be confused: President Lai Ching-te after Trump’s remark",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/europe/pope-leo-urges-mozambique-to-protect-christians-after-deadly-attacks",
+     "title": "Pope Leo urges Mozambique to protect Christians after deadly attacks",
      "bias": "unrated",
-     "lead": "The Taiwan President was responding to remarks by U.S. President Trump earlier this week ⁠in a social media post that referred to Taiwan as part of China and said “almost all Chips are made in China (Taiwan!)”"
+     "lead": "VATICAN CITY, Jan 1 - Mozambique must protect religious freedom and the right to life following attacks on Christian communities in the country's north that killed dozens of people, Pope Leo said on Friday."
     },
     {
      "name": "Fox News",
      "country": "US",
-     "url": "https://www.foxnews.com/world/pope-faces-backlash-over-cuba-remarks-critics-spotlight-slaughtered-christians",
-     "title": "Pope faces backlash over Cuba remarks as critics spotlight slaughtered Christians",
+     "url": "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique",
+     "title": "Pope Leo expresses 'deep sorrow' at kidnapping, slaughter of Christians in Mozambique",
      "bias": "right",
-     "lead": "Pope Leo XIV urged peace after President Trump's Cuba strikes, but critics say he ignored the beheading of 34 Christians in Mozambique before Christmas."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
-     "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "27617e2d645f",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855?cmp=rss",
-     "title": "Bus crash in eastern Turkey kills 23, state media reports",
-     "bias": "unrated",
-     "lead": "Turkish state media reported 23 people were killed and 26 injured after a tour bus fell off the shoulder of the Tortum highway near the city of Erzurum in northeastern Turkey early Thursday morning."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
-     "title": "Tour Bus Crash in Turkey Kills at Least 23",
-     "bias": "lean-left",
-     "lead": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s."
+     "lead": "Pope Leo XIV expressed deep sorrow over attacks on Christian communities in northern Mozambique, appealing to authorities to protect religious freedom."
     },
     {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-     "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+     "title": "Bishop says more than 30 Christians beheaded in Mozambique",
      "bias": "center",
-     "lead": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope."
+     "lead": "The latest attacks have drawn condemnation from countries around the world."
     }
    ]
   }

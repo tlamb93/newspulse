@@ -1,16 +1,69 @@
 {
- "generatedAt": "2027-01-01T19:12:35.262Z",
+ "generatedAt": "2027-01-01T21:54:10.348Z",
  "stories": [
   {
-   "id": "d7fccd1585a1",
+   "id": "758ec5271052",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+     "title": "Trump escalates trade war with Canada over vehicle tariffs",
+     "bias": "unrated",
+     "lead": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037?cmp=rss",
+     "title": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes",
+     "bias": "unrated",
+     "lead": "Trump's opposition takes control of House and Senate next week. But some of his Canadian trade war's most punishing measures may be out of their legislative reach."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+     "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+     "bias": "unrated",
+     "lead": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+     "bias": "lean-left",
+     "lead": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
+     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+     "bias": "unrated",
+     "lead": "Duties on passenger cars and car parts from Canada will increase to 35% from 25%, the White House said in a fact sheet"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+     "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+     "bias": "lean-left",
+     "lead": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants."
+    }
+   ]
+  },
+  {
+   "id": "550b23fc216f",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
      "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
-     "title": "Israeli strikes in Gaza kill 20, including two children, in grisly start to 2027",
+     "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
      "bias": "unrated",
-     "lead": "Health officials in Gaza said Israeli forces killed at least 20 people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month."
+     "lead": "Health officials in Gaza said Israeli forces killed at least 18 people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month."
     },
     {
      "name": "CBC News",
@@ -34,28 +87,28 @@
      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
      "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
      "bias": "lean-left",
-     "lead": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants."
+     "lead": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+     "bias": "center",
+     "lead": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
     },
     {
      "name": "ABC News (Australia)",
      "country": "Australia",
-     "url": "https://www.abc.net.au/news/2027-01-01/fresh-strikes-in-gaza-city-12-killed/107550508",
-     "title": "Woman and child among 18 killed in Gaza strikes, officials say",
+     "url": "https://www.abc.net.au/news/2027-01-02/series-of-attacks-against-palestinians-raises-safety-fears/107545290",
+     "title": "Palestinians in Israel say they fear attack at 'any moment'",
      "bias": "unrated",
-     "lead": "Near-daily Israeli attacks in Gaza have continued ​since Israeli Prime Minister Gadi Eisenkot took office on December 10."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
-     "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-     "bias": "lean-left",
-     "lead": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili."
+     "lead": "A spate of violence targeting Palestinians in Israel has left some fearing for their safety."
     }
    ]
   },
   {
-   "id": "42e058174704",
+   "id": "4481ca5aaf10",
    "sources": [
     {
      "name": "CBC News",
@@ -64,14 +117,6 @@
      "title": "World welcomes 2027 with fireworks and celebration",
      "bias": "unrated",
      "lead": "Revellers around the globe began celebrating with music and fireworks on Thursday to bid farewell to 2026 and ring in 2027. Jan. 1 dawned first on Kiritimati (Christmas Island) and the neighbouring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2026/12/31/world-news/auckland-sydney-first-major-cities-to-welcome-2027-as-fireworks-light-up-the-sky/",
-     "title": "Auckland, Sydney first major cities to welcome 2027 as fireworks light up the sky",
-     "bias": "lean-right",
-     "lead": "Auckland rang in the New Year with spectacular fireworks around its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display amid heightened security following Australia’s worst mass shooting in decades last year."
     },
     {
      "name": "The Hindu",
@@ -90,6 +135,14 @@
      "lead": "From the first countdowns in the Pacific to the last parties in the Americas, crowds around the world brought in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in 2027."
     },
     {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
+     "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
+     "bias": "right",
+     "lead": "Global traditions took center stage as crowds rang in 2027, marking the start of a year featuring the Women's World Cup and the 50th anniversary of \"Star Wars.\""
+    },
+    {
      "name": "BBC News",
      "country": "UK",
      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
@@ -98,123 +151,17 @@
      "lead": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
     },
     {
-     "name": "Fox News",
+     "name": "CBS News",
      "country": "US",
-     "url": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
-     "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
-     "bias": "right",
-     "lead": "Global traditions took center stage as crowds rang in 2027, marking the start of a year featuring the Women's World Cup and the 50th anniversary of \"Star Wars.\""
+     "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+     "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
+     "bias": "lean-left",
+     "lead": "Auckland's fireworks showcased its iconic Sky Tower and thousands came out to watch the ball drop in New York City's Times Square amid heightened security."
     }
    ]
   },
   {
-   "id": "410a977c93bf",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
-     "title": "Trump escalates trade war with Canada over vehicle tariffs",
-     "bias": "unrated",
-     "lead": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-     "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-     "bias": "lean-left",
-     "lead": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
-     "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
-     "bias": "unrated",
-     "lead": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
-     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-     "bias": "unrated",
-     "lead": "Duties on passenger cars and car parts from Canada will increase to 35% from 25%, the White House said in a fact sheet"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-     "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-     "bias": "lean-left",
-     "lead": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants."
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews",
-     "title": "Trump Raises Tariffs on Canadian Autos to 35%",
-     "bias": "center",
-     "lead": "The move, while a step back from earlier threats, nevertheless risks major disruption for the sector and price increases for consumers."
-    }
-   ]
-  },
-  {
-   "id": "b26cc78bdf5a",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-     "title": "Russia, Ukraine accuse each other of ceasefire violations",
-     "bias": "unrated",
-     "lead": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect, while Moscow claims Ukraine has committed more than 4,000 violations. The temporary truce is due to expire later this Friday evening. France 24 correspondent Emmanuel…"
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss",
-     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-     "bias": "unrated",
-     "lead": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece",
-     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-     "bias": "unrated",
-     "lead": "In his New Year's address to the nation, Ukrainian President Volodymyr Zelenskyy spoke of “treachery and injustice,” saying Ukraine had been “blinded during attacks” in 2026"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-     "bias": "center",
-     "lead": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says",
-     "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
-     "bias": "unrated",
-     "lead": "Both said they were strictly observing the two-day ceasefire, which is due to expire later on Jan 1."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
-     "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "1763c29d76eb",
+   "id": "aba829d3e6af",
    "sources": [
     {
      "name": "CBC News",
@@ -225,6 +172,14 @@
      "lead": "Iran said on Thursday it was prepared for a return to all-out warfare as U.S. President Donald Trump's top security officials weighed their next steps in ‌a conflict that has engulfed the region, while Tehran also signaled a diplomatic effort involving regional powers."
     },
     {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2027/01/01/world-news/trump-expected-to-green-light-more-strikes-on-iran-source/",
+     "title": "Trump expected to green light more strikes on Iran: sources",
+     "bias": "lean-right",
+     "lead": "President Trump is expected to authorize aggressive new airstrikes on Iran, sources told The Post Friday — as Democrats prepare to slap restrictions on his ability to pressure Tehran into giving up its nuclear program."
+    },
+    {
      "name": "The Hindu",
      "country": "India",
      "url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece",
@@ -233,28 +188,20 @@
      "lead": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified"
     },
     {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+     "bias": "center",
+     "lead": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+    },
+    {
      "name": "New York Times",
      "country": "US",
      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
      "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
      "bias": "lean-left",
      "lead": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-     "bias": "center",
-     "lead": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/iran-to-host-regional-summit-as-us-weighs-new-attacks",
-     "title": "Iran to host regional summit as US weighs new attacks",
-     "bias": "unrated",
-     "lead": "The exact date of the meeting was not specified."
     },
     {
      "name": "Wall Street Journal",
@@ -267,7 +214,105 @@
    ]
   },
   {
-   "id": "a64a8c68c1d1",
+   "id": "f155c12e2cd8",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+     "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+     "bias": "unrated",
+     "lead": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing. The massive avalanche snapped the villages' outside connections, meaning news of the disaster took days to reach authorities."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
+     "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
+     "bias": "unrated",
+     "lead": "At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported on Thursday, when survivors managed to reach a network signal and seek help, Indian authorities said."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+     "bias": "lean-left",
+     "lead": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+     "title": "Kashmiri man mourns 28 family members killed in avalanche",
+     "bias": "lean-left",
+     "lead": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5",
+     "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+     "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+     "bias": "lean-left",
+     "lead": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community."
+    }
+   ]
+  },
+  {
+   "id": "761b4c515923",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
+     "title": "Unifil begins final year in Lebanon",
+     "bias": "unrated",
+     "lead": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL. The force, made up of around 7,500 peacekeepers from 45 countries, now has 12 months to gradually draw down and withdraw from the area, where it has been deployed since 1978, following Israel's invasion. Its departure comes as southern Lebanon remains under Israeli occupation…"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
+     "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
+     "bias": "unrated",
+     "lead": "Its withdrawal was sought by Israel and the United States, but France campaigned for an extension of some of its missions until 2027, which was approved in December by the UN Security Council"
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/un-force-says-begins-orderly-withdrawal-from-lebanon",
+     "title": "UN force says begins ‘orderly’ withdrawal from Lebanon",
+     "bias": "unrated",
+     "lead": "Its withdrawal was sought by Israel and the US, but France campaigned for an extension of some of its missions until 2027."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+     "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+     "bias": "lean-left",
+     "lead": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3k3di14TkdvNXlzVF9WSThTMVA4eE81V0lGLVhqNkVLVGRCajFkaEdYRkhJb1QxZ1RJNEFROE5JZExTZ2VWVGFDSVlXbE1nU2tsZEd5VWd3Z05rRzlQZ1RpMGtjWVJEUDh6NnNiLWtQQVdRajlRQi1ucml2TW8wYm1tTDFrc241UmNueEloNjVBVjZHejlvZHlDYnIydzM1T3Zn?oc=5",
+     "title": "UN peacekeepers’ nearly 50-year mandate in Lebanon is ending, and other Mideast news",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "1f3dacc18c92",
    "sources": [
     {
      "name": "France 24",
@@ -294,14 +339,6 @@
      "lead": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches."
     },
     {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-     "title": "California's Rose Parade postponed for first time ever over relentless storm",
-     "bias": "center",
-     "lead": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
-    },
-    {
      "name": "Straits Times",
      "country": "Singapore",
      "url": "https://www.straitstimes.com/world/united-states/new-year-storm-batters-california-unleashing-floods-mudslides-and-a-mountain-blizzard",
@@ -310,17 +347,25 @@
      "lead": "Experts say an especially strong El Nino is contributing to stormy weather across the US."
     },
     {
-     "name": "New York Times",
+     "name": "CBS News",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html",
-     "title": "Rose Parade, Postponed by California Storms, Will Proceed on Saturday",
+     "url": "https://www.cbsnews.com/video/california-storms-bring-record-rain-heavy-snow-new-years-eve/",
+     "title": "California storms bring record rain and heavy snow on New Year's Eve",
      "bias": "lean-left",
-     "lead": "The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday."
+     "lead": "In parts of the West, including nearly all of California, New Year's Eve will either be a washout or a whiteout. Carter Evans reports from Los Angeles."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
+     "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+     "bias": "lean-left",
+     "lead": ""
     }
    ]
   },
   {
-   "id": "80d5134cc75a",
+   "id": "03902a842be8",
    "sources": [
     {
      "name": "The Hill",
@@ -341,8 +386,8 @@
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdkF1Zi14b3FBTk5BdGtTRjVEd1hpTnY1dUZWbmxOTkFEdUhWdThDM2k0X0NFOFdVYk5DUFc0UlZ5NVlwVnMtaVlfSHdGWm55cXRpWU9zRlZ1US1MSXNvcm5Bb3h3ZjhnYlo1Z0cyWW40UW1WQlBsN2dFU05kYkpOa1FQc0lNRU9jb1oyYUxQOHZ5Q0x5a2ZGVzdrTnJZcmYtZF95YnhKTTVtV0o1VGduR0NoN0RTYjY4ampLMlZNcWQ0dw?oc=5",
-     "title": "Chief Justice Roberts urges 'mutual respect' among branches of US government",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE1DQ2lmTkxjTnFlemdEWDNWU25yRmNTZjMtNDJrb0JtOTlBb25YRVBZQlFKMGw5QmN5Xzhrc2Y0SDE4ZWh6c2Q5aWM5X3R0WVdRRi1DcE4yLS1xWjdHekNNTm9haGNib3lmUzJYRzRZSElSbEstWnlBZXphdjhhRXN1b1BTYk1HOGxuNlZ0Q3dOTmYxWkpDVW1tWDlGMzZtVEFFbWROa216Q3lkX2VBekR6NzN2VXJtTUdzaE9nSkRHZw?oc=5",
+     "title": "California Governor Newsom says he will commute the sentences of 167 death row prisoners",
      "bias": "center",
      "lead": ""
     },
@@ -373,137 +418,145 @@
    ]
   },
   {
-   "id": "5e561139dd8f",
+   "id": "13a1be6b9f81",
    "sources": [
     {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
-     "title": "Uk enforces \"smoke-free generation\" law",
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2027-01-02/cuba-says-drones-at-bombed-military-site-strictly-for-defence/107550990",
+     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
      "bias": "unrated",
-     "lead": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to buy cigarettes under government plans to create a smoke-free generation. The Tobacco and Vapes Act, approved last April, effectively raises the legal age for purchasing tobacco by one year every year,…"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
-     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-     "bias": "unrated",
-     "lead": "LONDON, Jan 1 - A British ban on tobacco sales to anyone born on or after January 1, 2009, took effect on Friday, making the country the first in Europe to enforce restrictions designed to prevent successive generations from legally buying cigarettes."
+     "lead": "Cuban authorities have led journalists through bombed-out military buildings near Havana's port, giving international media their first look at the targets of US strikes days earlier."
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation/article71878935.ece",
-     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+     "url": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece",
+     "title": "Cuba says drones built at bombed military site were strictly for defense",
      "bias": "unrated",
-     "lead": "Britain has enacted a groundbreaking law to eliminate smoking for future generations"
+     "lead": "U.S. President Donald Trump ‌said the strikes were meant to eliminate ‌Cuba’s “offensive ⁠drone and missile program” and ⁠that the site was building and testing attack drones"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+     "bias": "center",
+     "lead": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense",
+     "title": "Drones built at bombed military site were strictly for defence, says Cuba",
+     "bias": "unrated",
+     "lead": "Officials confirmed that at least one building destroyed in a US attack had housed a drone manufacturing facility."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
-     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
+     "title": "Cuba says drones built at bombed military site were strictly for defense",
      "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5",
-     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
-     "bias": "lean-left",
      "lead": ""
     }
    ]
   },
   {
-   "id": "6be5531c1dd8",
+   "id": "968db8fb8c74",
    "sources": [
     {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/pope-warns-against-worship-of-power-in-new-year-homily",
-     "title": "Pope warns against 'worship of power' in New Year homily",
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss",
+     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
      "bias": "unrated",
-     "lead": "VATICAN CITY, Jan 1 - Pope Leo warned against the \\\"worship of power\\\" in his New Year's Day address on Friday, saying that neither the pursuit of dominance nor technological progress could satisfy humanity's longing for peace and freedom."
+     "lead": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday."
     },
     {
-     "name": "NPR",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece",
+     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+     "bias": "unrated",
+     "lead": "In his New Year's address to the nation, Ukrainian President Volodymyr Zelenskyy spoke of “treachery and injustice,” saying Ukraine had been “blinded during attacks” in 2026"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "bias": "center",
+     "lead": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
+    },
+    {
+     "name": "AP News",
      "country": "US",
-     "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-     "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
+     "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
      "bias": "lean-left",
-     "lead": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
-     "title": "Pope Leo warns against ‘worship of power’ in New Year address",
-     "bias": "lean-left",
-     "lead": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address."
+     "lead": ""
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkRSWE12NnZJQVpiWkFtcXdaU1UzZ0pzeXY2M1ZTZFk5UGhackVIREYxWk9Gejl2MXJhSS11YWpRajJKTFp3VHBsTkd0eVlEbW56TGVxSVdYVHBXZlEzamgyWFRobHZvaG55VmZTX1g5SkxFVHNtMUdsMFJ6UkVhWUFGd0phMlc5M2NBWkhZRGRzM0Z2?oc=5",
-     "title": "Pope warns against 'worship of power' in New Year homily",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
+     "title": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
      "bias": "center",
      "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "8d59c6ad1079",
+   "sources": [
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+     "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
+     "bias": "lean-left",
+     "lead": "President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw?oc=5",
+     "title": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "Washington Times",
+     "country": "US",
+     "url": "https://www.washingtontimes.com/news/2026/dec/31/lee-zeldin-become-acting-us-ambassador-un-top-leading-epa/",
+     "title": "Lee Zeldin to become acting U.S. ambassador to the U.N. on top of leading the EPA",
+     "bias": "right",
+     "lead": "Lee Zeldin, the administrator of the Environmental Protection Agency, has also been named by President Trump as the acting U.S. ambassador to the United Nations."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary",
+     "title": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
+     "bias": "right",
+     "lead": "EPA Administrator Lee Zeldin adds acting U.S. ambassador to the United Nations duties while keeping his agency role, President Donald Trump announced."
     },
     {
      "name": "New York Times",
      "country": "US",
-     "url": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
-     "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+     "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
      "bias": "lean-left",
-     "lead": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”"
+     "lead": "In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A."
     },
     {
-     "name": "AP News",
+     "name": "CBS News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbkhuTloxdjh2RzQxMXNzRVE2eHNEc1BzSURoSFg2MDdFOFVzNGFlVVZOQzhQVmtMXzRpRVBHOXZFb29xQk1Zc0RHeGhLeVNyU2RBemh0X0JuN05namdPaTc0QTJWVzFSNm9IMGNtUDIyUTFIVDA2alMxZDBxdmFVazRmSXlrVEtMU1lWcS1wTmlLaGlLOHM5bkE5eDQ5a0piWFo1TjZRVUtkclVVVDZyYg?oc=5",
-     "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
+     "url": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
+     "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
      "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "9decd713f2fc",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
-     "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
-     "bias": "unrated",
-     "lead": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing. The massive avalanche snapped the villages' outside connections, meaning news of the disaster took days to reach authorities."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
-     "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
-     "bias": "unrated",
-     "lead": "At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported on Thursday, when survivors managed to reach a network signal and seek help, Indian authorities said."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254",
-     "title": "India's heaviest snowfall in decades claims 65 lives in Kashmir",
-     "bias": "unrated",
-     "lead": "At least 65 people have been killed by a massive avalanche in a remote village in Indian-administered Kashmir, after \"too much snow\" fell."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-     "bias": "lean-left",
-     "lead": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+     "lead": "Lee Zeldin, like Mike Waltz, is an Army veteran, lawyer and former congressman who is known for his snappy defenses of President Trump."
     }
    ]
   },
@@ -545,92 +598,166 @@
    ]
   },
   {
-   "id": "a59945dfaa6f",
+   "id": "4cbc22869b65",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
-     "title": "Trump raises Castro family on Cuba",
+     "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+     "title": "Uk enforces \"smoke-free generation\" law",
      "bias": "unrated",
-     "lead": "US President Donald Trump addressed tensions with Cuba as he arrived at his Mar-a-Lago estate in Florida to host a New Year's Eve gala. Earlier this week, the US military launched a strike in Cuba which Trump said targeted drones and missiles posing a threat to the United States. Asked about what comes next, the president said all options remained on the table and made further remarks about the Ca…"
+     "lead": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to buy cigarettes under government plans to create a smoke-free generation. The Tobacco and Vapes Act, approved last April, effectively raises the legal age for purchasing tobacco by one year every year,…"
     },
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/homenews/administration/6311484-donald-trump-cuba-castro-family/",
-     "title": "Trump predicts Castros will leave Cuba",
-     "bias": "center",
-     "lead": "President Trump late Thursday said he expects the Castro family will flee Cuba after the start of the new year and did not rule out new strikes days after the U.S. launched an attack on a shipyard in Havana. \"I would think they will be leaving, yeah,\" he told reporters at a New Year's Eve..."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-     "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-     "bias": "center",
-     "lead": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
-     "title": "Castro says Cuba can ‘overcome all obstacles’ in first message since US strike",
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation/article71878935.ece",
+     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
      "bias": "unrated",
-     "lead": "Raul Castro stepped down as president in 2018 but remains an influential leader on the island."
-    }
-   ]
-  },
-  {
-   "id": "1a0b02f9a215",
-   "sources": [
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
-     "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
-     "bias": "lean-left",
-     "lead": "President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats."
+     "lead": "Britain has enacted a groundbreaking law to eliminate smoking for future generations"
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw?oc=5",
-     "title": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
+     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
      "bias": "center",
      "lead": ""
     },
     {
-     "name": "Fox News",
+     "name": "AP News",
      "country": "US",
-     "url": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary",
-     "title": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
-     "bias": "right",
-     "lead": "EPA Administrator Lee Zeldin adds acting U.S. ambassador to the United Nations duties while keeping his agency role, President Donald Trump announced."
-    },
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5",
+     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "7973ea6bd846",
+   "sources": [
     {
      "name": "New York Times",
      "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
-     "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+     "url": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html",
+     "title": "Rose Parade, Postponed by California Storms, Will Proceed on Saturday",
      "bias": "lean-left",
-     "lead": "In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A."
+     "lead": "The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday."
     },
     {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
-     "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
-     "bias": "lean-left",
-     "lead": "Lee Zeldin, like Mike Waltz, is an Army veteran, lawyer and former congressman who is known for his snappy defenses of President Trump."
+     "name": "ABC News (Australia)",
+     "country": "Australia",
+     "url": "https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014",
+     "title": "Rainstorm postpones California's Rose Bowl game",
+     "bias": "unrated",
+     "lead": "One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California."
     },
     {
-     "name": "AP News",
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+     "title": "California's Rose Parade postponed for first time ever over relentless storm",
+     "bias": "center",
+     "lead": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
+    },
+    {
+     "name": "The Hill",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5",
-     "title": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
-     "bias": "lean-left",
+     "url": "https://thehill.com/policy/sports-gaming/6311921-rose-bowl-game-postponed-due-to-southern-california-storm/",
+     "title": "Rose Bowl game postponed due to Southern California storm",
+     "bias": "center",
+     "lead": "The decision comes after significant rainfall and flooding overnight and Friday morning, with another band of storms expected to move through the area in the afternoon."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQjNHYWsyb0V0WHVuTDhEVk9pS0owTUNHakpMdXJqRXl1YkJ3Nk5VcGdnU2dqekgxbGNPeEJNbFNvQjNJN3BnVkFHOUNSTFNkNWlsOHdCZUxHSFI1YlZIOEFONXJuU1g1cTJ4STNGQWpEYVZhZm5LX05na2pZSnh6dm1KQUpObWsxUGJ4cmZES2VOQ2lJbTZZeFFIeWR0d3FYdGVaRkZjd0pvaGRaamRyV1kzU184S1NsTDlRSDA3UQ?oc=5",
+     "title": "Rose Parade in California moved to Saturday due to storm forecast, postponed for first time",
+     "bias": "center",
      "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "39d48a1dcb34",
+   "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/",
+     "title": "China threatens countermeasures after Trump signs car import ban",
+     "bias": "center",
+     "lead": "China on Friday threatened to take countermeasures against a new U.S. law banning the import, manufacture and sale of Chinese cars for 15 years. A spokesperson for the Chinese Commerce Ministry slammed the new measure as an example of unilateralism and protectionism, arguing it violates the fundamental principles of the World Trade Organization. China plans..."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
+     "title": "China vows countermeasures over U.S. law banning Chinese cars",
+     "bias": "unrated",
+     "lead": "U.S. automakers have strongly backed ‌the legislation, saying Chinese competitors could capture significant market share and threaten American manufacturing jobs"
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+     "title": "Why has the US banned Chinese cars?",
+     "bias": "center",
+     "lead": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+    },
+    {
+     "name": "Washington Times",
+     "country": "US",
+     "url": "https://www.washingtontimes.com/news/2026/dec/31/trump-signs-law-banning-sale-chinese-cars-us/",
+     "title": "Trump signs law banning sale of Chinese cars in U.S.",
+     "bias": "right",
+     "lead": "President Trump has signed into law a ban of at least 15 years on the sale of Chinese cars in the U.S."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
+     "title": "China vows countermeasures over US law banning Chinese cars",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "3254eacf1618",
+   "sources": [
+    {
+     "name": "The Hill",
+     "country": "US",
+     "url": "https://thehill.com/policy/international/6311920-uk-pulls-embassy-staff-iran/",
+     "title": "UK pulls embassy staff from Iran amid tensions",
+     "bias": "center",
+     "lead": "The United Kingdom has pulled embassy staff from Iran because of the \"security situation,\" amid growing concerns about a potential new wave of strikes by the U.S. \"Our embassy continues to operate remotely,\" according to a notice published Friday. \"We continue to advise against all travel to Iran.\" The U.K.'s Foreign, Commonwealth and Development Office..."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+     "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+     "bias": "center",
+     "lead": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/uk-pulls-diplomatic-staff-from-iran-on-security-grounds",
+     "title": "UK pulls diplomatic staff from Iran on security grounds",
+     "bias": "unrated",
+     "lead": "Reports say US President Donald Trump is weighing up the possibility of renewed strikes on Iran."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/uk-staff-in-iran-temporarily-withdrawn-foreign-office-says-13629110",
+     "title": "UK staff in Iran temporarily withdrawn",
+     "bias": "unrated",
+     "lead": "UK staff in Iran have been temporarily withdrawn, the Foreign Office has said."
     }
    ]
   },
@@ -672,43 +799,6 @@
    ]
   },
   {
-   "id": "66ddceb35f4d",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
-     "title": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
-     "bias": "unrated",
-     "lead": "China on Friday vowed to implement countermeasures after US President Donald Trump announded a 15-year ban on the sale of Chinese vehicles in the US domestic market. Beijing said the new US legislation was \"extremely vile in nature\" and violated the principles of the World Trade Organization."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
-     "title": "China vows countermeasures over U.S. law banning Chinese cars",
-     "bias": "unrated",
-     "lead": "U.S. automakers have strongly backed ‌the legislation, saying Chinese competitors could capture significant market share and threaten American manufacturing jobs"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-     "title": "Why has the US banned Chinese cars?",
-     "bias": "center",
-     "lead": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
-     "title": "China vows countermeasures over US law banning Chinese cars",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
    "id": "a86868a1d8ba",
    "sources": [
     {
@@ -734,64 +824,6 @@
      "title": "New Year floods and landslides hit Indonesia",
      "bias": "lean-left",
      "lead": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed"
-    }
-   ]
-  },
-  {
-   "id": "da1d25bb3c29",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
-     "title": "Unifil begins final year in Lebanon",
-     "bias": "unrated",
-     "lead": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL. The force, made up of around 7,500 peacekeepers from 45 countries, now has 12 months to gradually draw down and withdraw from the area, where it has been deployed since 1978, following Israel's invasion. Its departure comes as southern Lebanon remains under Israeli occupation…"
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
-     "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
-     "bias": "unrated",
-     "lead": "Its withdrawal was sought by Israel and the United States, but France campaigned for an extension of some of its missions until 2027, which was approved in December by the UN Security Council"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/un-force-says-begins-orderly-withdrawal-from-lebanon",
-     "title": "UN force says begins ‘orderly’ withdrawal from Lebanon",
-     "bias": "unrated",
-     "lead": "Its withdrawal was sought by Israel and the US, but France campaigned for an extension of some of its missions until 2027."
-    }
-   ]
-  },
-  {
-   "id": "8a88bd71b847",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/europe/pope-leo-urges-mozambique-to-protect-christians-after-deadly-attacks",
-     "title": "Pope Leo urges Mozambique to protect Christians after deadly attacks",
-     "bias": "unrated",
-     "lead": "VATICAN CITY, Jan 1 - Mozambique must protect religious freedom and the right to life following attacks on Christian communities in the country's north that killed dozens of people, Pope Leo said on Friday."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique",
-     "title": "Pope Leo expresses 'deep sorrow' at kidnapping, slaughter of Christians in Mozambique",
-     "bias": "right",
-     "lead": "Pope Leo XIV expressed deep sorrow over attacks on Christian communities in northern Mozambique, appealing to authorities to protect religious freedom."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-     "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-     "bias": "center",
-     "lead": "The latest attacks have drawn condemnation from countries around the world."
     }
    ]
   }

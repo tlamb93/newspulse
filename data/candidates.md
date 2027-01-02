@@ -1,32 +1,45 @@
-# Briefing candidates, collected 2027-01-02T07:23:57.777Z
+# Briefing candidates, collected 2027-01-02T09:57:59.688Z
 
-## cde8edc47f09
-0. South China Morning Post (Hong Kong): Gaza deaths under Israel’s new government pass 100 after deadly strikes
-   Israeli strikes killed at least 18 people across Gaza on Friday, including seven members of the same family, health officials said. It was a stark beginning to the new year for Palestinians in the enclave and one of the deadliest days since Israel’s new government was sworn in last month. Among those killed were a four-year-old boy in Gaza City and the adult son of the mayor of Deir al-Balah in ce…
-1. France 24 (France): Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds
-   The United States and Israel launched a series of bombings against Iran early Saturday, an attack "the likes of which has rarely been seen in the Modern Day Military Era", according to President Donald Trump. He also said that the United States had targeted Iranian Supreme Leader Mojtaba Khamenei and the leader of Iran's Revolutionary Guard. Follow our liveblog for the latest updates.
-2. The Hill (US): Read: White House declassifies intelligence documents on Iran
-   A White House released four pages of previously classified Iran war intelligence documents Friday night after the Trump administration launched a new wave of attacks against the Islamic Republic. Trump said in his post announcing the renewed strikes his administration would declassify some intelligence regarding Iran, which he said would make it “clear to all...
-3. The Hindu (India): U.S.-Israel strikes on Iran LIVE updates: At least 13 killed in strikes; PM Modi to chair key meeting to review war
+## 2aa6acc44675
+0. South China Morning Post (Hong Kong): Why fresh US-Israel strikes on Iran risk a forever war under ‘reckless’ Trump
+   The US and Israel’s renewed war against Iran has driven an already war-torn Middle East further into chaos at the start of 2027, with analysts warning of a widening geopolitical confrontation amid fears of an open-ended conflict. The strikes, which began in the early hours of Saturday local time, targeted the bunker of Iran’s Supreme Leader Mojtaba Khamenei and the Fordow nuclear facility. Israeli…
+1. The Hill (US): Fetterman backs Trump’s Iran strikes: ‘We are the force of good’
+   Democratic Sen. John Fetterman (Pa.) broke with his party to support the Trump administration’s latest strikes against Iran on Friday. Fetterman has repeatedly joined his Republican colleagues in the Senate to block Democrat-led war powers resolutions to urge President Trump to wind down military operations against Iran. “I support this now, too, holding the Iranian...
+2. The Hindu (India): U.S.-Israel strikes on Iran LIVE updates: At least 13 killed in strikes; fresh explosions heard in Dubai, Bahrain
    "The criminal American and Zionist enemy continued its aggression against various parts of the country, with areas of the province targeted from early this morning," IRNA quoted deputy provincial governor Ahmad Ahmadizadeh as saying.
-4. Straits Times (Singapore): With strikes on Cuba and Iran Trump looks past risks to his legacy
-   NEW YORK/WASHINGTON, Jan 2 - With military strikes this week on Iran and Cuba, US President Donald Trump has sent a clear signal to Congress and American voters: in foreign policy, he has no intention of being a lame duck.
-5. ABC News (Australia) (Australia): What we know about the latest US-Israel strikes against Iran
-   The US and Israel have launched fresh strikes against Iran in a major resumption of hostilities, following months of deadlocked talks and a lull in fighting.
+3. ABC News (Australia) (Australia): Iran's Supreme Leader targeted in fresh attacks, US President says
+   US President Donald Trump says the Supreme Leader of Iran and the head of the Islamic Revolutionary Guards Corps were the targets of early morning strikes, saying he would know within "24 or 48 hours" if they had been killed.
+4. France 24 (France): US and Israel relaunch campaign against Iran: Two people hurt in Jerusalem
+   One of two people injured by falling debris from a missile interception in Jerusalem was in serious condition on Saturday, Israel’s rescue services said. Noga Tarnopolsky has more.
+5. Al Jazeera (Qatar): Iran pledges military response after new US-Israel attacks on key officials
+   Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.
 
-## 8c8c716e90a7
+## 10ef6b90250c
 0. France 24 (France): Powerful storm batters California
    The New Year has begun in California with heavy rain and blizzard conditions in the mountains, as another powerful winter storm batters the state. Torrential downpours have flooded streets and triggered mudslides across southern California, with Los Angeles residents bracing for up to 25 centimetres of rain, rising to 41 centimetres in higher elevations. The National Weather Service also confirmed…
-1. New York Post (US): Highway suddenly collapses into ravine as monster storm brings flash floods, mudslides across LA
-   A relentless storm battered California for a third straight day Friday, unleashing flooding, mudslides, back-to-back tornadoes and a heavy Sierra Nevada blizzard that upended holiday travel and major sporting events. From the coast to the mountains, the system sheared a highway off a cliff above LA, pushed two county dams over their spillways for the...
-2. CBC News (Canada): New Year starts in California with more drenching rains and blizzard conditions in mountains
+1. CBC News (Canada): New Year starts in California with more drenching rains and blizzard conditions in mountains
    Another powerful winter storm battered California on New Year's Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains.
-3. Al Jazeera (Qatar): California hit by flash floods on New Year’s Day
-   A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.
-4. BBC News (UK): California's Rose Parade postponed for first time ever over relentless storm
+2. NPR (US): California storm disrupts New Year's plans. And, missed chances to investigate Epstein
+   A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.
+3. BBC News (UK): California's Rose Parade postponed for first time ever over relentless storm
    More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.
-5. NPR (US): New Year's storm batters California with more drenching rains and a blizzard in the mountains
-   Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.
+4. CBS News (US): California storms bring record rain and heavy snow on New Year's Eve
+   In parts of the West, including nearly all of California, New Year's Eve will either be a washout or a whiteout. Carter Evans reports from Los Angeles.
+5. New York Post (US): Tens of thousands left without power as extremely dangerous storm batters California
+   Thousands of customers up and down the state of California are without power as monster storms continue pounding the state on New Year’s Day.
+
+## f368c6d731dd
+0. France 24 (France): Trump escalates trade war with Canada over vehicle tariffs
+   The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports.
+1. Sky News (UK): Trump reignites trade war by raising tariffs on Canadian cars and auto parts
+   US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour.
+2. New York Times (US): Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada
+   The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.
+3. Deutsche Welle (Germany): US raises tariffs on Canadian vehicles, auto parts
+   Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.
+4. CBS News (US): Trump raises U.S. tariffs on Canadian cars and auto parts to 35%
+   President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.
+5. AP News (US): Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move
 
 ## 49234213ec3d
 0. France 24 (France): At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days
@@ -70,15 +83,6 @@
 3. CBS News (US): 8 injured after truck explodes in New York City
    Eight people were injured after a truck exploded in Lower Manhattan on Friday, the New York City Fire Department said. Meg Oliver reports.
 
-## b4bdde304efb
-0. France 24 (France): Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends
-   Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held.
-1. Sky News (UK): Ukraine and Russia accuse each other of thousands of New Year truce violations
-   Ukraine and Russia have accused each other of violating the latest truce thousands of times with drone attacks and shelling.
-2. Al Jazeera (Qatar): Missile alerts issued across Ukraine after New Year ceasefire ends
-   Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.
-3. Reuters (UK): Russia, Ukraine accuse each other of thousands of violations before New Year truce expires
-
 ## ebc2c5327c13
 0. France 24 (France): Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire
    Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year. Switzerland's president said victims and their families "have a right to truth" about the incident as a criminal investigation drags on.
@@ -87,26 +91,6 @@
 2. BBC News (UK): 'Every step we take is a victory': One year on from deadly Swiss ski resort fire
    As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
 3. AP News (US): Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire
-
-## 4757880c65e9
-0. New York Times (US): Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones
-   Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.
-1. Sky News (UK): Trump reignites trade war by raising tariffs on Canadian cars and auto parts
-   US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour.
-2. Deutsche Welle (Germany): US raises tariffs on Canadian vehicles, auto parts
-   Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.
-3. CBS News (US): Trump raises U.S. tariffs on Canadian cars and auto parts to 35%
-   President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.
-
-## 7d88911cba3d
-0. CBC News (Canada): World welcomes 2027 with fireworks and celebration
-   Revellers around the globe began celebrating with music and fireworks on Thursday to bid farewell to 2026 and ring in 2027. Jan. 1 dawned first on Kiritimati (Christmas Island) and the neighbouring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand.
-1. France 24 (France): The world ushers in 2027 with fireworks and festivities
-   From the first countdowns in the Pacific to the last parties in the Americas, crowds around the world brought in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in 2027.
-2. Fox News (US): World rings in 2027 as celebrations span the globe from the Pacific to Times Square
-   Global traditions took center stage as crowds rang in 2027, marking the start of a year featuring the Women's World Cup and the 50th anniversary of "Star Wars."
-3. CBS News (US): New Year's celebrations ring in 2027 around the world. See the photos.
-   Auckland's fireworks showcased its iconic Sky Tower and thousands came out to watch the ball drop in New York City's Times Square amid heightened security.
 
 ## a7ebd9977587
 0. New York Post (US): JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing
@@ -126,28 +110,6 @@
    Security officials in central Bangladesh have opened fire on the supporters of deposed Prime Minister Sheikh Hasina, leaving at least six people dead and 20 others injured
 2. Reuters (UK): At least six killed, dozens injured in Bangladesh violence, local media says
 
-## 969f4cbece8a
-0. The Hindu (India): Cuba says drones built at bombed military site were strictly for defense
-   U.S. President Donald Trump ‌said the strikes were meant to eliminate ‌Cuba’s “offensive ⁠drone and missile program” and ⁠that the site was building and testing attack drones
-1. New York Times (US): What I Saw at the Cuban Site Bombed by the U.S.
-   Our reporter Jack Nicas visited the Cuban military complex hit by U.S. bombs. Here’s what he saw on the tour arranged by the Cuban military.
-2. Reuters (UK): Cuba says drones built at bombed military site were strictly for defense
-
-## c075e33e3aa8
-0. France 24 (France): France hit with travel disruptions as Storm Eric leaves half a million without power
-   Storm Eric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country. Prime Minister Sébastien Lecornu said the national grid operator Enedis was racing to restore power to some 550,000 households.
-1. Al Jazeera (Qatar): France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power
-   Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.
-2. AP News (US): Storm Éric slams France, snarling holiday travel with wind, rain and snow
-
-## 89626402b749
-0. France 24 (France): Trump escalates trade war with Canada over vehicle tariffs
-   The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports.
-1. New York Times (US): Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada
-   The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.
-2. BBC News (UK): 'Elbows up': How Carney's Canada is pushing back against Trump
-   Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.
-
 ## b61904ddc3a3
 0. France 24 (France): Uk enforces "smoke-free generation" law
    The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to buy cigarettes under government plans to create a smoke-free generation. The Tobacco and Vapes Act, approved last April, effectively raises the legal age for purchasing tobacco by one year every year,…
@@ -163,7 +125,39 @@
    The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”
 3. AP News (US): Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'
 
+## df3a722dcad7
+0. France 24 (France): Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends
+   Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held.
+1. Sky News (UK): Ukraine and Russia accuse each other of thousands of New Year truce violations
+   Ukraine and Russia have accused each other of violating the latest truce thousands of times with drone attacks and shelling.
+2. Reuters (UK): Russia, Ukraine accuse each other of thousands of violations before New Year truce expires
+
+## 91886d66a4df
+0. CBC News (Canada): World welcomes 2027 with fireworks and celebration
+   Revellers around the globe began celebrating with music and fireworks on Thursday to bid farewell to 2026 and ring in 2027. Jan. 1 dawned first on Kiritimati (Christmas Island) and the neighbouring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand.
+1. Fox News (US): World rings in 2027 as celebrations span the globe from the Pacific to Times Square
+   Global traditions took center stage as crowds rang in 2027, marking the start of a year featuring the Women's World Cup and the 50th anniversary of "Star Wars."
+2. CBS News (US): New Year's celebrations ring in 2027 around the world. See the photos.
+   Auckland's fireworks showcased its iconic Sky Tower and thousands came out to watch the ball drop in New York City's Times Square amid heightened security.
+
 ## 48eff7198236
 0. The Hindu (India): U.S. restricts China's access to AI chips following Nvidia scandal
    A review by Reuters of corporate records showed Chinese chipmakers were relying heavily on foreign machinery and technical expertise, exposing a vulnerability in Beijing’s semiconductor self-sufficiency drive
 1. Reuters (UK): US restricts China's access to AI chips following Nvidia scandal
+
+## e546ef56a692
+0. Straits Times (Singapore): Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond
+   Jan 2 - Saudi Arabia's defence ministry said on Saturday it intercepted and destroyed five ballistic missiles launched from Iran toward the Al Kharj governorate, southeast of the capital Riyadh, as hostilities between the United States and Israel and Iran spilled across the region.
+1. Reuters (UK): Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond
+
+## 7360e3342fb0
+0. New York Times (US): Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal
+   The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.
+1. Straits Times (Singapore): Trump, in NYT interview, says he wants victory over Iran, not a deal
+   Trump said that economic sanctions would take too long to sway Iran.
+
+## fad85f234f5d
+0. New York Times (US): Facing a New Political Order, Trump Shows That He Can Still Set the Agenda
+   Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is really in charge in Washington for the next two years.
+1. Straits Times (Singapore): Facing a new political order, Trump shows that he can still set the agenda
+   Missiles fell on Iran roughly 36 hours before a new Democratic Congress is set to take over.

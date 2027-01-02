@@ -1,29 +1,18 @@
-# Briefing candidates, collected 2027-01-02T13:13:31.337Z
+# Briefing candidates, collected 2027-01-02T15:52:34.855Z
 
-## 4bb968a3a184
-0. France 24 (France): Iran: US and Israel escalate war with major new strikes
-   At around 1.30am on Saturday, January 2, the United States and Israel launched a new wave of strikes against Iran, marking a major escalation after months of relative calm. The attacks hit at least 27 of Iran's 31 provinces. Iran's health ministry says nearly 100 people have been killed and 389 wounded. Tehran has retaliated with missile and drone attacks across the region, while its Revolutionary…
-1. South China Morning Post (Hong Kong): What is the ‘mother of all bombs’? US unleashes massive weapon over Iranian island
-   The US dropped the most powerful non-nuclear bomb in its arsenal – a nearly 10-tonne bomb nicknamed the “mother of all bombs”, or Moab – on an Iranian island in a fresh wave of strikes against Iran on Friday. A mushroom cloud rose from the target after the giant cylindrical bomb was dropped from a modified C-130 transport aircraft under cover of darkness, according to a black and white video poste…
-2. The Hill (US): Fetterman backs Trump’s Iran strikes: ‘We are the force of good’
-   Democratic Sen. John Fetterman (Pa.) broke with his party to support the Trump administration’s latest strikes against Iran on Friday. Fetterman has repeatedly joined his Republican colleagues in the Senate to block Democrat-led war powers resolutions to urge President Trump to wind down military operations against Iran. “I support this now, too, holding the Iranian...
-3. ABC News (Australia) (Australia): Iran's Supreme Leader targeted in fresh attacks, US President says
+## 16da6961635a
+0. South China Morning Post (Hong Kong): Trump defends Iran strikes, cites alleged plots to assassinate him
+   US President Donald Trump defended the latest US-Israel attack on Iran, saying Tehran pursued “sophisticated plots” to assassinate him and other American officials, as the joint assault pushed the Middle East conflict into a new phase of escalation. Iran has retaliated to the latest strikes with fresh blockades targeting oil tankers and missile and drone attacks on US bases and embassies across th…
+1. The Hill (US): Watch Live: Trump holds press conference on Iran strikes
+   President Trump is set to hold a press conference Saturday morning at his Mar-a-Lago home to provide an update on the U.S's latest strikes on Iran. He will appear alongside Defense Secretary Pete Hegseth, CIA Director John Ratcliffe, Director of National Intelligence Jay Clayton and Chairman of the Joint Chiefs of Staff Gen. Dan Caine....
+2. ABC News (Australia) (Australia): Iran's Supreme Leader targeted in fresh attacks, US President says
    US President Donald Trump says the Supreme Leader of Iran and the head of the Islamic Revolutionary Guards Corps were the targets of early morning strikes, saying he would know within "24 or 48 hours" if they had been killed.
-4. Straits Times (Singapore): Reaction to renewed US and Israeli strikes on Iran
-   Jan 2 - The US and Israel have launched airstrikes across Iran, prompting a wave of Iranian air attacks across the region in a major escalation of the 10-month war.
-5. The Hindu (India): Iran's supreme leader Mojtaba Khamenei targeted, Israeli Army confirms
-   Israeli military spokesperson said they are “currently assessing the results of the strike” to find out whether he was dead
-
-## fe17b9265223
-0. Straits Times (Singapore): Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond
-   Jan 2 - Saudi Arabia's defence ministry said on Saturday it intercepted and destroyed five ballistic missiles launched from Iran toward the Al Kharj governorate, southeast of the capital Riyadh, as hostilities between the United States and Israel and Iran spilled across the region.
-1. New York Post (US): Saudi Arabia shoots down 5 Iranian missiles as Tehran targets US Gulf allies
-   The Saudi Defense Ministry said the projectiles were bound for Al-Kharj, a region southeast of Riyadh that is home to a military base housing American troops.
-2. The Hindu (India): Iranian drone debris kills 12 in Saudi Arabia
-   The debris struck workshops for furniture and household materials, causing material damage
-3. France 24 (France): UAE condemns 'unprovoked Iranian agression' after missile debris kills one
-   Inzamam Rashid is live from Dubai.
-4. Reuters (UK): Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond
+3. Deutsche Welle (Germany): Iranians brace for wider war as US, Israel strike
+   Iranians tell DW of a sleepless night and fears of further destruction but also hopes that renewed fighting could finally bring an end to months of uncertainty.
+4. The Hindu (India): U.S.-Israel strikes on Iran LIVE updates: Iran is ‘victim of unprovoked aggression’, says Abbas Araghchi
+   Israel says “too early” to tell whether strike targeting Iran’s Supreme Leader Mojtaba Khamenei killed him; nearly 100 people killed in Iran
+5. Straits Times (Singapore): US-Israeli latest strikes aim to expose Iran’s internal cracks. Will Tehran prevail?
+   The question that will determine the duration of this conflict is how many more volleys Iran can launch against its enemies.
 
 ## 3c422424e499
 0. South China Morning Post (Hong Kong): Ukraine-Russia New Year truce ends amid fears of renewed missile strikes
@@ -51,13 +40,29 @@
 2. CBS News (US): Trump raises U.S. tariffs on Canadian cars and auto parts to 35%
    President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.
 
-## 31338188b1f7
+## 3a0798fa560f
 0. CBC News (Canada): New Year starts in California with more drenching rains and blizzard conditions in mountains
    Another powerful winter storm battered California on New Year's Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains.
 1. NPR (US): New Year's storm batters California with more drenching rains and a blizzard in the mountains
    Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.
 2. CBS News (US): Storm batters California with flash floods, tornadoes and a blizzard
    Extreme weather including tornadoes slammed California on New Year's Day, leading officials to cancel the Rose Bowl Game.
+3. AP News (US): Roads flooded as massive winter storm drenches Southern California
+
+## c54a94b4742f
+0. New York Post (US): Dramatic video shows US blasting Iranian military targets as Trump reignites war
+   US Central Command released dramatic footage of its renewed offensive against Iran, showing massive explosions at military sites as the Trump administration reignited the 10-month war, targeting Supreme Leader Mojtaba Khamenei.
+1. BBC News (UK): Analysis: Trump reignites Iran war and readies for fight with Congress
+   The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.
+2. AP News (US): Democrats preparing war powers resolutions to halt Trump in Iran, Cuba
+
+## d0b9bdaa4ddb
+0. Sky News (UK): Avalanches kill at least 72 in remote part of Kashmir
+   At least 72 people have died after a series of avalanches in a remote part of Indian-controlled Kashmir, officials have said.
+1. Fox News (US): Rescuers brave freezing cold in third day of searching after Kashmir avalanches kill 72
+   Rescuers searched a third day after avalanches killed at least 72 people in Kashmir's remote Gurez Valley, police said.
+2. NPR (US): Avalanches kill dozens in the Indian Himalayas
+   Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.
 
 ## 75366c4f8c60
 0. Fox News (US): Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY
@@ -67,27 +72,6 @@
 2. CBS News (US): 8 injured after truck explodes in New York City
    Eight people were injured after a truck exploded in Lower Manhattan on Friday, the New York City Fire Department said. Meg Oliver reports.
 
-## 7d7a8e3800e2
-0. NPR (US): Pope urges peace and salvation for world dominated by 'worship of power'
-   Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the "worship of power" and thirst for technological progress.
-1. Reuters (UK): Pope warns against 'worship of power' in New Year homily
-2. New York Times (US): As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace
-   The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”
-
-## df3a722dcad7
-0. France 24 (France): Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends
-   Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held.
-1. Sky News (UK): Ukraine and Russia accuse each other of thousands of New Year truce violations
-   Ukraine and Russia have accused each other of violating the latest truce thousands of times with drone attacks and shelling.
-2. Reuters (UK): Russia, Ukraine accuse each other of thousands of violations before New Year truce expires
-
-## dbead0df87da
-0. New York Post (US): Mourners gather at Swiss Alpine ski resort to mark anniversary of nightclub fire that left 41 dead
-   Families, friends, strangers and authorities are marking the somber anniversary of a deadly nightclub inferno that broke out as young revelers rang in 2026 in a Swiss Alpine resort.
-1. BBC News (UK): 'Every step we take is a victory': One year on from deadly Swiss ski resort fire
-   As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
-2. AP News (US): Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire
-
 ## 91886d66a4df
 0. CBC News (Canada): World welcomes 2027 with fireworks and celebration
    Revellers around the globe began celebrating with music and fireworks on Thursday to bid farewell to 2026 and ring in 2027. Jan. 1 dawned first on Kiritimati (Christmas Island) and the neighbouring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand.
@@ -96,45 +80,56 @@
 2. CBS News (US): New Year's celebrations ring in 2027 around the world. See the photos.
    Auckland's fireworks showcased its iconic Sky Tower and thousands came out to watch the ball drop in New York City's Times Square amid heightened security.
 
-## 66059490de9c
-0. New York Post (US): JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing
-   Airbus A320 jets typically have a lifespan of 25-30 years in commercial operation with periodic maintenance checks, according to the manufacturer and aviation blog SIMon A320 — meaning that particular JetBlue plane should be nearing retirement.
-1. New York Times (US): JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up
-   Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.
-2. Fox News (US): JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing
-   A JetBlue plane was evacuated at Fort Lauderdale-Hollywood International Airport on Friday afternoon when its nose gear collapsed during its landing.
-3. AP News (US): JetBlue plane slides down Florida runway on its nose, echoing 2005 landing in LA involving same jet
-
-## 5ef56da75edf
-0. South China Morning Post (Hong Kong): 6 killed in Bangladesh clashes after Hasina’s failed bid to return
-   Security officials in central Bangladesh opened fire on the supporters of deposed prime minister Sheikh Hasina, leaving at least six people dead and 20 others injured, officials and local media reports said on Saturday. The latest violence took place late on Friday at Tungipara in Gopalganj district, Hasina’s ancestral home, after her supporters attempted to take to the streets protesting against …
-1. The Hindu (India): 6 killed in Bangladesh’s Gopalganj clashes; Home Minister denies use of excessive force
-   Security officials in central Bangladesh have opened fire on the supporters of deposed Prime Minister Sheikh Hasina, leaving at least six people dead and 20 others injured
-
-## 1f4a15e3b8d2
-0. Sky News (UK): Avalanches kill at least 72 in remote part of Kashmir
-   At least 72 people have died after a series of avalanches in a remote part of Indian-controlled Kashmir, officials have said.
-1. NPR (US): Avalanches kill dozens in the Indian Himalayas
-   Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.
-
-## f1f87cb44136
-0. South China Morning Post (Hong Kong): 33 dead in Colombia as military air strike hits traffickers, rebels bomb base
-   A military air strike on a drug trafficking group in northern Colombia on Friday killed at least 31 people, President Abelardo de la Espriella said, while an attack blamed on ELN guerrillas left two civilians dead. The operation against the trafficking group, the Conquering Self-Defence Forces of the Sierra Nevada, took place at dawn in the Caribbean department of La Guajira, said the right-wing p…
-1. Al Jazeera (Qatar): Colombia’s president says strike on drug trafficking group kills 31
-   President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.
+## e30b6c512f62
+0. CBS News (US): Justice Department investigating former WilmerHale attorney for allegedly spying for China
+   The Department of Justice is investigating a former attorney at a prominent U.S. law firm, WilmerHale, who allegedly used her position to spy for China, specifically targeting U.S. diplomats. Nicole Sganga has the details.
+1. Reuters (UK): Ex-WilmerHale lawyer denies spying for China
 
 ## 48eff7198236
 0. The Hindu (India): U.S. restricts China's access to AI chips following Nvidia scandal
    A review by Reuters of corporate records showed Chinese chipmakers were relying heavily on foreign machinery and technical expertise, exposing a vulnerability in Beijing’s semiconductor self-sufficiency drive
 1. Reuters (UK): US restricts China's access to AI chips following Nvidia scandal
 
-## 4750ca8106f2
-0. Straits Times (Singapore): At least 10 killed in strikes on Iraq's Popular Mobilisation Forces
-   Jan 2 - At least 10 people were killed and another 10 wounded in strikes on Iraq's Popular Mobilisation Forces early on Saturday, the PMF said, after the US and Israel launched fresh attacks on Iran.
-1. Reuters (UK): At least 10 killed in strikes on Iraq's Popular Mobilisation Forces
+## ea86a576d639
+0. New York Times (US): Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada
+   The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.
+1. BBC News (UK): 'Elbows up': How Carney's Canada is pushing back against Trump
+   Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.
 
-## fad85f234f5d
-0. New York Times (US): Facing a New Political Order, Trump Shows That He Can Still Set the Agenda
-   Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is really in charge in Washington for the next two years.
-1. Straits Times (Singapore): Facing a new political order, Trump shows that he can still set the agenda
-   Missiles fell on Iran roughly 36 hours before a new Democratic Congress is set to take over.
+## d9ebbeba6387
+0. New York Times (US): Brendan Dassey, Who Was Featured in ‘Making a Murderer’, Gets Commutation Nod
+   Brendan Dassey’s conviction as a teenager in 2007 was featured in “Making a Murderer.” He had been serving a life sentence without the possibility of parole until 2048.
+1. CBS News (US): "Making a Murderer" subject gets life sentence commuted
+   Wisconsin Gov. Tony Evers' action means Dassey is eligible for parole as early as 2036 instead of 2048.
+2. AP News (US): Exiting governor commutes life prison sentence of ‘Making a Murderer’ subject Brendan Dassey
+
+## 29263974eeb9
+0. New York Times (US): JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up
+   Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.
+1. Fox News (US): JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing
+   A JetBlue plane was evacuated at Fort Lauderdale-Hollywood International Airport on Friday afternoon when its nose gear collapsed during its landing.
+2. AP News (US): JetBlue plane slides down Florida runway on its nose, echoing 2005 landing in LA involving same jet
+
+## 6ffaf8d3b635
+0. Fox News (US): Former TV anchor's ex-wife accuses him of killing their son as she awaits trial for allegedly hiring hitman
+   Angie Solomon, accused in a murder-for-hire plot against former Nashville TV anchor Aaron Solomon, now claims he killed their son Grant in 2020.
+1. New York Post (US): Former TV anchor’s ex-wife accuses him of killing their son — as she awaits trial for allegedly hiring hitman
+   Angelia "Angie" Solomon filed an amended wrongful-death lawsuit against Aaron Solomon on Dec. 7.
+
+## 867391b0fca3
+0. The Hill (US): Iranian president promises 'crushing response' to US strikes
+   Iranian president Masoud Pezeshkian promised a “crushing” response after the U.S. launched a new wave of military strikes against the Islamic Republic. “Sanctions, assassinations, attempts to divide our people, military aggression, economic blockades, or even “Mother of All Bombs” will not bring you any closer to your goals,” Pezeshkian wrote on social platform X on...
+1. Fox News (US): Democrats furious, promise swift response after Trump renews Iran strikes
+   Donald Trump's new strikes on Iran sparked fury from Democrats, with Hakeem Jeffries vowing binding legislation to end the war early next week.
+
+## af2533ac49fe
+0. CBS News (US): Between Ukraine, Iran and Cuba, Trump ends 2026 in multiple foreign policy challenges
+   As the year ends, President Trump is focused on multiple foreign policy challenges. The war in Ukraine rages on, Iran warns it is ready for fresh attacks and Cuba put on a notable display of military presence. Ed O'Keefe has more.
+1. The Hill (US): Trump is undermining his own foreign policy legacy on Ukraine
+   Trump would do well to revisit the assessments of his own first administration.
+
+## 2382c680f548
+0. New York Times (US): Newsom Asks California Supreme Court to Reconsider Death Row Decision
+   Gov. Gavin Newsom asked the court to re-evaluate its rejection of mass commutations, and blamed the court’s decision on a procedural failure. He leaves office on Monday.
+1. Fox News (US): California Supreme Court blocks Newsom's death row clemency push
+   The California Supreme Court declined to recommend commutations for roughly 380 death row inmates, blocking Gov. Gavin Newsom from clearing out the state's death row.

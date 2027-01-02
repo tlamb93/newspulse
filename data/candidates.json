@@ -1,62 +1,70 @@
 {
- "generatedAt": "2027-01-02T01:26:50.583Z",
+ "generatedAt": "2027-01-02T04:08:27.182Z",
  "stories": [
   {
-   "id": "2da3701f3793",
+   "id": "56a6f486f1b8",
    "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+     "title": "14 killed in Israeli strikes on Gaza",
+     "bias": "unrated",
+     "lead": "Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reported across the enclave. The killings have continued despite the change of government in Israel, with Gadi Eisenkot replacing Benjamin Netanyahu as prime minister three weeks ago. More than 75,000 Palestinians have been kil…"
+    },
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
      "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
-     "title": "US and Israel launch fresh strikes on Iran as Tehran fires back",
+     "title": "US and Israel strike Iran, targeting nuclear site and supreme leader",
      "bias": "unrated",
-     "lead": "The United States and Israel launched a new round of strikes on Iran on Friday, amid reports of explosions across the country, including in Tehran. Iran responded by firing retaliatory missiles towards Israel, setting off air alert sirens as interceptors were launched. Explosions were also reported in the United Arab Emirates and Iraq, suggesting the conflict could spill over into a wider regional…"
+     "lead": "The United States and Israel launched a new round of strikes on Iran on Saturday, targeting the Fordow nuclear facility and the country’s supreme leader and sparking explosions across the country, including in Tehran. Iran responded by firing multiple retaliatory missiles towards Israel, setting off air alert sirens as interceptors were launched. Blasts and missile alerts were also reported in the…"
     },
     {
      "name": "The Hill",
      "country": "US",
-     "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
-     "title": "Live updates: Trump announces US-Israeli strikes against Iran; Democrats vow quick action against war",
+     "url": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/",
+     "title": "Read: White House declassifies intelligence documents on Iran",
      "bias": "center",
-     "lead": "The U.S. and Israel launched strikes against Iran on Friday, a resumption of major combat operations. Explosions were heard in the capital, Tehran, and across the Islamic republic. “This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in..."
+     "lead": "A White House released four pages of previously classified Iran war intelligence documents Friday night after the Trump administration launched a new wave of attacks against the Islamic Republic. Trump said in his post announcing the renewed strikes his administration would declassify some intelligence regarding Iran, which he said would make it “clear to all..."
     },
     {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
-     "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890?cmp=rss",
+     "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes",
      "bias": "unrated",
-     "lead": "Health officials in Gaza said Israeli forces killed at least 18 people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month."
+     "lead": "Iran said on Thursday it was prepared for a return to all-out warfare as U.S. President Donald Trump's top security officials weighed their next steps in ‌a conflict that has engulfed the region, while Tehran also signaled a diplomatic effort involving regional powers."
     },
     {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-     "bias": "center",
-     "lead": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-     "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
-     "bias": "lean-left",
-     "lead": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran."
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/article71882518.ece",
+     "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+     "bias": "unrated",
+     "lead": "The fresh conflict, triggered after U.S. and Israel’s renewed strikes on Iran, has posed critical questions on the Iran’s new Supreme Leader Mojtaba Khamenei"
     },
     {
      "name": "ABC News (Australia)",
      "country": "Australia",
-     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
-     "title": "Live: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be 'prolonged'",
+     "url": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172",
+     "title": "What we know about the latest US-Israel strikes against Iran",
      "bias": "unrated",
-     "lead": "Iranian news sources say explosions have been heard in Iran's capital, Tehran, and in Mashhad."
+     "lead": "The US and Israel have launched fresh strikes against Iran in a major resumption of hostilities, following months of deadlocked talks and a lull in fighting."
     }
    ]
   },
   {
-   "id": "de4886f33188",
+   "id": "dc8d465e77c2",
    "sources": [
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2027/01/01/us-news/california-storm-causes-highway-collapse-mudslides-and-flash-floods-across-state/",
+     "title": "Highway suddenly collapses into ravine as monster storm brings flash floods, mudslides across LA",
+     "bias": "lean-right",
+     "lead": "A relentless storm battered California for a third straight day Friday, unleashing flooding, mudslides, back-to-back tornadoes and a heavy Sierra Nevada blizzard that upended holiday travel and major sporting events. From the coast to the mountains, the system sheared a highway off a cliff above LA, pushed two county dams over their spillways for the..."
+    },
     {
      "name": "France 24",
      "country": "France",
@@ -74,20 +82,12 @@
      "lead": "Another powerful winter storm battered California on New Year's Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains."
     },
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/policy/sports-gaming/6311921-rose-bowl-game-postponed-due-to-southern-california-storm/",
-     "title": "Rose Bowl game postponed due to Southern California storm",
-     "bias": "center",
-     "lead": "The decision comes after significant rainfall and flooding overnight and Friday morning, with another band of storms expected to move through the area in the afternoon."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014",
-     "title": "Rainstorm postpones California's Rose Bowl game",
-     "bias": "unrated",
-     "lead": "One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California."
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+     "title": "California hit by flash floods on New Year’s Day",
+     "bias": "lean-left",
+     "lead": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides."
     },
     {
      "name": "BBC News",
@@ -98,65 +98,12 @@
      "lead": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-     "title": "New year storm hits California",
-     "bias": "lean-left",
-     "lead": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days"
-    }
-   ]
-  },
-  {
-   "id": "fbef4be22ee9",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
-     "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
-     "bias": "unrated",
-     "lead": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss",
-     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-     "bias": "unrated",
-     "lead": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece",
-     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-     "bias": "unrated",
-     "lead": "In his New Year's address to the nation, Ukrainian President Volodymyr Zelenskyy spoke of “treachery and injustice,” saying Ukraine had been “blinded during attacks” in 2026"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-     "bias": "center",
-     "lead": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-     "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-     "bias": "lean-left",
-     "lead": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire."
-    },
-    {
-     "name": "AP News",
+     "name": "NPR",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
-     "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+     "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
      "bias": "lean-left",
-     "lead": ""
+     "lead": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches."
     }
    ]
   },
@@ -214,206 +161,108 @@
    ]
   },
   {
-   "id": "4dcf73bf736b",
+   "id": "75cc9a5a8d2d",
    "sources": [
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
-     "title": "Trump escalates trade war with Canada over vehicle tariffs",
+     "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+     "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
      "bias": "unrated",
-     "lead": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports."
+     "lead": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held."
     },
     {
      "name": "CBC News",
      "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037?cmp=rss",
-     "title": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes",
+     "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss",
+     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
      "bias": "unrated",
-     "lead": "House and Senate majorities plan to repeal duties on furniture, dairy and other goods next week. But some of his Canadian trade war's most punishing measures may be out of their legislative reach."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
-     "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
-     "bias": "unrated",
-     "lead": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
-     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-     "bias": "lean-left",
-     "lead": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion."
+     "lead": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday."
     },
     {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
      "bias": "center",
-     "lead": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
-     "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-     "bias": "lean-left",
-     "lead": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry."
-    }
-   ]
-  },
-  {
-   "id": "3be330c5e304",
-   "sources": [
-    {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/policy/international/6312090-cuban-official-drones-defensive-u-s-strike/",
-     "title": "Cuba says drones destroyed by US were 'purely defensive'",
-     "bias": "center",
-     "lead": "A Cuban official said Friday the drones the U.S. military targeted in its attack on a Havana shipyard earlier this week were solely for defensive use. Lázaro Hernández Gómez, director of the Granma Military Industrial Enterprise complex, told reporters during a walkthrough of the site the technology was \"purely defensive. … It could not in..."
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2027-01-02/cuba-says-drones-at-bombed-military-site-strictly-for-defence/107550990",
-     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-     "bias": "unrated",
-     "lead": "Cuban authorities have led journalists through bombed-out military buildings near Havana's port, giving international media their first look at the targets of US strikes days earlier."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece",
-     "title": "Cuba says drones built at bombed military site were strictly for defense",
-     "bias": "unrated",
-     "lead": "U.S. President Donald Trump ‌said the strikes were meant to eliminate ‌Cuba’s “offensive ⁠drone and missile program” and ⁠that the site was building and testing attack drones"
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-     "bias": "center",
-     "lead": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense",
-     "title": "Drones built at bombed military site were strictly for defence, says Cuba",
-     "bias": "unrated",
-     "lead": "Officials confirmed that at least one building destroyed in a US attack had housed a drone manufacturing facility."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
-     "title": "Cuba says drones built at bombed military site were strictly for defense",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "761b4c515923",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
-     "title": "Unifil begins final year in Lebanon",
-     "bias": "unrated",
-     "lead": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL. The force, made up of around 7,500 peacekeepers from 45 countries, now has 12 months to gradually draw down and withdraw from the area, where it has been deployed since 1978, following Israel's invasion. Its departure comes as southern Lebanon remains under Israeli occupation…"
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
-     "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
-     "bias": "unrated",
-     "lead": "Its withdrawal was sought by Israel and the United States, but France campaigned for an extension of some of its missions until 2027, which was approved in December by the UN Security Council"
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/un-force-says-begins-orderly-withdrawal-from-lebanon",
-     "title": "UN force says begins ‘orderly’ withdrawal from Lebanon",
-     "bias": "unrated",
-     "lead": "Its withdrawal was sought by Israel and the US, but France campaigned for an extension of some of its missions until 2027."
+     "lead": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
     },
     {
      "name": "Al Jazeera",
      "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-     "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+     "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
      "bias": "lean-left",
-     "lead": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon."
+     "lead": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire."
     },
     {
      "name": "AP News",
      "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3k3di14TkdvNXlzVF9WSThTMVA4eE81V0lGLVhqNkVLVGRCajFkaEdYRkhJb1QxZ1RJNEFROE5JZExTZ2VWVGFDSVlXbE1nU2tsZEd5VWd3Z05rRzlQZ1RpMGtjWVJEUDh6NnNiLWtQQVdRajlRQi1ucml2TW8wYm1tTDFrc241UmNueEloNjVBVjZHejlvZHlDYnIydzM1T3Zn?oc=5",
-     "title": "UN peacekeepers’ nearly 50-year mandate in Lebanon is ending, and other Mideast news",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
+     "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
      "bias": "lean-left",
      "lead": ""
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
+     "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
+     "bias": "unrated",
+     "lead": "Ukraine and Russia have accused each other of violating the latest truce thousands of times with drone attacks and shelling."
     }
    ]
   },
   {
-   "id": "e5b939b08953",
+   "id": "373ee43ae01a",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
-     "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
-     "bias": "unrated",
-     "lead": "Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on Friday as the White House sought to counter Democratic criticism of President Donald Trump’s attack on Cuba this week. Cuba and Nicaragua are relying on other partners such as Russia for ‌specialised…"
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/us/3-injured-after-reported-box-truck-explosion-manhattan-fdny-says",
+     "title": "Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY",
+     "bias": "right",
+     "lead": "Members of the Fire Department of New York City responded to the scene of a box truck explosion in Manhattan on Friday. At least eight people were injured in blast police say was caused by propane tank."
     },
     {
-     "name": "The Hill",
-     "country": "US",
-     "url": "https://thehill.com/policy/defense/6311797-intel-officials-report-cuban-drones/",
-     "title": "Cuba started drone development as early as 2022, intel officials tell lawmakers",
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+     "title": "Truck explosion in New York City injures eight people",
      "bias": "center",
-     "lead": "Cuba began domestically producing drones as early as 2022 and has likely been testing some unmanned systems for more than a year, top intelligence officials told lawmakers Thursday. The island nation has tested and developed unmanned surface vessels, unmanned underwater vehicles and unmanned aerial vehicles, including \"some that can be modified for one-way attack,\" the..."
+     "lead": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/makeshift-stove-in-truck-causes-blast-in-new-york-eight-injured/article71882528.ece",
+     "title": "Makeshift stove in truck causes blast in New York, eight injured",
+     "bias": "unrated",
+     "lead": "The blast left debris scattered on the street and shattered windows in adjacent buildings, including residential blocks"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+     "title": "Several injured after truck explodes in New York",
+     "bias": "lean-left",
+     "lead": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day."
     },
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says",
-     "title": "Cuba, Nicaragua depending on China for drone systems, says US intelligence",
+     "url": "https://www.straitstimes.com/world/united-states/truck-explodes-in-new-yorks-east-village-at-least-3-injured-reports",
+     "title": "Makeshift stove in truck causes blast in New York, eight injured",
      "bias": "unrated",
-     "lead": "Countries like Russia are being relied upon for specialised components, training and technical support."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
-     "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
-     "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
-     "bias": "right",
-     "lead": "Cuba is building aerial and underwater drones with Chinese tech, declassified intelligence says, as Havana expands military cooperation with Nicaragua."
+     "lead": "The blast left debris scattered on the street and shattered windows in adjacent buildings."
     },
     {
      "name": "CBS News",
      "country": "US",
-     "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/",
-     "title": "U.S. intel officials reveal details about Cuba drone program",
+     "url": "https://www.cbsnews.com/video/8-injured-after-truck-explodes-in-new-york-city/",
+     "title": "8 injured after truck explodes in New York City",
      "bias": "lean-left",
-     "lead": "Top U.S. intelligence officials said Cuba has been \"moving forward rapidly\" to develop its drone capabilities."
+     "lead": "Eight people were injured after a truck exploded in Lower Manhattan on Friday, the New York City Fire Department said. Meg Oliver reports."
     }
    ]
   },
@@ -516,39 +365,47 @@
    ]
   },
   {
-   "id": "625690efb643",
+   "id": "052942693494",
    "sources": [
     {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/us/3-injured-after-reported-box-truck-explosion-manhattan-fdny-says",
-     "title": "Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY",
-     "bias": "right",
-     "lead": "Members of the Fire Department of New York City responded to the scene of a box truck explosion in Manhattan on Friday. At least eight people were injured in blast police say was caused by propane tank."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-     "title": "Several injured after truck explodes in New York",
-     "bias": "lean-left",
-     "lead": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/truck-explodes-in-new-yorks-east-village-at-least-3-injured-reports",
-     "title": "Makeshift stove in truck causes blast in New York, eight injured",
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+     "title": "Trump escalates trade war with Canada over vehicle tariffs",
      "bias": "unrated",
-     "lead": "The blast left debris scattered on the street and shattered windows in adjacent buildings."
+     "lead": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports."
     },
     {
-     "name": "The Hill",
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+     "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+     "bias": "unrated",
+     "lead": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour."
+    },
+    {
+     "name": "New York Times",
      "country": "US",
-     "url": "https://thehill.com/homenews/state-watch/6311905-multiple-people-hurt-after-vehicle-explodes-in-new-york-city-fdny/",
-     "title": "Propane tank believed to have caused truck explosion that injured 8 in New York City",
+     "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+     "bias": "lean-left",
+     "lead": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
      "bias": "center",
-     "lead": "Police say eight people are injured after a propane tank aboard a box truck exploded in New York City's East Village on New Year's Day, destroying the vehicle and shattering nearby windows."
+     "lead": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+     "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+     "bias": "lean-left",
+     "lead": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry."
     }
    ]
   },
@@ -590,46 +447,30 @@
    ]
   },
   {
-   "id": "ce58a8d22303",
+   "id": "4b2247db84db",
    "sources": [
     {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-     "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-     "bias": "lean-left",
-     "lead": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening."
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones",
+     "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+     "bias": "unrated",
+     "lead": "Cuba’s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted the devices were purely defensive. The head of the Granma Military Industrial Enterprise complex, who showed journalists around shrapnel-shredded buildings, rejected US President Donald Trump’s claim that they housed weapons posing a threat to …"
     },
     {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/five-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/article71882500.ece",
-     "title": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
+     "url": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece",
+     "title": "Cuba says drones built at bombed military site were strictly for defense",
      "bias": "unrated",
-     "lead": "Passengers and crew on the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood International Airport, the Federal Aviation Administration said"
+     "lead": "U.S. President Donald Trump ‌said the strikes were meant to eliminate ‌Cuba’s “offensive ⁠drone and missile program” and ⁠that the site was building and testing attack drones"
     },
     {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing",
-     "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
-     "bias": "right",
-     "lead": "A JetBlue plane was evacuated at Fort Lauderdale-Hollywood International Airport on Friday afternoon when its nose gear collapsed during its landing."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2027/01/01/us-news/3-injured-in-jetblue-crash-at-fort-lauderdale-airport/",
-     "title": "At least 3 injured after JetBlue flight’s landing gear collapses at Florida airport",
-     "bias": "lean-right",
-     "lead": "At least three people were left injured and required medical attention."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9EeVlkVjluOEpHaUU4UmVBYUotSnJIMnM1Wm1nWkl0dWpqeDhBRFBFek8yRXVYTmVVZzR5NkZBbE9mUEdNcEVUNGN4a2U2YjYyOGt1T0NJSFRtRUpidF83U3NkRmNiWEE4XzRtaFhDSEZZelhmMmhEYjhSZFY2dUxKclVjS1NObTRpbjBMZDJCV3RlYTRGNFIzOU1CLWlOUG9ReG9BMEdObERodS1MMWwwclZiZw?oc=5",
-     "title": "JetBlue plane slides off runway, passengers use slides, after a nose gear failure",
-     "bias": "lean-left",
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
+     "title": "Cuba says drones built at bombed military site were strictly for defense",
+     "bias": "center",
      "lead": ""
     }
    ]
@@ -659,6 +500,101 @@
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
      "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
      "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "29e3bcc50071",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
+     "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
+     "bias": "unrated",
+     "lead": "Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on Friday as the White House sought to counter Democratic criticism of President Donald Trump’s attack on Cuba this week. Cuba and Nicaragua are relying on other partners such as Russia for ‌specialised…"
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+     "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
+     "bias": "right",
+     "lead": "Cuba is building aerial and underwater drones with Chinese tech, declassified intelligence says, as Havana expands military cooperation with Nicaragua."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+     "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "1963485466fb",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
+     "title": "Unifil begins final year in Lebanon",
+     "bias": "unrated",
+     "lead": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL. The force, made up of around 7,500 peacekeepers from 45 countries, now has 12 months to gradually draw down and withdraw from the area, where it has been deployed since 1978, following Israel's invasion. Its departure comes as southern Lebanon remains under Israeli occupation…"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
+     "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
+     "bias": "unrated",
+     "lead": "Its withdrawal was sought by Israel and the United States, but France campaigned for an extension of some of its missions until 2027, which was approved in December by the UN Security Council"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+     "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+     "bias": "lean-left",
+     "lead": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon."
+    }
+   ]
+  },
+  {
+   "id": "1bfe0fc95cfd",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+     "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+     "bias": "lean-left",
+     "lead": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/five-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/article71882500.ece",
+     "title": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
+     "bias": "unrated",
+     "lead": "Passengers and crew on the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood International Airport, the Federal Aviation Administration said"
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing",
+     "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
+     "bias": "right",
+     "lead": "A JetBlue plane was evacuated at Fort Lauderdale-Hollywood International Airport on Friday afternoon when its nose gear collapsed during its landing."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9EeVlkVjluOEpHaUU4UmVBYUotSnJIMnM1Wm1nWkl0dWpqeDhBRFBFek8yRXVYTmVVZzR5NkZBbE9mUEdNcEVUNGN4a2U2YjYyOGt1T0NJSFRtRUpidF83U3NkRmNiWEE4XzRtaFhDSEZZelhmMmhEYjhSZFY2dUxKclVjS1NObTRpbjBMZDJCV3RlYTRGNFIzOU1CLWlOUG9ReG9BMEdObERodS1MMWwwclZiZw?oc=5",
+     "title": "JetBlue plane slides down Florida runway on its nose, echoing 2005 landing in LA involving same jet",
+     "bias": "lean-left",
      "lead": ""
     }
    ]
@@ -701,15 +637,15 @@
    ]
   },
   {
-   "id": "c7c5b484b143",
+   "id": "4c100bb57cf0",
    "sources": [
     {
-     "name": "The Hill",
+     "name": "CBS News",
      "country": "US",
-     "url": "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/",
-     "title": "China threatens countermeasures after Trump signs car import ban",
-     "bias": "center",
-     "lead": "China on Friday threatened to take countermeasures against a new U.S. law banning the import, manufacture and sale of Chinese cars for 15 years. A spokesperson for the Chinese Commerce Ministry slammed the new measure as an example of unilateralism and protectionism, arguing it violates the fundamental principles of the World Trade Organization. China plans..."
+     "url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
+     "title": "China vows to retaliate after U.S. bans Chinese cars until 2042",
+     "bias": "lean-left",
+     "lead": "China blasted a U.S. law passed this week that bars domestic sales of Chinese vehicles, heightening tensions between the world's two largest economies."
     },
     {
      "name": "BBC News",
@@ -718,14 +654,6 @@
      "title": "Why has the US banned Chinese cars?",
      "bias": "center",
      "lead": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
-     "title": "China vows to retaliate after U.S. bans Chinese cars until 2042",
-     "bias": "lean-left",
-     "lead": "China blasted a U.S. law passed this week that bars domestic sales of Chinese vehicles, heightening tensions between the world's two largest economies."
     },
     {
      "name": "Reuters",
@@ -738,75 +666,43 @@
    ]
   },
   {
-   "id": "3461e2fd6ec8",
+   "id": "376f24b73417",
    "sources": [
     {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
-     "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
-     "bias": "lean-left",
-     "lead": "President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats."
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/israel-says-iran-assault-will-take-time",
+     "title": "Israel says Iran assault will take time",
+     "bias": "unrated",
+     "lead": "Jan 2 - Israeli Prime Minister Gadi Eisenkot said on Saturday that the military operation against Iran would take time and that it was launched because Tehran had accelerated efforts to arm itself with nuclear weapons and \\\"mass destruction capabilities\\\"."
     },
     {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary",
-     "title": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
-     "bias": "right",
-     "lead": "EPA Administrator Lee Zeldin adds acting U.S. ambassador to the United Nations duties while keeping his agency role, President Donald Trump announced."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
-     "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
-     "bias": "lean-left",
-     "lead": "In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
-     "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
-     "bias": "lean-left",
-     "lead": "Lee Zeldin, like Mike Waltz, is an Army veteran, lawyer and former congressman who is known for his snappy defenses of President Trump."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5",
-     "title": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
-     "bias": "lean-left",
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ?oc=5",
+     "title": "Israel says Iran assault will take time",
+     "bias": "center",
      "lead": ""
     }
    ]
   },
   {
-   "id": "79b475713ce5",
+   "id": "60d11f15cecb",
    "sources": [
     {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss",
-     "title": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears",
+     "title": "South Korea’s annual exports rise fastest in 53 years on AI boom amid uneven growth fears",
      "bias": "unrated",
-     "lead": "Russia and Ukraine began a 48-hour ceasefire Thursday to mark the new year and swapped 700 more prisoners of war as part of the largest exchange since Moscow began its all-out invasion of its neighbour almost five years ago."
+     "lead": "South Korea’s shipments continued to expand at a record level in December as global demand for AI-related semiconductors surged, more than a month after it became the fourth country to join the US$1 trillion export club, even as analysts warn of slow growth in other sectors and US tech curbs. Last year, the country’s exports surged by 68.2 per cent to nearly US$1.2 trillion, surpassing the previou…"
     },
     {
-     "name": "NPR",
+     "name": "Wall Street Journal",
      "country": "US",
-     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-     "bias": "lean-left",
-     "lead": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
-     "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
-     "bias": "lean-left",
+     "url": "https://www.wsj.com/economy/trade/south-koreas-exports-hit-record-in-2026-on-chip-boom-30e92ca0?mod=rss_worldnews",
+     "title": "South Korea’s Exports Hit Record in 2026 on Chip Boom",
+     "bias": "center",
      "lead": ""
     }
    ]

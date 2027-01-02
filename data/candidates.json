@@ -1,24 +1,24 @@
 {
- "generatedAt": "2027-01-02T04:08:27.182Z",
+ "generatedAt": "2027-01-02T07:23:57.777Z",
  "stories": [
   {
-   "id": "56a6f486f1b8",
+   "id": "cde8edc47f09",
    "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
-     "title": "14 killed in Israeli strikes on Gaza",
-     "bias": "unrated",
-     "lead": "Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reported across the enclave. The killings have continued despite the change of government in Israel, with Gadi Eisenkot replacing Benjamin Netanyahu as prime minister three weeks ago. More than 75,000 Palestinians have been kil…"
-    },
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
-     "title": "US and Israel strike Iran, targeting nuclear site and supreme leader",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3380114/gaza-deaths-under-israels-new-government-pass-100-after-deadly-strikes",
+     "title": "Gaza deaths under Israel’s new government pass 100 after deadly strikes",
      "bias": "unrated",
-     "lead": "The United States and Israel launched a new round of strikes on Iran on Saturday, targeting the Fordow nuclear facility and the country’s supreme leader and sparking explosions across the country, including in Tehran. Iran responded by firing multiple retaliatory missiles towards Israel, setting off air alert sirens as interceptors were launched. Blasts and missile alerts were also reported in the…"
+     "lead": "Israeli strikes killed at least 18 people across Gaza on Friday, including seven members of the same family, health officials said. It was a stark beginning to the new year for Palestinians in the enclave and one of the deadliest days since Israel’s new government was sworn in last month. Among those killed were a four-year-old boy in Gaza City and the adult son of the mayor of Deir al-Balah in ce…"
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+     "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+     "bias": "unrated",
+     "lead": "The United States and Israel launched a series of bombings against Iran early Saturday, an attack \"the likes of which has rarely been seen in the Modern Day Military Era\", according to President Donald Trump. He also said that the United States had targeted Iranian Supreme Leader Mojtaba Khamenei and the leader of Iran's Revolutionary Guard. Follow our liveblog for the latest updates."
     },
     {
      "name": "The Hill",
@@ -29,20 +29,20 @@
      "lead": "A White House released four pages of previously classified Iran war intelligence documents Friday night after the Trump administration launched a new wave of attacks against the Islamic Republic. Trump said in his post announcing the renewed strikes his administration would declassify some intelligence regarding Iran, which he said would make it “clear to all..."
     },
     {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890?cmp=rss",
-     "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes",
-     "bias": "unrated",
-     "lead": "Iran said on Thursday it was prepared for a return to all-out warfare as U.S. President Donald Trump's top security officials weighed their next steps in ‌a conflict that has engulfed the region, while Tehran also signaled a diplomatic effort involving regional powers."
-    },
-    {
      "name": "The Hindu",
      "country": "India",
-     "url": "https://www.thehindu.com/news/international/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/article71882518.ece",
-     "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+     "url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+     "title": "U.S.-Israel strikes on Iran LIVE updates: At least 13 killed in strikes; PM Modi to chair key meeting to review war",
      "bias": "unrated",
-     "lead": "The fresh conflict, triggered after U.S. and Israel’s renewed strikes on Iran, has posed critical questions on the Iran’s new Supreme Leader Mojtaba Khamenei"
+     "lead": "\"The criminal American and Zionist enemy continued its aggression against various parts of the country, with areas of the province targeted from early this morning,\" IRNA quoted deputy provincial governor Ahmad Ahmadizadeh as saying."
+    },
+    {
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/with-strikes-on-cuba-and-iran-trump-looks-past-risks-to-his-legacy",
+     "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy",
+     "bias": "unrated",
+     "lead": "NEW YORK/WASHINGTON, Jan 2 - With military strikes this week on Iran and Cuba, US President Donald Trump has sent a clear signal to Congress and American voters: in foreign policy, he has no intention of being a lame duck."
     },
     {
      "name": "ABC News (Australia)",
@@ -55,8 +55,16 @@
    ]
   },
   {
-   "id": "dc8d465e77c2",
+   "id": "8c8c716e90a7",
    "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/powerful-storm-batters-california",
+     "title": "Powerful storm batters California",
+     "bias": "unrated",
+     "lead": "The New Year has begun in California with heavy rain and blizzard conditions in the mountains, as another powerful winter storm batters the state. Torrential downpours have flooded streets and triggered mudslides across southern California, with Los Angeles residents bracing for up to 25 centimetres of rain, rising to 41 centimetres in higher elevations. The National Weather Service also confirmed…"
+    },
     {
      "name": "New York Post",
      "country": "US",
@@ -64,14 +72,6 @@
      "title": "Highway suddenly collapses into ravine as monster storm brings flash floods, mudslides across LA",
      "bias": "lean-right",
      "lead": "A relentless storm battered California for a third straight day Friday, unleashing flooding, mudslides, back-to-back tornadoes and a heavy Sierra Nevada blizzard that upended holiday travel and major sporting events. From the coast to the mountains, the system sheared a highway off a cliff above LA, pushed two county dams over their spillways for the..."
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
-     "title": "France hit with travel disruptions as Storm Eric leaves half a million without power",
-     "bias": "unrated",
-     "lead": "Storm Eric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country. Prime Minister Sébastien Lecornu said the national grid operator Enedis was racing to restore power to some 550,000 households."
     },
     {
      "name": "CBC News",
@@ -104,165 +104,6 @@
      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
      "bias": "lean-left",
      "lead": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches."
-    }
-   ]
-  },
-  {
-   "id": "61ba3631c307",
-   "sources": [
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/new-years-celebrations-2027-9.7478548?cmp=rss",
-     "title": "World welcomes 2027 with fireworks and celebration",
-     "bias": "unrated",
-     "lead": "Revellers around the globe began celebrating with music and fireworks on Thursday to bid farewell to 2026 and ring in 2027. Jan. 1 dawned first on Kiritimati (Christmas Island) and the neighbouring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-     "title": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
-     "bias": "unrated",
-     "lead": "The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters that brought misery for millions"
-    },
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/video/20270101-the-world-ushers-in-2027-with-fireworks-and-festivities",
-     "title": "The world ushers in 2027 with fireworks and festivities",
-     "bias": "unrated",
-     "lead": "From the first countdowns in the Pacific to the last parties in the Americas, crowds around the world brought in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in 2027."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
-     "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
-     "bias": "right",
-     "lead": "Global traditions took center stage as crowds rang in 2027, marking the start of a year featuring the Women's World Cup and the 50th anniversary of \"Star Wars.\""
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-     "title": "In pictures: World rings in new year with spectacular celebrations",
-     "bias": "center",
-     "lead": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
-     "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
-     "bias": "lean-left",
-     "lead": "Auckland's fireworks showcased its iconic Sky Tower and thousands came out to watch the ball drop in New York City's Times Square amid heightened security."
-    }
-   ]
-  },
-  {
-   "id": "75cc9a5a8d2d",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
-     "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
-     "bias": "unrated",
-     "lead": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss",
-     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-     "bias": "unrated",
-     "lead": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-     "bias": "center",
-     "lead": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-     "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-     "bias": "lean-left",
-     "lead": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
-     "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
-     "bias": "lean-left",
-     "lead": ""
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
-     "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
-     "bias": "unrated",
-     "lead": "Ukraine and Russia have accused each other of violating the latest truce thousands of times with drone attacks and shelling."
-    }
-   ]
-  },
-  {
-   "id": "373ee43ae01a",
-   "sources": [
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/us/3-injured-after-reported-box-truck-explosion-manhattan-fdny-says",
-     "title": "Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY",
-     "bias": "right",
-     "lead": "Members of the Fire Department of New York City responded to the scene of a box truck explosion in Manhattan on Friday. At least eight people were injured in blast police say was caused by propane tank."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-     "title": "Truck explosion in New York City injures eight people",
-     "bias": "center",
-     "lead": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/makeshift-stove-in-truck-causes-blast-in-new-york-eight-injured/article71882528.ece",
-     "title": "Makeshift stove in truck causes blast in New York, eight injured",
-     "bias": "unrated",
-     "lead": "The blast left debris scattered on the street and shattered windows in adjacent buildings, including residential blocks"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-     "title": "Several injured after truck explodes in New York",
-     "bias": "lean-left",
-     "lead": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/truck-explodes-in-new-yorks-east-village-at-least-3-injured-reports",
-     "title": "Makeshift stove in truck causes blast in New York, eight injured",
-     "bias": "unrated",
-     "lead": "The blast left debris scattered on the street and shattered windows in adjacent buildings."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/8-injured-after-truck-explodes-in-new-york-city/",
-     "title": "8 injured after truck explodes in New York City",
-     "bias": "lean-left",
-     "lead": "Eight people were injured after a truck exploded in Lower Manhattan on Friday, the New York City Fire Department said. Meg Oliver reports."
     }
    ]
   },
@@ -365,47 +206,113 @@
    ]
   },
   {
-   "id": "052942693494",
+   "id": "3c422424e499",
    "sources": [
     {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
-     "title": "Trump escalates trade war with Canada over vehicle tariffs",
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+     "title": "Ukraine-Russia New Year truce ends amid fears of renewed missile strikes",
      "bias": "unrated",
-     "lead": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports."
+     "lead": "Russia and Ukraine traded accusations of ceasefire violations after a New Year truce came to an end, with Kyiv saying on Saturday that Russian strikes killed 16 people, including a child. Moscow also said its enemy committed thousands of violations during the ceasefire. For many Ukrainian civilians, the 48-hour pause that ended at 9.01pm GMT on Friday was a rare respite in the almost five-year-old…"
     },
     {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
-     "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss",
+     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
      "bias": "unrated",
-     "lead": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
-     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-     "bias": "lean-left",
-     "lead": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion."
+     "lead": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday."
     },
     {
      "name": "BBC News",
      "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
      "bias": "center",
-     "lead": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+     "lead": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
+     "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "3630eac6aef3",
+   "sources": [
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/us/3-injured-after-reported-box-truck-explosion-manhattan-fdny-says",
+     "title": "Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY",
+     "bias": "right",
+     "lead": "Members of the Fire Department of New York City responded to the scene of a box truck explosion in Manhattan on Friday. At least eight people were injured in blast police say was caused by propane tank."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+     "title": "Truck explosion in New York City injures eight people",
+     "bias": "center",
+     "lead": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/makeshift-stove-in-truck-causes-blast-in-new-york-eight-injured/article71882528.ece",
+     "title": "Makeshift stove in truck causes blast in New York, eight injured",
+     "bias": "unrated",
+     "lead": "The blast left debris scattered on the street and shattered windows in adjacent buildings, including residential blocks"
     },
     {
      "name": "CBS News",
      "country": "US",
-     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
-     "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+     "url": "https://www.cbsnews.com/video/8-injured-after-truck-explodes-in-new-york-city/",
+     "title": "8 injured after truck explodes in New York City",
      "bias": "lean-left",
-     "lead": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry."
+     "lead": "Eight people were injured after a truck exploded in Lower Manhattan on Friday, the New York City Fire Department said. Meg Oliver reports."
+    }
+   ]
+  },
+  {
+   "id": "b4bdde304efb",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+     "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+     "bias": "unrated",
+     "lead": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
+     "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
+     "bias": "unrated",
+     "lead": "Ukraine and Russia have accused each other of violating the latest truce thousands of times with drone attacks and shelling."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+     "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+     "bias": "lean-left",
+     "lead": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+     "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires",
+     "bias": "center",
+     "lead": ""
     }
    ]
   },
@@ -447,16 +354,156 @@
    ]
   },
   {
-   "id": "4b2247db84db",
+   "id": "4757880c65e9",
+   "sources": [
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+     "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+     "bias": "lean-left",
+     "lead": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border."
+    },
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+     "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+     "bias": "unrated",
+     "lead": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour."
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "US raises tariffs on Canadian vehicles, auto parts",
+     "bias": "unrated",
+     "lead": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+     "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+     "bias": "lean-left",
+     "lead": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry."
+    }
+   ]
+  },
+  {
+   "id": "7d88911cba3d",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/new-years-celebrations-2027-9.7478548?cmp=rss",
+     "title": "World welcomes 2027 with fireworks and celebration",
+     "bias": "unrated",
+     "lead": "Revellers around the globe began celebrating with music and fireworks on Thursday to bid farewell to 2026 and ring in 2027. Jan. 1 dawned first on Kiritimati (Christmas Island) and the neighbouring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand."
+    },
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20270101-the-world-ushers-in-2027-with-fireworks-and-festivities",
+     "title": "The world ushers in 2027 with fireworks and festivities",
+     "bias": "unrated",
+     "lead": "From the first countdowns in the Pacific to the last parties in the Americas, crowds around the world brought in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in 2027."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
+     "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
+     "bias": "right",
+     "lead": "Global traditions took center stage as crowds rang in 2027, marking the start of a year featuring the Women's World Cup and the 50th anniversary of \"Star Wars.\""
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+     "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
+     "bias": "lean-left",
+     "lead": "Auckland's fireworks showcased its iconic Sky Tower and thousands came out to watch the ball drop in New York City's Times Square amid heightened security."
+    }
+   ]
+  },
+  {
+   "id": "a7ebd9977587",
+   "sources": [
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2027/01/02/us-news/jetblue-plane-that-slid-down-florida-runway-on-its-nose-in-fiery-scene-was-also-involved-in-famous-2005-emergency-landing/",
+     "title": "JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing",
+     "bias": "lean-right",
+     "lead": "Airbus A320 jets typically have a lifespan of 25-30 years in commercial operation with periodic maintenance checks, according to the manufacturer and aviation blog SIMon A320 — meaning that particular JetBlue plane should be nearing retirement."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/five-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/article71882500.ece",
+     "title": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
+     "bias": "unrated",
+     "lead": "Passengers and crew on the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood International Airport, the Federal Aviation Administration said"
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+     "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+     "bias": "lean-left",
+     "lead": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing",
+     "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
+     "bias": "right",
+     "lead": "A JetBlue plane was evacuated at Fort Lauderdale-Hollywood International Airport on Friday afternoon when its nose gear collapsed during its landing."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9EeVlkVjluOEpHaUU4UmVBYUotSnJIMnM1Wm1nWkl0dWpqeDhBRFBFek8yRXVYTmVVZzR5NkZBbE9mUEdNcEVUNGN4a2U2YjYyOGt1T0NJSFRtRUpidF83U3NkRmNiWEE4XzRtaFhDSEZZelhmMmhEYjhSZFY2dUxKclVjS1NObTRpbjBMZDJCV3RlYTRGNFIzOU1CLWlOUG9ReG9BMEdObERodS1MMWwwclZiZw?oc=5",
+     "title": "JetBlue plane slides down Florida runway on its nose, echoing 2005 landing in LA involving same jet",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "292ceed10756",
    "sources": [
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones",
-     "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3380105/6-killed-bangladesh-clashes-after-hasinas-failed-bid-return",
+     "title": "6 killed in Bangladesh clashes after Hasina’s failed bid to return",
      "bias": "unrated",
-     "lead": "Cuba’s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted the devices were purely defensive. The head of the Granma Military Industrial Enterprise complex, who showed journalists around shrapnel-shredded buildings, rejected US President Donald Trump’s claim that they housed weapons posing a threat to …"
+     "lead": "Security officials in central Bangladesh opened fire on the supporters of deposed prime minister Sheikh Hasina, leaving at least six people dead and 20 others injured, officials and local media reports said on Saturday. The latest violence took place late on Friday at Tungipara in Gopalganj district, Hasina’s ancestral home, after her supporters attempted to take to the streets protesting against …"
     },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premier-hasinas-failed-bid-to-end-exile/article71882629.ece",
+     "title": "Six killed, 20 hurt in latest violence in Bangladesh after ex-premier Hasina’s failed bid to end exile",
+     "bias": "unrated",
+     "lead": "Security officials in central Bangladesh have opened fire on the supporters of deposed Prime Minister Sheikh Hasina, leaving at least six people dead and 20 others injured"
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDB4NUlOV0dMNi1mc29jamxNRDhUaVg3amcxUUk4VHJVcHYxeWltcThMM2lHZkJRSktmeXZ0ZXd0Q1NBdDg2dGZwMDhwanBTUXJOZDBxbHFMNzZMVk1oZnVTUHd2TXNGS3YwUkFsV3ZBcUtkVnFUOXM4QVlkMllFbkhneDBPUVBIMWc4VDdnOElrMm5iRHo2eV9jb01jbnFSNjV4RHJiMkw5anpTV0Q4MHJTaUpiNWtxbVNqd2tOYnk?oc=5",
+     "title": "At least six killed, dozens injured in Bangladesh violence, local media says",
+     "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "969f4cbece8a",
+   "sources": [
     {
      "name": "The Hindu",
      "country": "India",
@@ -466,12 +513,78 @@
      "lead": "U.S. President Donald Trump ‌said the strikes were meant to eliminate ‌Cuba’s “offensive ⁠drone and missile program” and ⁠that the site was building and testing attack drones"
     },
     {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
+     "title": "What I Saw at the Cuban Site Bombed by the U.S.",
+     "bias": "lean-left",
+     "lead": "Our reporter Jack Nicas visited the Cuban military complex hit by U.S. bombs. Here’s what he saw on the tour arranged by the Cuban military."
+    },
+    {
      "name": "Reuters",
      "country": "UK",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
      "title": "Cuba says drones built at bombed military site were strictly for defense",
      "bias": "center",
      "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "c075e33e3aa8",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
+     "title": "France hit with travel disruptions as Storm Eric leaves half a million without power",
+     "bias": "unrated",
+     "lead": "Storm Eric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country. Prime Minister Sébastien Lecornu said the national grid operator Enedis was racing to restore power to some 550,000 households."
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+     "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+     "bias": "lean-left",
+     "lead": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUV9iajRFUzJtMTZZQ0ZoaXF6Z3BVN0IxeVU0VXU1NXFJYnlDM2RIRjRyc1VoRGVKQWd6ZDA1a2Z2Q2xhemc2QldXVE80RnpibWZnb0wwRjBabExIaHdnQm9TVDN2a1Fyb0RPWVhrMEJJSUlfQkRSTDhlTEQ4Nm1adURoLS10YlpUT3VRUEZtd0t5Z1Z5Qi1mblJPZTliQTZ5?oc=5",
+     "title": "Storm Éric slams France, snarling holiday travel with wind, rain and snow",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "89626402b749",
+   "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+     "title": "Trump escalates trade war with Canada over vehicle tariffs",
+     "bias": "unrated",
+     "lead": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+     "bias": "lean-left",
+     "lead": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+     "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+     "bias": "center",
+     "lead": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet."
     }
    ]
   },
@@ -500,101 +613,6 @@
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
      "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
      "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "29e3bcc50071",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
-     "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
-     "bias": "unrated",
-     "lead": "Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on Friday as the White House sought to counter Democratic criticism of President Donald Trump’s attack on Cuba this week. Cuba and Nicaragua are relying on other partners such as Russia for ‌specialised…"
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
-     "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
-     "bias": "right",
-     "lead": "Cuba is building aerial and underwater drones with Chinese tech, declassified intelligence says, as Havana expands military cooperation with Nicaragua."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
-     "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "1963485466fb",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
-     "title": "Unifil begins final year in Lebanon",
-     "bias": "unrated",
-     "lead": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL. The force, made up of around 7,500 peacekeepers from 45 countries, now has 12 months to gradually draw down and withdraw from the area, where it has been deployed since 1978, following Israel's invasion. Its departure comes as southern Lebanon remains under Israeli occupation…"
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
-     "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
-     "bias": "unrated",
-     "lead": "Its withdrawal was sought by Israel and the United States, but France campaigned for an extension of some of its missions until 2027, which was approved in December by the UN Security Council"
-    },
-    {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-     "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-     "bias": "lean-left",
-     "lead": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon."
-    }
-   ]
-  },
-  {
-   "id": "1bfe0fc95cfd",
-   "sources": [
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-     "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-     "bias": "lean-left",
-     "lead": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/five-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/article71882500.ece",
-     "title": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
-     "bias": "unrated",
-     "lead": "Passengers and crew on the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood International Airport, the Federal Aviation Administration said"
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing",
-     "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
-     "bias": "right",
-     "lead": "A JetBlue plane was evacuated at Fort Lauderdale-Hollywood International Airport on Friday afternoon when its nose gear collapsed during its landing."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9EeVlkVjluOEpHaUU4UmVBYUotSnJIMnM1Wm1nWkl0dWpqeDhBRFBFek8yRXVYTmVVZzR5NkZBbE9mUEdNcEVUNGN4a2U2YjYyOGt1T0NJSFRtRUpidF83U3NkRmNiWEE4XzRtaFhDSEZZelhmMmhEYjhSZFY2dUxKclVjS1NObTRpbjBMZDJCV3RlYTRGNFIzOU1CLWlOUG9ReG9BMEdObERodS1MMWwwclZiZw?oc=5",
-     "title": "JetBlue plane slides down Florida runway on its nose, echoing 2005 landing in LA involving same jet",
-     "bias": "lean-left",
      "lead": ""
     }
    ]
@@ -637,71 +655,21 @@
    ]
   },
   {
-   "id": "4c100bb57cf0",
+   "id": "48eff7198236",
    "sources": [
     {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
-     "title": "China vows to retaliate after U.S. bans Chinese cars until 2042",
-     "bias": "lean-left",
-     "lead": "China blasted a U.S. law passed this week that bars domestic sales of Chinese vehicles, heightening tensions between the world's two largest economies."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-     "title": "Why has the US banned Chinese cars?",
-     "bias": "center",
-     "lead": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/article71882798.ece",
+     "title": "U.S. restricts China's access to AI chips following Nvidia scandal",
+     "bias": "unrated",
+     "lead": "A review by Reuters of corporate records showed Chinese chipmakers were relying heavily on foreign machinery and technical expertise, exposing a vulnerability in Beijing’s semiconductor self-sufficiency drive"
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
-     "title": "China vows countermeasures over US law banning Chinese cars",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "376f24b73417",
-   "sources": [
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/israel-says-iran-assault-will-take-time",
-     "title": "Israel says Iran assault will take time",
-     "bias": "unrated",
-     "lead": "Jan 2 - Israeli Prime Minister Gadi Eisenkot said on Saturday that the military operation against Iran would take time and that it was launched because Tehran had accelerated efforts to arm itself with nuclear weapons and \\\"mass destruction capabilities\\\"."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ?oc=5",
-     "title": "Israel says Iran assault will take time",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "60d11f15cecb",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears",
-     "title": "South Korea’s annual exports rise fastest in 53 years on AI boom amid uneven growth fears",
-     "bias": "unrated",
-     "lead": "South Korea’s shipments continued to expand at a record level in December as global demand for AI-related semiconductors surged, more than a month after it became the fourth country to join the US$1 trillion export club, even as analysts warn of slow growth in other sectors and US tech curbs. Last year, the country’s exports surged by 68.2 per cent to nearly US$1.2 trillion, surpassing the previou…"
-    },
-    {
-     "name": "Wall Street Journal",
-     "country": "US",
-     "url": "https://www.wsj.com/economy/trade/south-koreas-exports-hit-record-in-2026-on-chip-boom-30e92ca0?mod=rss_worldnews",
-     "title": "South Korea’s Exports Hit Record in 2026 on Chip Boom",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+     "title": "US restricts China's access to AI chips following Nvidia scandal",
      "bias": "center",
      "lead": ""
     }

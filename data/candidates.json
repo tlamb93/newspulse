@@ -1,16 +1,24 @@
 {
- "generatedAt": "2027-01-02T09:57:59.688Z",
+ "generatedAt": "2027-01-02T13:13:31.337Z",
  "stories": [
   {
-   "id": "2aa6acc44675",
+   "id": "4bb968a3a184",
    "sources": [
+    {
+     "name": "France 24",
+     "country": "France",
+     "url": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes",
+     "title": "Iran: US and Israel escalate war with major new strikes",
+     "bias": "unrated",
+     "lead": "At around 1.30am on Saturday, January 2, the United States and Israel launched a new wave of strikes against Iran, marking a major escalation after months of relative calm. The attacks hit at least 27 of Iran's 31 provinces. Iran's health ministry says nearly 100 people have been killed and 389 wounded. Tehran has retaliated with missile and drone attacks across the region, while its Revolutionary…"
+    },
     {
      "name": "South China Morning Post",
      "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3380117/why-fresh-us-israel-strikes-iran-risk-forever-war-under-unreined-trump",
-     "title": "Why fresh US-Israel strikes on Iran risk a forever war under ‘reckless’ Trump",
+     "url": "https://www.scmp.com/news/china/military/article/3380128/what-mother-all-bombs-us-unleashes-massive-weapon-over-iranian-island",
+     "title": "What is the ‘mother of all bombs’? US unleashes massive weapon over Iranian island",
      "bias": "unrated",
-     "lead": "The US and Israel’s renewed war against Iran has driven an already war-torn Middle East further into chaos at the start of 2027, with analysts warning of a widening geopolitical confrontation amid fears of an open-ended conflict. The strikes, which began in the early hours of Saturday local time, targeted the bunker of Iran’s Supreme Leader Mojtaba Khamenei and the Fordow nuclear facility. Israeli…"
+     "lead": "The US dropped the most powerful non-nuclear bomb in its arsenal – a nearly 10-tonne bomb nicknamed the “mother of all bombs”, or Moab – on an Iranian island in a fresh wave of strikes against Iran on Friday. A mushroom cloud rose from the target after the giant cylindrical bomb was dropped from a modified C-130 transport aircraft under cover of darkness, according to a black and white video poste…"
     },
     {
      "name": "The Hill",
@@ -21,14 +29,6 @@
      "lead": "Democratic Sen. John Fetterman (Pa.) broke with his party to support the Trump administration’s latest strikes against Iran on Friday. Fetterman has repeatedly joined his Republican colleagues in the Senate to block Democrat-led war powers resolutions to urge President Trump to wind down military operations against Iran. “I support this now, too, holding the Iranian..."
     },
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
-     "title": "U.S.-Israel strikes on Iran LIVE updates: At least 13 killed in strikes; fresh explosions heard in Dubai, Bahrain",
-     "bias": "unrated",
-     "lead": "\"The criminal American and Zionist enemy continued its aggression against various parts of the country, with areas of the province targeted from early this morning,\" IRNA quoted deputy provincial governor Ahmad Ahmadizadeh as saying."
-    },
-    {
      "name": "ABC News (Australia)",
      "country": "Australia",
      "url": "https://www.abc.net.au/news/2027-01-02/us-israel-attack-on-iran-targets-supreme-leader/107551406",
@@ -37,224 +37,65 @@
      "lead": "US President Donald Trump says the Supreme Leader of Iran and the head of the Islamic Revolutionary Guards Corps were the targets of early morning strikes, saying he would know within \"24 or 48 hours\" if they had been killed."
     },
     {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/us-and-israel-relaunch-campaign-against-iran-two-people-hurt-in-jerusalem",
-     "title": "US and Israel relaunch campaign against Iran: Two people hurt in Jerusalem",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/reaction-to-renewed-us-and-israeli-strikes-on-iran",
+     "title": "Reaction to renewed US and Israeli strikes on Iran",
      "bias": "unrated",
-     "lead": "One of two people injured by falling debris from a missile interception in Jerusalem was in serious condition on Saturday, Israel’s rescue services said. Noga Tarnopolsky has more."
+     "lead": "Jan 2 - The US and Israel have launched airstrikes across Iran, prompting a wave of Iranian air attacks across the region in a major escalation of the 10-month war."
     },
     {
-     "name": "Al Jazeera",
-     "country": "Qatar",
-     "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
-     "title": "Iran pledges military response after new US-Israel attacks on key officials",
-     "bias": "lean-left",
-     "lead": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran."
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/irans-supreme-leader-mojtaba-khamenei-targeted-us-israel-strikes-army-assessment/article71883341.ece",
+     "title": "Iran's supreme leader Mojtaba Khamenei targeted, Israeli Army confirms",
+     "bias": "unrated",
+     "lead": "Israeli military spokesperson said they are “currently assessing the results of the strike” to find out whether he was dead"
     }
    ]
   },
   {
-   "id": "10ef6b90250c",
+   "id": "fe17b9265223",
    "sources": [
     {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/powerful-storm-batters-california",
-     "title": "Powerful storm batters California",
+     "name": "Straits Times",
+     "country": "Singapore",
+     "url": "https://www.straitstimes.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond",
+     "title": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond",
      "bias": "unrated",
-     "lead": "The New Year has begun in California with heavy rain and blizzard conditions in the mountains, as another powerful winter storm batters the state. Torrential downpours have flooded streets and triggered mudslides across southern California, with Los Angeles residents bracing for up to 25 centimetres of rain, rising to 41 centimetres in higher elevations. The National Weather Service also confirmed…"
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/storms-california-tornado-9.7478860?cmp=rss",
-     "title": "New Year starts in California with more drenching rains and blizzard conditions in mountains",
-     "bias": "unrated",
-     "lead": "Another powerful winter storm battered California on New Year's Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-     "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-     "bias": "lean-left",
-     "lead": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-     "title": "California's Rose Parade postponed for first time ever over relentless storm",
-     "bias": "center",
-     "lead": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/video/california-storms-bring-record-rain-heavy-snow-new-years-eve/",
-     "title": "California storms bring record rain and heavy snow on New Year's Eve",
-     "bias": "lean-left",
-     "lead": "In parts of the West, including nearly all of California, New Year's Eve will either be a washout or a whiteout. Carter Evans reports from Los Angeles."
+     "lead": "Jan 2 - Saudi Arabia's defence ministry said on Saturday it intercepted and destroyed five ballistic missiles launched from Iran toward the Al Kharj governorate, southeast of the capital Riyadh, as hostilities between the United States and Israel and Iran spilled across the region."
     },
     {
      "name": "New York Post",
      "country": "US",
-     "url": "https://nypost.com/2027/01/01/us-news/california-storm-wipes-out-power-to-tens-of-thousands-of-sdge-pge-customers/",
-     "title": "Tens of thousands left without power as extremely dangerous storm batters California",
+     "url": "https://nypost.com/2027/01/01/world-news/saudi-arabia-shoots-down-5-iranian-missiles-as-tehran-targets-us-gulf-allies/",
+     "title": "Saudi Arabia shoots down 5 Iranian missiles as Tehran targets US Gulf allies",
      "bias": "lean-right",
-     "lead": "Thousands of customers up and down the state of California are without power as monster storms continue pounding the state on New Year’s Day."
-    }
-   ]
-  },
-  {
-   "id": "f368c6d731dd",
-   "sources": [
+     "lead": "The Saudi Defense Ministry said the projectiles were bound for Al-Kharj, a region southeast of Riyadh that is home to a military base housing American troops."
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/iranian-drone-debris-in-saudi-arabia-casualties/article71883547.ece",
+     "title": "Iranian drone debris kills 12 in Saudi Arabia",
+     "bias": "unrated",
+     "lead": "The debris struck workshops for furniture and household materials, causing material damage"
+    },
     {
      "name": "France 24",
      "country": "France",
-     "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
-     "title": "Trump escalates trade war with Canada over vehicle tariffs",
+     "url": "https://www.france24.com/en/uae-condemns-unprovoked-iranian-agression-after-missile-debris-kills-one",
+     "title": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one",
      "bias": "unrated",
-     "lead": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports."
-    },
-    {
-     "name": "Sky News",
-     "country": "UK",
-     "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
-     "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
-     "bias": "unrated",
-     "lead": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour."
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
-     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-     "bias": "lean-left",
-     "lead": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion."
-    },
-    {
-     "name": "Deutsche Welle",
-     "country": "Germany",
-     "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-xml-mrss",
-     "title": "US raises tariffs on Canadian vehicles, auto parts",
-     "bias": "unrated",
-     "lead": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
-     "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-     "bias": "lean-left",
-     "lead": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
-     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "49234213ec3d",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
-     "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
-     "bias": "unrated",
-     "lead": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing. The massive avalanche snapped the villages' outside connections, meaning news of the disaster took days to reach authorities."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
-     "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
-     "bias": "unrated",
-     "lead": "At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported on Thursday, when survivors managed to reach a network signal and seek help, Indian authorities said."
-    },
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-     "bias": "lean-left",
-     "lead": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+     "lead": "Inzamam Rashid is live from Dubai."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5",
-     "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
+     "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
      "bias": "center",
      "lead": ""
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXYzLXhmREJvSWo5V3FneGZhZ01UcnR6eTM4OHp3V1JDS1Q0OEg2NVpHT1dicXoyOVduZGNnbmhzN2JseGg5NVkwUnNhcURfRk53a0FxS0lZY0dvQ1ZqR2pqdm1MTy1MT3FfZHZ3S01YdEZDREZERjNDXzdpZTA3dmlwWndIcDQ2T3lsMjhPM0ZPUFJhSGhOUWZ3RHVOcjFsV3g3Smhn?oc=5",
-     "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "8f49297690c8",
-   "sources": [
-    {
-     "name": "NPR",
-     "country": "US",
-     "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
-     "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-     "bias": "lean-left",
-     "lead": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president."
-    },
-    {
-     "name": "CBC News",
-     "country": "Canada",
-     "url": "https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834?cmp=rss",
-     "title": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
-     "bias": "unrated",
-     "lead": "The California Supreme Court on Thursday rejected Gov. Gavin Newsom's request to commute hundreds of prisoners' death sentences to life in prison without the possibility of parole."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE1DQ2lmTkxjTnFlemdEWDNWU25yRmNTZjMtNDJrb0JtOTlBb25YRVBZQlFKMGw5QmN5Xzhrc2Y0SDE4ZWh6c2Q5aWM5X3R0WVdRRi1DcE4yLS1xWjdHekNNTm9haGNib3lmUzJYRzRZSElSbEstWnlBZXphdjhhRXN1b1BTYk1HOGxuNlZ0Q3dOTmYxWkpDVW1tWDlGMzZtVEFFbWROa216Q3lkX2VBekR6NzN2VXJtTUdzaE9nSkRHZw?oc=5",
-     "title": "California Governor Newsom says he will commute the sentences of 167 death row prisoners",
-     "bias": "center",
-     "lead": ""
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2027/01/01/us/newsom-death-row-letter-california.html",
-     "title": "Newsom Asks California Supreme Court to Reconsider Death Row Decision",
-     "bias": "lean-left",
-     "lead": "Gov. Gavin Newsom asked the court to re-evaluate its rejection of mass commutations, and blamed the court’s decision on a procedural failure. He leaves office on Monday."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
-     "title": "California Supreme Court blocks Newsom's death row clemency push",
-     "bias": "right",
-     "lead": "The California Supreme Court declined to recommend commutations for roughly 380 death row inmates, blocking Gov. Gavin Newsom from clearing out the state's death row."
-    },
-    {
-     "name": "CBS News",
-     "country": "US",
-     "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
-     "title": "California high court rejects Newsom's request on death row commutations",
-     "bias": "lean-left",
-     "lead": "The decision deals a blow to Gov. Gavin Newsom, who wants to grant clemency to all 548 people on California's death row before he leaves office in January."
     }
    ]
   },
@@ -296,7 +137,102 @@
    ]
   },
   {
-   "id": "3630eac6aef3",
+   "id": "4f53cb8c587a",
+   "sources": [
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+     "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+     "bias": "lean-left",
+     "lead": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president."
+    },
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834?cmp=rss",
+     "title": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
+     "bias": "unrated",
+     "lead": "The California Supreme Court on Thursday rejected Gov. Gavin Newsom's request to commute hundreds of prisoners' death sentences to life in prison without the possibility of parole."
+    },
+    {
+     "name": "Reuters",
+     "country": "UK",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE1DQ2lmTkxjTnFlemdEWDNWU25yRmNTZjMtNDJrb0JtOTlBb25YRVBZQlFKMGw5QmN5Xzhrc2Y0SDE4ZWh6c2Q5aWM5X3R0WVdRRi1DcE4yLS1xWjdHekNNTm9haGNib3lmUzJYRzRZSElSbEstWnlBZXphdjhhRXN1b1BTYk1HOGxuNlZ0Q3dOTmYxWkpDVW1tWDlGMzZtVEFFbWROa216Q3lkX2VBekR6NzN2VXJtTUdzaE9nSkRHZw?oc=5",
+     "title": "California Governor Newsom says he will commute the sentences of 167 death row prisoners",
+     "bias": "center",
+     "lead": ""
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
+     "title": "California high court rejects Newsom's request on death row commutations",
+     "bias": "lean-left",
+     "lead": "The decision deals a blow to Gov. Gavin Newsom, who wants to grant clemency to all 548 people on California's death row before he leaves office in January."
+    }
+   ]
+  },
+  {
+   "id": "4506c06efd80",
+   "sources": [
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+     "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+     "bias": "unrated",
+     "lead": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour."
+    },
+    {
+     "name": "Deutsche Welle",
+     "country": "Germany",
+     "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "US raises tariffs on Canadian vehicles, auto parts",
+     "bias": "unrated",
+     "lead": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+     "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+     "bias": "lean-left",
+     "lead": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry."
+    }
+   ]
+  },
+  {
+   "id": "31338188b1f7",
+   "sources": [
+    {
+     "name": "CBC News",
+     "country": "Canada",
+     "url": "https://www.cbc.ca/news/world/storms-california-tornado-9.7478860?cmp=rss",
+     "title": "New Year starts in California with more drenching rains and blizzard conditions in mountains",
+     "bias": "unrated",
+     "lead": "Another powerful winter storm battered California on New Year's Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+     "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+     "bias": "lean-left",
+     "lead": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches."
+    },
+    {
+     "name": "CBS News",
+     "country": "US",
+     "url": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
+     "title": "Storm batters California with flash floods, tornadoes and a blizzard",
+     "bias": "lean-left",
+     "lead": "Extreme weather including tornadoes slammed California on New Year's Day, leading officials to cancel the Rose Bowl Game."
+    }
+   ]
+  },
+  {
+   "id": "75366c4f8c60",
    "sources": [
     {
      "name": "Fox News",
@@ -315,14 +251,6 @@
      "lead": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
     },
     {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/makeshift-stove-in-truck-causes-blast-in-new-york-eight-injured/article71882528.ece",
-     "title": "Makeshift stove in truck causes blast in New York, eight injured",
-     "bias": "unrated",
-     "lead": "The blast left debris scattered on the street and shattered windows in adjacent buildings, including residential blocks"
-    },
-    {
      "name": "CBS News",
      "country": "US",
      "url": "https://www.cbsnews.com/video/8-injured-after-truck-explodes-in-new-york-city/",
@@ -333,147 +261,7 @@
    ]
   },
   {
-   "id": "ebc2c5327c13",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-     "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-     "bias": "unrated",
-     "lead": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year. Switzerland's president said victims and their families \"have a right to truth\" about the incident as a criminal investigation drags on."
-    },
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2027/01/01/world-news/mourners-mark-anniversary-of-deadly-swiss-new-years-fire-at-crans-montana-ski-resort/",
-     "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of nightclub fire that left 41 dead",
-     "bias": "lean-right",
-     "lead": "Families, friends, strangers and authorities are marking the somber anniversary of a deadly nightclub inferno that broke out as young revelers rang in 2026 in a Swiss Alpine resort."
-    },
-    {
-     "name": "BBC News",
-     "country": "UK",
-     "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-     "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-     "bias": "center",
-     "lead": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXNHa3pzcEswY0lEVUEwVG1fLWFEdDdRNUdZckNQU3g5aTE1cUZGT0ZoYzVZNXRmVFo0c3MzWjZmREUyS084Q2Fvd2tBbkZKczNONm9RcDFicGVBSm83aEVxcE16aGZwVGkwS3Q5Si01ZHY1emEwTDE0NjlyXzhSVkNDYlpmWmlfbGNtN29oY3ZtS093Y01UVktVbmltck9IZVJyZHdDTVF5UQ?oc=5",
-     "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "a7ebd9977587",
-   "sources": [
-    {
-     "name": "New York Post",
-     "country": "US",
-     "url": "https://nypost.com/2027/01/02/us-news/jetblue-plane-that-slid-down-florida-runway-on-its-nose-in-fiery-scene-was-also-involved-in-famous-2005-emergency-landing/",
-     "title": "JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing",
-     "bias": "lean-right",
-     "lead": "Airbus A320 jets typically have a lifespan of 25-30 years in commercial operation with periodic maintenance checks, according to the manufacturer and aviation blog SIMon A320 — meaning that particular JetBlue plane should be nearing retirement."
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/five-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/article71882500.ece",
-     "title": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
-     "bias": "unrated",
-     "lead": "Passengers and crew on the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood International Airport, the Federal Aviation Administration said"
-    },
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-     "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-     "bias": "lean-left",
-     "lead": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening."
-    },
-    {
-     "name": "Fox News",
-     "country": "US",
-     "url": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing",
-     "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
-     "bias": "right",
-     "lead": "A JetBlue plane was evacuated at Fort Lauderdale-Hollywood International Airport on Friday afternoon when its nose gear collapsed during its landing."
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9EeVlkVjluOEpHaUU4UmVBYUotSnJIMnM1Wm1nWkl0dWpqeDhBRFBFek8yRXVYTmVVZzR5NkZBbE9mUEdNcEVUNGN4a2U2YjYyOGt1T0NJSFRtRUpidF83U3NkRmNiWEE4XzRtaFhDSEZZelhmMmhEYjhSZFY2dUxKclVjS1NObTRpbjBMZDJCV3RlYTRGNFIzOU1CLWlOUG9ReG9BMEdObERodS1MMWwwclZiZw?oc=5",
-     "title": "JetBlue plane slides down Florida runway on its nose, echoing 2005 landing in LA involving same jet",
-     "bias": "lean-left",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "292ceed10756",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "country": "Hong Kong",
-     "url": "https://www.scmp.com/news/asia/south-asia/article/3380105/6-killed-bangladesh-clashes-after-hasinas-failed-bid-return",
-     "title": "6 killed in Bangladesh clashes after Hasina’s failed bid to return",
-     "bias": "unrated",
-     "lead": "Security officials in central Bangladesh opened fire on the supporters of deposed prime minister Sheikh Hasina, leaving at least six people dead and 20 others injured, officials and local media reports said on Saturday. The latest violence took place late on Friday at Tungipara in Gopalganj district, Hasina’s ancestral home, after her supporters attempted to take to the streets protesting against …"
-    },
-    {
-     "name": "The Hindu",
-     "country": "India",
-     "url": "https://www.thehindu.com/news/international/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premier-hasinas-failed-bid-to-end-exile/article71882629.ece",
-     "title": "Six killed, 20 hurt in latest violence in Bangladesh after ex-premier Hasina’s failed bid to end exile",
-     "bias": "unrated",
-     "lead": "Security officials in central Bangladesh have opened fire on the supporters of deposed Prime Minister Sheikh Hasina, leaving at least six people dead and 20 others injured"
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDB4NUlOV0dMNi1mc29jamxNRDhUaVg3amcxUUk4VHJVcHYxeWltcThMM2lHZkJRSktmeXZ0ZXd0Q1NBdDg2dGZwMDhwanBTUXJOZDBxbHFMNzZMVk1oZnVTUHd2TXNGS3YwUkFsV3ZBcUtkVnFUOXM4QVlkMllFbkhneDBPUVBIMWc4VDdnOElrMm5iRHo2eV9jb01jbnFSNjV4RHJiMkw5anpTV0Q4MHJTaUpiNWtxbVNqd2tOYnk?oc=5",
-     "title": "At least six killed, dozens injured in Bangladesh violence, local media says",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "b61904ddc3a3",
-   "sources": [
-    {
-     "name": "France 24",
-     "country": "France",
-     "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
-     "title": "Uk enforces \"smoke-free generation\" law",
-     "bias": "unrated",
-     "lead": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to buy cigarettes under government plans to create a smoke-free generation. The Tobacco and Vapes Act, approved last April, effectively raises the legal age for purchasing tobacco by one year every year,…"
-    },
-    {
-     "name": "ABC News (Australia)",
-     "country": "Australia",
-     "url": "https://www.abc.net.au/news/2027-01-02/uk-generational-tobacco-cigarette-smoking-ban-explained/107551084",
-     "title": "UK enacts groundbreaking law to create smoke-free generation",
-     "bias": "unrated",
-     "lead": "The UK has rung in the new year with a law to snuff out smoking for an entire generation and those who follow. It is only the second country to introduce such a ban."
-    },
-    {
-     "name": "Reuters",
-     "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
-     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-     "bias": "center",
-     "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "1f495f65adce",
+   "id": "7d7a8e3800e2",
    "sources": [
     {
      "name": "NPR",
@@ -498,14 +286,6 @@
      "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
      "bias": "lean-left",
      "lead": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”"
-    },
-    {
-     "name": "AP News",
-     "country": "US",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbkhuTloxdjh2RzQxMXNzRVE2eHNEc1BzSURoSFg2MDdFOFVzNGFlVVZOQzhQVmtMXzRpRVBHOXZFb29xQk1Zc0RHeGhLeVNyU2RBemh0X0JuN05namdPaTc0QTJWVzFSNm9IMGNtUDIyUTFIVDA2alMxZDBxdmFVazRmSXlrVEtMU1lWcS1wTmlLaGlLOHM5bkE5eDQ5a0piWFo1TjZRVUtkclVVVDZyYg?oc=5",
-     "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
-     "bias": "lean-left",
-     "lead": ""
     }
    ]
   },
@@ -534,6 +314,35 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
      "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires",
      "bias": "center",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "dbead0df87da",
+   "sources": [
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2027/01/01/world-news/mourners-mark-anniversary-of-deadly-swiss-new-years-fire-at-crans-montana-ski-resort/",
+     "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of nightclub fire that left 41 dead",
+     "bias": "lean-right",
+     "lead": "Families, friends, strangers and authorities are marking the somber anniversary of a deadly nightclub inferno that broke out as young revelers rang in 2026 in a Swiss Alpine resort."
+    },
+    {
+     "name": "BBC News",
+     "country": "UK",
+     "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+     "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+     "bias": "center",
+     "lead": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXNHa3pzcEswY0lEVUEwVG1fLWFEdDdRNUdZckNQU3g5aTE1cUZGT0ZoYzVZNXRmVFo0c3MzWjZmREUyS084Q2Fvd2tBbkZKczNONm9RcDFicGVBSm83aEVxcE16aGZwVGkwS3Q5Si01ZHY1emEwTDE0NjlyXzhSVkNDYlpmWmlfbGNtN29oY3ZtS093Y01UVktVbmltck9IZVJyZHdDTVF5UQ?oc=5",
+     "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+     "bias": "lean-left",
      "lead": ""
     }
    ]
@@ -568,6 +377,106 @@
    ]
   },
   {
+   "id": "66059490de9c",
+   "sources": [
+    {
+     "name": "New York Post",
+     "country": "US",
+     "url": "https://nypost.com/2027/01/02/us-news/jetblue-plane-that-slid-down-florida-runway-on-its-nose-in-fiery-scene-was-also-involved-in-famous-2005-emergency-landing/",
+     "title": "JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing",
+     "bias": "lean-right",
+     "lead": "Airbus A320 jets typically have a lifespan of 25-30 years in commercial operation with periodic maintenance checks, according to the manufacturer and aviation blog SIMon A320 — meaning that particular JetBlue plane should be nearing retirement."
+    },
+    {
+     "name": "New York Times",
+     "country": "US",
+     "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+     "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+     "bias": "lean-left",
+     "lead": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening."
+    },
+    {
+     "name": "Fox News",
+     "country": "US",
+     "url": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing",
+     "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
+     "bias": "right",
+     "lead": "A JetBlue plane was evacuated at Fort Lauderdale-Hollywood International Airport on Friday afternoon when its nose gear collapsed during its landing."
+    },
+    {
+     "name": "AP News",
+     "country": "US",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9EeVlkVjluOEpHaUU4UmVBYUotSnJIMnM1Wm1nWkl0dWpqeDhBRFBFek8yRXVYTmVVZzR5NkZBbE9mUEdNcEVUNGN4a2U2YjYyOGt1T0NJSFRtRUpidF83U3NkRmNiWEE4XzRtaFhDSEZZelhmMmhEYjhSZFY2dUxKclVjS1NObTRpbjBMZDJCV3RlYTRGNFIzOU1CLWlOUG9ReG9BMEdObERodS1MMWwwclZiZw?oc=5",
+     "title": "JetBlue plane slides down Florida runway on its nose, echoing 2005 landing in LA involving same jet",
+     "bias": "lean-left",
+     "lead": ""
+    }
+   ]
+  },
+  {
+   "id": "5ef56da75edf",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3380105/6-killed-bangladesh-clashes-after-hasinas-failed-bid-return",
+     "title": "6 killed in Bangladesh clashes after Hasina’s failed bid to return",
+     "bias": "unrated",
+     "lead": "Security officials in central Bangladesh opened fire on the supporters of deposed prime minister Sheikh Hasina, leaving at least six people dead and 20 others injured, officials and local media reports said on Saturday. The latest violence took place late on Friday at Tungipara in Gopalganj district, Hasina’s ancestral home, after her supporters attempted to take to the streets protesting against …"
+    },
+    {
+     "name": "The Hindu",
+     "country": "India",
+     "url": "https://www.thehindu.com/news/international/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premier-hasinas-failed-bid-to-end-exile/article71882629.ece",
+     "title": "6 killed in Bangladesh’s Gopalganj clashes; Home Minister denies use of excessive force",
+     "bias": "unrated",
+     "lead": "Security officials in central Bangladesh have opened fire on the supporters of deposed Prime Minister Sheikh Hasina, leaving at least six people dead and 20 others injured"
+    }
+   ]
+  },
+  {
+   "id": "1f4a15e3b8d2",
+   "sources": [
+    {
+     "name": "Sky News",
+     "country": "UK",
+     "url": "https://news.sky.com/story/at-least-72-people-die-in-avalanches-in-remote-part-of-kashmir-officials-say-13629319",
+     "title": "Avalanches kill at least 72 in remote part of Kashmir",
+     "bias": "unrated",
+     "lead": "At least 72 people have died after a series of avalanches in a remote part of Indian-controlled Kashmir, officials have said."
+    },
+    {
+     "name": "NPR",
+     "country": "US",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+     "title": "Avalanches kill dozens in the Indian Himalayas",
+     "bias": "lean-left",
+     "lead": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week."
+    }
+   ]
+  },
+  {
+   "id": "f1f87cb44136",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "country": "Hong Kong",
+     "url": "https://www.scmp.com/news/world/americas/article/3380115/33-dead-colombia-military-air-strike-hits-traffickers-rebels-bomb-base",
+     "title": "33 dead in Colombia as military air strike hits traffickers, rebels bomb base",
+     "bias": "unrated",
+     "lead": "A military air strike on a drug trafficking group in northern Colombia on Friday killed at least 31 people, President Abelardo de la Espriella said, while an attack blamed on ELN guerrillas left two civilians dead. The operation against the trafficking group, the Conquering Self-Defence Forces of the Sierra Nevada, took place at dawn in the Caribbean department of La Guajira, said the right-wing p…"
+    },
+    {
+     "name": "Al Jazeera",
+     "country": "Qatar",
+     "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+     "title": "Colombia’s president says strike on drug trafficking group kills 31",
+     "bias": "lean-left",
+     "lead": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted."
+    }
+   ]
+  },
+  {
    "id": "48eff7198236",
    "sources": [
     {
@@ -589,44 +498,23 @@
    ]
   },
   {
-   "id": "e546ef56a692",
+   "id": "4750ca8106f2",
    "sources": [
     {
      "name": "Straits Times",
      "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond",
-     "title": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond",
+     "url": "https://www.straitstimes.com/world/middle-east/at-least-five-killed-in-strikes-on-iraqs-popular-mobilisation-forces",
+     "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
      "bias": "unrated",
-     "lead": "Jan 2 - Saudi Arabia's defence ministry said on Saturday it intercepted and destroyed five ballistic missiles launched from Iran toward the Al Kharj governorate, southeast of the capital Riyadh, as hostilities between the United States and Israel and Iran spilled across the region."
+     "lead": "Jan 2 - At least 10 people were killed and another 10 wounded in strikes on Iraq's Popular Mobilisation Forces early on Saturday, the PMF said, after the US and Israel launched fresh attacks on Iran."
     },
     {
      "name": "Reuters",
      "country": "UK",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
-     "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+     "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
      "bias": "center",
      "lead": ""
-    }
-   ]
-  },
-  {
-   "id": "7360e3342fb0",
-   "sources": [
-    {
-     "name": "New York Times",
-     "country": "US",
-     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
-     "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
-     "bias": "lean-left",
-     "lead": "The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said."
-    },
-    {
-     "name": "Straits Times",
-     "country": "Singapore",
-     "url": "https://www.straitstimes.com/world/united-states/trump-in-nyt-interview-says-he-wants-victory-over-iran-not-a-deal",
-     "title": "Trump, in NYT interview, says he wants victory over Iran, not a deal",
-     "bias": "unrated",
-     "lead": "Trump said that economic sanctions would take too long to sway Iran."
     }
    ]
   },
